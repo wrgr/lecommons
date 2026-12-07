@@ -1,6 +1,7 @@
 # build output
 dist/
 /public/practice/competencies/index.html
+/public/practice/competencies/PROVENANCE.md
 # generated types
 .astro/
 

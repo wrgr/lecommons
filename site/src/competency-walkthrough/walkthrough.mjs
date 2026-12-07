@@ -78,6 +78,15 @@ export function bootWalkthrough(doc, win, data) {
       <article class="detail domain-detail" aria-live="polite" style="--accent:${d.accent}"><h2>${escape(d.label)}</h2><p>${escape(profile.contribution)}</p>
         <dl><div><dt>Example from the training pilot</dt><dd>${escape(profile.example)}</dd></div><div><dt>Where roles meet</dt><dd>${escape(profile.boundary)}</dd></div></dl></article></div>`;
   }
+  function statementSources(row) {
+    if (!row.sources) return '';
+    const {matrix, comparisons, task} = row.sources;
+    const comparisonLinks = comparisons.map(reference => `<li><a href="${escape(reference.url)}">${escape(reference.title)}</a>${reference.accessNote ? ` <small>${escape(reference.accessNote)}</small>` : ''}</li>`).join('');
+    return `<details class="statement-sources"><summary aria-label="Sources for ${escape(row.label)}">Sources</summary>
+      <dl><div><dt>Exact wording</dt><dd><a href="${escape(matrix)}">Reference matrix · ${escape(row.id)}</a></dd></div>
+      <div><dt>Original comparison references</dt><dd>${comparisonLinks ? `<ul>${comparisonLinks}</ul>` : 'None recorded for this competency.'}</dd></div>
+      <div><dt>Original task behind the performance criterion</dt><dd><a href="${escape(task.url)}">O*NET task ${escape(task.id)} · ${escape(task.occupation)}</a></dd></div></dl></details>`;
+  }
   function scanRows(domain, rows) {
     const groups = new Map();
     for (const row of rows) {
@@ -85,7 +94,7 @@ export function bootWalkthrough(doc, win, data) {
       groups.get(row.subdomain).push(row);
     }
     return `<section class="detail matrix-scan" style="--accent:${domain.accent}" aria-label="${escape(domain.label)} competency list">
-      ${[...groups].map(([subdomain, items]) => `<section class="scan-group"><h2>${escape(subdomain)}</h2><ul>${items.map(row => `<li><strong>${escape(row.label)}</strong><p>${escape(row.statement)}</p></li>`).join('')}</ul></section>`).join('')}</section>`;
+      ${[...groups].map(([subdomain, items]) => `<section class="scan-group"><h2>${escape(subdomain)}</h2><ul>${items.map(row => `<li><strong>${escape(row.label)}</strong><div><p>${escape(row.statement)}</p>${statementSources(row)}</div></li>`).join('')}</ul></section>`).join('')}</section>`;
   }
   function matrix() {
     const d = domains.get(state.domain);
@@ -99,7 +108,7 @@ export function bootWalkthrough(doc, win, data) {
         ${!state.scan ? `<label>Competency<select id="matrix-item"${rows.length ? '' : ' disabled'}>${rows.length ? rows.map((c,i) => option(i,c.label,state.competency)).join('') : '<option>No competencies in this domain</option>'}</select></label>` : ''}
       </div>
       ${!row ? `<p class="matrix-statement empty">The meeting table has no entries for ${escape(d.label)}.</p>` : state.scan ? scanRows(d, rows) : `<article class="detail matrix-statement" style="--accent:${d.accent}" aria-live="polite"><p class="subdomain">${escape(row.subdomain)}</p>
-        <h2 id="matrix-title">${escape(row.label)}</h2><p>${escape(row.statement)}</p>
+        <h2 id="matrix-title">${escape(row.label)}</h2><div class="statement-content"><p>${escape(row.statement)}</p>${statementSources(row)}</div>
         <div class="matrix-pagination"><button id="previous-competency" type="button" class="secondary" data-skip="-1"${state.competency ? '' : ' disabled'}>Previous competency</button>
           <span>${state.competency + 1} of ${rows.length} in ${escape(d.label)}</span>
           <button id="next-competency" type="button" class="secondary" data-skip="1"${state.competency < rows.length - 1 ? '' : ' disabled'}>Next competency</button></div></article>`}
