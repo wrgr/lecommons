@@ -1,17 +1,40 @@
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
-import {mkdir, readdir, rm, writeFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {mkdir, readFile, readdir, rm, writeFile} from 'node:fs/promises';
 import {dirname, join, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
 const checkout = process.argv[2];
 assert.ok(checkout, 'Pass the path to the Learning Engineering Atlas checkout.');
 const git = (...args) => execFileSync('git', ['-C', resolve(checkout), ...args]);
-const revision = git('rev-parse', 'HEAD').toString().trim();
-const files = git('ls-tree', '-r', '--name-only', '-z', revision, '--', 'dist/').toString().split('\0').filter(Boolean);
+const revision = process.argv[3] ?? git('rev-parse', 'HEAD').toString().trim();
+assert.match(revision, /^[a-f0-9]{40}$/);
+const overlay = new URL('../src/competency-atlas/', import.meta.url);
+const supported = new Set(JSON.parse(await readFile(new URL('public-files.json', overlay), 'utf8')));
+const files = git('ls-tree', '-r', '--name-only', '-z', revision, '--', 'dist/').toString().split('\0')
+  .filter(file => supported.has(file.slice('dist/'.length)) || /^dist\/downloads\/domain-d\d+\.html$/.test(file));
 const manifest = JSON.parse(git('show', `${revision}:.openai/hosting.json`));
 assert.equal(manifest.static.directory, 'dist');
-assert.ok(files.includes('dist/downloads/framework.json') && files.includes('dist/index.html'), 'Atlas build files are missing.');
+const required = ['index.html', 'data.js', 'downloads/framework.json', 'downloads/core-competency-matrix.xlsx',
+  'downloads/learning-engineering-framework.xlsx', 'downloads/performance-statements.csv', 'downloads/onet-tasks.csv'];
+assert.ok(required.every(file => files.includes(`dist/${file}`)), 'Atlas build files are missing.');
+
+const framework = JSON.parse(git('show', `${revision}:dist/downloads/framework.json`));
+const browserModel = git('show', `${revision}:dist/data.js`).toString().match(/^export default (.+);\s*$/m);
+assert.equal(framework.title, 'Learning Engineering Atlas');
+assert.ok(browserModel, 'Atlas browser model is missing.');
+assert.deepEqual(JSON.parse(browserModel[1]), framework, 'Rebuild the Atlas exports and browser model before publication.');
+const [home, homeStyles, cycleExplorer, cycleStyles] = await Promise.all(
+  ['home-view.js', 'home.css', 'cycle-explorer.js', 'cycle.css'].map(file => readFile(new URL(file, overlay), 'utf8')),
+);
+const assetVersion = createHash('sha256').update([revision, home, homeStyles, cycleExplorer, cycleStyles].join('\n')).digest('hex').slice(0, 12);
+const versionModules = content => content.replace(/(^import\s.+?\sfrom\s['"]\.\/[^'"]+\.js)(['"])/gm, `$1?v=${assetVersion}$2`);
+
+function replaceRequired(content, original, replacement) {
+  assert.ok(content.includes(original), `The Atlas public view could not find ${original}.`);
+  return content.replace(original, replacement);
+}
 
 const target = fileURLToPath(new URL('../public/competencies/', import.meta.url));
 const origin = 'https://lecommons.org';
@@ -21,18 +44,36 @@ const assets = new Map(files.map(file => {
   const name = file.slice('dist/'.length);
   let content = git('show', `${revision}:${file}`);
   if (name === 'index.html') {
-    content = content.toString().replace('</head>', `<link rel="canonical" href="${atlasUrl}">\n<meta name="atlas-source-commit" content="${revision}">\n</head>`)
+    content = content.toString().replace(/(style\.css|app\.js)\?v=[^\"]+/g, `$1?v=${assetVersion}`)
+      .replace('</head>', `<link rel="canonical" href="${atlasUrl}">\n<meta name="atlas-source-commit" content="${revision}">\n</head>`)
       .replace('<footer><span>Learning Engineering Atlas</span>', `<footer><a href="${origin}/">Learning Engineering Commons</a>`);
   }
-  if (name === 'home-view.js') {
-    content = content.toString().replace('href="ccc.html">Open CCC walkthrough</a>',
-      `href="${walkthroughUrl}">Open CCC walkthrough</a><a class="atlas-secondary" href="#onet">Browse O*NET criteria</a>`);
+  if (name === 'home-view.js') content = home;
+  if (name === 'style.css') content = `${content}\n${homeStyles}\n${cycleStyles}`;
+  if (name === 'flower.js') {
+    content = replaceRequired(content.toString(), "import {cycleSVG,renderCycleExplorer} from './cycle-view.js';",
+      "import {cycleSVG} from './cycle-view.js';\nimport {renderPublicCycleExplorer as renderCycleExplorer} from './cycle-explorer.js';");
+    content = replaceRequired(content, 'Six technical steps and two continuing responsibilities. Select a segment to see the competencies and evidence for that work. <a href="ccc.html#systems">',
+      'Choose a step and a domain to see the competencies that apply. <a href="/practice/competencies/#systems">');
+  }
+  if (name === 'app.js') {
+    content = replaceRequired(content.toString(), "import {cycleContext,cycleSVG,renderCycleWork} from './cycle-view.js';",
+      "import {cycleContext,cycleSVG,renderCycleWork} from './cycle-view.js';\nimport {updatePublicCycleSelectors} from './cycle-explorer.js';");
+    content = replaceRequired(content, `  const context=app.querySelector('#cycle-context');if(context)context.value=selection;
+  const domain=app.querySelector('#cycle-domain');if(domain)domain.value=ring.cycleScope?'wedges':ring.cycleDomain;
+  for(const node of app.querySelectorAll('.cycle-wheel [data-flower-stage], .cycle-wheel [data-cycle-responsibility]')) {
+    node.setAttribute('aria-pressed',String((node.dataset.cycleResponsibility??node.dataset.flowerStage)===selection));
+  }`,
+      "  updatePublicCycleSelectors(app, selection, ring.cycleScope ? 'wedges' : ring.cycleDomain);");
+    content = replaceRequired(content, '  const d=node.dataset;\n  if(d.flowerDomain',
+      "  const d=node.dataset;\n  if(d.cycleDomain!==undefined){chooseCycleDomain(d.cycleDomain);return;}\n  if(d.flowerDomain");
   }
   if (name === 'ccc.html') {
     content = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Competency walkthrough</title><meta http-equiv="refresh" content="0;url=${walkthroughUrl}"><link rel="canonical" href="${walkthroughUrl}"></head><body><a href="${walkthroughUrl}">Open the guided competency walkthrough</a></body></html>\n`;
   }
-  return [name, content];
+  return [name, name.endsWith('.js') && name !== 'data.js' ? versionModules(content.toString()) : content];
 }));
+assets.set('cycle-explorer.js', versionModules(cycleExplorer));
 
 await mkdir(target, {recursive: true});
 for (const [name, content] of assets) {

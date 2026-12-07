@@ -1,0 +1,58 @@
+"""Check that public matrix and O*NET downloads describe the published Atlas."""
+
+import csv
+import json
+from pathlib import Path
+from xml.etree import ElementTree as ET
+from zipfile import ZipFile
+
+
+DOWNLOADS = Path(__file__).resolve().parents[1] / 'public' / 'competencies' / 'downloads'
+XML = {'x': 'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
+
+
+def csv_rows(name, delimiter=','):
+    with (DOWNLOADS / name).open(encoding='utf-8-sig', newline='') as source:
+        return list(csv.DictReader(source, delimiter=delimiter))
+
+
+def excel_rows(name, number):
+    with ZipFile(DOWNLOADS / name) as workbook:
+        sheet = ET.fromstring(workbook.read(f'xl/worksheets/sheet{number}.xml'))
+        values = [[cell.findtext('x:is/x:t', default='', namespaces=XML)
+                   for cell in row.findall('x:c', XML)] for row in sheet.findall('x:sheetData/x:row', XML)]
+    return [dict(zip(values[0], row)) for row in values[1:]]
+
+
+def verify(expected, actual, name):
+    assert len(expected) == len(actual), f'{name} has a different row count from the Atlas.'
+    for index, (source, export) in enumerate(zip(expected, actual, strict=True), start=2):
+        for field, value in source.items():
+            assert export.get(field) == value, f'{name}, row {index} has a stale {field}.'
+
+
+atlas = json.loads((DOWNLOADS / 'framework.json').read_text(encoding='utf-8'))
+matrix = []
+performances = []
+for row in atlas['competencies']:
+    matrix.append({'Domain': row['domainLabel'], 'Subdomain': row['subdomain'],
+                   'Competency title': row['label'], 'Competency statement': row['statement']})
+    for performance in row['performanceStatements']:
+        performances.append({'Competency ID': row['id'], 'Competency title': row['label'],
+                             'Performance statement': performance['statement'], 'Evidence criterion': performance['criteria'][0],
+                             'Example evidence': performance['evidence'], 'O*NET Task ID': performance['taskId'],
+                             'Occupation': performance['occupation'], 'Mapping fit': performance['fit']})
+tasks = [{'O*NET Task ID': task['id'], 'Source task wording': task['statement'], 'Occupation': task['occupation']}
+         for task in atlas['onetTasks']]
+tasks.sort(key=lambda task: int(task['O*NET Task ID']))
+
+full = 'learning-engineering-framework.xlsx'
+verify(matrix, csv_rows('core-competency-matrix.tsv', '\t'), 'Matrix TSV')
+verify(matrix, csv_rows('core-competency-matrix.csv'), 'Matrix CSV')
+verify(matrix, excel_rows('core-competency-matrix.xlsx', 1), 'Matrix workbook')
+verify(matrix, excel_rows(full, 1), 'Framework workbook matrix')
+verify(performances, csv_rows('performance-statements.csv'), 'Performance CSV')
+verify(performances, excel_rows(full, 2), 'Framework workbook performance criteria')
+verify(tasks, csv_rows('onet-tasks.csv'), 'O*NET tasks CSV')
+verify(tasks, excel_rows(full, 3), 'Framework workbook O*NET sources')
+print(f'Verified Atlas downloads against {atlas["version"]}.')

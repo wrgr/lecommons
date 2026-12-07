@@ -1,16 +1,17 @@
-import data from './data.js';
-import bookmarkTargets from './bookmarks.js';
-import {inventory, byId, byReviewId, domainLabels, filterInventory, escape} from './model.js';
-import {renderHome} from './home-view.js';
-import {renderMatrix,renderInventory,renderInspector,linkToRow,coreCSV,coreTSV,option} from './matrix.js';
-import {renderOntology} from './ontology-view.js';
-import {renderOnetView,mountOnetView} from './onet-view.js';
-import {renderTools,renderSources,renderNotes,renderCoverage} from './current-tools.js';
-import {renderFlower,flowerExportSVG,flowerExtent} from './flower.js';
-import {createFlowerCamera,mountFlowerCamera} from './flower-camera.js';
-import {cycleContext,cycleSVG,renderCycleWork} from './cycle-view.js';
-import {renderCompetencyGraph} from './competency-graph.js';
-import {renderScenarios,renderPriorities,renderReferences,handlePracticeEvent,exportPracticeState} from './practice.js';
+import data from './data.js?v=fd3e8c9ad4bc';
+import bookmarkTargets from './bookmarks.js?v=fd3e8c9ad4bc';
+import {inventory, byId, byReviewId, domainLabels, filterInventory, escape} from './model.js?v=fd3e8c9ad4bc';
+import {renderHome} from './home-view.js?v=fd3e8c9ad4bc';
+import {renderMatrix,renderInventory,renderInspector,linkToRow,coreCSV,coreTSV,option} from './matrix.js?v=fd3e8c9ad4bc';
+import {renderOntology} from './ontology-view.js?v=fd3e8c9ad4bc';
+import {renderOnetView,mountOnetView} from './onet-view.js?v=fd3e8c9ad4bc';
+import {renderTools,renderSources,renderNotes,renderCoverage} from './current-tools.js?v=fd3e8c9ad4bc';
+import {renderFlower,flowerExportSVG,flowerExtent} from './flower.js?v=fd3e8c9ad4bc';
+import {createFlowerCamera,mountFlowerCamera} from './flower-camera.js?v=fd3e8c9ad4bc';
+import {cycleContext,cycleSVG,renderCycleWork} from './cycle-view.js?v=fd3e8c9ad4bc';
+import {updatePublicCycleSelectors} from './cycle-explorer.js?v=fd3e8c9ad4bc';
+import {renderCompetencyGraph} from './competency-graph.js?v=fd3e8c9ad4bc';
+import {renderScenarios,renderPriorities,renderReferences,handlePracticeEvent,exportPracticeState} from './practice.js?v=fd3e8c9ad4bc';
 
 const app=document.querySelector('#app');
 const noteKey='le-atlas-matrix45-notes-v1';
@@ -165,11 +166,7 @@ function updateCycleWork(container) {
   const heading=container.querySelector('#cycle-work-heading');
   const counts=container.querySelector('.cycle-results-count');
   if(announcement&&heading&&counts)announcement.textContent=heading.textContent+'. '+counts.textContent;
-  const context=app.querySelector('#cycle-context');if(context)context.value=selection;
-  const domain=app.querySelector('#cycle-domain');if(domain)domain.value=ring.cycleScope?'wedges':ring.cycleDomain;
-  for(const node of app.querySelectorAll('.cycle-wheel [data-flower-stage], .cycle-wheel [data-cycle-responsibility]')) {
-    node.setAttribute('aria-pressed',String((node.dataset.cycleResponsibility??node.dataset.flowerStage)===selection));
-  }
+  updatePublicCycleSelectors(app, selection, ring.cycleScope ? 'wedges' : ring.cycleDomain);
 }
 export function render() {
   const route=readRoute();
@@ -258,6 +255,7 @@ document.addEventListener('click', async event=>{
   const node=event.target.closest('[data-flower-domain], [data-flower-subdomain], [data-flower-competency], [data-cycle-responsibility], [data-flower-stage], [data-inventory-node-type], button');
   if(!node)return;
   const d=node.dataset;
+  if(d.cycleDomain!==undefined){chooseCycleDomain(d.cycleDomain);return;}
   if(d.flowerDomain||d.wedgeToggle){toggleWedge(d.flowerDomain||d.wedgeToggle);return;}
   if(d.flowerCompetency||d.flowerFollow){pickRing(d.flowerCompetency||d.flowerFollow,Boolean(d.flowerFollow),node.tagName?.toLowerCase()!=='g');return;}
   if(d.flowerSubdomain){

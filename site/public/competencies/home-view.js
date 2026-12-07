@@ -1,23 +1,18 @@
-import {flowerSVG} from './flower.js';
-
-export function renderHome(data, escape) {
-  const example=data.competencies.find(row=>row.reviewId==='R44');
-  return `<main class="atlas-home">
-  <section class="atlas-hero" aria-labelledby="atlas-title">
-    <div class="atlas-hero-copy">
-      <h1 id="atlas-title">Learning<br>Engineering Atlas</h1>
-      <p>Explore what learning engineers do, how their competencies connect, and what evidence would demonstrate them in practice.</p>
-      <div class="atlas-hero-actions"><a class="atlas-primary" href="#explore">Open the competency matrix</a><a class="atlas-secondary" href="https://lecommons.org/practice/competencies/">Open CCC walkthrough</a><a class="atlas-secondary" href="#onet">Browse O*NET criteria</a></div>
-      <dl class="atlas-home-counts"><div><dt>Domains</dt><dd>${data.domains.length}</dd></div><div><dt>Subdomains</dt><dd>${data.subdomains.length}</dd></div><div><dt>Competencies</dt><dd>${data.competencies.length}</dd></div></dl>
-    </div>
-    <div class="atlas-hero-map" aria-hidden="true" inert>${flowerSVG('','',escape,{depth:1,links:false})}</div>
-  </section>
-  <section class="atlas-ontology-feature" aria-labelledby="atlas-ontology-title">
-    <div><h2 id="atlas-ontology-title"><a href="#ontology">Inspect the competency model</a></h2><p>Trace a competency to its performance statement, O*NET source task, and cycle placements. Each connection to another competency includes the conditions under which it applies.</p>
-    </div>
-    <div class="atlas-model-example" aria-label="Example ontology path"><span>Domain</span><strong>${escape(example.domainLabel)}</strong><span>Subdomain</span><strong>${escape(example.subdomain)}</strong><span>Competency</span><strong>${escape(example.label)}</strong></div>
-  </section>
-  <section class="atlas-home-paths" aria-label="More ways to use the Atlas">
-    <a href="#cycle"><strong>Follow the learning engineering cycle</strong><span>Explore the work in each of six steps and two continuing responsibilities.</span></a><a href="#sources"><strong>Get the matrix and source files</strong><span>Download the four-column matrix, full framework, or machine-readable ontology.</span></a>
-  </section></main>`;
+export function renderHome() {
+  return `<main class="atlas-home atlas-entry">
+    <section aria-labelledby="atlas-title" class="atlas-entry-intro">
+      <h1 id="atlas-title">Learning Engineering Atlas</h1>
+      <p>Explore what learning engineers do and how their work fits together.</p>
+    </section>
+    <nav class="atlas-entry-paths" aria-label="Start exploring the Atlas">
+      <a href="#explore"><strong>Competency matrix</strong><span>Browse the competency statements by domain.</span></a>
+      <a href="/practice/competencies/"><strong>Guided walkthrough</strong><span>Follow the learning engineering process through a worked example.</span></a>
+      <a href="#cycle/0"><strong>Learning cycle wheel</strong><span>Explore where competencies come into play across the cycle.</span></a>
+    </nav>
+    <nav class="atlas-entry-tools" aria-label="Other Atlas tools">
+      <a href="#onet">O*NET crosswalk</a>
+      <a href="#sources">Downloads and sources</a>
+      <a href="#tools">All Atlas tools</a>
+    </nav>
+  </main>`;
 }

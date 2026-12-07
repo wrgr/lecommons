@@ -1,6 +1,7 @@
-import {cycleSVG,renderCycleExplorer} from './cycle-view.js';
-import {renderPerformanceStatements,renderCompetencyRequirements,relationshipLabel} from './performance-view.js';
-import data from './data.js';
+import {cycleSVG} from './cycle-view.js?v=fd3e8c9ad4bc';
+import {renderPublicCycleExplorer as renderCycleExplorer} from './cycle-explorer.js?v=fd3e8c9ad4bc';
+import {renderPerformanceStatements,renderCompetencyRequirements,relationshipLabel} from './performance-view.js?v=fd3e8c9ad4bc';
+import data from './data.js?v=fd3e8c9ad4bc';
 export const domainColors=['#517fa4','#438b94','#59936b','#9a719d','#bc8647','#5377ac','#a97666','#538d83'];
 const domainColor = Object.fromEntries(['d001','d002','d003','d004','d005','d006','d009'].map((id, i) => [id, domainColors[i]]));
 export const flowerLevels=['Domains','Subdomains','Competencies'];
@@ -171,7 +172,7 @@ export function renderFlower(domain,stage,escape,options={}){
  const chosenDepth=options.level??(depth||2);
  const allOpen=opened.length===hierarchy.length;
  const references=domain?hierarchy.filter(d=>d.id===domain):hierarchy;
- if(options.mode==='cycle')return `<main class="flower-page cycle-page"><header class="section-intro"><h1>Learning Engineering Cycle</h1><p>Six technical steps and two continuing responsibilities. Select a segment to see the competencies and evidence for that work. <a href="ccc.html#systems">Open the guided walkthrough</a></p></header>${renderCycleExplorer(stage,options.responsibility,escape,options)}</main>`;
+ if(options.mode==='cycle')return `<main class="flower-page cycle-page"><header class="section-intro"><h1>Learning Engineering Cycle</h1><p>Choose a step and a domain to see the competencies that apply. <a href="/practice/competencies/#systems">Open the guided walkthrough</a></p></header>${renderCycleExplorer(stage,options.responsibility,escape,options)}</main>`;
  return `<main class="flower-page">
  <div class="section-intro"><h1>Ring &amp; wedges</h1><p>Choose domains in the ring or the domain list to show their subdomains and competencies. <a href="ccc.html">Open the guided walkthrough</a></p></div>
  <div class="flower-visual">

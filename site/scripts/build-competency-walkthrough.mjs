@@ -4,49 +4,45 @@ import {mkdir, readFile, writeFile} from 'node:fs/promises';
 const source = new URL('../src/competency-walkthrough/', import.meta.url);
 const target = new URL('../public/practice/competencies/', import.meta.url);
 const names = ['walkthrough.html', 'walkthrough.css', 'walkthrough.mjs', 'table-import.mjs',
-  'narrative.json', 'framework.json', 'provenance.json', 'PROVENANCE.md'];
-const [template, styles, walkthrough, importer, narrativeText, frameworkText, provenanceText, provenanceIntro] = await Promise.all(
+  'narrative.json', 'PROVENANCE.md'];
+const [template, styles, walkthrough, importer, narrativeText, provenanceIntro] = await Promise.all(
   names.map(name => readFile(new URL(name, source), 'utf8')),
 );
-const framework = JSON.parse(frameworkText);
 const narrative = JSON.parse(narrativeText);
-const provenance = JSON.parse(provenanceText);
 const atlas = JSON.parse(await readFile(new URL('../public/competencies/downloads/framework.json', import.meta.url), 'utf8'));
-assert.equal(framework.version, atlas.version, 'The walkthrough and public Atlas must use the same release.');
-assert.deepEqual(framework.competencies, atlas.competencies.map(({id, domain, subdomain, label, statement}) =>
-  ({id, domain, subdomain, label, statement})));
-const domainIds = new Set(framework.domains.map(d => d.id));
+const {version, domains, stages, responsibilities} = atlas;
+const domainIds = new Set(domains.map(d => d.id));
 assert.deepEqual(new Set(Object.keys(narrative.profiles)), domainIds);
-assert.deepEqual(narrative.case.stages.map(s => s.id), framework.stages.map(s => s.id));
-assert.deepEqual(narrative.case.responsibilities.map(r => r.id), framework.responsibilities.map(r => r.id));
+assert.deepEqual(narrative.case.stages.map(s => s.id), stages.map(s => s.id));
+assert.deepEqual(narrative.case.responsibilities.map(r => r.id), responsibilities.map(r => r.id));
 for (const step of narrative.case.stages) assert.ok(step.domains.every(id => domainIds.has(id)));
-assert.equal(provenance.version, framework.version);
-assert.deepEqual(new Set(Object.keys(provenance.statements)), new Set(framework.competencies.map(row => row.id)));
-for (const row of atlas.competencies) {
-  assert.ok(domainIds.has(row.domain) && row.label && row.statement);
-  const sources = provenance.statements[row.id];
-  assert.match(sources.matrixLines, /^L\d+-L\d+$/);
-  assert.ok(sources.comparisonReferences.every(id => Object.hasOwn(provenance.references, id)));
-  assert.match(sources.onetTask.id, /^\d+$/);
-  assert.match(sources.onetTask.code, /^\d\d-\d{4}\.\d\d$/);
+const references = new Map(atlas.references.map(reference => [reference.id, reference]));
+const tasks = new Map(atlas.onetTasks.map(task => [task.id, task]));
+const competencies = atlas.competencies.map(row => {
+  const {id, domain, subdomain, label, statement} = row;
+  assert.ok(domainIds.has(domain) && label && statement);
+  const comparisons = row.referenceIds.map(referenceId => {
+    const reference = references.get(referenceId);
+    assert.ok(reference, `Missing comparison reference ${referenceId} for ${id}`);
+    return {title: reference.title.replace('Framework,2nd', 'Framework, 2nd'), url: reference.documentUrl ?? reference.url,
+      accessNote: referenceId === 'aea-evaluator' ? 'Publisher access may be restricted.' : undefined};
+  });
   const [performance] = row.performanceStatements;
-  assert.equal(sources.onetTask.id, performance.taskId);
-  assert.equal(sources.onetTask.code, performance.occupationCode);
-}
-
-const competencies = framework.competencies.map(row => {
-  const sources = provenance.statements[row.id];
-  const task = sources.onetTask;
-  return {...row, sources: {
-    matrix: `${provenance.matrixSnapshot}#${sources.matrixLines}`,
-    comparisons: sources.comparisonReferences.map(id => provenance.references[id]),
-    task: {...task, url: `https://www.onetonline.org/link/moreinfo/task/${task.id}?r=details&j=${task.code}`},
+  const task = tasks.get(performance.taskId);
+  assert.ok(task, `Missing O*NET task ${performance.taskId} for ${id}`);
+  assert.equal(task.code, performance.occupationCode);
+  assert.match(task.id, /^\d+$/);
+  assert.match(task.code, /^\d\d-\d{4}\.\d\d$/);
+  const url = `https://www.onetonline.org/link/moreinfo/task/${task.id}?r=details&j=${task.code}`;
+  return {id, domain, subdomain, label, statement, sources: {
+    matrix: `https://lecommons.org/competencies/#explore/${encodeURIComponent(id)}`,
+    comparisons, task: {id: task.id, occupation: task.occupation, url},
   }};
 });
 
 function writeSourceIndex() {
   const index = ['## Statement-by-statement sources', ''];
-  for (const domain of framework.domains) {
+  for (const domain of domains) {
     index.push(`### ${domain.label}`, '',
       '| Competency | Matrix wording | Original comparison references | O*NET task for the criterion |',
       '| --- | --- | --- | --- |');
@@ -61,7 +57,7 @@ function writeSourceIndex() {
   return index.join('\n');
 }
 
-const data = {...framework, competencies, narrative};
+const data = {version, domains, stages, responsibilities, competencies, narrative};
 const parserImport = "import {parseCompetencyTable} from './table-import.mjs';";
 assert.ok(walkthrough.startsWith(parserImport));
 const inlineScript = importer + walkthrough.slice(parserImport.length);
@@ -72,5 +68,5 @@ const html = template.replace('/* WALKTHROUGH_STYLES */', () => styles)
 await mkdir(target, {recursive:true});
 await Promise.all([
   writeFile(new URL('index.html', target), html),
-  writeFile(new URL('PROVENANCE.md', target), `${provenanceIntro.trimEnd()}\n\n${writeSourceIndex()}`),
+  writeFile(new URL('PROVENANCE.md', target), `${provenanceIntro.trimEnd().replace('ATLAS_VERSION', version)}\n\n${writeSourceIndex()}`),
 ]);

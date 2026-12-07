@@ -1,0 +1,18 @@
+export function renderHome() {
+  return `<main class="atlas-home atlas-entry">
+    <section aria-labelledby="atlas-title" class="atlas-entry-intro">
+      <h1 id="atlas-title">Learning Engineering Atlas</h1>
+      <p>Explore what learning engineers do and how their work fits together.</p>
+    </section>
+    <nav class="atlas-entry-paths" aria-label="Start exploring the Atlas">
+      <a href="#explore"><strong>Competency matrix</strong><span>Browse the competency statements by domain.</span></a>
+      <a href="/practice/competencies/"><strong>Guided walkthrough</strong><span>Follow the learning engineering process through a worked example.</span></a>
+      <a href="#cycle/0"><strong>Learning cycle wheel</strong><span>Explore where competencies come into play across the cycle.</span></a>
+    </nav>
+    <nav class="atlas-entry-tools" aria-label="Other Atlas tools">
+      <a href="#onet">O*NET crosswalk</a>
+      <a href="#sources">Downloads and sources</a>
+      <a href="#tools">All Atlas tools</a>
+    </nav>
+  </main>`;
+}
