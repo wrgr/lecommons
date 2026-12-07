@@ -1,0 +1,124 @@
+{
+  "profiles": {
+    "d003": {
+      "question": "What should learners practice, and what will help them improve?",
+      "contribution": "Identify the learning need, choose an approach, build the experience, and revise it using evidence from delivery.",
+      "boundary": "The designer equips coaches to run the practice. Delivery owners decide how to staff and run it.",
+      "example": "After feedback, trainees replay the conversation and try a different response."
+    },
+    "d005": {
+      "question": "How do people learn here, and what helps them use what they learn?",
+      "contribution": "Use theory and existing research to explain learning in context and interpret what a learner’s performance shows.",
+      "boundary": "A learning engineer weighs existing findings. Researchers contribute deeper methods expertise when the team needs a new study.",
+      "example": "A later unfamiliar case reveals which judgments the trainee can make with the usual job aid."
+    },
+    "d001": {
+      "question": "What should people and machines each do, and who decides?",
+      "contribution": "Judge a system’s capabilities, divide work, and test whether people can spot errors and take over.",
+      "boundary": "The learning engineer sets the conditions for human review with users. Technical specialists change the underlying system.",
+      "example": "AI plays the customer, the trainee chooses a response, and a coach reviews disputed advice."
+    },
+    "d002": {
+      "question": "What should we measure, and what do the results tell us?",
+      "contribution": "Agree on measures, check that records mean what the team thinks they mean, and interpret results with their limits.",
+      "boundary": "The learning engineer defines the decision with analysts. Data specialists implement collection and check the analysis.",
+      "example": "Distinguish a trainee’s first decision from a retry made after feedback."
+    },
+    "d004": {
+      "question": "Who could be harmed, and how can they seek correction?",
+      "contribution": "Consider whose interests are at stake, limit data use, and give affected people a way to challenge a decision.",
+      "boundary": "Trainees describe the effects on them. Privacy stewards guide data use, and decision owners can correct a decision.",
+      "example": "Trainees can ask a coach to correct inaccurate feedback before anyone relies on it."
+    },
+    "d006": {
+      "question": "Who needs to understand, decide, and act together?",
+      "contribution": "Explain findings in usable language, coordinate specialists, and help the people adopting a change carry it into practice.",
+      "boundary": "The team lead makes responsibilities clear. Sponsors and service owners authorize changes within their roles.",
+      "example": "The pilot lead agrees with coaches and shift supervisors on who responds when a trainee asks for help."
+    },
+    "d009": {
+      "question": "What must the whole system do, and how will we know?",
+      "contribution": "Define the learner capability, trace system requirements to tests, and bring people, tools, and services into operation together.",
+      "boundary": "The learning engineer works with technical and delivery owners to launch the system. Those owners run and support it.",
+      "example": "Follow a flagged practice case from the trainee’s screen to a coach who can act."
+    }
+  },
+  "case": {
+    "title": "When should a trainee escalate?",
+    "intro": "A support team wants an AI rehearsal partner for difficult calls. In this fictional pilot, unclear policy and limited practice could both explain trainees’ errors.",
+    "stages": [
+      {
+        "id": 0,
+        "decision": "Pilot rehearsal for handling an unfamiliar conversation. Ask the policy owner to clarify the rule trainees found confusing.",
+        "domains": [
+          "d003",
+          "d009"
+        ],
+        "handoff": "Trainees and supervisors give the pilot lead two work samples showing where judgment broke down and where the rule was unclear."
+      },
+      {
+        "id": 1,
+        "decision": "With the usual job aid, a trainee must recognize when to escalate an unfamiliar case and explain the choice using the policy.",
+        "domains": [
+          "d009",
+          "d005",
+          "d002"
+        ],
+        "handoff": "A supervisor and an assessment specialist give the designers a new case, the allowed aids, and examples of acceptable reasoning."
+      },
+      {
+        "id": 2,
+        "decision": "Try AI as the customer. The trainee chooses each response, practices again after feedback, and can ask a coach to review the advice.",
+        "domains": [
+          "d003",
+          "d001",
+          "d009"
+        ],
+        "handoff": "Designers give coaches and the technical owner a working role-play and a peer-led version to use if the AI gives unreliable advice."
+      },
+      {
+        "id": 3,
+        "decision": "Connect requests for review to the coach’s queue. Capture which decision the trainee made and which help was available.",
+        "domains": [
+          "d009",
+          "d002",
+          "d001"
+        ],
+        "handoff": "A coach and an analyst trace one test case from the trainee’s choice to the saved record and the coach’s screen."
+      },
+      {
+        "id": 4,
+        "decision": "Check that a flagged case reaches the coach as specified. Then see whether trainees make sound decisions on an unfamiliar call.",
+        "domains": [
+          "d009",
+          "d005",
+          "d002",
+          "d004"
+        ],
+        "handoff": "Reviewers tell the pilot lead that coached replies improved, but judgments on new cases varied. They flag differences in access to practice."
+      },
+      {
+        "id": 5,
+        "decision": "Keep the pilot small, give each shift time for another coached attempt, and review performance on the next unfamiliar case.",
+        "domains": [
+          "d003",
+          "d001",
+          "d009",
+          "d006"
+        ],
+        "handoff": "Designers update the coach guide. Shift leads schedule practice, and the service owner can pause the AI if policy errors recur."
+      }
+    ],
+    "responsibilities": [
+      {
+        "id": "lead",
+        "text": "Agree who acts next, who can pause the pilot, and when to revisit the decision."
+      },
+      {
+        "id": "responsible",
+        "text": "Use fictional customer details, limit record access, check access to practice, and give trainees a way to challenge feedback."
+      }
+    ],
+    "discussion": "If coached replies improve but trainees still struggle on unfamiliar calls, which decision would you reopen, and what evidence would change your mind?"
+  }
+}

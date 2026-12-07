@@ -33,6 +33,13 @@ const startHerePicks = [
     question="How do learning engineers structure their work — and what techniques do they apply?"
     count={entries.length}
   />
+  <section class="container walkthrough-entry" aria-labelledby="walkthrough-title">
+    <div>
+      <h2 id="walkthrough-title">Learning engineering competencies</h2>
+      <p>A five-part walkthrough of the domains, the systems approach, and how the competencies work together in a fictional training pilot.</p>
+    </div>
+    <a href={import.meta.env.BASE_URL + 'practice/competencies/'}>Open the competency walkthrough</a>
+  </section>
   <StartHere
     collection="practice"
     picks={startHerePicks}
@@ -50,3 +57,18 @@ const startHerePicks = [
     }}
   />
 </Base>
+
+<style>
+  .walkthrough-entry {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .6rem 2rem;
+    padding-block: 1rem;
+    border-block-end: 1px solid var(--border);
+  }
+  .walkthrough-entry h2 { margin: 0; color: var(--ink); font-size: 1.3rem; }
+  .walkthrough-entry p { margin: .3rem 0 0; max-width: 62ch; }
+  .walkthrough-entry a { font-weight: 600; }
+</style>

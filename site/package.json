@@ -6,8 +6,8 @@
     "node": ">=22.12.0"
   },
   "scripts": {
-    "prebuild": "../venv/bin/python3 ../scripts/build_registry.py && ../venv/bin/python3 ../scripts/validate_mdx_refs.py",
-    "predev": "../venv/bin/python3 ../scripts/build_registry.py",
+    "prebuild": "node scripts/build-competency-walkthrough.mjs && ../venv/bin/python3 ../scripts/build_registry.py && ../venv/bin/python3 ../scripts/validate_mdx_refs.py",
+    "predev": "node scripts/build-competency-walkthrough.mjs && ../venv/bin/python3 ../scripts/build_registry.py",
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
