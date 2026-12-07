@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-07.matrix46",
-  "matrixSnapshot": "https://github.com/wrgr/lecommons/blob/296ffe734705566bada54e2bcbccc5f9fc35d4bf/site/src/competency-walkthrough/framework.json",
+  "version": "2026-12-07.matrix46-restored",
+  "matrixSnapshot": "https://github.com/wrgr/lecommons/blob/aaf45c65f1cdfb9ed519150196785674d42a6564/site/src/competency-walkthrough/framework.json",
   "references": {
     "ibstpi-id": {
       "title": "Instructional Design Competencies",

@@ -4,12 +4,12 @@
 
 | Material | Source and use |
 | --- | --- |
-| Competency matrix | December 7, 2026 working framework, version `2026-12-07.matrix46`. The reference table contains 46 competency definitions across seven domains, including **Implement the learning system**. The walkthrough presents the four matrix columns. The domain selector and counts come from the displayed table. |
+| Competency matrix | Restored working framework, version `2026-12-07.matrix46-restored`. The reference table contains 46 competency definitions across seven domains, including **Implement the learning system**. The walkthrough presents the four matrix columns. The domain selector and counts come from the displayed table. |
 | Integrated Learning Engineering Cycle | Jodi Lis and William Gray-Roncal, *From Parts to Purpose: A Systems Approach to Learning Engineering*. The walkthrough follows six technical steps and two continuing responsibilities. The step prompts and outputs are short explanations for discussion. |
 | Competency authoring guidance | The working framework draws on the IEEE recommended practice for writing demonstrable statements and on the data model for shareable competency definitions. [IEEE 1484.20.2-2022](https://standards.ieee.org/ieee/1484.20.2/10743/) · [IEEE 1484.20.3-2022](https://standards.ieee.org/ieee/1484.20.3/10749/) |
 | Domain descriptions and worked example | The domain descriptions summarize the work and responsibilities in the framework. The customer-support rehearsal is a fictional teaching case. Its decisions, handoffs, and outcomes are illustrative. |
 
-The competency statements use the wording of the December 7 matrix. The original comparison references show where the Atlas records relevant work in other frameworks. Each O*NET task link shows the original occupational task behind the corresponding performance criterion. The Atlas adapted those tasks to learning engineering. [O*NET Database 30.1](https://www.onetcenter.org/dl_files/database/db_30_1_text.zip) · [O*NET license and attribution](https://www.onetcenter.org/license_db.html)
+The matrix uses the December 4 working wording. It includes the two Systems Engineering rows agreed later that Friday, the corresponding system requirements statement, and **Implement the learning system**, added December 7. The original comparison references show where the Atlas records relevant work in other frameworks. Each O*NET task link shows the original occupational task behind the corresponding performance criterion. The criteria for the Friday rows come from the Friday O*NET workbook. The Atlas adapted those tasks to learning engineering. [O*NET Database 30.1](https://www.onetcenter.org/dl_files/database/db_30_1_text.zip) · [O*NET license and attribution](https://www.onetcenter.org/license_db.html)
 
 Open **Sources** on a statement in the walkthrough for its links. The index below covers the reference table. Pasted tables have their own provenance.
 
