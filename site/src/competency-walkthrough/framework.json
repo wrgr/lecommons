@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-07.matrix46",
+  "version": "2026-12-07.matrix46-restored",
   "domains": [
     {
       "id": "d003",
@@ -124,203 +124,203 @@
       "domain": "d003",
       "subdomain": "Learning Needs and Approach Selection",
       "label": "Analyze learning and performance needs",
-      "statement": "Use evidence from learners, tasks, and the setting to determine which performance gaps a learning intervention can address."
+      "statement": "Analyze evidence from learners, tasks, and the setting to determine which performance gaps a learning intervention can address."
     },
     {
       "id": "le-075",
       "domain": "d003",
       "subdomain": "Learning Needs and Approach Selection",
       "label": "Select a learning approach and tools",
-      "statement": "Justify the choice of a learning approach and tools by showing how they fit the target capability, learner needs, and delivery constraints."
+      "statement": "Justify the choice of learning approach and tools against the target capability, learner needs, and delivery constraints."
     },
     {
       "id": "le-014",
       "domain": "d003",
       "subdomain": "Learning Design and Development",
       "label": "Design the learning experience",
-      "statement": "Apply learning principles and research to design activities in which learners practice the target capability, act on feedback, and demonstrate it in assessment."
+      "statement": "Use learning principles and existing research to specify how activities, practice, feedback, and assessment work together to develop the target capability."
     },
     {
       "id": "le-076",
       "domain": "d003",
       "subdomain": "Learning Design and Development",
       "label": "Develop the learning solution",
-      "statement": "Build a usable learning solution from the design specifications."
+      "statement": "Build a usable version of the learning solution from the design specifications, coordinating specialist contributions where needed."
     },
     {
       "id": "le-077",
       "domain": "d003",
       "subdomain": "Delivery Support and Design Improvement",
-      "label": "Support implementation of the design",
-      "statement": "Adapt materials and guidance with the people responsible for delivery so they can use the design in their setting."
+      "label": "Support implementation",
+      "statement": "Adapt materials and guidance with the people responsible for delivery to support the design under local conditions."
     },
     {
       "id": "le-017",
       "domain": "d003",
       "subdomain": "Delivery Support and Design Improvement",
       "label": "Evaluate and improve designs",
-      "statement": "Use evidence from delivery and learner performance to revise and test a design or recommend keeping or discontinuing it."
+      "statement": "Use evidence from delivery and learner performance to recommend whether to retain, revise, or discontinue a design."
     },
     {
       "id": "le-078",
       "domain": "d005",
       "subdomain": "How People Learn",
       "label": "Explain core concepts and theories of learning",
-      "statement": "Compare how different learning theories and their core concepts explain the same example of learning."
+      "statement": "Compare how core concepts and theories from the learning sciences explain a learning phenomenon."
     },
     {
       "id": "le-079",
       "domain": "d005",
       "subdomain": "How People Learn",
       "label": "Explain learning processes in context",
-      "statement": "Explain how individual learning processes interact with social, cultural, and environmental conditions to shape learning in a particular setting."
+      "statement": "Explain how individual processes and social, cultural, and contextual factors interact to shape learning for particular learners and settings."
     },
     {
       "id": "le-080",
       "domain": "d005",
       "subdomain": "Evidence About Learning",
       "label": "Interpret evidence of learning",
-      "statement": "Explain what learners' work and performance show about their learning and where the evidence is inconclusive."
+      "statement": "Draw warranted conclusions about what learners have learned from their work and performance, accounting for plausible alternative explanations."
     },
     {
       "id": "le-038",
       "domain": "d005",
       "subdomain": "Evidence About Learning",
       "label": "Appraise and synthesize existing research",
-      "statement": "Weigh the quality and relevance of existing studies to explain what their combined findings support for a learning problem."
+      "statement": "Synthesize relevant research to explain what its findings support for a learning problem, given their quality, applicability, and uncertainty."
     },
     {
       "id": "le-081",
       "domain": "d001",
       "subdomain": "System Capabilities and Decision Authority",
       "label": "Judge what a system can do in context",
-      "statement": "Use evidence from representative tasks to judge what a system can reliably do in its intended setting."
+      "statement": "Use documentation, demonstrations, and task evidence to judge what the system can reliably do under the intended conditions and where further testing or specialist judgment is needed."
     },
     {
       "id": "le-002",
       "domain": "d001",
       "subdomain": "System Capabilities and Decision Authority",
       "label": "Allocate work and decision authority",
-      "statement": "Specify what work a system may do independently and which decisions people must retain, taking account of what each can reliably do and the consequences for learners."
+      "statement": "Define who performs each task, what authority the system may exercise, and who remains accountable, given the capabilities involved, the stakes, and the likely effects on learners."
     },
     {
       "id": "le-082",
       "domain": "d001",
       "subdomain": "Coordination and Work Direction",
       "label": "Design coordination and handoffs",
-      "statement": "Design how people and machines exchange information and transfer control so people can review, correct, or take over the work."
+      "statement": "Specify how people and machines exchange information and transfer control so people can review, correct, or take over the work when needed."
     },
     {
       "id": "le-067",
       "domain": "d001",
       "subdomain": "Coordination and Work Direction",
       "label": "Direct and refine machine-assisted work",
-      "statement": "Use the system's available controls to adjust its work against the task's acceptance criteria."
+      "statement": "Use the system’s available controls to set task goals and constraints and adjust its work against acceptance criteria."
     },
     {
       "id": "le-083",
       "domain": "d001",
-      "subdomain": "Oversight and Recovery Testing",
+      "subdomain": "Verification and Validation",
       "label": "Validate human oversight and recovery",
-      "statement": "Test whether people can detect consequential system errors, intervene in time, and restore acceptable performance."
+      "statement": "Use representative tasks and failure scenarios to judge whether people can detect consequential system errors, intervene in time, and recover to acceptable performance."
     },
     {
       "id": "le-005",
       "domain": "d001",
       "subdomain": "Monitoring and Intervention",
       "label": "Monitor reliance and intervene",
-      "statement": "Monitor how people use a system and intervene when errors or misplaced reliance put learners or their work at risk."
+      "statement": "Use evidence from a workflow in operation to detect errors and inappropriate reliance and apply agreed rules for limiting use, taking over, switching to a fallback, or escalating."
     },
     {
       "id": "le-007",
       "domain": "d002",
       "subdomain": "Measurement and Data Collection",
       "label": "Define measures for learning decisions",
-      "statement": "Agree with analytics specialists on what to measure to inform a specific learning decision."
+      "statement": "Specify with analytics specialists what a learning decision requires you to measure and what data can support those measures."
     },
     {
       "id": "le-008",
       "domain": "d002",
       "subdomain": "Measurement and Data Collection",
       "label": "Plan and monitor data collection",
-      "statement": "Plan data collection with technical specialists and monitor whether it yields the records needed for the intended measures."
+      "statement": "Work with technical specialists to specify where and how learning data should be captured and check whether collection is producing usable records."
     },
     {
       "id": "le-068",
       "domain": "d002",
       "subdomain": "Data Quality and Integration",
-      "label": "Assess whether combined learning data are usable",
-      "statement": "Work with data specialists to judge whether combining records across platforms or settings preserves the meaning needed for the analysis."
+      "label": "Assess the fitness of integrated learning data",
+      "statement": "Determine with data specialists whether records from different platforms or settings can be combined while preserving their meaning and reliability for the intended analysis."
     },
     {
       "id": "le-069",
       "domain": "d002",
       "subdomain": "Interpretation of Learning Data",
-      "label": "Interpret analyses of learning data",
-      "statement": "Explain what an analysis of learning data supports for a decision, given the context, uncertainty, and limits of the results."
+      "label": "Interpret learning-data analyses",
+      "statement": "Judge what a learning-data analysis supports in context, accounting for uncertainty and limitations that could affect a decision."
     },
     {
       "id": "le-018",
       "domain": "d004",
       "subdomain": "Learner Rights and Participation",
       "label": "Protect learner rights in data use",
-      "statement": "Define the purposes and limits of learner data collection and reuse with the people responsible for consent, privacy, and stewardship."
+      "statement": "Define and explain the purpose and limits of learner-data collection and reuse with the people responsible for consent, privacy, and data stewardship."
     },
     {
       "id": "le-022",
       "domain": "d004",
       "subdomain": "Fairness and Ethical Judgment",
-      "label": "Address inequitable effects",
-      "statement": "Use evidence about who is excluded or disadvantaged to recommend changes to a design, measure, or decision process."
+      "label": "Identify and address inequitable effects",
+      "statement": "Use evidence about who is represented, excluded, or adversely affected to recommend changes to a design, measure, or decision process."
     },
     {
       "id": "le-071",
       "domain": "d004",
       "subdomain": "Fairness and Ethical Judgment",
       "label": "Justify consequential decisions on ethical grounds",
-      "statement": "Justify a consequential decision by weighing benefits, harms, and obligations in light of affected people's perspectives."
+      "statement": "Explain an ethical decision by weighing likely benefits, harms, and competing obligations in light of affected people’s perspectives."
     },
     {
       "id": "le-019",
       "domain": "d004",
       "subdomain": "Data Protection and Accountability",
       "label": "Safeguard confidential information",
-      "statement": "Work with responsible specialists to protect personal and confidential information wherever it could be exposed or misused."
+      "statement": "Identify how personal or confidential information could be exposed or misused and work with responsible specialists to apply safeguards."
     },
     {
       "id": "le-006",
       "domain": "d004",
       "subdomain": "Data Protection and Accountability",
       "label": "Define conditions for responsible AI use",
-      "statement": "Agree with policy owners on when artificial intelligence (AI) may be used in learning work and what information users may share with it."
+      "statement": "Work with accountable policy owners to determine when AI may be used in learning work and what information may be shared with it."
     },
     {
       "id": "le-084",
       "domain": "d004",
       "subdomain": "Data Protection and Accountability",
-      "label": "Provide a way to challenge decisions",
-      "statement": "Work with decision owners to establish how people can challenge a consequential decision that affects them and seek correction."
+      "label": "Provide recourse for consequential decisions",
+      "statement": "Work with accountable owners to establish who can review a consequential decision and how affected people can challenge it or seek correction."
     },
     {
       "id": "le-025",
       "domain": "d004",
       "subdomain": "Professional Integrity",
       "label": "Represent sources and evidence honestly",
-      "statement": "Document the sources and limits of the evidence behind a professional claim so others can check it."
+      "statement": "Make sources, attribution, permissions, and material limitations clear enough for others to evaluate professional claims and correct the record when needed."
     },
     {
       "id": "le-030",
       "domain": "d006",
       "subdomain": "Interdisciplinary Work",
       "label": "Communicate across disciplines and audiences",
-      "statement": "Explain technical ideas, findings, and decisions in language and formats the intended audience can use for its task."
+      "statement": "Explain technical ideas, findings, and decisions in language and formats suited to what the audience needs to understand or do."
     },
     {
       "id": "le-031",
       "domain": "d006",
       "subdomain": "Interdisciplinary Work",
       "label": "Coordinate interdisciplinary contributions",
-      "statement": "Coordinate specialist contributions so each person knows the shared goal, their responsibility, and who depends on their work."
+      "statement": "Organize specialist contributions around a shared goal by clarifying responsibilities and resolving gaps or conflicts at handoffs."
     },
     {
       "id": "le-072",
@@ -334,42 +334,42 @@
       "domain": "d006",
       "subdomain": "Strategy and Change",
       "label": "Align learning priorities with organizational goals",
-      "statement": "Work with stakeholders to show how a proposed learning investment supports learner outcomes and organizational priorities."
+      "statement": "Work with stakeholders to connect proposed learning investments to learner outcomes and organizational priorities."
     },
     {
       "id": "le-034",
       "domain": "d006",
       "subdomain": "Strategy and Change",
       "label": "Lead adoption of changes in practice",
-      "statement": "Organize the support people need to adopt and sustain a change in practice."
+      "statement": "Guide interdisciplinary change by organizing the roles, resources, and support people need to adopt and sustain a new practice."
     },
     {
       "id": "le-037",
       "domain": "d006",
       "subdomain": "Professional Practice and Contribution",
       "label": "Keep professional practice current",
-      "statement": "Update professional practice in response to changes in evidence, tools, risks, or obligations."
+      "statement": "Revise professional practice in response to relevant changes in evidence, tools, risks, or obligations."
     },
     {
       "id": "le-073",
       "domain": "d006",
       "subdomain": "Professional Practice and Contribution",
       "label": "Share knowledge that others can use",
-      "statement": "Share lessons from practice with enough context for others to judge where they apply."
+      "statement": "Contribute lessons from practice to professional resources, knowledge, or standards with enough context for others to judge where they apply."
     },
     {
       "id": "le-041",
       "domain": "d009",
       "subdomain": "System Behavior and Trade-offs",
       "label": "Model learning-system behavior",
-      "statement": "Model how people, processes, and components interact to explain how a learning system might respond to change."
+      "statement": "Use models or simulations to explain how people, processes, and components interact and to anticipate consequences under stated assumptions."
     },
     {
       "id": "le-044",
       "domain": "d009",
       "subdomain": "System Behavior and Trade-offs",
       "label": "Evaluate system alternatives",
-      "statement": "Compare feasible system designs with specialists to justify a choice against requirements and constraints across the system's life."
+      "statement": "Compare feasible system configurations with responsible specialists to justify trade-offs in learning benefit, access, risk, resources, and lifecycle constraints."
     },
     {
       "id": "le-085",
@@ -383,21 +383,21 @@
       "domain": "d009",
       "subdomain": "Requirements and Architecture",
       "label": "Define and trace system requirements",
-      "statement": "Translate learner capabilities and stakeholder needs into system requirements that can be traced to design decisions, tests, and acceptance criteria."
+      "statement": "Translate learner capability and stakeholder needs into system requirements traceable through design, verification, and acceptance."
     },
     {
       "id": "le-045",
       "domain": "d009",
       "subdomain": "Requirements and Architecture",
       "label": "Specify component responsibilities and interfaces",
-      "statement": "Specify with technical specialists what each component must do and what information it must exchange with other components."
+      "statement": "Work with technical specialists to specify how system components divide responsibilities and exchange information while preserving its meaning and provenance."
     },
     {
       "id": "le-086",
       "domain": "d009",
       "subdomain": "Integration, Verification, and Validation",
       "label": "Coordinate system integration",
-      "statement": "Coordinate connections among components with technical and delivery owners so usable information reaches the people or systems responsible for the next action."
+      "statement": "Work with technical and delivery owners to resolve dependencies among components and confirm that information and responsibilities pass correctly across interfaces."
     },
     {
       "id": "le-046",
@@ -411,35 +411,35 @@
       "domain": "d009",
       "subdomain": "Integration, Verification, and Validation",
       "label": "Validate the system in representative use",
-      "statement": "Use evidence from learners and operators in representative settings to judge whether the integrated system meets their needs."
+      "statement": "Use evidence from representative learners and operators to judge whether the integrated system meets the needs it was intended to address."
     },
     {
       "id": "le-087",
       "domain": "d009",
-      "subdomain": "Implementation and Lifecycle Governance",
+      "subdomain": "Lifecycle and Operational Governance",
       "label": "Implement the learning system",
       "statement": "Put the integrated learning system into use with technical and delivery owners under the agreed rollout requirements."
     },
     {
       "id": "le-048",
       "domain": "d009",
-      "subdomain": "Implementation and Lifecycle Governance",
+      "subdomain": "Lifecycle and Operational Governance",
       "label": "Plan for sustainment and retirement",
-      "statement": "Plan with operational owners how the system will be supported, handed over, and retired."
+      "statement": "Define with operational owners how the system will be supported, handed over, and retired given its costs, dependencies, and risks."
     },
     {
       "id": "le-049",
       "domain": "d009",
-      "subdomain": "Implementation and Lifecycle Governance",
+      "subdomain": "Lifecycle and Operational Governance",
       "label": "Establish ownership for system risks",
-      "statement": "Agree with the responsible teams on who may accept or resolve system risks and when to escalate them."
+      "statement": "Work with accountable owners to specify who can accept or resolve system risks and when unresolved risks must be escalated."
     },
     {
       "id": "le-064",
       "domain": "d009",
-      "subdomain": "Implementation and Lifecycle Governance",
+      "subdomain": "Lifecycle and Operational Governance",
       "label": "Govern system changes and releases",
-      "statement": "Agree with system owners on the conditions for releasing a change or rolling it back."
+      "statement": "Work with system owners to set release and rollback criteria based on change impacts, retest evidence, and operational readiness."
     }
   ]
 }
