@@ -36,9 +36,12 @@ const startHerePicks = [
   <section class="container walkthrough-entry" aria-labelledby="walkthrough-title">
     <div>
       <h2 id="walkthrough-title">Learning engineering competencies</h2>
-      <p>A five-part walkthrough of the domains, the systems approach, and how the competencies work together in a fictional training pilot.</p>
+      <p>Browse the Atlas for the competency matrix, O*NET criteria, and downloads. Use the guided walkthrough for a meeting or workshop.</p>
     </div>
-    <a href={import.meta.env.BASE_URL + 'practice/competencies/'}>Open the competency walkthrough</a>
+    <div class="walkthrough-links">
+      <a href={import.meta.env.BASE_URL + 'competencies/'}>Open the Learning Engineering Atlas</a>
+      <a href={import.meta.env.BASE_URL + 'practice/competencies/'}>Open the guided walkthrough</a>
+    </div>
   </section>
   <StartHere
     collection="practice"
@@ -70,5 +73,5 @@ const startHerePicks = [
   }
   .walkthrough-entry h2 { margin: 0; color: var(--ink); font-size: 1.3rem; }
   .walkthrough-entry p { margin: .3rem 0 0; max-width: 62ch; }
-  .walkthrough-entry a { font-weight: 600; }
+  .walkthrough-links { display: grid; gap: .35rem; font-weight: 600; }
 </style>

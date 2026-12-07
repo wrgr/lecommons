@@ -11,6 +11,10 @@ const [template, styles, walkthrough, importer, narrativeText, frameworkText, pr
 const framework = JSON.parse(frameworkText);
 const narrative = JSON.parse(narrativeText);
 const provenance = JSON.parse(provenanceText);
+const atlas = JSON.parse(await readFile(new URL('../public/competencies/downloads/framework.json', import.meta.url), 'utf8'));
+assert.equal(framework.version, atlas.version, 'The walkthrough and public Atlas must use the same release.');
+assert.deepEqual(framework.competencies, atlas.competencies.map(({id, domain, subdomain, label, statement}) =>
+  ({id, domain, subdomain, label, statement})));
 const domainIds = new Set(framework.domains.map(d => d.id));
 assert.deepEqual(new Set(Object.keys(narrative.profiles)), domainIds);
 assert.deepEqual(narrative.case.stages.map(s => s.id), framework.stages.map(s => s.id));
@@ -18,13 +22,16 @@ assert.deepEqual(narrative.case.responsibilities.map(r => r.id), framework.respo
 for (const step of narrative.case.stages) assert.ok(step.domains.every(id => domainIds.has(id)));
 assert.equal(provenance.version, framework.version);
 assert.deepEqual(new Set(Object.keys(provenance.statements)), new Set(framework.competencies.map(row => row.id)));
-for (const row of framework.competencies) {
+for (const row of atlas.competencies) {
   assert.ok(domainIds.has(row.domain) && row.label && row.statement);
   const sources = provenance.statements[row.id];
   assert.match(sources.matrixLines, /^L\d+-L\d+$/);
   assert.ok(sources.comparisonReferences.every(id => Object.hasOwn(provenance.references, id)));
   assert.match(sources.onetTask.id, /^\d+$/);
   assert.match(sources.onetTask.code, /^\d\d-\d{4}\.\d\d$/);
+  const [performance] = row.performanceStatements;
+  assert.equal(sources.onetTask.id, performance.taskId);
+  assert.equal(sources.onetTask.code, performance.occupationCode);
 }
 
 const competencies = framework.competencies.map(row => {

@@ -13,8 +13,12 @@ The matrix uses the December 4 working wording. It includes the two Systems Engi
 
 Open **Sources** on a statement in the walkthrough for its links. The index below covers the reference table. Pasted tables have their own provenance.
 
+The public Atlas provides the full competency model, the O*NET criteria and source tasks, and workbook downloads. [Public Atlas](https://lecommons.org/competencies/) · [Full framework workbook](https://lecommons.org/competencies/downloads/learning-engineering-framework.xlsx)
+
 ## How to update the presentation
 
 Use **Competencies → Use a different table** to paste the four columns from a spreadsheet with its header row. The reader accepts tab-separated text and CSV. A pasted table is stored locally in that browser when browser storage is available. Use **Restore reference table** to return to the bundled reference.
 
 For a published update, update the reference snapshot and its statement source records together. Run `npm run build` from `site/` to generate the page and this index. The existing GitHub Pages workflow publishes both under Practice. [Reference snapshot](https://github.com/wrgr/lecommons/blob/main/site/src/competency-walkthrough/framework.json) · [Statement source records](https://github.com/wrgr/lecommons/blob/main/site/src/competency-walkthrough/provenance.json)
+
+Refresh the public Atlas from the published Atlas checkout with `node site/scripts/refresh-competency-atlas.mjs <atlas checkout>`. The site build checks the walkthrough’s matrix and task IDs against that release.

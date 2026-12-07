@@ -1,0 +1,119 @@
+@prefix le: <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+le:LabelShape a sh:NodeShape ;
+    sh:targetClass le:Domain, le:Subdomain, le:Competency, le:PerformanceStatement,
+                   le:CycleStep, le:ContinuingResponsibility, le:AcrossCyclePlacement,
+                   le:SpecialistRole, le:FrameworkReference, le:OccupationalTask, le:Occupation ;
+    sh:nodeKind sh:IRI ;
+    sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ; sh:minLength 1 ] .
+
+le:DomainShape a sh:NodeShape ; sh:targetClass le:Domain ;
+    sh:property [ sh:path [ sh:inversePath le:inDomain ] ; sh:qualifiedValueShape [ sh:class le:Subdomain ] ; sh:qualifiedMinCount 1 ] .
+
+le:SubdomainShape a sh:NodeShape ; sh:targetClass le:Subdomain ;
+    sh:property [ sh:path le:inDomain ; sh:minCount 1 ; sh:maxCount 1 ; sh:class le:Domain ] ;
+    sh:property [ sh:path [ sh:inversePath le:inSubdomain ] ; sh:minCount 1 ; sh:class le:Competency ] .
+
+le:CompetencyShape a sh:NodeShape ; sh:targetClass le:Competency ;
+    sh:property [ sh:path dct:identifier ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^le-[0-9]+$" ] ;
+    sh:property [ sh:path le:reviewId ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^R[0-9]+$" ] ;
+    sh:property [ sh:path le:statement ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ; sh:minLength 1 ] ;
+    sh:property [ sh:path le:inDomain ; sh:minCount 1 ; sh:maxCount 1 ; sh:class le:Domain ] ;
+    sh:property [ sh:path le:inSubdomain ; sh:minCount 1 ; sh:maxCount 1 ; sh:class le:Subdomain ] ;
+    sh:property [ sh:path le:primaryPlacement ; sh:minCount 1 ; sh:maxCount 1 ; sh:class le:CyclePlacement ] ;
+    sh:property [ sh:path le:ownership ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ; sh:minLength 1 ] ;
+    sh:property [ sh:path le:hasCycleMapping ; sh:minCount 1 ; sh:class le:CycleMapping ] ;
+    sh:property [ sh:path le:appliedAt ; sh:class le:CycleStep ] ;
+    sh:property [ sh:path le:secondaryStep ; sh:class le:CycleStep ] ;
+    sh:property [ sh:path le:contributesToResponsibility ; sh:class le:ContinuingResponsibility ] ;
+    sh:property [ sh:path le:secondaryResponsibility ; sh:class le:ContinuingResponsibility ] ;
+    sh:property [ sh:path le:consultsSpecialist ; sh:class le:SpecialistRole ] ;
+    sh:property [ sh:path le:consultsReference ; sh:class le:FrameworkReference ] ;
+    sh:property [ sh:path le:requiredKnowledge ; sh:datatype rdf:langString ; sh:minLength 1 ] ;
+    sh:property [ sh:path le:hasPerformanceStatement ; sh:minCount 1 ; sh:maxCount 1 ; sh:class le:PerformanceStatement ] ;
+    sh:property [ sh:path le:informedByTask ; sh:maxCount 0 ] .
+
+le:ResponsibilityShape a sh:NodeShape ; sh:targetClass le:ContinuingResponsibility ;
+    sh:property [ sh:path le:appliesThroughout ; sh:minCount 6 ; sh:maxCount 6 ; sh:class le:CycleStep ] .
+
+le:PerformanceStatementShape a sh:NodeShape ; sh:targetClass le:PerformanceStatement ;
+    sh:property [ sh:path le:partOfCompetency ; sh:minCount 1 ; sh:maxCount 1 ; sh:class le:Competency ] ;
+    sh:property [ sh:path [ sh:inversePath le:hasPerformanceStatement ] ; sh:minCount 1 ; sh:maxCount 1 ; sh:class le:Competency ] ;
+    sh:property [ sh:path le:statement ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ; sh:minLength 1 ] ;
+    sh:property [ sh:path le:criteria ; sh:minCount 1 ; sh:datatype rdf:langString ; sh:minLength 1 ] ;
+    sh:property [ sh:path le:exampleEvidence ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ; sh:minLength 1 ] ;
+    sh:property [ sh:path le:informedByTask ; sh:minCount 1 ; sh:maxCount 1 ; sh:class le:OccupationalTask ] ;
+    sh:property [ sh:path le:mappingFit ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ("Close" "Adapted") ] ;
+    sh:property [ sh:path le:mappingBasis ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ; sh:minLength 1 ] ;
+    sh:property [ sh:path le:demonstratedAt ; sh:class le:CycleStep ] ;
+    sh:property [ sh:path le:carriesResponsibility ; sh:class le:ContinuingResponsibility ] .
+
+le:TaskShape a sh:NodeShape ; sh:targetClass le:OccupationalTask ;
+    sh:property [ sh:path dct:identifier ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^[0-9]+$" ] ;
+    sh:property [ sh:path le:forOccupation ; sh:minCount 1 ; sh:maxCount 1 ; sh:class le:Occupation ] ;
+    sh:property [ sh:path dct:isPartOf ; sh:minCount 1 ; sh:maxCount 1 ; sh:class le:OccupationalDataset ] .
+
+le:OccupationShape a sh:NodeShape ; sh:targetClass le:Occupation ;
+    sh:property [ sh:path dct:identifier ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^[0-9]{2}-[0-9]{4}[.][0-9]{2}$" ] ;
+    sh:property [ sh:path rdfs:seeAlso ; sh:minCount 1 ; sh:nodeKind sh:IRI ] .
+
+le:ConnectionShape a sh:NodeShape ; sh:targetClass le:ScopedConnection ; sh:class rdf:Statement ;
+    sh:property [ sh:path rdf:subject ; sh:minCount 1 ; sh:maxCount 1 ; sh:class le:Competency ] ;
+    sh:property [ sh:path rdf:predicate ; sh:minCount 1 ; sh:maxCount 1 ; sh:in (le:supports le:overlapsWith le:scopedPrerequisiteFor) ] ;
+    sh:property [ sh:path rdf:object ; sh:minCount 1 ; sh:maxCount 1 ; sh:class le:Competency ] ;
+    sh:property [ sh:path dct:description ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ; sh:minLength 1 ] ;
+    sh:property [ sh:path le:scope ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ; sh:minLength 1 ] ;
+    sh:property [ sh:path le:status ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] .
+
+le:CycleMappingShape a sh:NodeShape ; sh:targetClass le:CycleMapping ;
+    sh:property [ sh:path [ sh:inversePath le:hasCycleMapping ] ; sh:minCount 1 ; sh:maxCount 1 ; sh:class le:Competency ] ;
+    sh:property [ sh:path le:mappedPlacement ; sh:minCount 1 ; sh:maxCount 1 ; sh:or ( [ sh:class le:CycleStep ] [ sh:class le:ContinuingResponsibility ] ) ] ;
+    sh:property [ sh:path le:placementRole ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "Primary" "Additional" "Across-step application" ) ] ;
+    sh:property [ sh:path dct:description ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ; sh:minLength 1 ] .
+
+le:CompetencyShape sh:sparql [
+    sh:message "The direct domain must be the domain of the assigned subdomain." ;
+    sh:select """PREFIX le: <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#>
+        SELECT $this WHERE {
+          $this le:inDomain ?d ; le:inSubdomain/le:inDomain ?parentDomain .
+          FILTER (?d != ?parentDomain)
+        }""" ] .
+
+le:PerformanceStatementShape sh:property [
+    sh:path [ sh:inversePath le:hasPerformanceStatement ] ; sh:equals le:partOfCompetency ] .
+
+le:ConnectionShape sh:sparql [
+    sh:message "Each scoped annotation must describe a distinct, asserted pair in the specified direction." ;
+    sh:select """PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+        SELECT $this WHERE {
+          $this rdf:subject ?source ; rdf:predicate ?relation ; rdf:object ?target .
+          FILTER (?source = ?target || NOT EXISTS { ?source ?relation ?target })
+        }""" ] .
+
+le:AnnotatedDirectEdgeShape a sh:NodeShape ;
+    sh:targetSubjectsOf le:supports, le:scopedPrerequisiteFor, le:overlapsWith ;
+    sh:sparql [
+        sh:message "Every direct competency connection needs a matching scoped annotation." ;
+        sh:select """PREFIX le: <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#>
+            PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+            SELECT $this WHERE {
+              $this ?relation ?target .
+              FILTER (?relation IN (le:supports, le:scopedPrerequisiteFor, le:overlapsWith))
+              FILTER NOT EXISTS {
+                ?e a le:ScopedConnection ; rdf:subject $this ; rdf:predicate ?relation ; rdf:object ?target .
+              }
+              FILTER ((?relation != le:overlapsWith) || NOT EXISTS {
+                ?e a le:ScopedConnection ; rdf:subject ?target ; rdf:predicate le:overlapsWith ; rdf:object $this .
+              })
+            }""" ] .
+
+le:SpecialistShape a sh:NodeShape ; sh:targetClass le:SpecialistRole ;
+    sh:property [ sh:path le:specialistReference ; sh:class le:FrameworkReference ] .
+le:ReferenceShape a sh:NodeShape ; sh:targetClass le:FrameworkReference ;
+    sh:property [ sh:path le:relevantToDomain ; sh:class le:Domain ] .

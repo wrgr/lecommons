@@ -1,0 +1,748 @@
+{
+  "source": {
+    "title": "From Parts to Purpose: A Systems Approach to Learning Engineering",
+    "authors": "Jodi Lis and William Gray-Roncal",
+    "section": "The Integrated Learning Engineering Cycle"
+  },
+  "competencyCount": 46,
+  "coverage": [
+    {
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Primary": 2,
+      "Secondary": 3,
+      "Across steps": 3,
+      "Competencies": 8
+    },
+    {
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Primary": 3,
+      "Secondary": 8,
+      "Across steps": 0,
+      "Competencies": 11
+    },
+    {
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Primary": 7,
+      "Secondary": 9,
+      "Across steps": 3,
+      "Competencies": 19
+    },
+    {
+      "Type": "Technical step",
+      "Step number or responsibility key": "4",
+      "Cycle placement": "Connect and Instrument",
+      "Primary": 4,
+      "Secondary": 5,
+      "Across steps": 0,
+      "Competencies": 9
+    },
+    {
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Primary": 4,
+      "Secondary": 16,
+      "Across steps": 3,
+      "Competencies": 23
+    },
+    {
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Primary": 8,
+      "Secondary": 17,
+      "Across steps": 2,
+      "Competencies": 27
+    },
+    {
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Primary": 7,
+      "Secondary": 3,
+      "Across steps": 0,
+      "Competencies": 10
+    },
+    {
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Primary": 8,
+      "Secondary": 4,
+      "Across steps": 0,
+      "Competencies": 12
+    }
+  ],
+  "domainCoverage": [
+    {
+      "domain": "d003",
+      "domainLabel": "Design",
+      "type": "Technical step",
+      "id": 0,
+      "label": "Frame the Problem and System",
+      "competencyCount": 1,
+      "competencyIds": [
+        "le-051"
+      ]
+    },
+    {
+      "domain": "d005",
+      "domainLabel": "Learning Sciences",
+      "type": "Technical step",
+      "id": 0,
+      "label": "Frame the Problem and System",
+      "competencyCount": 3,
+      "competencyIds": [
+        "le-078",
+        "le-079",
+        "le-038"
+      ]
+    },
+    {
+      "domain": "d001",
+      "domainLabel": "Human–Machine Teaming",
+      "type": "Technical step",
+      "id": 0,
+      "label": "Frame the Problem and System",
+      "competencyCount": 0,
+      "competencyIds": []
+    },
+    {
+      "domain": "d002",
+      "domainLabel": "Data and Analytics",
+      "type": "Technical step",
+      "id": 0,
+      "label": "Frame the Problem and System",
+      "competencyCount": 0,
+      "competencyIds": []
+    },
+    {
+      "domain": "d004",
+      "domainLabel": "Ethics",
+      "type": "Technical step",
+      "id": 0,
+      "label": "Frame the Problem and System",
+      "competencyCount": 1,
+      "competencyIds": [
+        "le-022"
+      ]
+    },
+    {
+      "domain": "d006",
+      "domainLabel": "Professional Skills",
+      "type": "Technical step",
+      "id": 0,
+      "label": "Frame the Problem and System",
+      "competencyCount": 2,
+      "competencyIds": [
+        "le-072",
+        "le-035"
+      ]
+    },
+    {
+      "domain": "d009",
+      "domainLabel": "Systems Engineering",
+      "type": "Technical step",
+      "id": 0,
+      "label": "Frame the Problem and System",
+      "competencyCount": 1,
+      "competencyIds": [
+        "le-041"
+      ]
+    },
+    {
+      "domain": "d003",
+      "domainLabel": "Design",
+      "type": "Technical step",
+      "id": 1,
+      "label": "Define Capability and Requirements",
+      "competencyCount": 1,
+      "competencyIds": [
+        "le-051"
+      ]
+    },
+    {
+      "domain": "d005",
+      "domainLabel": "Learning Sciences",
+      "type": "Technical step",
+      "id": 1,
+      "label": "Define Capability and Requirements",
+      "competencyCount": 0,
+      "competencyIds": []
+    },
+    {
+      "domain": "d001",
+      "domainLabel": "Human–Machine Teaming",
+      "type": "Technical step",
+      "id": 1,
+      "label": "Define Capability and Requirements",
+      "competencyCount": 1,
+      "competencyIds": [
+        "le-002"
+      ]
+    },
+    {
+      "domain": "d002",
+      "domainLabel": "Data and Analytics",
+      "type": "Technical step",
+      "id": 1,
+      "label": "Define Capability and Requirements",
+      "competencyCount": 1,
+      "competencyIds": [
+        "le-007"
+      ]
+    },
+    {
+      "domain": "d004",
+      "domainLabel": "Ethics",
+      "type": "Technical step",
+      "id": 1,
+      "label": "Define Capability and Requirements",
+      "competencyCount": 2,
+      "competencyIds": [
+        "le-018",
+        "le-006"
+      ]
+    },
+    {
+      "domain": "d006",
+      "domainLabel": "Professional Skills",
+      "type": "Technical step",
+      "id": 1,
+      "label": "Define Capability and Requirements",
+      "competencyCount": 2,
+      "competencyIds": [
+        "le-030",
+        "le-035"
+      ]
+    },
+    {
+      "domain": "d009",
+      "domainLabel": "Systems Engineering",
+      "type": "Technical step",
+      "id": 1,
+      "label": "Define Capability and Requirements",
+      "competencyCount": 4,
+      "competencyIds": [
+        "le-044",
+        "le-085",
+        "le-043",
+        "le-049"
+      ]
+    },
+    {
+      "domain": "d003",
+      "domainLabel": "Design",
+      "type": "Technical step",
+      "id": 2,
+      "label": "Architect and Choose the Solution",
+      "competencyCount": 3,
+      "competencyIds": [
+        "le-075",
+        "le-014",
+        "le-076"
+      ]
+    },
+    {
+      "domain": "d005",
+      "domainLabel": "Learning Sciences",
+      "type": "Technical step",
+      "id": 2,
+      "label": "Architect and Choose the Solution",
+      "competencyCount": 3,
+      "competencyIds": [
+        "le-078",
+        "le-079",
+        "le-038"
+      ]
+    },
+    {
+      "domain": "d001",
+      "domainLabel": "Human–Machine Teaming",
+      "type": "Technical step",
+      "id": 2,
+      "label": "Architect and Choose the Solution",
+      "competencyCount": 3,
+      "competencyIds": [
+        "le-081",
+        "le-002",
+        "le-082"
+      ]
+    },
+    {
+      "domain": "d002",
+      "domainLabel": "Data and Analytics",
+      "type": "Technical step",
+      "id": 2,
+      "label": "Architect and Choose the Solution",
+      "competencyCount": 0,
+      "competencyIds": []
+    },
+    {
+      "domain": "d004",
+      "domainLabel": "Ethics",
+      "type": "Technical step",
+      "id": 2,
+      "label": "Architect and Choose the Solution",
+      "competencyCount": 3,
+      "competencyIds": [
+        "le-071",
+        "le-006",
+        "le-084"
+      ]
+    },
+    {
+      "domain": "d006",
+      "domainLabel": "Professional Skills",
+      "type": "Technical step",
+      "id": 2,
+      "label": "Architect and Choose the Solution",
+      "competencyCount": 2,
+      "competencyIds": [
+        "le-072",
+        "le-034"
+      ]
+    },
+    {
+      "domain": "d009",
+      "domainLabel": "Systems Engineering",
+      "type": "Technical step",
+      "id": 2,
+      "label": "Architect and Choose the Solution",
+      "competencyCount": 5,
+      "competencyIds": [
+        "le-041",
+        "le-044",
+        "le-085",
+        "le-045",
+        "le-048"
+      ]
+    },
+    {
+      "domain": "d003",
+      "domainLabel": "Design",
+      "type": "Technical step",
+      "id": 3,
+      "label": "Connect and Instrument",
+      "competencyCount": 0,
+      "competencyIds": []
+    },
+    {
+      "domain": "d005",
+      "domainLabel": "Learning Sciences",
+      "type": "Technical step",
+      "id": 3,
+      "label": "Connect and Instrument",
+      "competencyCount": 0,
+      "competencyIds": []
+    },
+    {
+      "domain": "d001",
+      "domainLabel": "Human–Machine Teaming",
+      "type": "Technical step",
+      "id": 3,
+      "label": "Connect and Instrument",
+      "competencyCount": 1,
+      "competencyIds": [
+        "le-082"
+      ]
+    },
+    {
+      "domain": "d002",
+      "domainLabel": "Data and Analytics",
+      "type": "Technical step",
+      "id": 3,
+      "label": "Connect and Instrument",
+      "competencyCount": 3,
+      "competencyIds": [
+        "le-007",
+        "le-008",
+        "le-068"
+      ]
+    },
+    {
+      "domain": "d004",
+      "domainLabel": "Ethics",
+      "type": "Technical step",
+      "id": 3,
+      "label": "Connect and Instrument",
+      "competencyCount": 2,
+      "competencyIds": [
+        "le-018",
+        "le-019"
+      ]
+    },
+    {
+      "domain": "d006",
+      "domainLabel": "Professional Skills",
+      "type": "Technical step",
+      "id": 3,
+      "label": "Connect and Instrument",
+      "competencyCount": 1,
+      "competencyIds": [
+        "le-031"
+      ]
+    },
+    {
+      "domain": "d009",
+      "domainLabel": "Systems Engineering",
+      "type": "Technical step",
+      "id": 3,
+      "label": "Connect and Instrument",
+      "competencyCount": 2,
+      "competencyIds": [
+        "le-045",
+        "le-086"
+      ]
+    },
+    {
+      "domain": "d003",
+      "domainLabel": "Design",
+      "type": "Technical step",
+      "id": 4,
+      "label": "Verify and Validate",
+      "competencyCount": 4,
+      "competencyIds": [
+        "le-014",
+        "le-076",
+        "le-077",
+        "le-017"
+      ]
+    },
+    {
+      "domain": "d005",
+      "domainLabel": "Learning Sciences",
+      "type": "Technical step",
+      "id": 4,
+      "label": "Verify and Validate",
+      "competencyCount": 4,
+      "competencyIds": [
+        "le-078",
+        "le-079",
+        "le-080",
+        "le-038"
+      ]
+    },
+    {
+      "domain": "d001",
+      "domainLabel": "Human–Machine Teaming",
+      "type": "Technical step",
+      "id": 4,
+      "label": "Verify and Validate",
+      "competencyCount": 4,
+      "competencyIds": [
+        "le-081",
+        "le-082",
+        "le-067",
+        "le-083"
+      ]
+    },
+    {
+      "domain": "d002",
+      "domainLabel": "Data and Analytics",
+      "type": "Technical step",
+      "id": 4,
+      "label": "Verify and Validate",
+      "competencyCount": 2,
+      "competencyIds": [
+        "le-068",
+        "le-069"
+      ]
+    },
+    {
+      "domain": "d004",
+      "domainLabel": "Ethics",
+      "type": "Technical step",
+      "id": 4,
+      "label": "Verify and Validate",
+      "competencyCount": 3,
+      "competencyIds": [
+        "le-022",
+        "le-019",
+        "le-025"
+      ]
+    },
+    {
+      "domain": "d006",
+      "domainLabel": "Professional Skills",
+      "type": "Technical step",
+      "id": 4,
+      "label": "Verify and Validate",
+      "competencyCount": 0,
+      "competencyIds": []
+    },
+    {
+      "domain": "d009",
+      "domainLabel": "Systems Engineering",
+      "type": "Technical step",
+      "id": 4,
+      "label": "Verify and Validate",
+      "competencyCount": 6,
+      "competencyIds": [
+        "le-085",
+        "le-043",
+        "le-086",
+        "le-046",
+        "le-047",
+        "le-064"
+      ]
+    },
+    {
+      "domain": "d003",
+      "domainLabel": "Design",
+      "type": "Technical step",
+      "id": 5,
+      "label": "Operate, Measure, and Iterate",
+      "competencyCount": 2,
+      "competencyIds": [
+        "le-077",
+        "le-017"
+      ]
+    },
+    {
+      "domain": "d005",
+      "domainLabel": "Learning Sciences",
+      "type": "Technical step",
+      "id": 5,
+      "label": "Operate, Measure, and Iterate",
+      "competencyCount": 3,
+      "competencyIds": [
+        "le-079",
+        "le-080",
+        "le-038"
+      ]
+    },
+    {
+      "domain": "d001",
+      "domainLabel": "Human–Machine Teaming",
+      "type": "Technical step",
+      "id": 5,
+      "label": "Operate, Measure, and Iterate",
+      "competencyCount": 3,
+      "competencyIds": [
+        "le-067",
+        "le-083",
+        "le-005"
+      ]
+    },
+    {
+      "domain": "d002",
+      "domainLabel": "Data and Analytics",
+      "type": "Technical step",
+      "id": 5,
+      "label": "Operate, Measure, and Iterate",
+      "competencyCount": 2,
+      "competencyIds": [
+        "le-008",
+        "le-069"
+      ]
+    },
+    {
+      "domain": "d004",
+      "domainLabel": "Ethics",
+      "type": "Technical step",
+      "id": 5,
+      "label": "Operate, Measure, and Iterate",
+      "competencyCount": 6,
+      "competencyIds": [
+        "le-022",
+        "le-071",
+        "le-019",
+        "le-006",
+        "le-084",
+        "le-025"
+      ]
+    },
+    {
+      "domain": "d006",
+      "domainLabel": "Professional Skills",
+      "type": "Technical step",
+      "id": 5,
+      "label": "Operate, Measure, and Iterate",
+      "competencyCount": 6,
+      "competencyIds": [
+        "le-030",
+        "le-031",
+        "le-072",
+        "le-034",
+        "le-037",
+        "le-073"
+      ]
+    },
+    {
+      "domain": "d009",
+      "domainLabel": "Systems Engineering",
+      "type": "Technical step",
+      "id": 5,
+      "label": "Operate, Measure, and Iterate",
+      "competencyCount": 5,
+      "competencyIds": [
+        "le-047",
+        "le-087",
+        "le-048",
+        "le-049",
+        "le-064"
+      ]
+    },
+    {
+      "domain": "d003",
+      "domainLabel": "Design",
+      "type": "Continuing responsibility",
+      "id": "lead",
+      "label": "Lead the Team and the Change",
+      "competencyCount": 1,
+      "competencyIds": [
+        "le-077"
+      ]
+    },
+    {
+      "domain": "d005",
+      "domainLabel": "Learning Sciences",
+      "type": "Continuing responsibility",
+      "id": "lead",
+      "label": "Lead the Team and the Change",
+      "competencyCount": 0,
+      "competencyIds": []
+    },
+    {
+      "domain": "d001",
+      "domainLabel": "Human–Machine Teaming",
+      "type": "Continuing responsibility",
+      "id": "lead",
+      "label": "Lead the Team and the Change",
+      "competencyCount": 0,
+      "competencyIds": []
+    },
+    {
+      "domain": "d002",
+      "domainLabel": "Data and Analytics",
+      "type": "Continuing responsibility",
+      "id": "lead",
+      "label": "Lead the Team and the Change",
+      "competencyCount": 0,
+      "competencyIds": []
+    },
+    {
+      "domain": "d004",
+      "domainLabel": "Ethics",
+      "type": "Continuing responsibility",
+      "id": "lead",
+      "label": "Lead the Team and the Change",
+      "competencyCount": 0,
+      "competencyIds": []
+    },
+    {
+      "domain": "d006",
+      "domainLabel": "Professional Skills",
+      "type": "Continuing responsibility",
+      "id": "lead",
+      "label": "Lead the Team and the Change",
+      "competencyCount": 7,
+      "competencyIds": [
+        "le-030",
+        "le-031",
+        "le-072",
+        "le-035",
+        "le-034",
+        "le-037",
+        "le-073"
+      ]
+    },
+    {
+      "domain": "d009",
+      "domainLabel": "Systems Engineering",
+      "type": "Continuing responsibility",
+      "id": "lead",
+      "label": "Lead the Team and the Change",
+      "competencyCount": 2,
+      "competencyIds": [
+        "le-087",
+        "le-048"
+      ]
+    },
+    {
+      "domain": "d003",
+      "domainLabel": "Design",
+      "type": "Continuing responsibility",
+      "id": "responsible",
+      "label": "Be Responsible by Design",
+      "competencyCount": 0,
+      "competencyIds": []
+    },
+    {
+      "domain": "d005",
+      "domainLabel": "Learning Sciences",
+      "type": "Continuing responsibility",
+      "id": "responsible",
+      "label": "Be Responsible by Design",
+      "competencyCount": 0,
+      "competencyIds": []
+    },
+    {
+      "domain": "d001",
+      "domainLabel": "Human–Machine Teaming",
+      "type": "Continuing responsibility",
+      "id": "responsible",
+      "label": "Be Responsible by Design",
+      "competencyCount": 3,
+      "competencyIds": [
+        "le-002",
+        "le-083",
+        "le-005"
+      ]
+    },
+    {
+      "domain": "d002",
+      "domainLabel": "Data and Analytics",
+      "type": "Continuing responsibility",
+      "id": "responsible",
+      "label": "Be Responsible by Design",
+      "competencyCount": 0,
+      "competencyIds": []
+    },
+    {
+      "domain": "d004",
+      "domainLabel": "Ethics",
+      "type": "Continuing responsibility",
+      "id": "responsible",
+      "label": "Be Responsible by Design",
+      "competencyCount": 7,
+      "competencyIds": [
+        "le-018",
+        "le-022",
+        "le-071",
+        "le-019",
+        "le-006",
+        "le-084",
+        "le-025"
+      ]
+    },
+    {
+      "domain": "d006",
+      "domainLabel": "Professional Skills",
+      "type": "Continuing responsibility",
+      "id": "responsible",
+      "label": "Be Responsible by Design",
+      "competencyCount": 0,
+      "competencyIds": []
+    },
+    {
+      "domain": "d009",
+      "domainLabel": "Systems Engineering",
+      "type": "Continuing responsibility",
+      "id": "responsible",
+      "label": "Be Responsible by Design",
+      "competencyCount": 2,
+      "competencyIds": [
+        "le-049",
+        "le-064"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+import data from './data.js';
+import {byId, relatedTo, relationLabel, placementLabel, escape} from './model.js';
+import {linkToRow, option} from './matrix.js';
+
+const performances = data.competencies.flatMap(c => c.performanceStatements);
+const classes = [
+  ['Domain','Domain',data.domains.length,'An area of learning engineering practice. Each subdomain belongs to one domain.',r=>[r.domainLabel]],
+  ['Subdomain','Subdomain',data.subdomains.length,'A group of competencies with a shared purpose. Each competency has one primary subdomain.',r=>[r.subdomain,r.subdomainDescription]],
+  ['Competency','Competency',data.competencies.length,'A capability the learning engineer can demonstrate. The row reference locates it in the workbook. Its Atlas identifier follows the capability across edits.',r=>[r.reviewId+' · '+r.id,r.label,r.statement]],
+  ['PerformanceStatement','Performance statement',performances.length,'An observable demonstration of one competency, paired with a quality criterion and an example of evidence.',r=>r.performanceStatements.flatMap(p=>[p.statement,p.criteria[0],p.evidence])],
+  ['CycleStep','Cycle step',data.stages.length,'A step where the work is applied. Each placement records the reason for including that competency.',r=>r.stagePlacements.map(p=>data.stages.find(s=>s.id===p.id).label+' · '+p.note)],
+  ['ContinuingResponsibility','Continuing responsibility',data.responsibilities.length,'A responsibility that spans the full cycle. Competencies may contribute to it directly or alongside technical work.',r=>r.responsibilityPlacements.map(p=>data.responsibilities.find(s=>s.id===p.id).label+' · '+p.note)],
+  ['ScopedConnection','Competency relationship',data.relationships.length,'A scoped connection between two current competencies. Support and prerequisite links have a direction. Overlap can be read from either end.',r=>relatedTo(r.id).map(e=>relationLabel(e,r.id)+' · '+byId.get(e.a===r.id?e.b:e.a).label+' · '+e.scopeNote)],
+  ['SpecialistRole','Specialist role',data.specialists.length,'Expertise the learning engineer can bring in for work requiring specialist judgment or authority.',r=>r.specialistIds.map(id=>data.specialists.find(s=>s.id===id).label)],
+  ['CycleMapping','Cycle application',data.competencies.reduce((n,c)=>n+c.stagePlacements.length+c.responsibilityPlacements.length,0),'Each documented application pairs the competency with a step or responsibility and explains its use there.',r=>[...r.stagePlacements.map(p=>[data.stages.find(s=>s.id===p.id).label,p.note]),...r.responsibilityPlacements.map(p=>[data.responsibilities.find(s=>s.id===p.id).label,p.note])].map(([label,note])=>label+' · '+note)],
+  ['FrameworkReference','External reference',data.references.length,'An external document with expertise relevant to a competency or collaborating role.',r=>r.referenceIds.map(id=>data.references.find(ref=>ref.id===id).title)],
+  ['Occupation','O*NET occupation',new Set(data.onetTasks.map(t=>t.code)).size,'The occupation in which O*NET describes the source task.',r=>r.performanceStatements.map(p=>p.occupationCode+' · '+p.occupation)],
+  ['OccupationalTask','O*NET source task',data.onetTasks.length,'An occupational task that informed a performance statement. The mapping records how the Atlas adapted it to learning engineering.',r=>r.performanceStatements.flatMap(p=>{const t=data.onetTasks.find(task=>task.id===p.taskId);return ['O*NET task '+t.id+' · '+t.occupation,t.statement,p.fit+' · '+p.mappingBasis];})]
+];
+export function renderOntology(id, type='Competency') {
+  const row = byId.get(id) || data.competencies[0];
+  const currentType = {FlywheelStage:'CycleStep',RelationshipProposal:'ScopedConnection'}[type] || type;
+  const active = classes.find(c=>c[0]===currentType) || classes[2];
+  const example = active[4](row);
+  return `<main class="ontology-page"><section class="ontology-view"><div class="section-intro"><h1>Learning Engineering Ontology</h1><p>Follow one competency through the framework and inspect the relationships that give it context.</p></div>
+    <div class="atlas-view-actions"><a class="atlas-primary" download href="downloads/learning-engineering-ontology-kit.zip">Download ontology kit</a><a href="downloads/ontology.ttl" download>Turtle</a><a href="downloads/ontology.jsonld" download>JSON-LD</a><a href="downloads/shapes.ttl" download>SHACL shapes</a><a href="downloads/ontology-guide.html">Guide</a></div>
+    <label class="ontology-example-control">Example competency<select id="ontology-example">${data.domains.map(d=>`<optgroup label="${escape(d.label)}">${data.competencies.filter(c=>c.domain===d.id).map(c=>option(c.id,c.label,row.id)).join('')}</optgroup>`).join('')}</select></label>
+    <div class="ontology-class-grid">${classes.map(([id,label,count])=>`<a href="#ontology/${row.id}/${id}" class="ontology-class" ${id===active[0]?'aria-current="true"':''}><small>${count} ${count===1?'instance':'instances'}</small><strong>${escape(label)}</strong></a>`).join('')}</div>
+    <article class="ontology-definition"><h2>${escape(active[1])}</h2><p>${escape(active[3])}</p><h3>${linkToRow(row)}</h3>${example.length?`<ul>${example.map(s=>`<li>${escape(s)}</li>`).join('')}</ul>`:'<p>This competency has no placement of this type.</p>'}</article>
+    <details><summary>How to interpret the graph</summary><p>A competency belongs to a subdomain and has an observable performance statement. Its primary cycle placement is ${escape(placementLabel(row.primary))}. Additional placements describe other uses. The six steps and two continuing responsibilities are separate kinds of resources.</p><p>Each competency-to-competency link records its reason and the conditions under which it applies. A chain of links does not establish a further prerequisite. O*NET supplies occupational task evidence for the performance statements. The competency definitions and connection judgments are authored in the Atlas.</p></details>
+    <details class="current-visual-guide"><summary>Visual guide to the ontology</summary><p>Follow “Define the target learner capability” from its subdomain to a performance statement, source task, and scoped competency connection.</p><a href="downloads/ontology-visual-guide.pdf" download>Download the visual guide · PDF</a><img src="downloads/ontology-visual-guide.png" alt="Worked ontology example for Define the target learner capability" loading="lazy"></details><p><a href="downloads/ontology-validation.json">Structural validation results</a></p></section></main>`;
+}

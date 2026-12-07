@@ -1,0 +1,1217 @@
+{
+  "title": "Learning engineering practice cases",
+  "description": "Fictional teaching cases illustrating decisions under specified conditions. Each competency link describes its use in that episode.",
+  "cases": [
+    {
+      "id": "ai-rehearsal",
+      "kind": "Customer support",
+      "title": "A creative rehearsal partner for support trainees",
+      "brief": "A customer-support team wants trainees to handle unfamiliar conversations with frustrated customers. An AI role-play partner can vary the scenario and offer feedback. The team needs evidence of the judgment trainees develop.",
+      "success": "Trainees handle unfamiliar conversations with ordinary job aids, explain their choices and know when to seek human help.",
+      "steps": [
+        {
+          "stage": 0,
+          "stages": [
+            0
+          ],
+          "responsibilities": [
+            "lead"
+          ],
+          "title": "Define the capability before choosing AI",
+          "context": "The sponsor asks for an AI coach. Interviews suggest trainees need varied rehearsal and feedback, while some errors arise from confusing escalation policies.",
+          "evidence": [
+            "A work sample distinguishes a policy lookup error from a conversation judgment error.",
+            "Trainees ask for safe opportunities to try different approaches."
+          ],
+          "question": "Which problem will the first pilot actually test?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Start with varied rehearsal plus a check of escalation-policy barriers",
+              "feedback": "This can test the learning hypothesis while leaving the policy explanation open. Specify what would distinguish the two."
+            },
+            {
+              "id": "1",
+              "label": "Build the AI coach around the requested feature list",
+              "feedback": "A working feature would not resolve whether the failure comes from practice, policy or both. Revisit the target capability first."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-051",
+              "contribution": "Separate rehearsal needs from barriers caused by confusing escalation policies."
+            },
+            {
+              "id": "le-085",
+              "contribution": "Define the conversation judgment a trainee must demonstrate on an unfamiliar case."
+            },
+            {
+              "id": "le-002",
+              "contribution": "Decide who may simulate a customer, propose feedback and authorize an escalation."
+            }
+          ],
+          "artifact": "One problem brief",
+          "owner": "Frame the learning problem and name what would distinguish a skill gap from a policy barrier.",
+          "specialist": "Frontline supervisors check escalation policy and trainees supply representative work examples.",
+          "reflection": "Can trainees actually access practice time and support, or is the proposed capability blocked by the operating arrangement?"
+        },
+        {
+          "stage": 1,
+          "stages": [
+            1
+          ],
+          "responsibilities": [
+            "responsible"
+          ],
+          "title": "Specify the learner’s thinking",
+          "context": "AI can produce an excellent reply even when a trainee cannot diagnose the issue.",
+          "evidence": [
+            "A subject expert identifies consequential decisions and common errors.",
+            "A non-AI peer role-play is feasible but offers fewer practice variations."
+          ],
+          "question": "What should the person do, and what help should remain available?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Permit normal job aids but require trainee diagnosis and a later unfamiliar task",
+              "feedback": "The assessment conditions can match the intended job while probing what the trainee contributes. There is no universal requirement to remove every tool."
+            },
+            {
+              "id": "1",
+              "label": "Score only the final AI-assisted reply",
+              "feedback": "The score describes the reply. A separate work sample is needed to judge the trainee’s thinking and whether it transfers."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-079",
+              "contribution": "Explain how varied practice and feedback could develop the trainee’s diagnosis in this setting."
+            },
+            {
+              "id": "le-085",
+              "contribution": "Specify the unfamiliar task, expected judgment and job aids a trainee may use."
+            },
+            {
+              "id": "le-044",
+              "contribution": "Compare AI rehearsal, peer role-play and job aids against those conditions."
+            }
+          ],
+          "artifact": "One design-and-assessment brief",
+          "owner": "Define the task and allowed help, then explain what observable performance would count.",
+          "specialist": "A frontline expert checks case realism and a measurement specialist advises on defensible scoring.",
+          "reflection": "Does the claim distinguish an AI-assisted reply from what the trainee can later do with normal workplace support?"
+        },
+        {
+          "stage": 2,
+          "stages": [
+            2
+          ],
+          "responsibilities": [
+            "responsible"
+          ],
+          "title": "Co-create and test the smallest usable practice",
+          "context": "The team has several candidate role-play styles and feedback prompts. Some produce fluent but policy-inaccurate advice.",
+          "evidence": [
+            "A log of human and AI revisions records how the alternatives changed the learner’s decisions and feedback.",
+            "A policy expert finds an unsupported recommendation in one version."
+          ],
+          "question": "Which version is worth trying with learners?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Reject or revise the inaccurate variant before a bounded learner test",
+              "feedback": "Pre-use testing changes the candidate. Keep the rejected example as evidence that the acceptance process can detect a consequential error."
+            },
+            {
+              "id": "1",
+              "label": "Use the most fluent variant and rely on the pilot to reveal errors",
+              "feedback": "Fluency is insufficient evidence of policy accuracy or educational fit. Learner exposure should follow the agreed acceptance conditions."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-067",
+              "contribution": "Use feedback from the first role-play to adjust the machine’s task and check its revised advice."
+            },
+            {
+              "id": "le-014",
+              "contribution": "Build learner decisions, feedback and retry opportunities into the practice sequence."
+            },
+            {
+              "id": "le-081",
+              "contribution": "Judge which feedback the service delivers reliably on sample conversations and where it gives unsafe advice."
+            }
+          ],
+          "artifact": "One prototype and annotated test run",
+          "owner": "Choose which prototype is ready for a limited pilot and document the failure conditions.",
+          "specialist": "Policy experts verify advice, and the service owner investigates configuration-dependent failures.",
+          "reflection": "Which useful differences in the options or feedback can the team demonstrate?"
+        },
+        {
+          "stage": 5,
+          "stages": [
+            5
+          ],
+          "responsibilities": [
+            "lead",
+            "responsible"
+          ],
+          "title": "Put the partnership into supported use",
+          "context": "A small pilot begins. A learner receives unhelpful feedback and is unsure whether to trust it or challenge it.",
+          "evidence": [
+            "The workflow includes a human coaching route and a fallback activity.",
+            "Learners need understandable disclosure and permitted-data guidance."
+          ],
+          "question": "Who acts, and under what conditions should the practice pause?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Exercise the human coaching and fallback route now",
+              "feedback": "A route on paper is not enough. Record whether the learner could use it and whether an authorized response followed."
+            },
+            {
+              "id": "1",
+              "label": "Keep the route in the instructions and review complaints at the end",
+              "feedback": "This leaves the operational ability to challenge or recover untested. Repeated exposure could invalidate the pilot’s operating assumptions."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-005",
+              "contribution": "Notice overreliance on the feedback and use the agreed intervention."
+            },
+            {
+              "id": "le-084",
+              "contribution": "Give trainees a usable way to question feedback and reach a person authorized to respond."
+            },
+            {
+              "id": "le-077",
+              "contribution": "Help coaches put the design into use and identify support gaps with the delivery owner."
+            },
+            {
+              "id": "le-087",
+              "contribution": "Put the pilot into use with delivery and technical owners and confirm that a named owner can run the support process once the pilot starts."
+            }
+          ],
+          "artifact": "One pilot operating record",
+          "owner": "Bring the learner report to the designated coach and decide with the owner whether practice should pause.",
+          "specialist": "The coach takes over feedback, and the service owner investigates the machine’s behavior.",
+          "reflection": "Can a learner notice a problem and reach a person who has time and authority to respond?"
+        },
+        {
+          "stage": 4,
+          "stages": [
+            4
+          ],
+          "responsibilities": [
+            "responsible"
+          ],
+          "title": "Distinguish artifact quality, capability and learning",
+          "context": "Pilot participants produce stronger practice replies. Later unfamiliar tasks show mixed unaided judgment, and some learners had less access to practice.",
+          "evidence": [
+            "Practice quality improved under assistance.",
+            "Follow-up work and exposure differ across learners, so it is difficult to attribute a change to the practice."
+          ],
+          "question": "What can the team defensibly claim?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Report bounded gains and test revised scaffolding plus follow-up",
+              "feedback": "This separates observed practice quality from durable learning and impact. Keep uncertainty visible while selecting a discriminating next test."
+            },
+            {
+              "id": "1",
+              "label": "Declare the AI coach effective because practice replies improved",
+              "feedback": "This would extend the claim beyond the available evidence about independent judgment, access and durable change."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-080",
+              "contribution": "Distinguish what the assisted reply shows from evidence of a trainee’s later independent judgment."
+            },
+            {
+              "id": "le-017",
+              "contribution": "Use the pilot results to decide how practice and feedback should change."
+            },
+            {
+              "id": "le-022",
+              "contribution": "Check whose access to practice differs and how that affects the decision."
+            }
+          ],
+          "artifact": "One evaluation packet",
+          "owner": "Decide what the evidence supports about the learner and which changes the design needs.",
+          "specialist": "A measurement specialist examines scoring and sampling. Trainees explain barriers to practice.",
+          "reflection": "Can reviewers reconstruct what the learner, AI, coach and job aids each contributed?"
+        },
+        {
+          "stage": 5,
+          "stages": [
+            5
+          ],
+          "responsibilities": [
+            "lead"
+          ],
+          "title": "Revise the division of work",
+          "context": "The team considers more reflection, fewer AI-written responses, additional peer practice and better access to coaching.",
+          "evidence": [
+            "A proposed revision changes what learners must think through themselves.",
+            "Continued operation needs ownership, time and a response to future tool changes."
+          ],
+          "question": "What would justify continued use or wider rollout?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Continue only with an owned revision test and feasible support",
+              "feedback": "A limited continuation can be justified while evidence is incomplete if its purpose, conditions and stopping criteria are explicit."
+            },
+            {
+              "id": "1",
+              "label": "Scale because the prototype is popular",
+              "feedback": "Popularity may inform adoption but does not resolve learning evidence or sustainable operating conditions."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-002",
+              "contribution": "Reallocate the work so the trainee retains the intended judgment and the tool offers useful rehearsal."
+            },
+            {
+              "id": "le-017",
+              "contribution": "Choose a revision and the next observation that could change the decision."
+            },
+            {
+              "id": "le-048",
+              "contribution": "Check continuing ownership, available coaching and conditions for expanding or retiring the service."
+            }
+          ],
+          "artifact": "One revision-and-sustainment decision",
+          "owner": "Recommend the work allocation and evidence needed before expansion.",
+          "specialist": "Coaching and service owners confirm their capacity to operate the revised arrangement.",
+          "reflection": "Which decisions can the program team make, and where would expanding the model require specialist development?"
+        }
+      ]
+    },
+    {
+      "id": "nonai-workflow",
+      "kind": "Warehouse operations",
+      "title": "Retraining or repairing a warehouse handoff?",
+      "brief": "A warehouse adds retraining after repeated order exceptions. Experienced workers can explain the procedure, but the exception queue and shift handoff may prevent them from acting in time.",
+      "success": "Workers and supervisors resolve representative exceptions with usable information, authority and support. The team distinguishes skill changes from workflow improvements.",
+      "steps": [
+        {
+          "stage": 0,
+          "stages": [
+            0
+          ],
+          "responsibilities": [
+            "lead"
+          ],
+          "title": "Observe the complete work episode",
+          "context": "A sponsor attributes late exception handling to poor training. Workers show that queue information often arrives after their action window.",
+          "evidence": [
+            "A worker performs the task correctly with timely information.",
+            "Handoff observations show unclear ownership between shifts."
+          ],
+          "question": "What observations could separate a capability gap from a work-system constraint?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Observe timing and responsibility before prescribing more training",
+              "feedback": "This keeps skill and system explanations testable. The observations may justify a mixed intervention."
+            },
+            {
+              "id": "1",
+              "label": "Require another refresher course first",
+              "feedback": "This assumes a learning cause that the observed successful performance does not establish."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-051",
+              "contribution": "Test the competing training and workflow explanations against observations from both shifts."
+            },
+            {
+              "id": "le-041",
+              "contribution": "Map the queue, the timing of signals and the people who can act on them."
+            },
+            {
+              "id": "le-082",
+              "contribution": "Identify who sees an exception, who must acknowledge it and where an unacknowledged handoff goes."
+            }
+          ],
+          "artifact": "One annotated work observation",
+          "owner": "Follow an exception across both shifts and identify where practice or a workflow change could help.",
+          "specialist": "Workers show how signals arrive. The operations owner confirms who can change routing and authority.",
+          "reflection": "Is responsibility for noticing, understanding and acting across the handoff explicit?"
+        },
+        {
+          "stage": 1,
+          "stages": [
+            1
+          ],
+          "responsibilities": [
+            "lead"
+          ],
+          "title": "Agree on a feasible intervention",
+          "context": "One option is refresher training. Another is a queue change plus a checked shift handoff and brief practice on unusual exceptions.",
+          "evidence": [
+            "Operations can change queue visibility but cannot add staff immediately.",
+            "Supervisors disagree about who may take over an unresolved exception."
+          ],
+          "question": "Which combination addresses the evidence within available authority?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Pilot a bounded workflow change with explicit handoff authority",
+              "feedback": "This addresses the observed constraint and permits a test of whether targeted practice is also needed."
+            },
+            {
+              "id": "1",
+              "label": "Select training because it is the only learning-team-owned deliverable",
+              "feedback": "Ownership convenience does not establish causal fit. Commission an operations decision where the learning team lacks authority."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-043",
+              "contribution": "Translate late signals into traceable timing, information and authority requirements."
+            },
+            {
+              "id": "le-044",
+              "contribution": "Compare retraining, a queue redesign and a combined approach using the same work conditions."
+            },
+            {
+              "id": "le-049",
+              "contribution": "Identify who may accept or escalate the risk of an unhandled order."
+            }
+          ],
+          "artifact": "One requirements-and-options record",
+          "owner": "Document the learning and operating conditions against which the options will be compared.",
+          "specialist": "The warehouse owner authorizes queue and staffing changes. Safety specialists advise on consequential exceptions.",
+          "reflection": "Could a qualified worker still fail because time, staffing or authority makes action infeasible?"
+        },
+        {
+          "stage": 3,
+          "stages": [
+            2,
+            3,
+            4
+          ],
+          "responsibilities": [
+            "lead"
+          ],
+          "title": "Build practice and the handoff contract together",
+          "context": "The team prototypes an exception board and a handoff routine with a few realistic practice cases.",
+          "evidence": [
+            "Practitioners identify exceptions that normal examples never expose.",
+            "A receiving shift needs current status, next action, ownership and escalation information."
+          ],
+          "question": "What must the prototype preserve across shifts?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Test a missing-status case and an absent-owner case before live use",
+              "feedback": "Include an incomplete handoff so the prototype shows whether the receiving worker can recover."
+            },
+            {
+              "id": "1",
+              "label": "Approve the board after every required field is present",
+              "feedback": "Field presence is a useful check but does not establish that meaning, ownership and recovery survive the handoff."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-014",
+              "contribution": "Design practice for the exception decisions workers will face on a shift."
+            },
+            {
+              "id": "le-045",
+              "contribution": "Specify which component supplies each signal, how it is interpreted and who acknowledges receipt."
+            },
+            {
+              "id": "le-046",
+              "contribution": "Check the board and handoff against the requirements using representative failure cases."
+            }
+          ],
+          "artifact": "One prototype with sample handoffs",
+          "owner": "Check that the revised interface and practice both preserve consequential exception decisions.",
+          "specialist": "The interface owner implements the board. Shift representatives demonstrate handoffs, including missing signals.",
+          "reflection": "Can a handoff meet its written contract yet remain unusable in actual shift conditions?"
+        },
+        {
+          "stage": 5,
+          "stages": [
+            5
+          ],
+          "responsibilities": [
+            "lead"
+          ],
+          "title": "Exercise the handoff in work",
+          "context": "A limited rollout exposes a shift where people can see the board but do not have time to complete the routine.",
+          "evidence": [
+            "Workers report an extra handoff step competing with dispatch work.",
+            "Supervisors can temporarily reassign the handoff but need a clear trigger."
+          ],
+          "question": "What changes when a procedure is infeasible during use?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Reduce or redesign the routine with workers and test its consequences",
+              "feedback": "An adaptation is justified when it preserves the necessary information and authority while meeting actual constraints."
+            },
+            {
+              "id": "1",
+              "label": "Treat non-completion as non-compliance and repeat the instructions",
+              "feedback": "This may miss an infeasible work arrangement and can leave the original bottleneck unchanged."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-077",
+              "contribution": "Help supervisors identify what prevents the planned practice and support from working on the shift."
+            },
+            {
+              "id": "le-031",
+              "contribution": "Coordinate the decisions that operators, supervisors and delivery staff must make together."
+            },
+            {
+              "id": "le-082",
+              "contribution": "Revise who acknowledges the queue item, how long the receiver has and what happens if nobody responds."
+            }
+          ],
+          "artifact": "One rollout observation and response",
+          "owner": "Bring the observed adoption barrier back to the delivery and operations owners.",
+          "specialist": "Supervisors can change shift arrangements and operators test whether the receiver can actually act.",
+          "reflection": "Can reviewers identify which decision belongs to the learning engineer, shift supervisor and operations owner?"
+        },
+        {
+          "stage": 4,
+          "stages": [
+            4
+          ],
+          "responsibilities": [
+            "responsible"
+          ],
+          "title": "Judge the coupled result",
+          "context": "Exception handling is more timely in the pilot, while practiced judgment remains similar. Staffing and queue timing also changed.",
+          "evidence": [
+            "Representative work improves with the revised queue and handoff.",
+            "There is insufficient evidence that refresher instruction caused a durable capability change."
+          ],
+          "question": "Was this learning, a better system, or both?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Claim observed workflow improvement and test remaining learning uncertainty",
+              "feedback": "A valuable operating result does not require pretending every improvement came from training."
+            },
+            {
+              "id": "1",
+              "label": "Report a successful training intervention from the improved queue metric",
+              "feedback": "The metric alone does not isolate the contribution of training or show durable learning."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-007",
+              "contribution": "Select separate indicators of response time and worker judgment."
+            },
+            {
+              "id": "le-080",
+              "contribution": "Explain what the work samples support about learning given changes in staffing and queue timing."
+            },
+            {
+              "id": "le-047",
+              "contribution": "Judge whether the complete arrangement works for both shifts in representative conditions."
+            }
+          ],
+          "artifact": "One pilot evidence packet",
+          "owner": "Explain separately what the pilot shows about worker judgment and about overall response time.",
+          "specialist": "An analyst checks the timing records, and workers identify changes in staffing and workload.",
+          "reflection": "Can the team report useful workflow improvement without inventing a learning gain?"
+        },
+        {
+          "stage": 5,
+          "stages": [
+            5
+          ],
+          "responsibilities": [
+            "lead"
+          ],
+          "title": "Sustain the arrangement",
+          "context": "The team considers expanding the handoff to another warehouse with different shifts and authority rules.",
+          "evidence": [
+            "The receiving site has a different supervisor structure.",
+            "Local workers identify a simpler way to preserve the required information."
+          ],
+          "question": "Which conditions must travel, and which can vary?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Allow local changes while checking the preserved mechanism and authority",
+              "feedback": "This can maintain purpose without requiring identical procedures in different operating settings."
+            },
+            {
+              "id": "1",
+              "label": "Copy the procedure unchanged to preserve fidelity",
+              "feedback": "Identical steps may not preserve capability when staffing, tools and authority differ."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-048",
+              "contribution": "Identify the ongoing owner, support burden and conditions for transfer or retirement."
+            },
+            {
+              "id": "le-064",
+              "contribution": "Control changes to the released routine and specify which checks a local change reopens."
+            },
+            {
+              "id": "le-034",
+              "contribution": "Help the receiving supervisors and workers adopt and sustain the revised practice."
+            }
+          ],
+          "artifact": "One transition record",
+          "owner": "Set the review and support conditions for another warehouse.",
+          "specialist": "Receiving supervisors own ongoing queue operation and the release owner authorizes local changes.",
+          "reflection": "Which feature preserves the intended handoff mechanism, and what observation detects a harmful local change?"
+        }
+      ]
+    },
+    {
+      "id": "ai-change",
+      "kind": "Writing",
+      "title": "An AI feedback service changes during a pilot",
+      "brief": "A writing program pilots AI-assisted formative feedback. Midway through the pilot, a vendor update changes both the feedback and the data settings.",
+      "success": "The team can explain which version was tested, whether continued use is justified, how people can challenge feedback, and what learner effects remain uncertain.",
+      "steps": [
+        {
+          "stage": 0,
+          "stages": [
+            0
+          ],
+          "responsibilities": [
+            "responsible"
+          ],
+          "title": "Define the decision and the evidence trail",
+          "context": "Feedback turnaround is slow, but educators want to preserve learner voice and ownership.",
+          "evidence": [
+            "Learners want timely critique while retaining authorship of their submissions.",
+            "The team lacks a reliable baseline for feedback quality and learner revision."
+          ],
+          "question": "What evidence would justify trying automated feedback?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Compare feedback usefulness and learner reasoning as well as turnaround",
+              "feedback": "Comparing revision quality against a baseline can show whether faster feedback helps learners."
+            },
+            {
+              "id": "1",
+              "label": "Use turnaround time as the pilot success measure",
+              "feedback": "Speed may matter, but the stated learner and pedagogic purposes need additional evidence."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-081",
+              "contribution": "Test where the feedback service helps with revision and where it takes over the writer’s judgment."
+            },
+            {
+              "id": "le-007",
+              "contribution": "Specify evidence that could distinguish quicker turnaround from better learner revision."
+            },
+            {
+              "id": "le-018",
+              "contribution": "Identify the educational purpose, learner rights and minimum necessary writing data."
+            }
+          ],
+          "artifact": "One opportunity and evidence brief",
+          "owner": "Connect a possible benefit to an observable learner decision and proportionate data needs.",
+          "specialist": "Educators check revision quality and the privacy owner clarifies permitted use of writing samples.",
+          "reflection": "Could faster feedback still reduce learner agency or fail to improve revision judgment?"
+        },
+        {
+          "stage": 1,
+          "stages": [
+            1
+          ],
+          "responsibilities": [
+            "responsible"
+          ],
+          "title": "Set use conditions before choosing a service",
+          "context": "The team can select a service, reduce the data sent, or use educator-written feedback templates.",
+          "evidence": [
+            "Policy owners require a permitted-data decision.",
+            "Learners need a clear route to question inaccurate or inappropriate feedback."
+          ],
+          "question": "Who can authorize use and what makes feedback acceptable?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Agree on an owned, bounded pilot with observable acceptance and challenge conditions",
+              "feedback": "This makes the interdependent decisions traceable while leaving quality and operating checks distinct."
+            },
+            {
+              "id": "1",
+              "label": "Treat an approved contract as sufficient authorization for every learning use",
+              "feedback": "A contract does not settle the intended task, data practice, learner consequences or educational evidence."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-006",
+              "contribution": "Agree with accountable owners where AI feedback is permitted and who can act when conditions change."
+            },
+            {
+              "id": "le-084",
+              "contribution": "Define how a learner can question feedback, reach a person and receive a response."
+            },
+            {
+              "id": "le-043",
+              "contribution": "Trace feedback, access and data-use requirements to checks before a pilot starts."
+            }
+          ],
+          "artifact": "One pilot authorization record",
+          "owner": "Document permitted use, required checks and the route for a learner challenge.",
+          "specialist": "The policy and privacy owners authorize the use case and educators judge feedback acceptability.",
+          "reflection": "Can an educator trace permission, review and redress to people with authority to act?"
+        },
+        {
+          "stage": 4,
+          "stages": [
+            4
+          ],
+          "responsibilities": [
+            "responsible"
+          ],
+          "title": "Prepare a reconstructable candidate",
+          "context": "A candidate feedback workflow passes some task tests. The technical team records service configuration and data settings.",
+          "evidence": [
+            "Reference cases include unsupported advice and feedback that overwrites the learner’s voice.",
+            "A version record can identify what was evaluated."
+          ],
+          "question": "What must be reproducible before the pilot starts?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Record the evaluated configuration and exercise a response before use",
+              "feedback": "This provides a basis for comparing later behavior and for acting on a consequential change."
+            },
+            {
+              "id": "1",
+              "label": "Keep only screenshots of successful outputs",
+              "feedback": "Examples may help, but they do not reconstruct settings, data controls, failure cases or response authority."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-083",
+              "contribution": "Exercise the review, pause and fallback arrangements with representative problematic feedback."
+            },
+            {
+              "id": "le-019",
+              "contribution": "Check with the information owner which writing and settings are exposed and what protection is in place."
+            },
+            {
+              "id": "le-064",
+              "contribution": "Tie test evidence and authorization to the configuration proposed for release."
+            }
+          ],
+          "artifact": "One versioned assurance packet",
+          "owner": "Assemble the test record for the specific version and verify that people can exercise oversight.",
+          "specialist": "Technical staff reconstruct the configuration. Information-security and privacy owners evaluate the protection controls.",
+          "reflection": "What evidence would allow the learning engineer to question the specialist’s assurance and decide whether to proceed?"
+        },
+        {
+          "stage": 5,
+          "stages": [
+            5
+          ],
+          "responsibilities": [
+            "lead",
+            "responsible"
+          ],
+          "title": "A vendor update changes behavior",
+          "context": "Educators notice more directive rewrites and an altered retention setting. The service still runs.",
+          "evidence": [
+            "The update differs from the tested configuration.",
+            "A manual feedback fallback exists and a risk owner can pause use."
+          ],
+          "question": "What should happen while the team checks the change?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Use the agreed fallback while checking changed behavior and data conditions",
+              "feedback": "The action follows the pilot boundary. Continued service availability alone does not establish acceptable continued use."
+            },
+            {
+              "id": "1",
+              "label": "Continue because the service remains online",
+              "feedback": "Uptime does not resolve the changed learning behavior, data setting or evaluation basis."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-005",
+              "contribution": "Reassess reliance on changed feedback and use the fallback while people investigate."
+            },
+            {
+              "id": "le-064",
+              "contribution": "Identify the configuration change, affected claims and retests needed before resuming."
+            },
+            {
+              "id": "le-049",
+              "contribution": "Confirm who can pause the service and who may accept the risk of resumption."
+            }
+          ],
+          "artifact": "One change incident record",
+          "owner": "Use the agreed intervention and identify what evidence must be repeated before learners return.",
+          "specialist": "The service owner traces the update, the privacy owner checks retention, and educators provide fallback feedback.",
+          "reflection": "Can educators deliver the proposed fallback within their available time?"
+        },
+        {
+          "stage": 4,
+          "stages": [
+            4
+          ],
+          "responsibilities": [
+            "responsible"
+          ],
+          "title": "Make separate claims from shared evidence",
+          "context": "Retests find strong feedback on some tasks but unhelpful rewriting on others. Learner revisions vary, and prior and new versions cannot be treated as one exposure.",
+          "evidence": [
+            "Results must be separated by configuration and task.",
+            "Learners and educators disagree about when feedback helps."
+          ],
+          "question": "What does the evidence support now?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Separate the evidence by version and task and narrow the claim",
+              "feedback": "Separating the results may reveal an unresolved question that a single rollout average would conceal."
+            },
+            {
+              "id": "1",
+              "label": "Average all observations into one pilot score",
+              "feedback": "Pooling unlike exposures can conceal what was evaluated and whose experience differed."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-068",
+              "contribution": "Check whether version, exposure and identifier fields support a comparison of the two periods."
+            },
+            {
+              "id": "le-069",
+              "contribution": "Explain how changes to the service affect the interpretation of learner revisions."
+            },
+            {
+              "id": "le-022",
+              "contribution": "Investigate whether unhelpful rewriting disproportionately affects particular learners or tasks."
+            }
+          ],
+          "artifact": "One version-aware evidence record",
+          "owner": "Explain the learning claims that survive the version change and where evidence is insufficient.",
+          "specialist": "An analyst checks exposure and transformations. Educators and affected learners review the disputed feedback.",
+          "reflection": "Can the team distinguish component acceptance from learner effects when exposure changed midway?"
+        },
+        {
+          "stage": 5,
+          "stages": [
+            5
+          ],
+          "responsibilities": [
+            "lead"
+          ],
+          "title": "Continue, revise or retire with honest evidence",
+          "context": "A restricted workflow may be viable if people can reject feedback and a small retest confirms the change.",
+          "evidence": [
+            "The team may continue narrowly, redesign, or stop.",
+            "Future educators need the limits, versions, ownership and reasons for the decision."
+          ],
+          "question": "What should survive in the handoff record?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Record a conditional decision with reasons, operating owners and review triggers",
+              "feedback": "The handoff preserves why the arrangement is allowed and what could invalidate it. A justified stop is also capable work."
+            },
+            {
+              "id": "1",
+              "label": "Delete the failed configuration from the history after the fix",
+              "feedback": "This would erase evidence relevant to prior observations, future changes and the limits of earlier claims."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-017",
+              "contribution": "Use the retest to recommend release with restrictions, further revision or a stop."
+            },
+            {
+              "id": "le-025",
+              "contribution": "Document the changed service, sources and limits of claims made from the earlier pilot."
+            },
+            {
+              "id": "le-048",
+              "contribution": "Confirm who can operate the revised service or retire it with continuity for learners."
+            }
+          ],
+          "artifact": "One corrected decision and transition packet",
+          "owner": "Carry forward the correction, remaining uncertainty and operating conditions in the handoff.",
+          "specialist": "The receiving owner confirms support capacity, and the release authority decides whether to resume.",
+          "reflection": "What evidence would the receiving owner need from assurance or procurement specialists?"
+        }
+      ]
+    },
+    {
+      "id": "nonai-transfer",
+      "kind": "Coaching",
+      "title": "Transfer a coaching program to a second campus",
+      "brief": "A practical-skills program combines demonstrations, peer practice and coach feedback. A second campus has different schedules, languages, equipment and coach availability.",
+      "success": "The receiving campus can support representative performance and maintain the intended practice mechanism, while the team tests what transfers and what needs redesign.",
+      "steps": [
+        {
+          "stage": 0,
+          "stages": [
+            0
+          ],
+          "responsibilities": [
+            "lead"
+          ],
+          "title": "Question the original success story",
+          "context": "The first campus has enthusiastic feedback and strong immediate demonstrations. The receiving campus has less supervised practice time.",
+          "evidence": [
+            "Completion and satisfaction do not identify durable capability.",
+            "Local learners describe different access and scheduling constraints."
+          ],
+          "question": "What exactly is expected to transfer?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Specify the target work and receiving conditions before copying the program",
+              "feedback": "This gives adaptation and assessment a common reference and exposes conditions that may not transfer."
+            },
+            {
+              "id": "1",
+              "label": "Copy the materials because the first campus liked them",
+              "feedback": "Popularity and material availability do not establish equivalent practice, capability or operating opportunity."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-051",
+              "contribution": "Examine the receiving campus’s learners, equipment, coaching access and real work demands."
+            },
+            {
+              "id": "le-079",
+              "contribution": "Explain how language, scheduling and supported participation may affect the learning process."
+            },
+            {
+              "id": "le-085",
+              "contribution": "Define what learners at the second campus must demonstrate under its actual work conditions."
+            }
+          ],
+          "artifact": "One transfer-context brief",
+          "owner": "Define the task in the receiving setting and gather evidence about opportunity to practice.",
+          "specialist": "Learners and local practitioners identify legitimate task variation and available equipment.",
+          "reflection": "Is the claim about learner skill, a supported team, or the whole campus arrangement?"
+        },
+        {
+          "stage": 2,
+          "stages": [
+            2
+          ],
+          "responsibilities": [
+            "responsible"
+          ],
+          "title": "Decide what evidence travels",
+          "context": "The original rationale combines a research synthesis, local practice observations and instructor experience.",
+          "evidence": [
+            "Some supporting studies used different learner groups and tasks.",
+            "Local practitioners identify legitimate variations in target performance."
+          ],
+          "question": "Which mechanism and boundary conditions are credible here?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Preserve the practice-and-feedback mechanism while testing local assumptions",
+              "feedback": "The recommendation identifies which conditions supported the approach at the first campus and which need testing here."
+            },
+            {
+              "id": "1",
+              "label": "Treat a credible source as proof the same design will work locally",
+              "feedback": "Source credibility alone cannot establish fit to different learners, tasks and operating conditions."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-038",
+              "contribution": "Appraise the credibility and relevance of research behind the original coaching approach."
+            },
+            {
+              "id": "le-079",
+              "contribution": "Explain how practice opportunities and coaching may affect learning at the receiving campus."
+            },
+            {
+              "id": "le-075",
+              "contribution": "Select an approach and tools that preserve the intended learning and fit local conditions."
+            }
+          ],
+          "artifact": "One evidence-to-design brief",
+          "owner": "Select and justify an approach for this setting using the research and the operating evidence.",
+          "specialist": "Research and measurement specialists help interpret contested findings or important limits on transfer.",
+          "reflection": "Which research finding supports the choice, and which new condition could change the expected result?"
+        },
+        {
+          "stage": 2,
+          "stages": [
+            2
+          ],
+          "responsibilities": [
+            "lead"
+          ],
+          "title": "Build the adapted learning and evidence plan",
+          "context": "Coaches propose shorter sessions and translated job aids. A smaller pilot can test whether learners still exercise the consequential decisions.",
+          "evidence": [
+            "A shorter session may remove the feedback-and-retry loop.",
+            "Assessment tasks need to allow legitimate local methods without losing the target capability."
+          ],
+          "question": "What should remain invariant, and what can change?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Test the reduced design for preserved feedback and consequential decisions",
+              "feedback": "This checks whether the proposed changes preserve the part of practice expected to support learning."
+            },
+            {
+              "id": "1",
+              "label": "Translate the slides and keep the original assessment unchanged",
+              "feedback": "Translation alone may leave practice, access and interpretation differences unresolved."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-014",
+              "contribution": "Decide how shorter sessions preserve practice of the required decisions and timely feedback."
+            },
+            {
+              "id": "le-076",
+              "contribution": "Develop and try the translated job aids and prototype sessions with local participants."
+            },
+            {
+              "id": "le-043",
+              "contribution": "Trace each required capability and operating condition to a feature or check in the adaptation."
+            }
+          ],
+          "artifact": "One adapted prototype and evidence plan",
+          "owner": "Develop the prototype and check with participants that it exercises the intended decisions.",
+          "specialist": "Coaches check task realism. Language and accessibility specialists review accommodations when needed.",
+          "reflection": "Which local change affects what learners practice?"
+        },
+        {
+          "stage": 4,
+          "stages": [
+            4
+          ],
+          "responsibilities": [
+            "lead",
+            "responsible"
+          ],
+          "title": "Coordinate an ethical, usable pilot",
+          "context": "The team will gather learner work and follow-up observations. Researchers and delivery staff need a protocol they can actually carry out.",
+          "evidence": [
+            "Participation must be understandable and properly reviewed.",
+            "Coaches need clear sampling, collection and deviation responsibilities."
+          ],
+          "question": "Who owns collection, protection and deviations during use?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Test collection and consent understanding before relying on the full pilot",
+              "feedback": "This can reveal a feasible protocol gap or a protection issue early, with the relevant owner able to change it."
+            },
+            {
+              "id": "1",
+              "label": "Leave protocol execution to coaches after the research brief is approved",
+              "feedback": "A brief alone does not demonstrate usable collection, protected participation or checked data handoffs."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-008",
+              "contribution": "Agree with analysts and delivery staff how learner work and follow-up observations will be recorded and checked."
+            },
+            {
+              "id": "le-018",
+              "contribution": "Clarify lawful and appropriate uses of learner work and the choices available to participants."
+            },
+            {
+              "id": "le-031",
+              "contribution": "Coordinate collection and handoffs among coaches, learners, researchers and program owners."
+            }
+          ],
+          "artifact": "One protocol and live implementation record",
+          "owner": "Coordinate usable collection and protection arrangements with the responsible owners.",
+          "specialist": "Researchers own the study design when the pilot is research. The ethics and data owners handle formal review and stewardship.",
+          "reflection": "Who owns the research design, who coordinates collection, and who responds to a deviation?"
+        },
+        {
+          "stage": 4,
+          "stages": [
+            4
+          ],
+          "responsibilities": [
+            "responsible"
+          ],
+          "title": "Interpret mixed transfer and resource evidence",
+          "context": "Some learners succeed on an unfamiliar task. Others lack equipment access, and coach support varies between sites.",
+          "evidence": [
+            "Immediate performance and follow-up transfer do not tell the same story.",
+            "Missing follow-up work is concentrated among learners with less access."
+          ],
+          "question": "What changed, for whom, and with what support?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Report differences in support and narrow claims before recommending scale",
+              "feedback": "A mixed result can justify repairing access and gathering targeted follow-up evidence about learner ability."
+            },
+            {
+              "id": "1",
+              "label": "Treat all missing follow-up work as failed learning",
+              "feedback": "To interpret missing work, check access, participation and how the work was measured."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-080",
+              "contribution": "Distinguish evidence of transfer from differences in coaching and equipment access."
+            },
+            {
+              "id": "le-030",
+              "contribution": "Explain mixed findings and their implications to the receiving campus in terms its staff can use."
+            },
+            {
+              "id": "le-047",
+              "contribution": "Judge how the arrangement functions for learners and coaches under representative local conditions."
+            }
+          ],
+          "artifact": "One cross-site evaluation packet",
+          "owner": "Explain what follows from mixed results and what evidence the next decision requires.",
+          "specialist": "Analysts examine site differences and coaches verify what help learners received.",
+          "reflection": "Would a missing opportunity be misreported as a learner’s lack of capability?"
+        },
+        {
+          "stage": 5,
+          "stages": [
+            5
+          ],
+          "responsibilities": [
+            "lead"
+          ],
+          "title": "Choose a sustainable expansion or a justified stop",
+          "context": "The receiving campus can operate a smaller version, but only if program leaders fund coaching and equipment access.",
+          "evidence": [
+            "A receiving team can demonstrate the handoff and describe its workload.",
+            "Continuing without resources may shift the burden onto learners and unpaid coach effort."
+          ],
+          "question": "Which decision protects learning intent and a feasible operating arrangement?",
+          "choices": [
+            {
+              "id": "0",
+              "label": "Expand only at the scale supported by evidence and funded conditions",
+              "feedback": "A smaller deployment, a revised arrangement or a stop can each be justified. Record which condition would change the decision."
+            },
+            {
+              "id": "1",
+              "label": "Commit to full scale and ask staff to absorb the additional work",
+              "feedback": "This treats feasibility as someone else’s problem and can invalidate the conditions on which learning and operating claims depend."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-035",
+              "contribution": "Relate the proposed size of the rollout to learning needs, operating priorities and available support."
+            },
+            {
+              "id": "le-048",
+              "contribution": "Check that the receiving team can sustain coaching and equipment access or follow an agreed stopping plan."
+            },
+            {
+              "id": "le-072",
+              "contribution": "Agree with colleagues when evidence would justify expansion, a smaller rollout or a stop."
+            }
+          ],
+          "artifact": "One investment and sustainment decision",
+          "owner": "Recommend a feasible scale and document the evidence that would reopen the decision.",
+          "specialist": "Program leaders own the rollout commitment and receiving managers confirm staffing, coaching and equipment.",
+          "reflection": "Who will provide continued coaching, equipment access and evidence for the next review?"
+        }
+      ]
+    },
+    {
+      "id": "measure-retirement",
+      "kind": "Measurement",
+      "title": "Keep, change, or retire a measure?",
+      "brief": "A service team uses “practice sessions opened” to judge whether support trainees can apply the escalation protocol. A new platform records preview opens and retries, while offline drills generate no events. The team must decide whether to expand the training and what data collection to carry forward.",
+      "success": "Distinguish access from independent escalation performance, choose evidence proportionate to the rollout decision, and document what collection is retained or stopped.",
+      "steps": [
+        {
+          "stage": 5,
+          "stages": [
+            5
+          ],
+          "responsibilities": [
+            "lead",
+            "responsible"
+          ],
+          "title": "Decide what to measure in the next cycle",
+          "context": "The dashboard reports a 30% increase in opens after migration. There are 100 enrolled trainees. A lab simulation takes 40 minutes per trainee, with 25 slots during work hours. A short scored drill can run across shifts in eight minutes, but yields fewer observations per person and requires checking scoring agreement and accessibility.",
+          "evidence": [
+            "Release notes show the event definition changed. One learner can generate several opens, and offline practice is unobserved.",
+            "The decision is about correct, unassisted escalation in realistic cases. The dashboard count has never been validated for that purpose.",
+            "The stewardship plan permits identifiable records for evaluation only. The team must justify any continued collection and agree how to handle historical records."
+          ],
+          "question": "What evidence would you collect, and how would you treat the legacy metric?",
+          "choices": [
+            {
+              "id": "keep",
+              "label": "Keep opens as the rollout success measure",
+              "feedback": "The historical trend is broken by the new event definition, and opens do not establish independent performance. A separately defined, minimally collected reach indicator could still be justified for an access decision."
+            },
+            {
+              "id": "change",
+              "label": "Replace the learning measure with the scored drill",
+              "feedback": "Use realistic unassisted tasks across shifts. Check scoring agreement, access and missingness, and use a purposive lab subsample to investigate errors the brief drill cannot distinguish. Qualify the claims each source supports and document where the old series breaks."
+            },
+            {
+              "id": "retire",
+              "label": "Retire opens and defer expansion until replacement evidence is ready",
+              "feedback": "This is defensible when opens have no remaining approved use. Stop new capture, agree the approved treatment of historical records, and name the owner and checkpoint for replacement evidence. If a separate reach decision genuinely needs collection, document it and use the least intrusive usable measure."
+            }
+          ],
+          "uses": [
+            {
+              "id": "le-007",
+              "contribution": "Choose evidence that distinguishes access to practice from trainees’ escalation decisions."
+            },
+            {
+              "id": "le-068",
+              "contribution": "Check which events, retries and offline work can be compared after the platform migration."
+            },
+            {
+              "id": "le-018",
+              "contribution": "Review the purpose of person-level tracking and agree with the data owner what to retain or stop."
+            }
+          ],
+          "artifact": "One measurement decision record",
+          "owner": "Relate each candidate measure to the rollout decision and record an owner and review point.",
+          "specialist": "A measurement specialist checks scoring and sampling, an analyst traces the events, and the data owner authorizes retention or disposal.",
+          "reflection": "Can the team explain what the old indicator still supports, why the replacement is usable, and who owns the disposition decision?"
+        }
+      ]
+    }
+  ]
+}
