@@ -4,7 +4,7 @@
     "authors": "Jodi Lis and William Gray-Roncal",
     "section": "The Integrated Learning Engineering Cycle"
   },
-  "competencyCount": 48,
+  "competencyCount": 45,
   "coverage": [
     {
       "Type": "Technical step",
@@ -28,46 +28,46 @@
       "Type": "Technical step",
       "Step number or responsibility key": "3",
       "Cycle placement": "Architect and Choose the Solution",
-      "Primary": 8,
-      "Secondary": 10,
+      "Primary": 7,
+      "Secondary": 9,
       "Across steps": 3,
-      "Competencies": 21
+      "Competencies": 19
     },
     {
       "Type": "Technical step",
       "Step number or responsibility key": "4",
       "Cycle placement": "Connect and Instrument",
-      "Primary": 3,
-      "Secondary": 6,
+      "Primary": 2,
+      "Secondary": 5,
       "Across steps": 0,
-      "Competencies": 9
+      "Competencies": 7
     },
     {
       "Type": "Technical step",
       "Step number or responsibility key": "5",
       "Cycle placement": "Verify and Validate",
       "Primary": 3,
-      "Secondary": 17,
+      "Secondary": 16,
       "Across steps": 3,
-      "Competencies": 23
+      "Competencies": 22
     },
     {
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
-      "Primary": 11,
+      "Primary": 10,
       "Secondary": 14,
       "Across steps": 2,
-      "Competencies": 27
+      "Competencies": 26
     },
     {
       "Type": "Continuing responsibility",
       "Step number or responsibility key": "lead",
       "Cycle placement": "Lead the Team and the Change",
       "Primary": 6,
-      "Secondary": 4,
+      "Secondary": 3,
       "Across steps": 0,
-      "Competencies": 10
+      "Competencies": 9
     },
     {
       "Type": "Continuing responsibility",
@@ -316,14 +316,12 @@
       "type": "Technical step",
       "id": 2,
       "label": "Architect and Choose the Solution",
-      "competencyCount": 8,
+      "competencyCount": 6,
       "competencyIds": [
         "le-093",
         "le-085",
         "le-044",
-        "le-094",
-        "le-095",
-        "le-045",
+        "le-096",
         "le-041",
         "le-048"
       ]
@@ -398,10 +396,8 @@
       "type": "Technical step",
       "id": 3,
       "label": "Connect and Instrument",
-      "competencyCount": 3,
+      "competencyCount": 1,
       "competencyIds": [
-        "le-094",
-        "le-045",
         "le-086"
       ]
     },
@@ -424,12 +420,11 @@
       "type": "Technical step",
       "id": 4,
       "label": "Verify and Validate",
-      "competencyCount": 4,
+      "competencyCount": 3,
       "competencyIds": [
         "le-068",
         "le-090",
-        "le-069",
-        "le-091"
+        "le-069"
       ]
     },
     {
@@ -516,11 +511,10 @@
       "type": "Technical step",
       "id": 5,
       "label": "Operate, Measure, and Iterate",
-      "competencyCount": 3,
+      "competencyCount": 2,
       "competencyIds": [
         "le-090",
-        "le-069",
-        "le-091"
+        "le-069"
       ]
     },
     {
@@ -609,10 +603,8 @@
       "type": "Continuing responsibility",
       "id": "lead",
       "label": "Lead the Team and the Change",
-      "competencyCount": 1,
-      "competencyIds": [
-        "le-091"
-      ]
+      "competencyCount": 0,
+      "competencyIds": []
     },
     {
       "domain": "d003",

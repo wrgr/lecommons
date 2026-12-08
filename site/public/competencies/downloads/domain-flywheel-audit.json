@@ -235,14 +235,12 @@
     "type": "Technical step",
     "id": 2,
     "label": "Architect and Choose the Solution",
-    "competencyCount": 8,
+    "competencyCount": 6,
     "competencyIds": [
       "le-093",
       "le-085",
       "le-044",
-      "le-094",
-      "le-095",
-      "le-045",
+      "le-096",
       "le-041",
       "le-048"
     ]
@@ -317,10 +315,8 @@
     "type": "Technical step",
     "id": 3,
     "label": "Connect and Instrument",
-    "competencyCount": 3,
+    "competencyCount": 1,
     "competencyIds": [
-      "le-094",
-      "le-045",
       "le-086"
     ]
   },
@@ -343,12 +339,11 @@
     "type": "Technical step",
     "id": 4,
     "label": "Verify and Validate",
-    "competencyCount": 4,
+    "competencyCount": 3,
     "competencyIds": [
       "le-068",
       "le-090",
-      "le-069",
-      "le-091"
+      "le-069"
     ]
   },
   {
@@ -435,11 +430,10 @@
     "type": "Technical step",
     "id": 5,
     "label": "Operate, Measure, and Iterate",
-    "competencyCount": 3,
+    "competencyCount": 2,
     "competencyIds": [
       "le-090",
-      "le-069",
-      "le-091"
+      "le-069"
     ]
   },
   {
@@ -528,10 +522,8 @@
     "type": "Continuing responsibility",
     "id": "lead",
     "label": "Lead the Team and the Change",
-    "competencyCount": 1,
-    "competencyIds": [
-      "le-091"
-    ]
+    "competencyCount": 0,
+    "competencyIds": []
   },
   {
     "domain": "d003",

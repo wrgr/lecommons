@@ -5,546 +5,630 @@
       "Matrix row": "R11",
       "Competency title": "Judge what a system can do in context",
       "Performance ID": "le-081-onet-p1",
-      "Performance statement": "Use representative tasks or documented tests to identify what the system reliably does, a consequential failure, and an uncertainty that needs testing or specialist judgment.",
-      "Evidence criterion": "Use representative tasks or documented test results to identify what a system can reliably do in the intended setting, what failure would matter, and what requires further testing or specialist judgment.",
-      "Example evidence": "System capability assessment",
+      "Performance statement": "Assess system capabilities in the intended learning setting.",
+      "Evidence criterion": "Use representative tasks or test evidence to identify what the system reliably does, which failures matter to learners, and where specialist judgment is needed.",
+      "Example evidence": "Capability assessment with representative evidence",
       "O*NET Task ID": "3475",
       "O*NET-SOC code": "15-1211.00",
       "Occupation": "Computer Systems Analysts",
-      "Mapping fit": "Close",
-      "Mapping basis": "Assessing a system for a user's setting is common to both."
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Application assessment in a user environment informs the review. Learning consequences and reliability limits come from the Atlas."
     },
     {
       "Competency ID": "le-002",
       "Matrix row": "R12",
       "Competency title": "Allocate work and decision authority",
       "Performance ID": "le-002-onet-p1",
-      "Performance statement": "For a consequential task, specify who performs it, what the system may decide independently, what requires human authorization, and who remains accountable.",
-      "Evidence criterion": "Document which tasks and decisions people and the system may take, who authorizes consequential actions, and who is accountable when the system reaches its limits.",
-      "Example evidence": "Allocation and authority record",
+      "Performance statement": "Specify how people and machines share work and decision authority.",
+      "Evidence criterion": "Record who does each task, who can authorize a consequential action, and who takes responsibility when the system reaches its limits.",
+      "Example evidence": "Responsibility and decision-authority table",
       "O*NET Task ID": "16167",
       "O*NET-SOC code": "15-1299.09",
       "Occupation": "Information Technology Project Managers",
       "Mapping fit": "Adapted",
-      "Mapping basis": "The source assigns authority to project personnel. The Atlas extends this judgment to authority delegated to a machine."
+      "Mapping basis": "The task assigns authority to project personnel. The Atlas extends the allocation to machine agency and human accountability."
     },
     {
       "Competency ID": "le-082",
       "Matrix row": "R13",
       "Competency title": "Design coordination",
       "Performance ID": "le-082-onet-p1",
-      "Performance statement": "Demonstrate a representative handoff in which the recipient receives what is needed to act and a person can review, correct, or take over the work.",
-      "Evidence criterion": "Walk through a representative handoff and show that the receiving person or system gets the information needed to act and that a person can correct or take over the work.",
-      "Example evidence": "Handoff scenario or workflow",
+      "Performance statement": "Demonstrate a handoff between a person and a machine.",
+      "Evidence criterion": "Walk through a normal handoff and an exception, showing that the recipient can act and that a person can review, correct, or take over.",
+      "Example evidence": "Handoff walkthrough and exception record",
       "O*NET Task ID": "16386",
       "O*NET-SOC code": "17-2112.01",
       "Occupation": "Human Factors Engineers and Ergonomists",
-      "Mapping fit": "Close",
-      "Mapping basis": "Both address how an interface supports the work of people and systems."
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Human-machine operating requirements inform the design. Transfer of control, takeover, and review are Atlas-specific checks."
+    },
+    {
+      "Competency ID": "le-005",
+      "Matrix row": "R16",
+      "Competency title": "Monitoring performance",
+      "Performance ID": "le-005-onet-p1",
+      "Performance statement": "Monitor how people and machines perform while the system is in use.",
+      "Evidence criterion": "Use an observation record or log to connect human actions, machine outputs, and conditions to what happened in the overall workflow.",
+      "Example evidence": "Annotated workflow observation or event log",
+      "O*NET Task ID": "14675",
+      "O*NET-SOC code": "15-1299.08",
+      "Occupation": "Computer Systems Engineers/Architects",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Operational monitoring transfers to a learning setting with the added requirement to observe human actions alongside machine outputs."
+    },
+    {
+      "Competency ID": "le-088",
+      "Matrix row": "R47",
+      "Competency title": "Risk management",
+      "Performance ID": "le-088-onet-p1",
+      "Performance statement": "Identify known and emerging risks from evidence of system performance.",
+      "Evidence criterion": "Compare observed outcomes with the risks already identified and flag an unexpected pattern or possible consequence for investigation.",
+      "Example evidence": "Risk review with linked observations",
+      "O*NET Task ID": "21142",
+      "O*NET-SOC code": "19-5011.00",
+      "Occupation": "Occupational Health and Safety Specialists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task identifies hazard trends from incidents. The Atlas applies the reasoning to known and emerging consequences of human-machine work."
+    },
+    {
+      "Competency ID": "le-089",
+      "Matrix row": "R48",
+      "Competency title": "Adaptation",
+      "Performance ID": "le-089-onet-p1",
+      "Performance statement": "Recalibrate human-machine roles based on evidence from use.",
+      "Evidence criterion": "Explain a change to roles, authority, or handoffs and show how the team will check its effect in a representative workflow.",
+      "Example evidence": "Revised assignment and handoff with follow-up check",
+      "O*NET Task ID": "16391",
+      "O*NET-SOC code": "17-2112.01",
+      "Occupation": "Human Factors Engineers and Ergonomists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task evaluates changes to equipment, staffing, and procedures. The Atlas adds machine agency and responsibility for the revised workflow."
     },
     {
       "Competency ID": "le-007",
       "Matrix row": "R17",
       "Competency title": "Frame the question and instrument data",
       "Performance ID": "le-007-onet-p1",
-      "Performance statement": "Agree with an analytics specialist on a measure and show how it connects a specified learning decision to the records needed to calculate or interpret it.",
-      "Evidence criterion": "Specify the decision, the measure that could inform it, and the records needed to calculate or interpret it, and confirm the measure with an analytics specialist.",
-      "Example evidence": "Decision and measure specification",
-      "O*NET Task ID": "21831",
+      "Performance statement": "Specify what data the team needs and where to collect it.",
+      "Evidence criterion": "Link the question and metric to required data elements, inventory existing sources, and specify what new events or records need to be captured.",
+      "Example evidence": "Measurement plan and instrumentation inventory",
+      "O*NET Task ID": "21830",
       "O*NET-SOC code": "15-2051.00",
       "Occupation": "Data Scientists",
-      "Mapping fit": "Close",
-      "Mapping basis": "The source identifies questions that data can address. The Atlas adds joint selection of a learning measure."
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Survey and instrument design informs data capture. The Atlas also covers traces across learning environments and reuse of existing sources."
     },
     {
       "Competency ID": "le-068",
       "Matrix row": "R19",
       "Competency title": "Collect and prepare data",
       "Performance ID": "le-068-onet-p1",
-      "Performance statement": "Use evidence from the source records to justify with data specialists which records can be combined and how differences across sources limit the conclusions.",
-      "Evidence criterion": "With data specialists, compare sample records across sources and check that identifiers, definitions, and missing values are handled consistently before judging whether the combined data support the intended analysis.",
-      "Example evidence": "Data reconciliation example",
-      "O*NET Task ID": "21653",
-      "O*NET-SOC code": "15-1243.00",
-      "Occupation": "Database Architects",
-      "Mapping fit": "Close",
-      "Mapping basis": "The source integrates database products. The Atlas asks whether the combined records retain their meaning for analysis."
+      "Performance statement": "Explain how learning data become a consistent dataset.",
+      "Evidence criterion": "Trace a sample record through collection, validation, cleaning, and integration, explaining how standards and decisions about identifiers affect the result.",
+      "Example evidence": "Annotated data lineage or sample-record walkthrough",
+      "O*NET Task ID": "21826",
+      "O*NET-SOC code": "15-2051.00",
+      "Occupation": "Data Scientists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task covers cleaning and manipulating raw records. The Atlas emphasizes explaining the pipeline and checking how standards support integration with specialists."
+    },
+    {
+      "Competency ID": "le-090",
+      "Matrix row": "R49",
+      "Competency title": "Explain data analysis",
+      "Performance ID": "le-090-onet-p1",
+      "Performance statement": "Explain what different analysis approaches can support.",
+      "Evidence criterion": "For a learning question, explain in plain language what two suitable approaches can show, what they might miss, and how the results could inform action.",
+      "Example evidence": "Plain-language analysis comparison",
+      "O*NET Task ID": "21827",
+      "O*NET-SOC code": "15-2051.00",
+      "Occupation": "Data Scientists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Comparing models on appropriate measures illustrates methodological judgment. The Atlas requires a broader explanation for decision-makers, with technical analysis owned by specialists as needed."
     },
     {
       "Competency ID": "le-069",
       "Matrix row": "R20",
       "Competency title": "Intepret data findings",
       "Performance ID": "le-069-onet-p1",
-      "Performance statement": "Explain what an analysis supports for a decision, identify a plausible alternative explanation or limitation, and state what further evidence could change the conclusion.",
-      "Evidence criterion": "Explain what the analysis supports for the decision, identify a plausible alternative explanation or limitation, and state what further evidence could change the interpretation.",
-      "Example evidence": "Interpretation brief",
+      "Performance statement": "Interpret learning-data findings for the next iteration.",
+      "Evidence criterion": "Use a visualization or other result to explain a pattern in context, identify a plausible alternative explanation, and specify a useful next test or refinement.",
+      "Example evidence": "Annotated visualization and interpretation note",
       "O*NET Task ID": "21832",
       "O*NET-SOC code": "15-2051.00",
       "Occupation": "Data Scientists",
-      "Mapping fit": "Close",
-      "Mapping basis": "Examining factors that affect results supports an interpretation with stated limits."
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task covers patterns and factors affecting results. The Atlas connects them to the learning context and the next design decision."
     },
     {
       "Competency ID": "le-051",
       "Matrix row": "R01",
       "Competency title": "Analyze learner and context",
       "Performance ID": "le-051-onet-p1",
-      "Performance statement": "Use evidence from learners, representative tasks, and delivery conditions to document a performance gap and distinguish the barriers a learning intervention can address.",
-      "Evidence criterion": "Use evidence from learners, representative tasks, and delivery conditions to document a performance gap and distinguish needs a learning intervention can address from barriers requiring another response.",
-      "Example evidence": "Needs assessment",
+      "Performance statement": "Determine the learner and performance needs the design should address.",
+      "Evidence criterion": "Use evidence from learners, tasks, and delivery conditions to distinguish a learning need from barriers requiring another response.",
+      "Example evidence": "Needs, cause, and task analysis",
       "O*NET Task ID": "22440",
       "O*NET-SOC code": "25-9031.00",
       "Occupation": "Instructional Coordinators",
       "Mapping fit": "Close",
-      "Mapping basis": "Both consider evidence of a learning need before choosing a response."
+      "Mapping basis": "The task directly covers needs assessment for instructional design. The Atlas calls out cause, learner, and performance-context analysis."
     },
     {
       "Competency ID": "le-014",
       "Matrix row": "R03",
       "Competency title": "Design learning",
       "Performance ID": "le-014-onet-p1",
-      "Performance statement": "Show where learners practice the target capability, use feedback on another attempt, and demonstrate it in assessment, explaining how learning principles and research support the design.",
-      "Evidence criterion": "Produce a design in which practice elicits the target capability, feedback supports another attempt, and assessment checks the same capability, with a rationale grounded in learning principles or research.",
-      "Example evidence": "Learning design specification",
+      "Performance statement": "Design a learning experience that develops and assesses the intended capability.",
+      "Evidence criterion": "Show how objectives, activities, tools, feedback, and assessment fit together, and justify the design using learning evidence, inclusive design, and human factors.",
+      "Example evidence": "Design specification with alignment and rationale",
       "O*NET Task ID": "20474",
       "O*NET-SOC code": "13-1151.00",
       "Occupation": "Training and Development Specialists",
-      "Mapping fit": "Close",
-      "Mapping basis": "Designing training provides the occupational example. The Atlas specifies how learning activities fit together."
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task covers planning and designing instruction. The Atlas specifies alignment and evidence-based, inclusive, human-centered design."
     },
     {
       "Competency ID": "le-076",
       "Matrix row": "R04",
       "Competency title": "Develop learning solution",
       "Performance ID": "le-076-onet-p1",
-      "Performance statement": "Check that a representative learner or facilitator can use the solution to carry out the intended activity with practice, feedback, and assessment as specified.",
-      "Evidence criterion": "Build a version that a representative learner or facilitator can use for the specified activity, and check that practice, feedback, and assessment work as designed.",
-      "Example evidence": "Working prototype or package",
+      "Performance statement": "Develop learning materials and content to the design specifications.",
+      "Evidence criterion": "Produce or direct a build and check the resulting materials against the design's multimedia, accessibility, and quality criteria.",
+      "Example evidence": "Developed materials and a quality review",
       "O*NET Task ID": "22444",
       "O*NET-SOC code": "25-9031.00",
       "Occupation": "Instructional Coordinators",
       "Mapping fit": "Close",
-      "Mapping basis": "Developing instructional materials is one example of building a learning solution."
+      "Mapping basis": "Developing instructional materials is a direct task match. The Atlas adds checks for the specified quality, media, and accessibility principles."
     },
     {
       "Competency ID": "le-077",
       "Matrix row": "R05",
       "Competency title": "Deliver learning",
       "Performance ID": "le-077-onet-p1",
-      "Performance statement": "Adapt materials or guidance with delivery staff, identifying which parts of the learning activity they need to preserve and which changes could affect learning.",
-      "Evidence criterion": "Work with delivery owners to adapt materials or guidance to local conditions while preserving the intended learning activity, and document changes that could affect learning.",
-      "Example evidence": "Delivery guidance and adaptation record",
+      "Performance statement": "Support the delivery owners in putting the design into use.",
+      "Evidence criterion": "Confirm that delivery owners can use the materials and guidance, and record local changes that could affect learning.",
+      "Example evidence": "Facilitator briefing and delivery-support log",
       "O*NET Task ID": "6865",
       "O*NET-SOC code": "25-9031.00",
       "Occupation": "Instructional Coordinators",
-      "Mapping fit": "Close",
-      "Mapping basis": "Both concern supporting the people who put an instructional design into use."
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The advisory task parallels supporting implementation. The Atlas focuses on the approved design and the handoff to people who deliver it."
     },
     {
       "Competency ID": "le-017",
       "Matrix row": "R06",
       "Competency title": "Evaluate and translate findings",
       "Performance ID": "le-017-onet-p1",
-      "Performance statement": "Use delivery and learner evidence to justify keeping, revising, or discontinuing the design and check any revision against the problem it was intended to address.",
-      "Evidence criterion": "Use delivery and learner-performance evidence to justify retaining, revising, or discontinuing the design, and check an implemented revision against the problem it was intended to address.",
-      "Example evidence": "Design revision and follow-up check",
-      "O*NET Task ID": "22451",
+      "Performance statement": "Evaluate the design and recommend what to do with it.",
+      "Evidence criterion": "Use defined metrics and delivery and learner-performance evidence to justify retaining, revising, or discontinuing the design.",
+      "Example evidence": "Evaluation summary with a decision and rationale",
+      "O*NET Task ID": "22439",
       "O*NET-SOC code": "25-9031.00",
       "Occupation": "Instructional Coordinators",
       "Mapping fit": "Close",
-      "Mapping basis": "Evidence of instructional effectiveness informs the recommended change."
+      "Mapping basis": "The task directly assesses instructional effectiveness. The Atlas connects evaluation to a decision about the design's future."
+    },
+    {
+      "Competency ID": "le-092",
+      "Matrix row": "R51",
+      "Competency title": "Iterate & revise",
+      "Performance ID": "le-092-onet-p1",
+      "Performance statement": "Revise the design in response to evaluation findings.",
+      "Evidence criterion": "Tie each material revision to a finding, then compare the revised version with the prior version using an agreed measure.",
+      "Example evidence": "Revision record and follow-up results",
+      "O*NET Task ID": "102",
+      "O*NET-SOC code": "13-1151.00",
+      "Occupation": "Training and Development Specialists",
+      "Mapping fit": "Close",
+      "Mapping basis": "Developing an alternative when expected improvement is absent closely matches evidence-driven revision. The Atlas makes the follow-up check explicit."
     },
     {
       "Competency ID": "le-018",
       "Matrix row": "R21",
       "Competency title": "Protect learner rights in data use",
       "Performance ID": "le-018-onet-p1",
-      "Performance statement": "Document which learner data may be collected and reused, for which purposes and by whom, and confirm the applicable rights and consent conditions with the responsible owner.",
-      "Evidence criterion": "Document what learner data are collected, why, who may use them, and for what purposes, and confirm applicable rights and consent requirements with the responsible owner.",
-      "Example evidence": "Learner data-use record",
+      "Performance statement": "Document how learner data may be collected and reused.",
+      "Evidence criterion": "Confirm purposes, access, consent, and reuse limits with the people responsible for privacy and stewardship.",
+      "Example evidence": "Data-use and consent decision record",
       "O*NET Task ID": "12954",
       "O*NET-SOC code": "19-4061.00",
       "Occupation": "Social Science Research Assistants",
       "Mapping fit": "Adapted",
-      "Mapping basis": "Consent is the source example. The Atlas also addresses purpose, use, and stewardship of learner data."
+      "Mapping basis": "Obtaining informed consent is an example of protecting participation. The Atlas covers additional decisions about learner data collection and reuse."
     },
     {
       "Competency ID": "le-022",
       "Matrix row": "R22",
       "Competency title": "Address inequitable effects",
       "Performance ID": "le-022-onet-p1",
-      "Performance statement": "Use a comparison of representation or outcomes across relevant groups to justify a change or further investigation, accounting for limitations in the evidence.",
-      "Evidence criterion": "Compare representation or outcomes across relevant groups, identify limitations in the data or measure, and justify a change or further investigation based on the evidence.",
-      "Example evidence": "Fairness review and recommendation",
-      "O*NET Task ID": "21825",
-      "O*NET-SOC code": "15-2051.00",
-      "Occupation": "Data Scientists",
+      "Performance statement": "Use evidence of exclusion or disadvantage to recommend a change.",
+      "Evidence criterion": "Compare access or outcomes across relevant groups, identify limitations in the evidence, and justify a corrective change or further investigation.",
+      "Example evidence": "Group-impact review and recommendation",
+      "O*NET Task ID": "10870",
+      "O*NET-SOC code": "13-1041.03",
+      "Occupation": "Equal Opportunity Representatives and Officers",
       "Mapping fit": "Adapted",
-      "Mapping basis": "Sampling informs questions about representation. The Atlas adds judging effects and recommending a response."
+      "Mapping basis": "The task connects group statistics to corrective recommendations in employment. The Atlas applies that reasoning to learning and decision processes."
     },
     {
       "Competency ID": "le-071",
       "Matrix row": "R23",
       "Competency title": "Justify consequential decisions on ethical grounds",
       "Performance ID": "le-071-onet-p1",
-      "Performance statement": "Explain why a decision is defensible in light of the perspectives consulted and the competing benefits, harms, and obligations for affected people.",
-      "Evidence criterion": "Document the perspectives consulted, the competing benefits, harms, and obligations, and why the chosen action is justified for affected people.",
-      "Example evidence": "Ethical decision rationale",
-      "O*NET Task ID": "21451",
-      "O*NET-SOC code": "13-1041.00",
-      "Occupation": "Compliance Officers",
+      "Performance statement": "Justify a consequential choice with evidence and affected people's perspectives.",
+      "Evidence criterion": "Record whose perspectives were considered, compare benefits, harms, and obligations, and explain the decision to the people it affects.",
+      "Example evidence": "Ethical decision record",
+      "O*NET Task ID": "16396",
+      "O*NET-SOC code": "17-2112.01",
+      "Occupation": "Human Factors Engineers and Ergonomists",
       "Mapping fit": "Adapted",
-      "Mapping basis": "The source gathers perspectives for a decision. The ethical analysis and justification are the Atlas contribution."
+      "Mapping basis": "Advocating for end users with other professionals supports the perspective-taking component. Weighing competing obligations is an Atlas judgment beyond the occupational task."
     },
     {
       "Competency ID": "le-019",
       "Matrix row": "R24",
       "Competency title": "Safeguard confidential information",
       "Performance ID": "le-019-onet-p1",
-      "Performance statement": "Identify how confidential information could be exposed or misused and confirm with the responsible specialist how the proposed safeguard addresses that risk.",
-      "Evidence criterion": "Identify a likely pathway for exposure or misuse of confidential information and confirm with the responsible specialist that the proposed safeguard addresses it.",
-      "Example evidence": "Data protection review",
+      "Performance statement": "Confirm that safeguards address likely exposure or misuse of confidential information.",
+      "Evidence criterion": "Identify a plausible exposure pathway and confirm with the responsible specialist that the proposed safeguard addresses it.",
+      "Example evidence": "Safeguard review with responsible owner",
       "O*NET Task ID": "5314",
       "O*NET-SOC code": "15-1212.00",
       "Occupation": "Information Security Analysts",
-      "Mapping fit": "Close",
-      "Mapping basis": "Protecting information from disclosure is common to both. Technical implementation belongs with the responsible specialist."
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Safeguarding computer files supplies an example. The Atlas includes confidential information across media and emphasizes coordination with specialists."
     },
     {
       "Competency ID": "le-006",
       "Matrix row": "R25",
       "Competency title": "Define conditions for responsible AI use",
       "Performance ID": "le-006-onet-p1",
-      "Performance statement": "Check with the policy owner that the agreed AI uses and data-sharing limits are clear enough for practitioners to decide what is allowed in a representative learning task.",
-      "Evidence criterion": "With the policy owner, document permitted and restricted AI uses and data-sharing limits and check that practitioners can apply the guidance to a representative case.",
-      "Example evidence": "Permitted-use guidance",
+      "Performance statement": "Agree on conditions for responsible AI use with policy owners.",
+      "Evidence criterion": "Document permitted uses, restrictions, and what information may be shared, then check that practitioners can apply the policy to a representative case.",
+      "Example evidence": "AI-use guidance and policy walkthrough",
       "O*NET Task ID": "21461",
       "O*NET-SOC code": "13-1041.00",
       "Occupation": "Compliance Officers",
       "Mapping fit": "Adapted",
-      "Mapping basis": "Policy implementation and communication inform the example. Applying them to AI use in learning is an Atlas judgment."
+      "Mapping basis": "The task checks that policies are documented and implemented. The AI-use and information-sharing conditions are supplied by the Atlas."
     },
     {
       "Competency ID": "le-084",
       "Matrix row": "R26",
       "Competency title": "Provide a way to challenge decisions",
       "Performance ID": "le-084-onet-p1",
-      "Performance statement": "Walk through the review process with an affected person to check that they can identify who handles a challenge, how to submit it, and how a correction is communicated.",
-      "Evidence criterion": "Walk through a consequential decision from the affected person’s perspective and verify that they can identify who reviews a challenge, how to submit it, and how correction is communicated.",
-      "Example evidence": "Recourse procedure and walkthrough",
-      "O*NET Task ID": "21457",
-      "O*NET-SOC code": "13-1041.00",
-      "Occupation": "Compliance Officers",
-      "Mapping fit": "Close",
-      "Mapping basis": "Explaining an appeals process is the source activity. The Atlas also calls for establishing a usable route to correction."
+      "Performance statement": "Establish a route for affected people to challenge consequential decisions.",
+      "Evidence criterion": "Walk through a case to check that an affected person can find the appeal channel, identify the reviewer, and receive a response or correction.",
+      "Example evidence": "Appeal procedure and walkthrough",
+      "O*NET Task ID": "10869",
+      "O*NET-SOC code": "13-1041.03",
+      "Occupation": "Equal Opportunity Representatives and Officers",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Complaint procedures provide an analogue for review. The Atlas addresses learning decisions and a route to correction with the responsible owner."
     },
     {
       "Competency ID": "le-025",
       "Matrix row": "R27",
       "Competency title": "Represent sources and evidence honestly",
       "Performance ID": "le-025-onet-p1",
-      "Performance statement": "Trace a consequential claim to its source, make attribution, permissions, and limits clear, and correct or escalate a claim with inadequate support.",
-      "Evidence criterion": "Trace consequential claims to their sources, document applicable attribution, permissions, and material limitations, and correct or escalate an unsupported claim.",
-      "Example evidence": "Evidence and attribution record",
-      "O*NET Task ID": "12953",
-      "O*NET-SOC code": "19-4061.00",
-      "Occupation": "Social Science Research Assistants",
+      "Performance statement": "Make evidence behind consequential claims traceable and checkable.",
+      "Evidence criterion": "Trace claims to the original sources, state material limits and applicable attribution, and correct or escalate unsupported claims.",
+      "Example evidence": "Claim-to-source record with limitations",
+      "O*NET Task ID": "1780",
+      "O*NET-SOC code": "27-3041.00",
+      "Occupation": "Editors",
       "Mapping fit": "Adapted",
-      "Mapping basis": "Preparing reports is the occupational setting. The Atlas supplies the test of evidence and attribution."
+      "Mapping basis": "Checking facts against reference sources transfers to learning work. The Atlas also asks for transparent limitations and attribution."
     },
     {
       "Competency ID": "le-078",
       "Matrix row": "R07",
       "Competency title": "Explain core concepts and theories of learning",
       "Performance ID": "le-078-onet-p1",
-      "Performance statement": "Apply core concepts from two learning theories to the same observation and explain what each theory accounts for and what remains uncertain.",
-      "Evidence criterion": "Compare how two learning theories explain the same observation, identifying the relevant concepts and what each explanation leaves uncertain.",
-      "Example evidence": "Comparative explanation",
+      "Performance statement": "Explain and compare theories of learning in accessible terms.",
+      "Evidence criterion": "Use two theories to explain the same learning observation, identifying their core concepts and where their accounts differ.",
+      "Example evidence": "Comparison of explanations for one learning case",
       "O*NET Task ID": "5451",
       "O*NET-SOC code": "19-3034.00",
       "Occupation": "School Psychologists",
       "Mapping fit": "Adapted",
-      "Mapping basis": "Explaining development and learning is the occupational example. Comparing theories is an Atlas judgment."
+      "Mapping basis": "Promoting understanding of development and learning supports explanation. The Atlas adds explicit comparison across theories and schools of thought."
     },
     {
       "Competency ID": "le-079",
       "Matrix row": "R08",
       "Competency title": "Explain learning processes in context",
       "Performance ID": "le-079-onet-p1",
-      "Performance statement": "Use an example to explain how a learner characteristic interacts with a condition in the setting and what difference that interaction may make to learning.",
-      "Evidence criterion": "Explain how learner characteristics interact with conditions in a particular setting, and use that explanation to anticipate a plausible difference in learning across learners or settings.",
-      "Example evidence": "Case analysis",
+      "Performance statement": "Explain how learning processes interact with conditions in a particular setting.",
+      "Evidence criterion": "Use an example to explain how learner processes and social, cultural, or environmental conditions could lead to different outcomes.",
+      "Example evidence": "Contextual explanation grounded in learning science",
       "O*NET Task ID": "7567",
       "O*NET-SOC code": "19-3032.00",
       "Occupation": "Industrial-Organizational Psychologists",
       "Mapping fit": "Adapted",
-      "Mapping basis": "Applying learning principles to individual differences informs the example. The Atlas adds the influence of context."
+      "Mapping basis": "The task applies learning principles and individual differences to training. The Atlas emphasizes explanation and the wider settings in which learning occurs."
     },
     {
       "Competency ID": "le-038",
       "Matrix row": "R10",
       "Competency title": "Appraise and synthesize existing research",
       "Performance ID": "le-038-onet-p1",
-      "Performance statement": "Weigh study quality and conflicting findings to explain which research findings apply to the learning problem and where uncertainty remains.",
-      "Evidence criterion": "Compare relevant studies and syntheses, explain how study quality and conflicting findings affect the conclusion, and state where the result may apply to the learning problem.",
-      "Example evidence": "Research evidence brief",
+      "Performance statement": "Appraise and synthesize research for a design decision.",
+      "Evidence criterion": "Compare relevant sources, explain how quality, conflicting findings, and limits on transfer affect the conclusion, and identify an implication for design.",
+      "Example evidence": "Evidence synthesis with applicability judgment",
       "O*NET Task ID": "20224",
       "O*NET-SOC code": "19-3032.00",
       "Occupation": "Industrial-Organizational Psychologists",
       "Mapping fit": "Adapted",
-      "Mapping basis": "Reviewing literature is the common activity. The Atlas adds judging study quality and applicability."
+      "Mapping basis": "Reviewing the literature supplies the research activity. Appraisal, synthesis, and translation to design are wider Atlas expectations."
     },
     {
       "Competency ID": "le-030",
       "Matrix row": "R28",
       "Competency title": "Communicate across disciplines and audiences",
       "Performance ID": "le-030-onet-p1",
-      "Performance statement": "Present the relevant finding or decision and its limits in language and formats that help the intended audience decide how to act.",
-      "Evidence criterion": "Present findings and limitations using language and displays that help the intended audience understand what decision the evidence can inform.",
-      "Example evidence": "Audience-specific briefing",
+      "Performance statement": "Communicate technical ideas, findings, or decisions in a form the audience can use.",
+      "Evidence criterion": "Adapt language and format to a named audience and task, and check that recipients understand the decision or action the information supports.",
+      "Example evidence": "Audience-tailored briefing or written explanation",
       "O*NET Task ID": "21829",
       "O*NET-SOC code": "15-2051.00",
       "Occupation": "Data Scientists",
-      "Mapping fit": "Close",
-      "Mapping basis": "Both concern presenting technical findings in a form that an intended audience can use."
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task presents analytic results to end users. The Atlas includes ideas, findings, and decisions from across disciplines."
     },
     {
       "Competency ID": "le-031",
       "Matrix row": "R29",
       "Competency title": "Coordination and Collaboration",
       "Performance ID": "le-031-onet-p1",
-      "Performance statement": "Agree with contributors on their responsibilities and handoffs for a shared deliverable, including who will resolve a gap or conflict.",
-      "Evidence criterion": "Agree on specialist contributions, responsibilities, and handoffs for a shared deliverable, and resolve or escalate a gap with the accountable owner.",
-      "Example evidence": "Coordination and handoff record",
+      "Performance statement": "Coordinate collaborative work across specialist roles.",
+      "Evidence criterion": "Agree on contributions, handoffs, and a shared decision, then show how the team will revisit it if conditions change.",
+      "Example evidence": "Collaboration log and handoff agreement",
       "O*NET Task ID": "21473",
       "O*NET-SOC code": "13-1082.00",
       "Occupation": "Project Management Specialists",
-      "Mapping fit": "Close",
-      "Mapping basis": "Coordinating project activities informs the division of work and handoffs."
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Coordinating project activities maps to shared delivery. The Atlas also requires respect for specialist judgment and revisiting decisions together."
     },
     {
       "Competency ID": "le-072",
       "Matrix row": "R30",
       "Competency title": "Critical Thinking, Decision-Making and Problem-Solving",
       "Performance ID": "le-072-onet-p1",
-      "Performance statement": "Document the rationale for a shared decision with colleagues and the change in evidence or conditions that would prompt reconsideration.",
-      "Evidence criterion": "Document a decision reached with colleagues, its rationale, and what new evidence or change in conditions would trigger reconsideration.",
-      "Example evidence": "Decision and reconsideration record",
-      "O*NET Task ID": "21476",
-      "O*NET-SOC code": "13-1082.00",
-      "Occupation": "Project Management Specialists",
-      "Mapping fit": "Close",
-      "Mapping basis": "Revisiting a project decision is the common activity."
+      "Performance statement": "Use evidence and shared judgment to solve the underlying problem.",
+      "Evidence criterion": "Describe the problem with colleagues, compare feasible responses and their evidence, and document what would prompt reconsideration.",
+      "Example evidence": "Problem statement and decision record",
+      "O*NET Task ID": "7277",
+      "O*NET-SOC code": "13-1111.00",
+      "Occupation": "Management Analysts",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Developing alternatives from evidence matches the reasoning. The Atlas adds collaborative problem definition and adaptive review."
     },
     {
       "Competency ID": "le-034",
       "Matrix row": "R32",
       "Competency title": "Lead adoption of changes in practice",
       "Performance ID": "le-034-onet-p1",
-      "Performance statement": "Work with delivery owners to identify the support people need to adopt a change, who will provide it, and what evidence shows whether use is sustained.",
-      "Evidence criterion": "With delivery owners, identify what people need to adopt a change, assign responsibility for that support, and check whether it is working in practice.",
-      "Example evidence": "Adoption support plan",
+      "Performance statement": "Organize support for people adopting a change in practice.",
+      "Evidence criterion": "Identify adoption barriers with delivery owners, assign support responsibilities, and check whether the support helps people use the change.",
+      "Example evidence": "Adoption plan and follow-up check",
       "O*NET Task ID": "7278",
       "O*NET-SOC code": "13-1111.00",
       "Occupation": "Management Analysts",
-      "Mapping fit": "Close",
-      "Mapping basis": "Both involve working with the people who must sustain a change in practice."
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Consulting staff about whether a new procedure works is a useful comparison. The Atlas also calls for planning and sustaining adoption."
     },
     {
       "Competency ID": "le-035",
       "Matrix row": "R31",
       "Competency title": "Align learning priorities with organizational goals",
       "Performance ID": "le-035-onet-p1",
-      "Performance statement": "Connect a proposed learning investment to a learner outcome and an organizational priority, explaining relevant trade-offs to the people deciding whether to support it.",
-      "Evidence criterion": "Connect a proposed learning investment to a learner outcome and an organizational priority, and explain the trade-offs to stakeholders who decide whether to support it.",
-      "Example evidence": "Investment rationale",
-      "O*NET Task ID": "6873",
-      "O*NET-SOC code": "25-9031.00",
-      "Occupation": "Instructional Coordinators",
-      "Mapping fit": "Close",
-      "Mapping basis": "Grant and budget preparation provides a planning example. The Atlas assesses the case for alignment with learning and organizational goals."
+      "Performance statement": "Explain how a proposed learning investment supports organizational priorities.",
+      "Evidence criterion": "Show stakeholders the connection between the learner outcome, organizational goal, and proposed investment, with relevant benefits and costs.",
+      "Example evidence": "Stakeholder briefing or business-case rationale",
+      "O*NET Task ID": "20476",
+      "O*NET-SOC code": "13-1151.00",
+      "Occupation": "Training and Development Specialists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Justifying training expenditure covers one element of the case. The Atlas adds learner outcomes and alignment with organizational priorities."
     },
     {
       "Competency ID": "le-037",
       "Matrix row": "R33",
       "Competency title": "Keep professional practice current",
       "Performance ID": "le-037-onet-p1",
-      "Performance statement": "Document an update to professional practice and justify it with a relevant change in evidence, technology, risks, or obligations.",
-      "Evidence criterion": "Use a relevant change in evidence, technology, or obligations to justify and document an update to a current professional practice.",
-      "Example evidence": "Practice update and rationale",
+      "Performance statement": "Use changes in evidence or practice to improve the work and share lessons.",
+      "Evidence criterion": "Document an update prompted by evidence, tools, risk, or obligations and show how a lesson or resource was shared with peers.",
+      "Example evidence": "Practice-change note and shared resource",
       "O*NET Task ID": "93",
       "O*NET-SOC code": "13-1151.00",
       "Occupation": "Training and Development Specialists",
-      "Mapping fit": "Close",
-      "Mapping basis": "Keeping up with developments supplies the occupational basis for updating practice."
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Reading current sources supports staying current. The Atlas also calls for changing practice and contributing knowledge or standards to the profession."
+    },
+    {
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
+      "Competency title": "Apply Systems Thinking",
+      "Performance ID": "le-093-onet-p1",
+      "Performance statement": "Use a systems perspective to explain the implications of a proposed change.",
+      "Evidence criterion": "Identify relevant components, boundaries, dependencies, and feedback, then trace a consequence across more than one part of the learning system.",
+      "Example evidence": "System map with a traced change effect",
+      "O*NET Task ID": "7385",
+      "O*NET-SOC code": "15-2031.00",
+      "Occupation": "Operations Research Analysts",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Examining relationships among system components provides the analogue. The Atlas includes qualitative boundaries, people, and ripple effects."
     },
     {
       "Competency ID": "le-085",
       "Matrix row": "R44",
       "Competency title": "Define the target learner capability",
       "Performance ID": "le-085-onet-p1",
-      "Performance statement": "Use a representative task to specify what learners must do, under what conditions, and what counts as acceptable performance.",
-      "Evidence criterion": "Use a representative task to specify what learners must do, the conditions under which they must do it, and the standard for acceptable performance.",
-      "Example evidence": "Learner capability specification",
+      "Performance statement": "Define a target learner capability as observable performance.",
+      "Evidence criterion": "Use a representative task to specify what learners must do, the conditions, and the standard for acceptable performance.",
+      "Example evidence": "Performance objective with conditions and standard",
       "O*NET Task ID": "22441",
       "O*NET-SOC code": "25-9031.00",
       "Occupation": "Instructional Coordinators",
       "Mapping fit": "Close",
-      "Mapping basis": "Defining a performance objective is directly relevant to specifying the capability learners must demonstrate."
+      "Mapping basis": "Defining instructional or performance objectives directly matches the capability. The Atlas specifies conditions and a performance standard."
     },
     {
       "Competency ID": "le-043",
       "Matrix row": "R37",
       "Competency title": "Define and trace system requirements",
       "Performance ID": "le-043-onet-p1",
-      "Performance statement": "Trace a stakeholder need and a target learner capability through a testable system requirement and design decision to the evidence required for acceptance.",
-      "Evidence criterion": "Link a stakeholder need and a target learner capability to a checkable system requirement, a design decision, and the evidence needed for acceptance.",
-      "Example evidence": "Requirements trace",
+      "Performance statement": "Trace a system requirement from stakeholder need to acceptance evidence.",
+      "Evidence criterion": "Link a stakeholder need and learner capability to a testable requirement, a design decision, a verification method, and acceptance criteria.",
+      "Example evidence": "Requirements trace with acceptance criteria",
       "O*NET Task ID": "21463",
       "O*NET-SOC code": "13-1082.00",
       "Occupation": "Project Management Specialists",
       "Mapping fit": "Adapted",
-      "Mapping basis": "Eliciting requirements is common to both. The Atlas adds traceability to verification and acceptance."
+      "Mapping basis": "Determining stakeholder requirements supplies the starting point. Traceability through design and test is an additional Atlas requirement."
     },
     {
       "Competency ID": "le-044",
       "Matrix row": "R36",
       "Competency title": "Evaluate system alternatives",
       "Performance ID": "le-044-onet-p1",
-      "Performance statement": "Justify the recommended system design by comparing its fit to requirements and its trade-offs with those of feasible alternatives.",
-      "Evidence criterion": "Compare feasible configurations on requirements, learning benefit, access, risk, resources, and lifecycle constraints, and explain which trade-off supports the recommendation.",
-      "Example evidence": "Trade-off comparison",
-      "O*NET Task ID": "3483",
-      "O*NET-SOC code": "15-1211.00",
-      "Occupation": "Computer Systems Analysts",
+      "Performance statement": "Compare feasible system designs with specialists and recommend an alternative.",
+      "Evidence criterion": "Document how each alternative meets required capability and compare learning benefit, usability, cost, risk, and lifecycle constraints to justify the choice.",
+      "Example evidence": "Trade study with rationale and specialist review",
+      "O*NET Task ID": "20735",
+      "O*NET-SOC code": "17-2141.00",
+      "Occupation": "Mechanical Engineers",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Testing alternate designs for feasibility and operating effects supports trade studies. The Atlas adds learner outcomes and the balance of lifecycle constraints."
+    },
+    {
+      "Competency ID": "le-096",
+      "Matrix row": "R55",
+      "Competency title": "Select tools",
+      "Performance ID": "le-096-onet-p1",
+      "Performance statement": "Justify a tool choice against learning and delivery requirements.",
+      "Evidence criterion": "Compare credible options against the target capability, learner needs, and delivery constraints, and record why the selected tool is suitable.",
+      "Example evidence": "Tool comparison with selection rationale",
+      "O*NET Task ID": "14677",
+      "O*NET-SOC code": "15-1299.08",
+      "Occupation": "Computer Systems Engineers/Architects",
       "Mapping fit": "Close",
-      "Mapping basis": "Evaluating system costs and benefits informs the wider comparison of alternatives."
+      "Mapping basis": "Investigating component suitability for a specified purpose closely matches selection. The Atlas specifies learning and delivery as the selection criteria."
     },
     {
       "Competency ID": "le-049",
       "Matrix row": "R42",
       "Competency title": "Establish ownership for system risks",
       "Performance ID": "le-049-onet-p1",
-      "Performance statement": "For a material system risk, identify the responsible owner, who may accept or resolve the risk, and the conditions for escalation.",
-      "Evidence criterion": "For a material system risk, document the owner, who can accept or resolve it, and the condition that requires escalation.",
-      "Example evidence": "Risk and escalation record",
+      "Performance statement": "Assign and track responses to material learning-system risks.",
+      "Evidence criterion": "Maintain a record of the risk, response, owner, acceptance authority, escalation trigger, and current status.",
+      "Example evidence": "Owned risk register with tracked responses",
       "O*NET Task ID": "16151",
       "O*NET-SOC code": "15-1299.09",
       "Occupation": "Information Technology Project Managers",
       "Mapping fit": "Adapted",
-      "Mapping basis": "Assessing risk to choose a response informs the example. The Atlas specifies ownership and decision authority."
-    },
-    {
-      "Competency ID": "le-045",
-      "Matrix row": "R38",
-      "Competency title": "Specify component responsibilities and interfaces",
-      "Performance ID": "le-045-onet-p1",
-      "Performance statement": "Specify with technical specialists what each component exchanges, when it must arrive, and how the recipient will preserve its meaning and source.",
-      "Evidence criterion": "Specify with technical specialists what each component sends and receives, when the exchange happens, and how the receiving component preserves the information’s meaning and source.",
-      "Example evidence": "Interface specification",
-      "O*NET Task ID": "3484",
-      "O*NET-SOC code": "15-1211.00",
-      "Occupation": "Computer Systems Analysts",
-      "Mapping fit": "Close",
-      "Mapping basis": "Specifying system inputs and the distribution of results informs the interface design."
+      "Mapping basis": "Risk assessments and response strategies match part of the task. The Atlas adds explicit ownership and learner, accessibility, privacy, and integration risks."
     },
     {
       "Competency ID": "le-041",
       "Matrix row": "R35",
       "Competency title": "Model learning-system behavior",
       "Performance ID": "le-041-onet-p1",
-      "Performance statement": "Use a model of the system boundary, actors, interactions, and feedback to explain a predicted effect of change and the assumptions on which it depends.",
-      "Evidence criterion": "Represent the system boundary, actors, interactions, and feedback, and use the model to explain a likely consequence of a change and the assumptions behind it.",
-      "Example evidence": "System model and scenario",
-      "O*NET Task ID": "3476",
-      "O*NET-SOC code": "15-1211.00",
-      "Occupation": "Computer Systems Analysts",
-      "Mapping fit": "Close",
-      "Mapping basis": "The source diagrams system goals and operations. Modeling interactions and predicting effects are Atlas extensions."
+      "Performance statement": "Use evidence to assess a model of learning-system behavior.",
+      "Evidence criterion": "Show how people, processes, and components interact in the model, compare a prediction with new observations, and record assumptions and limits.",
+      "Example evidence": "Model and prediction-to-observation record",
+      "O*NET Task ID": "7380",
+      "O*NET-SOC code": "15-2031.00",
+      "Occupation": "Operations Research Analysts",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Testing models and reformulating them as needed maps to validation. The Atlas adds learning-system interactions and explanation of uncertainty and boundaries."
     },
     {
       "Competency ID": "le-087",
       "Matrix row": "R46",
       "Competency title": "implementation",
       "Performance ID": "le-087-onet-p1",
-      "Performance statement": "Carry out an agreed rollout with technical and delivery owners to confirm that the people responsible for ongoing operation can take over the integrated system.",
-      "Evidence criterion": "The rollout record shows that the required operating conditions were in place, each owner completed their part of the rollout, and the people responsible for day-to-day operation confirmed they could run and support the system.",
-      "Example evidence": "Rollout and handoff record",
+      "Performance statement": "Plan and manage the system rollout with its implementation partners.",
+      "Evidence criterion": "Sequence launch, dissemination, adoption, and sustainment activities, confirm readiness with owners, and track handoffs and operating support.",
+      "Example evidence": "Rollout plan, readiness evidence, and ownership record",
       "O*NET Task ID": "5318",
       "O*NET-SOC code": "15-1212.00",
       "Occupation": "Information Security Analysts",
       "Mapping fit": "Adapted",
-      "Mapping basis": "Both coordinate the implementation of a system plan with the people who carry it out. The Atlas adds readiness for learning delivery and confirmation that operational owners can take over."
+      "Mapping basis": "Coordinating implementation with staff and vendors is a direct analogue for rollout. The Atlas also addresses adoption and support throughout the lifecycle."
     },
     {
       "Competency ID": "le-086",
       "Matrix row": "R45",
       "Competency title": "Coordinate system integration",
       "Performance ID": "le-086-onet-p1",
-      "Performance statement": "Work with component owners to trace an exchange across interfaces, resolve a mismatch in timing, meaning, or responsibility, and check that the recipient gets what is needed to act.",
-      "Evidence criterion": "Work with component owners to trace an information exchange across interfaces, resolve a mismatch in timing, meaning, or ownership, and confirm the exchange works after the change.",
-      "Example evidence": "Integration issue and resolution record",
+      "Performance statement": "Coordinate and test an information exchange across system components.",
+      "Evidence criterion": "Trace what crosses an interface, resolve a mismatch in timing, meaning, or ownership with component owners, and confirm the exchange works.",
+      "Example evidence": "Integration trace and retest evidence",
       "O*NET Task ID": "3468",
       "O*NET-SOC code": "15-1211.00",
       "Occupation": "Computer Systems Analysts",
       "Mapping fit": "Close",
-      "Mapping basis": "Both concern coordinating the connection between systems so information can be used."
+      "Mapping basis": "Linking systems to share information closely matches the integration task. The Atlas includes delivery and technical ownership and checks usability of the exchange."
     },
     {
       "Competency ID": "le-046",
       "Matrix row": "R39",
       "Competency title": "Verify the integrated system against requirements",
       "Performance ID": "le-046-onet-p1",
-      "Performance statement": "Trace a test result to its system or interface requirement and use the acceptance criteria to decide whether the requirement is met or a discrepancy needs correction and retesting.",
-      "Evidence criterion": "Trace a system or interface test to its specified requirement, judge whether the result meets the acceptance criteria, and record how any discrepancy will be resolved or retested.",
-      "Example evidence": "Verification evidence and disposition",
+      "Performance statement": "Judge whether the integrated system meets a specified requirement.",
+      "Evidence criterion": "Link the result of a system or interface test to a requirement and its acceptance criteria, and record any discrepancy and retest plan.",
+      "Example evidence": "Verification report linked to requirements",
       "O*NET Task ID": "14658",
       "O*NET-SOC code": "15-1253.00",
       "Occupation": "Software Quality Assurance Analysts and Testers",
-      "Mapping fit": "Close",
-      "Mapping basis": "Checking a system against stated requirements and documenting deviations are related tasks."
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Identifying deviations from standards supports verification. The Atlas makes evidence, interfaces, and acceptance against specific requirements explicit."
     },
     {
       "Competency ID": "le-047",
       "Matrix row": "R40",
       "Competency title": "Validate the system in representative use",
       "Performance ID": "le-047-onet-p1",
-      "Performance statement": "Use evidence from learners and operators performing representative tasks with the integrated system to identify which needs it meets and which remain unmet.",
-      "Evidence criterion": "Use representative learners and operators to test the integrated system under realistic conditions, and explain what the results support about meeting their needs in use.",
-      "Example evidence": "Representative validation record",
+      "Performance statement": "Use evidence from representative settings to judge whether the system meets user needs.",
+      "Evidence criterion": "Review realistic trials with learners and operators, explaining which needs were met and what uncertainty remains.",
+      "Example evidence": "Representative-use validation report",
       "O*NET Task ID": "14660",
       "O*NET-SOC code": "15-1253.00",
       "Occupation": "Software Quality Assurance Analysts and Testers",
       "Mapping fit": "Adapted",
-      "Mapping basis": "User testing is the common method. The Atlas adds the judgment about actual learner and operator needs."
+      "Mapping basis": "Coordinating user testing provides a way to gather evidence. The Atlas requires a judgment about learners' and operators' needs in use."
     },
     {
       "Competency ID": "le-064",
       "Matrix row": "R43",
       "Competency title": "Govern system changes and releases",
       "Performance ID": "le-064-onet-p1",
-      "Performance statement": "Use the effects of a change and retest results to judge whether it meets release criteria and specify when rollback can be initiated and by whom.",
-      "Evidence criterion": "Use change impacts and retest evidence to document whether release criteria are met and specify who can initiate rollback and under what conditions.",
-      "Example evidence": "Release and rollback decision record",
+      "Performance statement": "Agree on governance and release conditions with system owners.",
+      "Evidence criterion": "Document decision rights, escalation paths, review points, and release and rollback conditions, then apply them to a proposed change.",
+      "Example evidence": "Governance agreement and release decision record",
       "O*NET Task ID": "14649",
       "O*NET-SOC code": "15-1253.00",
       "Occupation": "Software Quality Assurance Analysts and Testers",
-      "Mapping fit": "Close",
-      "Mapping basis": "Defining release readiness is common to both. The Atlas also specifies rollback authority."
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Release-readiness standards inform the release decision. Role assignments, escalation, and rollback are additional Atlas responsibilities."
     },
     {
       "Competency ID": "le-048",
       "Matrix row": "R41",
       "Competency title": "Plan for sustainment and retirement",
       "Performance ID": "le-048-onet-p1",
-      "Performance statement": "Plan with operational owners who will support, take over, and retire the system, accounting for costs, dependencies, and risks at each transition.",
-      "Evidence criterion": "With operational owners, specify who will support, hand over, and retire the system, and identify the costs, dependencies, and open risks at each transition.",
-      "Example evidence": "Lifecycle and transition plan",
-      "O*NET Task ID": "16170",
-      "O*NET-SOC code": "15-1299.09",
-      "Occupation": "Information Technology Project Managers",
+      "Performance statement": "Plan how the capability will be supported, handed over, and retired.",
+      "Evidence criterion": "With operational owners, record lifecycle dependencies, costs, responsibilities, versioned change records, and the transition and retirement conditions.",
+      "Example evidence": "Sustainment and retirement plan with change record",
+      "O*NET Task ID": "8951",
+      "O*NET-SOC code": "13-1081.00",
+      "Occupation": "Logisticians",
       "Mapping fit": "Adapted",
-      "Mapping basis": "Project planning provides an analogy for the Atlas focus on ongoing operation and retirement."
+      "Mapping basis": "Product-lifecycle logistics and obsolescence are useful parallels. The Atlas adds learning capability continuity, configuration records, and planned retirement."
     }
   ],
   "performanceCycleLinks": [
@@ -629,6 +713,56 @@
       "Context for the competency placement": "The handoff scenario can be exercised to see if people can correct or take over."
     },
     {
+      "Performance ID": "le-005-onet-p1",
+      "Competency ID": "le-005",
+      "Matrix row": "R16",
+      "Competency title": "Monitoring performance",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Monitoring actual use triggers a human response to an error or misplaced reliance."
+    },
+    {
+      "Performance ID": "le-005-onet-p1",
+      "Competency ID": "le-005",
+      "Matrix row": "R16",
+      "Competency title": "Monitoring performance",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "Intervention protects learners when observed reliance exceeds demonstrated capability."
+    },
+    {
+      "Performance ID": "le-088-onet-p1",
+      "Competency ID": "le-088",
+      "Matrix row": "R47",
+      "Competency title": "Risk management",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Review observed performance against known risks and emerging consequences."
+    },
+    {
+      "Performance ID": "le-088-onet-p1",
+      "Competency ID": "le-088",
+      "Matrix row": "R47",
+      "Competency title": "Risk management",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "Review observed performance against known risks and emerging consequences."
+    },
+    {
+      "Performance ID": "le-089-onet-p1",
+      "Competency ID": "le-089",
+      "Matrix row": "R48",
+      "Competency title": "Adaptation",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Adjust system agency and coordination when evidence from use warrants a change."
+    },
+    {
       "Performance ID": "le-007-onet-p1",
       "Competency ID": "le-007",
       "Matrix row": "R17",
@@ -657,6 +791,16 @@
       "Step number or responsibility key": "4",
       "Cycle placement": "Connect and Instrument",
       "Context for the competency placement": "Comparing records from different sources shows whether the combined values retain their meaning."
+    },
+    {
+      "Performance ID": "le-090-onet-p1",
+      "Competency ID": "le-090",
+      "Matrix row": "R49",
+      "Competency title": "Explain data analysis",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Understand what an analysis supports before acting on its findings."
     },
     {
       "Performance ID": "le-069-onet-p1",
@@ -757,6 +901,16 @@
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
       "Context for the competency placement": "Delivery and performance evidence guide a decision to retain, revise, or discontinue a design."
+    },
+    {
+      "Performance ID": "le-092-onet-p1",
+      "Competency ID": "le-092",
+      "Matrix row": "R51",
+      "Competency title": "Iterate & revise",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Use evaluation findings to revise the design and check the effect of the revision."
     },
     {
       "Performance ID": "le-018-onet-p1",
@@ -1249,6 +1403,16 @@
       "Context for the competency placement": "Maintaining current professional practice supports credible leadership through a change."
     },
     {
+      "Performance ID": "le-093-onet-p1",
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
+      "Competency title": "Apply Systems Thinking",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Context for the competency placement": "Consider system boundaries and the interactions that shape the problem."
+    },
+    {
       "Performance ID": "le-085-onet-p1",
       "Competency ID": "le-085",
       "Matrix row": "R44",
@@ -1289,6 +1453,16 @@
       "Context for the competency placement": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
     },
     {
+      "Performance ID": "le-096-onet-p1",
+      "Competency ID": "le-096",
+      "Matrix row": "R55",
+      "Competency title": "Select tools",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "Select tools once the target capability, learner needs, and delivery constraints can inform the choice."
+    },
+    {
       "Performance ID": "le-049-onet-p1",
       "Competency ID": "le-049",
       "Matrix row": "R42",
@@ -1317,26 +1491,6 @@
       "Step number or responsibility key": "responsible",
       "Cycle placement": "Be Responsible by Design",
       "Context for the competency placement": "The risk record assigns authority, escalation conditions, and responsibility for resolution."
-    },
-    {
-      "Performance ID": "le-045-onet-p1",
-      "Competency ID": "le-045",
-      "Matrix row": "R38",
-      "Competency title": "Specify component responsibilities and interfaces",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Context for the competency placement": "Defining component responsibilities helps determine the system architecture."
-    },
-    {
-      "Performance ID": "le-045-onet-p1",
-      "Competency ID": "le-045",
-      "Matrix row": "R38",
-      "Competency title": "Specify component responsibilities and interfaces",
-      "Type": "Technical step",
-      "Step number or responsibility key": "4",
-      "Cycle placement": "Connect and Instrument",
-      "Context for the competency placement": "Interface specifications identify what crosses each boundary and which component is responsible."
     },
     {
       "Performance ID": "le-041-onet-p1",
@@ -1498,6 +1652,20 @@
       "Occupation link": "https://www.onetonline.org/link/summary/13-1151.00"
     },
     {
+      "O*NET Task ID": "102",
+      "O*NET-SOC code": "13-1151.00",
+      "Occupation": "Training and Development Specialists",
+      "Source task wording": "Develop alternative training methods if expected improvements are not seen.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1151.00"
+    },
+    {
+      "O*NET Task ID": "1780",
+      "O*NET-SOC code": "27-3041.00",
+      "Occupation": "Editors",
+      "Source task wording": "Verify facts, dates, and statistics, using standard reference sources.",
+      "Occupation link": "https://www.onetonline.org/link/summary/27-3041.00"
+    },
+    {
       "O*NET Task ID": "3468",
       "O*NET-SOC code": "15-1211.00",
       "Occupation": "Computer Systems Analysts",
@@ -1509,27 +1677,6 @@
       "O*NET-SOC code": "15-1211.00",
       "Occupation": "Computer Systems Analysts",
       "Source task wording": "Assess the usefulness of pre-developed application packages and adapt them to a user environment.",
-      "Occupation link": "https://www.onetonline.org/link/summary/15-1211.00"
-    },
-    {
-      "O*NET Task ID": "3476",
-      "O*NET-SOC code": "15-1211.00",
-      "Occupation": "Computer Systems Analysts",
-      "Source task wording": "Define the goals of the system and devise flow charts and diagrams describing logical operational steps of programs.",
-      "Occupation link": "https://www.onetonline.org/link/summary/15-1211.00"
-    },
-    {
-      "O*NET Task ID": "3483",
-      "O*NET-SOC code": "15-1211.00",
-      "Occupation": "Computer Systems Analysts",
-      "Source task wording": "Prepare cost-benefit and return-on-investment analyses to aid in decisions on system implementation.",
-      "Occupation link": "https://www.onetonline.org/link/summary/15-1211.00"
-    },
-    {
-      "O*NET Task ID": "3484",
-      "O*NET-SOC code": "15-1211.00",
-      "Occupation": "Computer Systems Analysts",
-      "Source task wording": "Specify inputs accessed by the system and plan the distribution and use of the results.",
       "Occupation link": "https://www.onetonline.org/link/summary/15-1211.00"
     },
     {
@@ -1561,11 +1708,11 @@
       "Occupation link": "https://www.onetonline.org/link/summary/25-9031.00"
     },
     {
-      "O*NET Task ID": "6873",
-      "O*NET-SOC code": "25-9031.00",
-      "Occupation": "Instructional Coordinators",
-      "Source task wording": "Prepare grant proposals, budgets, and program policies and goals or assist in their preparation.",
-      "Occupation link": "https://www.onetonline.org/link/summary/25-9031.00"
+      "O*NET Task ID": "7277",
+      "O*NET-SOC code": "13-1111.00",
+      "Occupation": "Management Analysts",
+      "Source task wording": "Analyze data gathered and develop solutions or alternative methods of proceeding.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1111.00"
     },
     {
       "O*NET Task ID": "7278",
@@ -1575,6 +1722,20 @@
       "Occupation link": "https://www.onetonline.org/link/summary/13-1111.00"
     },
     {
+      "O*NET Task ID": "7380",
+      "O*NET-SOC code": "15-2031.00",
+      "Occupation": "Operations Research Analysts",
+      "Source task wording": "Perform validation and testing of models to ensure adequacy, and reformulate models, as necessary.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-2031.00"
+    },
+    {
+      "O*NET Task ID": "7385",
+      "O*NET-SOC code": "15-2031.00",
+      "Occupation": "Operations Research Analysts",
+      "Source task wording": "Break systems into their components, assign numerical values to each component, and examine the mathematical relationships between them.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-2031.00"
+    },
+    {
       "O*NET Task ID": "7567",
       "O*NET-SOC code": "19-3032.00",
       "Occupation": "Industrial-Organizational Psychologists",
@@ -1582,11 +1743,25 @@
       "Occupation link": "https://www.onetonline.org/link/summary/19-3032.00"
     },
     {
-      "O*NET Task ID": "12953",
-      "O*NET-SOC code": "19-4061.00",
-      "Occupation": "Social Science Research Assistants",
-      "Source task wording": "Provide assistance with the preparation of project-related reports, manuscripts, and presentations.",
-      "Occupation link": "https://www.onetonline.org/link/summary/19-4061.00"
+      "O*NET Task ID": "8951",
+      "O*NET-SOC code": "13-1081.00",
+      "Occupation": "Logisticians",
+      "Source task wording": "Manage the logistical aspects of product life cycles, including coordination or provisioning of samples, and the minimization of obsolescence.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1081.00"
+    },
+    {
+      "O*NET Task ID": "10869",
+      "O*NET-SOC code": "13-1041.03",
+      "Occupation": "Equal Opportunity Representatives and Officers",
+      "Source task wording": "Coordinate, monitor, or revise complaint procedures to ensure timely processing and review of complaints.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1041.03"
+    },
+    {
+      "O*NET Task ID": "10870",
+      "O*NET-SOC code": "13-1041.03",
+      "Occupation": "Equal Opportunity Representatives and Officers",
+      "Source task wording": "Prepare reports of selection, survey, or other statistics and recommendations for corrective action.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1041.03"
     },
     {
       "O*NET Task ID": "12954",
@@ -1617,6 +1792,20 @@
       "Occupation link": "https://www.onetonline.org/link/summary/15-1253.00"
     },
     {
+      "O*NET Task ID": "14675",
+      "O*NET-SOC code": "15-1299.08",
+      "Occupation": "Computer Systems Engineers/Architects",
+      "Source task wording": "Monitor system operation to detect potential problems.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-1299.08"
+    },
+    {
+      "O*NET Task ID": "14677",
+      "O*NET-SOC code": "15-1299.08",
+      "Occupation": "Computer Systems Engineers/Architects",
+      "Source task wording": "Investigate system component suitability for specified purposes, and make recommendations regarding component use.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-1299.08"
+    },
+    {
       "O*NET Task ID": "16151",
       "O*NET-SOC code": "15-1299.09",
       "Occupation": "Information Technology Project Managers",
@@ -1631,17 +1820,24 @@
       "Occupation link": "https://www.onetonline.org/link/summary/15-1299.09"
     },
     {
-      "O*NET Task ID": "16170",
-      "O*NET-SOC code": "15-1299.09",
-      "Occupation": "Information Technology Project Managers",
-      "Source task wording": "Develop or update project plans for information technology projects including information such as project objectives, technologies, systems, information specifications, schedules, funding, and staffing.",
-      "Occupation link": "https://www.onetonline.org/link/summary/15-1299.09"
-    },
-    {
       "O*NET Task ID": "16386",
       "O*NET-SOC code": "17-2112.01",
       "Occupation": "Human Factors Engineers and Ergonomists",
       "Source task wording": "Establish system operating or training requirements to ensure optimized human-machine interfaces.",
+      "Occupation link": "https://www.onetonline.org/link/summary/17-2112.01"
+    },
+    {
+      "O*NET Task ID": "16391",
+      "O*NET-SOC code": "17-2112.01",
+      "Occupation": "Human Factors Engineers and Ergonomists",
+      "Source task wording": "Conduct research to evaluate potential solutions related to changes in equipment design, procedures, manpower, personnel, or training.",
+      "Occupation link": "https://www.onetonline.org/link/summary/17-2112.01"
+    },
+    {
+      "O*NET Task ID": "16396",
+      "O*NET-SOC code": "17-2112.01",
+      "Occupation": "Human Factors Engineers and Ergonomists",
+      "Source task wording": "Advocate for end users in collaboration with other professionals, including engineers, designers, managers, or customers.",
       "Occupation link": "https://www.onetonline.org/link/summary/17-2112.01"
     },
     {
@@ -1659,18 +1855,25 @@
       "Occupation link": "https://www.onetonline.org/link/summary/13-1151.00"
     },
     {
-      "O*NET Task ID": "21451",
-      "O*NET-SOC code": "13-1041.00",
-      "Occupation": "Compliance Officers",
-      "Source task wording": "Confer with or interview officials, technical or professional specialists, or applicants to obtain information or to clarify facts relevant to licensing decisions.",
-      "Occupation link": "https://www.onetonline.org/link/summary/13-1041.00"
+      "O*NET Task ID": "20476",
+      "O*NET-SOC code": "13-1151.00",
+      "Occupation": "Training and Development Specialists",
+      "Source task wording": "Monitor training costs and prepare budget reports to justify expenditures.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1151.00"
     },
     {
-      "O*NET Task ID": "21457",
-      "O*NET-SOC code": "13-1041.00",
-      "Occupation": "Compliance Officers",
-      "Source task wording": "Prepare correspondence to inform concerned parties of licensing decisions or appeals processes.",
-      "Occupation link": "https://www.onetonline.org/link/summary/13-1041.00"
+      "O*NET Task ID": "20735",
+      "O*NET-SOC code": "17-2141.00",
+      "Occupation": "Mechanical Engineers",
+      "Source task wording": "Develop or test models of alternate designs or processing methods to assess feasibility, sustainability, operating condition effects, potential new applications, or necessity of modification.",
+      "Occupation link": "https://www.onetonline.org/link/summary/17-2141.00"
+    },
+    {
+      "O*NET Task ID": "21142",
+      "O*NET-SOC code": "19-5011.00",
+      "Occupation": "Occupational Health and Safety Specialists",
+      "Source task wording": "Analyze incident data to identify trends in injuries, illnesses, accidents, or other hazards.",
+      "Occupation link": "https://www.onetonline.org/link/summary/19-5011.00"
     },
     {
       "O*NET Task ID": "21461",
@@ -1694,24 +1897,17 @@
       "Occupation link": "https://www.onetonline.org/link/summary/13-1082.00"
     },
     {
-      "O*NET Task ID": "21476",
-      "O*NET-SOC code": "13-1082.00",
-      "Occupation": "Project Management Specialists",
-      "Source task wording": "Propose, review, or approve modifications to project plans.",
-      "Occupation link": "https://www.onetonline.org/link/summary/13-1082.00"
-    },
-    {
-      "O*NET Task ID": "21653",
-      "O*NET-SOC code": "15-1243.00",
-      "Occupation": "Database Architects",
-      "Source task wording": "Develop methods for integrating different products so they work properly together, such as customizing commercial databases to fit specific needs.",
-      "Occupation link": "https://www.onetonline.org/link/summary/15-1243.00"
-    },
-    {
-      "O*NET Task ID": "21825",
+      "O*NET Task ID": "21826",
       "O*NET-SOC code": "15-2051.00",
       "Occupation": "Data Scientists",
-      "Source task wording": "Apply sampling techniques to determine groups to be surveyed or use complete enumeration methods.",
+      "Source task wording": "Clean and manipulate raw data using statistical software.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-2051.00"
+    },
+    {
+      "O*NET Task ID": "21827",
+      "O*NET-SOC code": "15-2051.00",
+      "Occupation": "Data Scientists",
+      "Source task wording": "Compare models using statistical performance metrics, such as loss functions or proportion of explained variance.",
       "Occupation link": "https://www.onetonline.org/link/summary/15-2051.00"
     },
     {
@@ -1722,10 +1918,10 @@
       "Occupation link": "https://www.onetonline.org/link/summary/15-2051.00"
     },
     {
-      "O*NET Task ID": "21831",
+      "O*NET Task ID": "21830",
       "O*NET-SOC code": "15-2051.00",
       "Occupation": "Data Scientists",
-      "Source task wording": "Identify business problems or management objectives that can be addressed through data analysis.",
+      "Source task wording": "Design surveys, opinion polls, or other instruments to collect data.",
       "Occupation link": "https://www.onetonline.org/link/summary/15-2051.00"
     },
     {
@@ -1734,6 +1930,13 @@
       "Occupation": "Data Scientists",
       "Source task wording": "Identify relationships and trends or any factors that could affect the results of research.",
       "Occupation link": "https://www.onetonline.org/link/summary/15-2051.00"
+    },
+    {
+      "O*NET Task ID": "22439",
+      "O*NET-SOC code": "25-9031.00",
+      "Occupation": "Instructional Coordinators",
+      "Source task wording": "Assess effectiveness and efficiency of instruction according to ease of instructional technology use and student learning, knowledge transfer, and satisfaction.",
+      "Occupation link": "https://www.onetonline.org/link/summary/25-9031.00"
     },
     {
       "O*NET Task ID": "22440",
@@ -1754,13 +1957,6 @@
       "O*NET-SOC code": "25-9031.00",
       "Occupation": "Instructional Coordinators",
       "Source task wording": "Develop instructional materials, such as lesson plans, handouts, or examinations.",
-      "Occupation link": "https://www.onetonline.org/link/summary/25-9031.00"
-    },
-    {
-      "O*NET Task ID": "22451",
-      "O*NET-SOC code": "25-9031.00",
-      "Occupation": "Instructional Coordinators",
-      "Source task wording": "Recommend changes to curricula or delivery methods, based on information such as instructional effectiveness data, current or future performance requirements, feasibility, and costs.",
       "Occupation link": "https://www.onetonline.org/link/summary/25-9031.00"
     }
   ],

@@ -9,11 +9,10 @@ Data and Analytics	Data Measurement and Collection	Frame the question and instru
 Data and Analytics	Data Measurement and Collection	Collect and prepare data	Explains how data from multiple platforms and settings is collected , prepared, validated, cleaned,  and combined into a consistent data set using learning technology standards
 Data and Analytics	Data Interpretation	Explain data analysis	Describes in general terms how learning data is analysed, approaches used, what different types of analysis can and cannot show and how they can be used to inform decisions and actions.
 Data and Analytics	Data Interpretation	Intepret data findings	Interprets data findings, including data visualisations, in context to guide  the iterative process of testing, evaluating, and refining the solution.
-Data and Analytics	Data Interpretation	Communicate how data Informs decisions and actions	Communicate how data findings  used to inform decisions and  actions
-Design	Design & Development	Analyze learner and context	Conduct needs, cause and task analysis to analyse target learners and the performance context and environment and define the performance or learning problem or challenge that will shape the design.
-Design	Design & Development	Design learning	Apply an evidence-based design process grounded in learning sciencess and use learning design principles, including but not limited to human-centered design, inclusive design and human factors, to design learning experiience
-Design	Design & Development	Develop learning solution	Develop learning materials and content, applying multimedia, accessible and quality principles, based on design specifications.
-Design	Design & Development	Deliver learning	Support implementation of the design
+Design	Design	Analyze learner and context	Conduct needs, cause and task analysis to analyse target learners and the performance context and environment and define the performance or learning problem or challenge that will shape the design.
+Design	Design	Design learning	Apply an evidence-based design process grounded in learning sciencess and use learning design principles, including but not limited to human-centered design, inclusive design and human factors, to design learning experiience
+Design	Development	Develop learning solution	Develop learning materials and content, applying multimedia, accessible and quality principles, based on design specifications.
+Design	Development	Deliver learning	Support implementation of the design
 Design	Evaluate and revise	Evaluate and translate findings	Evaluate learning outcomes and performance using defined metrics and evidence from delivery and learner performance to translate findings  into informed decisions, recommendations, and actions whether to retain, revise, or discontinue a design.
 Design	Evaluate and revise	Iterate & revise	Revise and iterate the design based on findings
 Ethics	Learner Rights and Participation	Protect learner rights in data use	Define the purposes and limits of learner data collection and reuse with the people responsible for consent, privacy, and stewardship.
@@ -23,12 +22,8 @@ Ethics	Data Protection and Accountability	Safeguard confidential information	Wor
 Ethics	Data Protection and Accountability	Define conditions for responsible AI use	Agree with policy owners on when artificial intelligence (AI) may be used in learning work and what information users may share with it.
 Ethics	Data Protection and Accountability	Provide a way to challenge decisions	Work with decision owners to establish how people can challenge a consequential decision that affects them and seek correction.
 Ethics	Professional Integrity	Represent sources and evidence honestly	Document the sources and limits of the evidence behind a professional claim so others can check it.
-Learning Sciences	"Foundations of how people learn
-OR
-Foundations and processes of learning"	Explain core concepts and theories of learning	Explain and compare the learning theories and explains the core concepts, theories and schools of thought about how people learn
-Learning Sciences	"Foundations of how people learn
-OR
-Foundations and processes of learning"	Explain learning processes in context	Explain how ilearning processes interact with social, cultural, and environmental conditions to shape learning in a particular setting.
+Learning Sciences	Foundations of learning	Explain core concepts and theories of learning	Explain and compare the learning theories and explains the core concepts, theories and schools of thought about how people learn
+Learning Sciences	Foundations of learning	Explain learning processes in context	Explain how ilearning processes interact with social, cultural, and environmental conditions to shape learning in a particular setting.
 Learning Sciences	Evidence to Practice	Appraise and synthesize existing research	Weigh the quality and relevance of theories, research and studies to  adapt into design of  learning solution
 Professional Skills	Interdisciplinary Work	Communicate across disciplines and audiences	Explain technical ideas, findings, and decisions in language and formats the intended audience can use for its task.
 Professional Skills	Interdisciplinary Work	Coordination and Collaboration	Build constructive working relationships and works effectively with multidisciplinary teams toward common goals, respect for specialist expertise, coordinating hand-offs, reaching shared decisions and addressing  revisiting when conditiions change.
@@ -42,12 +37,8 @@ Systems Engineering	Requirements and Architecture	Define and trace system requir
 Systems Engineering	Requirements and Architecture	Evaluate system alternatives	"Compare solution alternatives with an evidence-based trade study covering learning benefit, usability, cost, risk and life-cycle constraints; confirm each can deliver the required capability; and plan where technology is inserted.
 
 Compare feasible system designs with specialists to justify a choice against requirements and constraints across the system's life."
+Systems Engineering	Requirements and Architecture	Select tools	Justify the choice of tools by showing how they fit the target capability, learner needs, and delivery constraints.
 Systems Engineering	Requirements and Architecture	Establish ownership for system risks	Manage project risks with owned learner-outcome, delivery, privacy, accessibility and integration risks with tracked responses.
-Systems Engineering	Requirements and Architecture	Specify component responsibilities and interfaces	Architect the learning solution with documented component responsibilities, dependencies and interface ownership, using a defined architecting strategy, process and analysis techniques.
-Systems Engineering	Requirements and Architecture	Specify component responsibilities and interfaces	"Select and balance design attributes (for example usability, accessibility, scalability, sustainability and cost) throughout the design process, and engage the right specialists at the right time.
-
-Specify what each component must do and what information it must exchange with other components."
-Systems Engineering	Requirements and Architecture	Specify component responsibilities and interfaces	Define and verify interfaces and data and service exchanges between components and systems, with evidence of preserved identity, semantics and required information against a versioned interface contract.
 Systems Engineering	System Behavior, Integration, Verification, and Validation	Model learning-system behavior	"Use models, including model-based systems engineering and digital twins of training systems where appropriate, to learn early and cheaply, and validate model predictions with new-observation evidence, documenting assumptions, uncertainty and failure boundaries.
 
 Model how people, processes, and components interact to explain how a learning system might respond to change."

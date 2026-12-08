@@ -1,9 +1,9 @@
 {
   "title": "Learning Engineering Atlas",
-  "version": "2026-12-08.matrix48",
+  "version": "2026-12-08.matrix45",
   "reviewDate": "2026-12-08",
   "date": "2026-12-08",
-  "status": "Competency wording from competencies-1208.xlsx. Existing cycle placements, performance criteria and O*NET links are Atlas mappings. New or substantially changed competency mappings may be pending.",
+  "status": "Current competency wording from the final December 8 workbook. O*NET 30.1 task comparisons and Atlas performance criteria were reviewed for all 45 competencies.",
   "baseline": {
     "workbook": "downloads/core-competency-matrix.xlsx"
   },
@@ -86,8 +86,14 @@
     {
       "id": "s21",
       "domain": "d003",
-      "name": "Design & Development",
-      "description": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
+      "name": "Design",
+      "description": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design."
+    },
+    {
+      "id": "s35",
+      "domain": "d003",
+      "name": "Development",
+      "description": "create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
     },
     {
       "id": "s22",
@@ -99,30 +105,30 @@
       "id": "s28",
       "domain": "d004",
       "name": "Learner Rights and Participation",
-      "description": "Give learners understandable choices about the collection and use of their data."
+      "description": ""
     },
     {
       "id": "s29",
       "domain": "d004",
       "name": "Fairness and Ethical Judgment",
-      "description": "Examine who benefits or bears a burden and justify decisions that materially affect people."
+      "description": ""
     },
     {
       "id": "s30",
       "domain": "d004",
       "name": "Data Protection and Accountability",
-      "description": "Establish safeguards for confidential information and AI use and give affected people a route to challenge decisions."
+      "description": ""
     },
     {
       "id": "s31",
       "domain": "d004",
       "name": "Professional Integrity",
-      "description": "Represent sources, contributions, and the strength of evidence honestly."
+      "description": ""
     },
     {
       "id": "s11",
       "domain": "d005",
-      "name": "Foundations of how people learn\nOR\nFoundations and processes of learning",
+      "name": "Foundations of learning",
       "description": "Core concepts, theories, and disciplines of the learning sciences that covers how people learn"
     },
     {
@@ -159,7 +165,7 @@
       "id": "s33",
       "domain": "d009",
       "name": "Requirements and Architecture",
-      "description": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.\n\nStructuring the learning solution, balancing its design attributes, and defining how its parts and data connect."
+      "description": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions."
     },
     {
       "id": "s34",
@@ -286,10 +292,10 @@
       "performanceStatements": [
         {
           "id": "le-081-onet-p1",
-          "label": "System capability assessment",
-          "statement": "Use representative tasks or documented tests to identify what the system reliably does, a consequential failure, and an uncertainty that needs testing or specialist judgment.",
+          "label": "Capability assessment with representative evidence",
+          "statement": "Assess system capabilities in the intended learning setting.",
           "criteria": [
-            "Use representative tasks or documented test results to identify what a system can reliably do in the intended setting, what failure would matter, and what requires further testing or specialist judgment."
+            "Use representative tasks or test evidence to identify what the system reliably does, which failures matter to learners, and where specialist judgment is needed."
           ],
           "parent": "le-081",
           "cycleSteps": [
@@ -297,10 +303,10 @@
             4
           ],
           "responsibilities": [],
-          "evidence": "System capability assessment",
+          "evidence": "Capability assessment with representative evidence",
           "taskId": "3475",
-          "fit": "Close",
-          "mappingBasis": "Assessing a system for a user's setting is common to both.",
+          "fit": "Adapted",
+          "mappingBasis": "Application assessment in a user environment informs the review. Learning consequences and reliability limits come from the Atlas.",
           "occupationCode": "15-1211.00",
           "occupation": "Computer Systems Analysts",
           "occupationUrl": "https://www.onetonline.org/link/summary/15-1211.00"
@@ -361,10 +367,10 @@
       "performanceStatements": [
         {
           "id": "le-002-onet-p1",
-          "label": "Allocation and authority record",
-          "statement": "For a consequential task, specify who performs it, what the system may decide independently, what requires human authorization, and who remains accountable.",
+          "label": "Responsibility and decision-authority table",
+          "statement": "Specify how people and machines share work and decision authority.",
           "criteria": [
-            "Document which tasks and decisions people and the system may take, who authorizes consequential actions, and who is accountable when the system reaches its limits."
+            "Record who does each task, who can authorize a consequential action, and who takes responsibility when the system reaches its limits."
           ],
           "parent": "le-002",
           "cycleSteps": [
@@ -374,10 +380,10 @@
           "responsibilities": [
             "responsible"
           ],
-          "evidence": "Allocation and authority record",
+          "evidence": "Responsibility and decision-authority table",
           "taskId": "16167",
           "fit": "Adapted",
-          "mappingBasis": "The source assigns authority to project personnel. The Atlas extends this judgment to authority delegated to a machine.",
+          "mappingBasis": "The task assigns authority to project personnel. The Atlas extends the allocation to machine agency and human accountability.",
           "occupationCode": "15-1299.09",
           "occupation": "Information Technology Project Managers",
           "occupationUrl": "https://www.onetonline.org/link/summary/15-1299.09"
@@ -445,10 +451,10 @@
       "performanceStatements": [
         {
           "id": "le-082-onet-p1",
-          "label": "Handoff scenario or workflow",
-          "statement": "Demonstrate a representative handoff in which the recipient receives what is needed to act and a person can review, correct, or take over the work.",
+          "label": "Handoff walkthrough and exception record",
+          "statement": "Demonstrate a handoff between a person and a machine.",
           "criteria": [
-            "Walk through a representative handoff and show that the receiving person or system gets the information needed to act and that a person can correct or take over the work."
+            "Walk through a normal handoff and an exception, showing that the recipient can act and that a person can review, correct, or take over."
           ],
           "parent": "le-082",
           "cycleSteps": [
@@ -457,10 +463,10 @@
             4
           ],
           "responsibilities": [],
-          "evidence": "Handoff scenario or workflow",
+          "evidence": "Handoff walkthrough and exception record",
           "taskId": "16386",
-          "fit": "Close",
-          "mappingBasis": "Both address how an interface supports the work of people and systems.",
+          "fit": "Adapted",
+          "mappingBasis": "Human-machine operating requirements inform the design. Transfer of control, takeover, and review are Atlas-specific checks.",
           "occupationCode": "17-2112.01",
           "occupation": "Human Factors Engineers and Ergonomists",
           "occupationUrl": "https://www.onetonline.org/link/summary/17-2112.01"
@@ -524,7 +530,30 @@
       ],
       "placementRationale": "Monitoring actual use triggers a human response to an error or misplaced reliance.",
       "primaryNote": "Monitoring actual use triggers a human response to an error or misplaced reliance.",
-      "performanceStatements": [],
+      "performanceStatements": [
+        {
+          "id": "le-005-onet-p1",
+          "label": "Annotated workflow observation or event log",
+          "statement": "Monitor how people and machines perform while the system is in use.",
+          "criteria": [
+            "Use an observation record or log to connect human actions, machine outputs, and conditions to what happened in the overall workflow."
+          ],
+          "parent": "le-005",
+          "cycleSteps": [
+            5
+          ],
+          "responsibilities": [
+            "responsible"
+          ],
+          "evidence": "Annotated workflow observation or event log",
+          "taskId": "14675",
+          "fit": "Adapted",
+          "mappingBasis": "Operational monitoring transfers to a learning setting with the added requirement to observe human actions alongside machine outputs.",
+          "occupationCode": "15-1299.08",
+          "occupation": "Computer Systems Engineers/Architects",
+          "occupationUrl": "https://www.onetonline.org/link/summary/15-1299.08"
+        }
+      ],
       "primary": {
         "kind": "step",
         "id": 5
@@ -591,7 +620,30 @@
       "requiredKnowledge": [],
       "referenceIds": [],
       "specialistIds": [],
-      "performanceStatements": [],
+      "performanceStatements": [
+        {
+          "id": "le-088-onet-p1",
+          "label": "Risk review with linked observations",
+          "statement": "Identify known and emerging risks from evidence of system performance.",
+          "criteria": [
+            "Compare observed outcomes with the risks already identified and flag an unexpected pattern or possible consequence for investigation."
+          ],
+          "parent": "le-088",
+          "cycleSteps": [
+            5
+          ],
+          "responsibilities": [
+            "responsible"
+          ],
+          "evidence": "Risk review with linked observations",
+          "taskId": "21142",
+          "fit": "Adapted",
+          "mappingBasis": "The task identifies hazard trends from incidents. The Atlas applies the reasoning to known and emerging consequences of human-machine work.",
+          "occupationCode": "19-5011.00",
+          "occupation": "Occupational Health and Safety Specialists",
+          "occupationUrl": "https://www.onetonline.org/link/summary/19-5011.00"
+        }
+      ],
       "domain": "d001",
       "domainLabel": "AI / Human Machine Teaming",
       "subdomainId": "s26",
@@ -627,7 +679,28 @@
       "requiredKnowledge": [],
       "referenceIds": [],
       "specialistIds": [],
-      "performanceStatements": [],
+      "performanceStatements": [
+        {
+          "id": "le-089-onet-p1",
+          "label": "Revised assignment and handoff with follow-up check",
+          "statement": "Recalibrate human-machine roles based on evidence from use.",
+          "criteria": [
+            "Explain a change to roles, authority, or handoffs and show how the team will check its effect in a representative workflow."
+          ],
+          "parent": "le-089",
+          "cycleSteps": [
+            5
+          ],
+          "responsibilities": [],
+          "evidence": "Revised assignment and handoff with follow-up check",
+          "taskId": "16391",
+          "fit": "Adapted",
+          "mappingBasis": "The task evaluates changes to equipment, staffing, and procedures. The Atlas adds machine agency and responsibility for the revised workflow.",
+          "occupationCode": "17-2112.01",
+          "occupation": "Human Factors Engineers and Ergonomists",
+          "occupationUrl": "https://www.onetonline.org/link/summary/17-2112.01"
+        }
+      ],
       "domain": "d001",
       "domainLabel": "AI / Human Machine Teaming",
       "subdomainId": "s26",
@@ -670,10 +743,10 @@
       "performanceStatements": [
         {
           "id": "le-007-onet-p1",
-          "label": "Decision and measure specification",
-          "statement": "Agree with an analytics specialist on a measure and show how it connects a specified learning decision to the records needed to calculate or interpret it.",
+          "label": "Measurement plan and instrumentation inventory",
+          "statement": "Specify what data the team needs and where to collect it.",
           "criteria": [
-            "Specify the decision, the measure that could inform it, and the records needed to calculate or interpret it, and confirm the measure with an analytics specialist."
+            "Link the question and metric to required data elements, inventory existing sources, and specify what new events or records need to be captured."
           ],
           "parent": "le-007",
           "cycleSteps": [
@@ -681,10 +754,10 @@
             3
           ],
           "responsibilities": [],
-          "evidence": "Decision and measure specification",
-          "taskId": "21831",
-          "fit": "Close",
-          "mappingBasis": "The source identifies questions that data can address. The Atlas adds joint selection of a learning measure.",
+          "evidence": "Measurement plan and instrumentation inventory",
+          "taskId": "21830",
+          "fit": "Adapted",
+          "mappingBasis": "Survey and instrument design informs data capture. The Atlas also covers traces across learning environments and reuse of existing sources.",
           "occupationCode": "15-2051.00",
           "occupation": "Data Scientists",
           "occupationUrl": "https://www.onetonline.org/link/summary/15-2051.00"
@@ -745,23 +818,23 @@
       "performanceStatements": [
         {
           "id": "le-068-onet-p1",
-          "label": "Data reconciliation example",
-          "statement": "Use evidence from the source records to justify with data specialists which records can be combined and how differences across sources limit the conclusions.",
+          "label": "Annotated data lineage or sample-record walkthrough",
+          "statement": "Explain how learning data become a consistent dataset.",
           "criteria": [
-            "With data specialists, compare sample records across sources and check that identifiers, definitions, and missing values are handled consistently before judging whether the combined data support the intended analysis."
+            "Trace a sample record through collection, validation, cleaning, and integration, explaining how standards and decisions about identifiers affect the result."
           ],
           "parent": "le-068",
           "cycleSteps": [
             3
           ],
           "responsibilities": [],
-          "evidence": "Data reconciliation example",
-          "taskId": "21653",
-          "fit": "Close",
-          "mappingBasis": "The source integrates database products. The Atlas asks whether the combined records retain their meaning for analysis.",
-          "occupationCode": "15-1243.00",
-          "occupation": "Database Architects",
-          "occupationUrl": "https://www.onetonline.org/link/summary/15-1243.00"
+          "evidence": "Annotated data lineage or sample-record walkthrough",
+          "taskId": "21826",
+          "fit": "Adapted",
+          "mappingBasis": "The task covers cleaning and manipulating raw records. The Atlas emphasizes explaining the pipeline and checking how standards support integration with specialists.",
+          "occupationCode": "15-2051.00",
+          "occupation": "Data Scientists",
+          "occupationUrl": "https://www.onetonline.org/link/summary/15-2051.00"
         }
       ],
       "primary": {
@@ -820,7 +893,28 @@
       "requiredKnowledge": [],
       "referenceIds": [],
       "specialistIds": [],
-      "performanceStatements": [],
+      "performanceStatements": [
+        {
+          "id": "le-090-onet-p1",
+          "label": "Plain-language analysis comparison",
+          "statement": "Explain what different analysis approaches can support.",
+          "criteria": [
+            "For a learning question, explain in plain language what two suitable approaches can show, what they might miss, and how the results could inform action."
+          ],
+          "parent": "le-090",
+          "cycleSteps": [
+            4
+          ],
+          "responsibilities": [],
+          "evidence": "Plain-language analysis comparison",
+          "taskId": "21827",
+          "fit": "Adapted",
+          "mappingBasis": "Comparing models on appropriate measures illustrates methodological judgment. The Atlas requires a broader explanation for decision-makers, with technical analysis owned by specialists as needed.",
+          "occupationCode": "15-2051.00",
+          "occupation": "Data Scientists",
+          "occupationUrl": "https://www.onetonline.org/link/summary/15-2051.00"
+        }
+      ],
       "domain": "d002",
       "domainLabel": "Data and Analytics",
       "subdomainId": "s04",
@@ -862,10 +956,10 @@
       "performanceStatements": [
         {
           "id": "le-069-onet-p1",
-          "label": "Interpretation brief",
-          "statement": "Explain what an analysis supports for a decision, identify a plausible alternative explanation or limitation, and state what further evidence could change the conclusion.",
+          "label": "Annotated visualization and interpretation note",
+          "statement": "Interpret learning-data findings for the next iteration.",
           "criteria": [
-            "Explain what the analysis supports for the decision, identify a plausible alternative explanation or limitation, and state what further evidence could change the interpretation."
+            "Use a visualization or other result to explain a pattern in context, identify a plausible alternative explanation, and specify a useful next test or refinement."
           ],
           "parent": "le-069",
           "cycleSteps": [
@@ -873,10 +967,10 @@
             5
           ],
           "responsibilities": [],
-          "evidence": "Interpretation brief",
+          "evidence": "Annotated visualization and interpretation note",
           "taskId": "21832",
-          "fit": "Close",
-          "mappingBasis": "Examining factors that affect results supports an interpretation with stated limits.",
+          "fit": "Adapted",
+          "mappingBasis": "The task covers patterns and factors affecting results. The Atlas connects them to the learning context and the next design decision.",
           "occupationCode": "15-2051.00",
           "occupation": "Data Scientists",
           "occupationUrl": "https://www.onetonline.org/link/summary/15-2051.00"
@@ -908,63 +1002,13 @@
       "sourceSubdomainDescription": "Covers how prepared data becomes information, then knowledge, and then action, and how this repeats over time. Data scientists carry out the technical analysis. Learning engineering team members and learning engineers need to understand how analytics are done and what they can and cannot show, interpret the findings in the context of the solution, translate them into knowledge about what is working and what is not, and use that knowledge to make decisions and improve the solution. Data-informed decision-making is an iterative process: each cycle of question, data, analysis, decision, and change raises new questions and informs the next iteration."
     },
     {
-      "id": "le-091",
-      "reviewId": "R50",
-      "primary": {
-        "kind": "step",
-        "id": 5
-      },
-      "stages": [
-        4,
-        5
-      ],
-      "responsibilities": [
-        "lead"
-      ],
-      "primaryNote": "Communicate how analysis informs the team’s decision and its next action.",
-      "placementRationale": "Communicate how analysis informs the team’s decision and its next action.",
-      "stagePlacements": [
-        {
-          "id": 4,
-          "role": "secondary",
-          "note": "Communicate how analysis informs the team’s decision and its next action."
-        },
-        {
-          "id": 5,
-          "role": "primary",
-          "note": "Communicate how analysis informs the team’s decision and its next action."
-        }
-      ],
-      "responsibilityPlacements": [
-        {
-          "id": "lead",
-          "role": "secondary",
-          "note": "Communicate how analysis informs the team’s decision and its next action."
-        }
-      ],
-      "ownership": "Role boundaries are pending review for this new competency.",
-      "requiredKnowledge": [],
-      "referenceIds": [],
-      "specialistIds": [],
-      "performanceStatements": [],
-      "domain": "d002",
-      "domainLabel": "Data and Analytics",
-      "subdomainId": "s04",
-      "subdomain": "Data Interpretation",
-      "label": "Communicate how data Informs decisions and actions",
-      "statement": "Communicate how data findings  used to inform decisions and  actions",
-      "sourceRow": 16,
-      "sourceSubdomainDescription": "Covers how prepared data becomes information, then knowledge, and then action, and how this repeats over time. Data scientists carry out the technical analysis. Learning engineering team members and learning engineers need to understand how analytics are done and what they can and cannot show, interpret the findings in the context of the solution, translate them into knowledge about what is working and what is not, and use that knowledge to make decisions and improve the solution. Data-informed decision-making is an iterative process: each cycle of question, data, analysis, decision, and change raises new questions and informs the next iteration.",
-      "subdomainDescription": "Covers how prepared data becomes information, then knowledge, and then action, and how this repeats over time. Data scientists carry out the technical analysis. Learning engineering team members and learning engineers need to understand how analytics are done and what they can and cannot show, interpret the findings in the context of the solution, translate them into knowledge about what is working and what is not, and use that knowledge to make decisions and improve the solution. Data-informed decision-making is an iterative process: each cycle of question, data, analysis, decision, and change raises new questions and informs the next iteration."
-    },
-    {
       "id": "le-051",
       "reviewId": "R01",
       "domain": "d003",
       "domainLabel": "Design",
       "subdomainId": "s21",
-      "subdomain": "Design & Development",
-      "subdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them.",
+      "subdomain": "Design",
+      "subdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design.",
       "label": "Analyze learner and context",
       "statement": "Conduct needs, cause and task analysis to analyse target learners and the performance context and environment and define the performance or learning problem or challenge that will shape the design.",
       "ownership": "The learning engineer interprets the gap with the people who know the work and its setting.",
@@ -985,20 +1029,20 @@
       "performanceStatements": [
         {
           "id": "le-051-onet-p1",
-          "label": "Needs assessment",
-          "statement": "Use evidence from learners, representative tasks, and delivery conditions to document a performance gap and distinguish the barriers a learning intervention can address.",
+          "label": "Needs, cause, and task analysis",
+          "statement": "Determine the learner and performance needs the design should address.",
           "criteria": [
-            "Use evidence from learners, representative tasks, and delivery conditions to document a performance gap and distinguish needs a learning intervention can address from barriers requiring another response."
+            "Use evidence from learners, tasks, and delivery conditions to distinguish a learning need from barriers requiring another response."
           ],
           "parent": "le-051",
           "cycleSteps": [
             0
           ],
           "responsibilities": [],
-          "evidence": "Needs assessment",
+          "evidence": "Needs, cause, and task analysis",
           "taskId": "22440",
           "fit": "Close",
-          "mappingBasis": "Both consider evidence of a learning need before choosing a response.",
+          "mappingBasis": "The task directly covers needs assessment for instructional design. The Atlas calls out cause, learner, and performance-context analysis.",
           "occupationCode": "25-9031.00",
           "occupation": "Instructional Coordinators",
           "occupationUrl": "https://www.onetonline.org/link/summary/25-9031.00"
@@ -1026,8 +1070,8 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 17,
-      "sourceSubdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
+      "sourceRow": 16,
+      "sourceSubdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design."
     },
     {
       "id": "le-014",
@@ -1035,8 +1079,8 @@
       "domain": "d003",
       "domainLabel": "Design",
       "subdomainId": "s21",
-      "subdomain": "Design & Development",
-      "subdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them.",
+      "subdomain": "Design",
+      "subdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design.",
       "label": "Design learning",
       "statement": "Apply an evidence-based design process grounded in learning sciencess and use learning design principles, including but not limited to human-centered design, inclusive design and human factors, to design learning experiience",
       "ownership": "The learning engineer owns the design and consults learning-science, assessment, or subject specialists when the rationale or assessment requires their depth.",
@@ -1062,20 +1106,20 @@
       "performanceStatements": [
         {
           "id": "le-014-onet-p1",
-          "label": "Learning design specification",
-          "statement": "Show where learners practice the target capability, use feedback on another attempt, and demonstrate it in assessment, explaining how learning principles and research support the design.",
+          "label": "Design specification with alignment and rationale",
+          "statement": "Design a learning experience that develops and assesses the intended capability.",
           "criteria": [
-            "Produce a design in which practice elicits the target capability, feedback supports another attempt, and assessment checks the same capability, with a rationale grounded in learning principles or research."
+            "Show how objectives, activities, tools, feedback, and assessment fit together, and justify the design using learning evidence, inclusive design, and human factors."
           ],
           "parent": "le-014",
           "cycleSteps": [
             2
           ],
           "responsibilities": [],
-          "evidence": "Learning design specification",
+          "evidence": "Design specification with alignment and rationale",
           "taskId": "20474",
-          "fit": "Close",
-          "mappingBasis": "Designing training provides the occupational example. The Atlas specifies how learning activities fit together.",
+          "fit": "Adapted",
+          "mappingBasis": "The task covers planning and designing instruction. The Atlas specifies alignment and evidence-based, inclusive, human-centered design.",
           "occupationCode": "13-1151.00",
           "occupation": "Training and Development Specialists",
           "occupationUrl": "https://www.onetonline.org/link/summary/13-1151.00"
@@ -1103,17 +1147,17 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 18,
-      "sourceSubdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
+      "sourceRow": 17,
+      "sourceSubdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design."
     },
     {
       "id": "le-076",
       "reviewId": "R04",
       "domain": "d003",
       "domainLabel": "Design",
-      "subdomainId": "s21",
-      "subdomain": "Design & Development",
-      "subdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them.",
+      "subdomainId": "s35",
+      "subdomain": "Development",
+      "subdomainDescription": "create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them.",
       "label": "Develop learning solution",
       "statement": "Develop learning materials and content, applying multimedia, accessible and quality principles, based on design specifications.",
       "ownership": "The learning engineer is accountable for the usable build and brings in production and accessibility specialists where needed.",
@@ -1136,10 +1180,10 @@
       "performanceStatements": [
         {
           "id": "le-076-onet-p1",
-          "label": "Working prototype or package",
-          "statement": "Check that a representative learner or facilitator can use the solution to carry out the intended activity with practice, feedback, and assessment as specified.",
+          "label": "Developed materials and a quality review",
+          "statement": "Develop learning materials and content to the design specifications.",
           "criteria": [
-            "Build a version that a representative learner or facilitator can use for the specified activity, and check that practice, feedback, and assessment work as designed."
+            "Produce or direct a build and check the resulting materials against the design's multimedia, accessibility, and quality criteria."
           ],
           "parent": "le-076",
           "cycleSteps": [
@@ -1147,10 +1191,10 @@
             4
           ],
           "responsibilities": [],
-          "evidence": "Working prototype or package",
+          "evidence": "Developed materials and a quality review",
           "taskId": "22444",
           "fit": "Close",
-          "mappingBasis": "Developing instructional materials is one example of building a learning solution.",
+          "mappingBasis": "Developing instructional materials is a direct task match. The Atlas adds checks for the specified quality, media, and accessibility principles.",
           "occupationCode": "25-9031.00",
           "occupation": "Instructional Coordinators",
           "occupationUrl": "https://www.onetonline.org/link/summary/25-9031.00"
@@ -1178,17 +1222,17 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 19,
-      "sourceSubdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
+      "sourceRow": 18,
+      "sourceSubdomainDescription": "create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
     },
     {
       "id": "le-077",
       "reviewId": "R05",
       "domain": "d003",
       "domainLabel": "Design",
-      "subdomainId": "s21",
-      "subdomain": "Design & Development",
-      "subdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them.",
+      "subdomainId": "s35",
+      "subdomain": "Development",
+      "subdomainDescription": "create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them.",
       "label": "Deliver learning",
       "statement": "Support implementation of the design",
       "ownership": "Delivery owners run implementation. The learning engineer adapts the materials and guidance with them.",
@@ -1210,10 +1254,10 @@
       "performanceStatements": [
         {
           "id": "le-077-onet-p1",
-          "label": "Delivery guidance and adaptation record",
-          "statement": "Adapt materials or guidance with delivery staff, identifying which parts of the learning activity they need to preserve and which changes could affect learning.",
+          "label": "Facilitator briefing and delivery-support log",
+          "statement": "Support the delivery owners in putting the design into use.",
           "criteria": [
-            "Work with delivery owners to adapt materials or guidance to local conditions while preserving the intended learning activity, and document changes that could affect learning."
+            "Confirm that delivery owners can use the materials and guidance, and record local changes that could affect learning."
           ],
           "parent": "le-077",
           "cycleSteps": [
@@ -1222,10 +1266,10 @@
           "responsibilities": [
             "lead"
           ],
-          "evidence": "Delivery guidance and adaptation record",
+          "evidence": "Facilitator briefing and delivery-support log",
           "taskId": "6865",
-          "fit": "Close",
-          "mappingBasis": "Both concern supporting the people who put an instructional design into use.",
+          "fit": "Adapted",
+          "mappingBasis": "The advisory task parallels supporting implementation. The Atlas focuses on the approved design and the handoff to people who deliver it.",
           "occupationCode": "25-9031.00",
           "occupation": "Instructional Coordinators",
           "occupationUrl": "https://www.onetonline.org/link/summary/25-9031.00"
@@ -1261,8 +1305,8 @@
           "note": "Explicit handoffs and support make it possible for delivery owners to act."
         }
       ],
-      "sourceRow": 20,
-      "sourceSubdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
+      "sourceRow": 19,
+      "sourceSubdomainDescription": "create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
     },
     {
       "id": "le-017",
@@ -1294,10 +1338,10 @@
       "performanceStatements": [
         {
           "id": "le-017-onet-p1",
-          "label": "Design revision and follow-up check",
-          "statement": "Use delivery and learner evidence to justify keeping, revising, or discontinuing the design and check any revision against the problem it was intended to address.",
+          "label": "Evaluation summary with a decision and rationale",
+          "statement": "Evaluate the design and recommend what to do with it.",
           "criteria": [
-            "Use delivery and learner-performance evidence to justify retaining, revising, or discontinuing the design, and check an implemented revision against the problem it was intended to address."
+            "Use defined metrics and delivery and learner-performance evidence to justify retaining, revising, or discontinuing the design."
           ],
           "parent": "le-017",
           "cycleSteps": [
@@ -1305,10 +1349,10 @@
             5
           ],
           "responsibilities": [],
-          "evidence": "Design revision and follow-up check",
-          "taskId": "22451",
+          "evidence": "Evaluation summary with a decision and rationale",
+          "taskId": "22439",
           "fit": "Close",
-          "mappingBasis": "Evidence of instructional effectiveness informs the recommended change.",
+          "mappingBasis": "The task directly assesses instructional effectiveness. The Atlas connects evaluation to a decision about the design's future.",
           "occupationCode": "25-9031.00",
           "occupation": "Instructional Coordinators",
           "occupationUrl": "https://www.onetonline.org/link/summary/25-9031.00"
@@ -1336,7 +1380,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 21,
+      "sourceRow": 20,
       "sourceSubdomainDescription": "Getting the finished solution delivered and adopted — delivery modality, enabling facilitators, supporting transfer and managing rollout — then judging whether it worked and improving it: planning evaluation up front, measuring outcomes and impact, iterating the design on evidence, and communicating value."
     },
     {
@@ -1364,14 +1408,35 @@
       "requiredKnowledge": [],
       "referenceIds": [],
       "specialistIds": [],
-      "performanceStatements": [],
+      "performanceStatements": [
+        {
+          "id": "le-092-onet-p1",
+          "label": "Revision record and follow-up results",
+          "statement": "Revise the design in response to evaluation findings.",
+          "criteria": [
+            "Tie each material revision to a finding, then compare the revised version with the prior version using an agreed measure."
+          ],
+          "parent": "le-092",
+          "cycleSteps": [
+            5
+          ],
+          "responsibilities": [],
+          "evidence": "Revision record and follow-up results",
+          "taskId": "102",
+          "fit": "Close",
+          "mappingBasis": "Developing an alternative when expected improvement is absent closely matches evidence-driven revision. The Atlas makes the follow-up check explicit.",
+          "occupationCode": "13-1151.00",
+          "occupation": "Training and Development Specialists",
+          "occupationUrl": "https://www.onetonline.org/link/summary/13-1151.00"
+        }
+      ],
       "domain": "d003",
       "domainLabel": "Design",
       "subdomainId": "s22",
       "subdomain": "Evaluate and revise",
       "label": "Iterate & revise",
       "statement": "Revise and iterate the design based on findings",
-      "sourceRow": 22,
+      "sourceRow": 21,
       "sourceSubdomainDescription": "Getting the finished solution delivered and adopted — delivery modality, enabling facilitators, supporting transfer and managing rollout — then judging whether it worked and improving it: planning evaluation up front, measuring outcomes and impact, iterating the design on evidence, and communicating value.",
       "subdomainDescription": "Getting the finished solution delivered and adopted — delivery modality, enabling facilitators, supporting transfer and managing rollout — then judging whether it worked and improving it: planning evaluation up front, measuring outcomes and impact, iterating the design on evidence, and communicating value."
     },
@@ -1382,7 +1447,7 @@
       "domainLabel": "Ethics",
       "subdomainId": "s28",
       "subdomain": "Learner Rights and Participation",
-      "subdomainDescription": "Give learners understandable choices about the collection and use of their data.",
+      "subdomainDescription": "",
       "label": "Protect learner rights in data use",
       "statement": "Define the purposes and limits of learner data collection and reuse with the people responsible for consent, privacy, and stewardship.",
       "ownership": "The learning engineer specifies learning-use needs with consent, privacy, and stewardship owners who determine applicable permissions.",
@@ -1405,10 +1470,10 @@
       "performanceStatements": [
         {
           "id": "le-018-onet-p1",
-          "label": "Learner data-use record",
-          "statement": "Document which learner data may be collected and reused, for which purposes and by whom, and confirm the applicable rights and consent conditions with the responsible owner.",
+          "label": "Data-use and consent decision record",
+          "statement": "Document how learner data may be collected and reused.",
           "criteria": [
-            "Document what learner data are collected, why, who may use them, and for what purposes, and confirm applicable rights and consent requirements with the responsible owner."
+            "Confirm purposes, access, consent, and reuse limits with the people responsible for privacy and stewardship."
           ],
           "parent": "le-018",
           "cycleSteps": [
@@ -1418,10 +1483,10 @@
           "responsibilities": [
             "responsible"
           ],
-          "evidence": "Learner data-use record",
+          "evidence": "Data-use and consent decision record",
           "taskId": "12954",
           "fit": "Adapted",
-          "mappingBasis": "Consent is the source example. The Atlas also addresses purpose, use, and stewardship of learner data.",
+          "mappingBasis": "Obtaining informed consent is an example of protecting participation. The Atlas covers additional decisions about learner data collection and reuse.",
           "occupationCode": "19-4061.00",
           "occupation": "Social Science Research Assistants",
           "occupationUrl": "https://www.onetonline.org/link/summary/19-4061.00"
@@ -1457,7 +1522,7 @@
           "note": "A data-use record identifies permitted purposes, limits, and who is accountable."
         }
       ],
-      "sourceRow": 23
+      "sourceRow": 22
     },
     {
       "id": "le-022",
@@ -1466,7 +1531,7 @@
       "domainLabel": "Ethics",
       "subdomainId": "s29",
       "subdomain": "Fairness and Ethical Judgment",
-      "subdomainDescription": "Examine who benefits or bears a burden and justify decisions that materially affect people.",
+      "subdomainDescription": "",
       "label": "Address inequitable effects",
       "statement": "Use evidence about who is excluded or disadvantaged to recommend changes to a design, measure, or decision process.",
       "ownership": "The learning engineer recommends a change on the basis of evidence from affected people and relevant specialists.",
@@ -1490,10 +1555,10 @@
       "performanceStatements": [
         {
           "id": "le-022-onet-p1",
-          "label": "Fairness review and recommendation",
-          "statement": "Use a comparison of representation or outcomes across relevant groups to justify a change or further investigation, accounting for limitations in the evidence.",
+          "label": "Group-impact review and recommendation",
+          "statement": "Use evidence of exclusion or disadvantage to recommend a change.",
           "criteria": [
-            "Compare representation or outcomes across relevant groups, identify limitations in the data or measure, and justify a change or further investigation based on the evidence."
+            "Compare access or outcomes across relevant groups, identify limitations in the evidence, and justify a corrective change or further investigation."
           ],
           "parent": "le-022",
           "cycleSteps": [
@@ -1503,13 +1568,13 @@
           "responsibilities": [
             "responsible"
           ],
-          "evidence": "Fairness review and recommendation",
-          "taskId": "21825",
+          "evidence": "Group-impact review and recommendation",
+          "taskId": "10870",
           "fit": "Adapted",
-          "mappingBasis": "Sampling informs questions about representation. The Atlas adds judging effects and recommending a response.",
-          "occupationCode": "15-2051.00",
-          "occupation": "Data Scientists",
-          "occupationUrl": "https://www.onetonline.org/link/summary/15-2051.00"
+          "mappingBasis": "The task connects group statistics to corrective recommendations in employment. The Atlas applies that reasoning to learning and decision processes.",
+          "occupationCode": "13-1041.03",
+          "occupation": "Equal Opportunity Representatives and Officers",
+          "occupationUrl": "https://www.onetonline.org/link/summary/13-1041.03"
         }
       ],
       "primary": {
@@ -1548,7 +1613,7 @@
           "note": "The review identifies who is disadvantaged and what should change."
         }
       ],
-      "sourceRow": 24
+      "sourceRow": 23
     },
     {
       "id": "le-071",
@@ -1557,7 +1622,7 @@
       "domainLabel": "Ethics",
       "subdomainId": "s29",
       "subdomain": "Fairness and Ethical Judgment",
-      "subdomainDescription": "Examine who benefits or bears a burden and justify decisions that materially affect people.",
+      "subdomainDescription": "",
       "label": "Justify consequential decisions on ethical grounds",
       "statement": "Justify a consequential decision by weighing benefits, harms, and obligations in light of affected people's perspectives.",
       "ownership": "The learning engineer explains the judgment. Authorized decision owners retain their institutional authority.",
@@ -1578,10 +1643,10 @@
       "performanceStatements": [
         {
           "id": "le-071-onet-p1",
-          "label": "Ethical decision rationale",
-          "statement": "Explain why a decision is defensible in light of the perspectives consulted and the competing benefits, harms, and obligations for affected people.",
+          "label": "Ethical decision record",
+          "statement": "Justify a consequential choice with evidence and affected people's perspectives.",
           "criteria": [
-            "Document the perspectives consulted, the competing benefits, harms, and obligations, and why the chosen action is justified for affected people."
+            "Record whose perspectives were considered, compare benefits, harms, and obligations, and explain the decision to the people it affects."
           ],
           "parent": "le-071",
           "cycleSteps": [
@@ -1591,13 +1656,13 @@
           "responsibilities": [
             "responsible"
           ],
-          "evidence": "Ethical decision rationale",
-          "taskId": "21451",
+          "evidence": "Ethical decision record",
+          "taskId": "16396",
           "fit": "Adapted",
-          "mappingBasis": "The source gathers perspectives for a decision. The ethical analysis and justification are the Atlas contribution.",
-          "occupationCode": "13-1041.00",
-          "occupation": "Compliance Officers",
-          "occupationUrl": "https://www.onetonline.org/link/summary/13-1041.00"
+          "mappingBasis": "Advocating for end users with other professionals supports the perspective-taking component. Weighing competing obligations is an Atlas judgment beyond the occupational task.",
+          "occupationCode": "17-2112.01",
+          "occupation": "Human Factors Engineers and Ergonomists",
+          "occupationUrl": "https://www.onetonline.org/link/summary/17-2112.01"
         }
       ],
       "primary": {
@@ -1630,7 +1695,7 @@
           "note": "The decision rationale weighs benefits, harms, and obligations in light of affected people's perspectives."
         }
       ],
-      "sourceRow": 25
+      "sourceRow": 24
     },
     {
       "id": "le-019",
@@ -1639,7 +1704,7 @@
       "domainLabel": "Ethics",
       "subdomainId": "s30",
       "subdomain": "Data Protection and Accountability",
-      "subdomainDescription": "Establish safeguards for confidential information and AI use and give affected people a route to challenge decisions.",
+      "subdomainDescription": "",
       "label": "Safeguard confidential information",
       "statement": "Work with responsible specialists to protect personal and confidential information wherever it could be exposed or misused.",
       "ownership": "The learning engineer identifies uses and exposures. Privacy and security specialists select, implement, and authorize specialist controls with the responsible owners.",
@@ -1664,10 +1729,10 @@
       "performanceStatements": [
         {
           "id": "le-019-onet-p1",
-          "label": "Data protection review",
-          "statement": "Identify how confidential information could be exposed or misused and confirm with the responsible specialist how the proposed safeguard addresses that risk.",
+          "label": "Safeguard review with responsible owner",
+          "statement": "Confirm that safeguards address likely exposure or misuse of confidential information.",
           "criteria": [
-            "Identify a likely pathway for exposure or misuse of confidential information and confirm with the responsible specialist that the proposed safeguard addresses it."
+            "Identify a plausible exposure pathway and confirm with the responsible specialist that the proposed safeguard addresses it."
           ],
           "parent": "le-019",
           "cycleSteps": [
@@ -1677,10 +1742,10 @@
           "responsibilities": [
             "responsible"
           ],
-          "evidence": "Data protection review",
+          "evidence": "Safeguard review with responsible owner",
           "taskId": "5314",
-          "fit": "Close",
-          "mappingBasis": "Protecting information from disclosure is common to both. Technical implementation belongs with the responsible specialist.",
+          "fit": "Adapted",
+          "mappingBasis": "Safeguarding computer files supplies an example. The Atlas includes confidential information across media and emphasizes coordination with specialists.",
           "occupationCode": "15-1212.00",
           "occupation": "Information Security Analysts",
           "occupationUrl": "https://www.onetonline.org/link/summary/15-1212.00"
@@ -1722,7 +1787,7 @@
           "note": "Safeguards protect personal or confidential information at points of exposure."
         }
       ],
-      "sourceRow": 26
+      "sourceRow": 25
     },
     {
       "id": "le-006",
@@ -1731,7 +1796,7 @@
       "domainLabel": "Ethics",
       "subdomainId": "s30",
       "subdomain": "Data Protection and Accountability",
-      "subdomainDescription": "Establish safeguards for confidential information and AI use and give affected people a route to challenge decisions.",
+      "subdomainDescription": "",
       "label": "Define conditions for responsible AI use",
       "statement": "Agree with policy owners on when artificial intelligence (AI) may be used in learning work and what information users may share with it.",
       "ownership": "The learning engineer turns learning-use scenarios into clear operating guidance with the policy owners who authorize them.",
@@ -1754,10 +1819,10 @@
       "performanceStatements": [
         {
           "id": "le-006-onet-p1",
-          "label": "Permitted-use guidance",
-          "statement": "Check with the policy owner that the agreed AI uses and data-sharing limits are clear enough for practitioners to decide what is allowed in a representative learning task.",
+          "label": "AI-use guidance and policy walkthrough",
+          "statement": "Agree on conditions for responsible AI use with policy owners.",
           "criteria": [
-            "With the policy owner, document permitted and restricted AI uses and data-sharing limits and check that practitioners can apply the guidance to a representative case."
+            "Document permitted uses, restrictions, and what information may be shared, then check that practitioners can apply the policy to a representative case."
           ],
           "parent": "le-006",
           "cycleSteps": [
@@ -1767,10 +1832,10 @@
           "responsibilities": [
             "responsible"
           ],
-          "evidence": "Permitted-use guidance",
+          "evidence": "AI-use guidance and policy walkthrough",
           "taskId": "21461",
           "fit": "Adapted",
-          "mappingBasis": "Policy implementation and communication inform the example. Applying them to AI use in learning is an Atlas judgment.",
+          "mappingBasis": "The task checks that policies are documented and implemented. The AI-use and information-sharing conditions are supplied by the Atlas.",
           "occupationCode": "13-1041.00",
           "occupation": "Compliance Officers",
           "occupationUrl": "https://www.onetonline.org/link/summary/13-1041.00"
@@ -1812,7 +1877,7 @@
           "note": "The named policy owner and permitted uses establish accountability for AI use."
         }
       ],
-      "sourceRow": 27
+      "sourceRow": 26
     },
     {
       "id": "le-084",
@@ -1821,7 +1886,7 @@
       "domainLabel": "Ethics",
       "subdomainId": "s30",
       "subdomain": "Data Protection and Accountability",
-      "subdomainDescription": "Establish safeguards for confidential information and AI use and give affected people a route to challenge decisions.",
+      "subdomainDescription": "",
       "label": "Provide a way to challenge decisions",
       "statement": "Work with decision owners to establish how people can challenge a consequential decision that affects them and seek correction.",
       "ownership": "The learning engineer establishes and checks the route with the owners who can review or correct the decision.",
@@ -1841,10 +1906,10 @@
       "performanceStatements": [
         {
           "id": "le-084-onet-p1",
-          "label": "Recourse procedure and walkthrough",
-          "statement": "Walk through the review process with an affected person to check that they can identify who handles a challenge, how to submit it, and how a correction is communicated.",
+          "label": "Appeal procedure and walkthrough",
+          "statement": "Establish a route for affected people to challenge consequential decisions.",
           "criteria": [
-            "Walk through a consequential decision from the affected person’s perspective and verify that they can identify who reviews a challenge, how to submit it, and how correction is communicated."
+            "Walk through a case to check that an affected person can find the appeal channel, identify the reviewer, and receive a response or correction."
           ],
           "parent": "le-084",
           "cycleSteps": [
@@ -1854,13 +1919,13 @@
           "responsibilities": [
             "responsible"
           ],
-          "evidence": "Recourse procedure and walkthrough",
-          "taskId": "21457",
-          "fit": "Close",
-          "mappingBasis": "Explaining an appeals process is the source activity. The Atlas also calls for establishing a usable route to correction.",
-          "occupationCode": "13-1041.00",
-          "occupation": "Compliance Officers",
-          "occupationUrl": "https://www.onetonline.org/link/summary/13-1041.00"
+          "evidence": "Appeal procedure and walkthrough",
+          "taskId": "10869",
+          "fit": "Adapted",
+          "mappingBasis": "Complaint procedures provide an analogue for review. The Atlas addresses learning decisions and a route to correction with the responsible owner.",
+          "occupationCode": "13-1041.03",
+          "occupation": "Equal Opportunity Representatives and Officers",
+          "occupationUrl": "https://www.onetonline.org/link/summary/13-1041.03"
         }
       ],
       "primary": {
@@ -1893,7 +1958,7 @@
           "note": "The affected person can find and use the route to reconsideration or correction."
         }
       ],
-      "sourceRow": 28
+      "sourceRow": 27
     },
     {
       "id": "le-025",
@@ -1902,7 +1967,7 @@
       "domainLabel": "Ethics",
       "subdomainId": "s31",
       "subdomain": "Professional Integrity",
-      "subdomainDescription": "Represent sources, contributions, and the strength of evidence honestly.",
+      "subdomainDescription": "",
       "label": "Represent sources and evidence honestly",
       "statement": "Document the sources and limits of the evidence behind a professional claim so others can check it.",
       "ownership": "The learning engineer owns the accuracy of their claim and seeks subject or evidence expertise when checking disputed sources.",
@@ -1925,10 +1990,10 @@
       "performanceStatements": [
         {
           "id": "le-025-onet-p1",
-          "label": "Evidence and attribution record",
-          "statement": "Trace a consequential claim to its source, make attribution, permissions, and limits clear, and correct or escalate a claim with inadequate support.",
+          "label": "Claim-to-source record with limitations",
+          "statement": "Make evidence behind consequential claims traceable and checkable.",
           "criteria": [
-            "Trace consequential claims to their sources, document applicable attribution, permissions, and material limitations, and correct or escalate an unsupported claim."
+            "Trace claims to the original sources, state material limits and applicable attribution, and correct or escalate unsupported claims."
           ],
           "parent": "le-025",
           "cycleSteps": [
@@ -1938,13 +2003,13 @@
           "responsibilities": [
             "responsible"
           ],
-          "evidence": "Evidence and attribution record",
-          "taskId": "12953",
+          "evidence": "Claim-to-source record with limitations",
+          "taskId": "1780",
           "fit": "Adapted",
-          "mappingBasis": "Preparing reports is the occupational setting. The Atlas supplies the test of evidence and attribution.",
-          "occupationCode": "19-4061.00",
-          "occupation": "Social Science Research Assistants",
-          "occupationUrl": "https://www.onetonline.org/link/summary/19-4061.00"
+          "mappingBasis": "Checking facts against reference sources transfers to learning work. The Atlas also asks for transparent limitations and attribution.",
+          "occupationCode": "27-3041.00",
+          "occupation": "Editors",
+          "occupationUrl": "https://www.onetonline.org/link/summary/27-3041.00"
         }
       ],
       "primary": {
@@ -1977,7 +2042,7 @@
           "note": "Documenting evidence and its limits lets others check a professional claim."
         }
       ],
-      "sourceRow": 29
+      "sourceRow": 28
     },
     {
       "id": "le-078",
@@ -1985,7 +2050,7 @@
       "domain": "d005",
       "domainLabel": "Learning Sciences",
       "subdomainId": "s11",
-      "subdomain": "Foundations of how people learn\nOR\nFoundations and processes of learning",
+      "subdomain": "Foundations of learning",
       "subdomainDescription": "Core concepts, theories, and disciplines of the learning sciences that covers how people learn",
       "label": "Explain core concepts and theories of learning",
       "statement": "Explain and compare the learning theories and explains the core concepts, theories and schools of thought about how people learn",
@@ -2007,10 +2072,10 @@
       "performanceStatements": [
         {
           "id": "le-078-onet-p1",
-          "label": "Comparative explanation",
-          "statement": "Apply core concepts from two learning theories to the same observation and explain what each theory accounts for and what remains uncertain.",
+          "label": "Comparison of explanations for one learning case",
+          "statement": "Explain and compare theories of learning in accessible terms.",
           "criteria": [
-            "Compare how two learning theories explain the same observation, identifying the relevant concepts and what each explanation leaves uncertain."
+            "Use two theories to explain the same learning observation, identifying their core concepts and where their accounts differ."
           ],
           "parent": "le-078",
           "cycleSteps": [
@@ -2019,10 +2084,10 @@
             4
           ],
           "responsibilities": [],
-          "evidence": "Comparative explanation",
+          "evidence": "Comparison of explanations for one learning case",
           "taskId": "5451",
           "fit": "Adapted",
-          "mappingBasis": "Explaining development and learning is the occupational example. Comparing theories is an Atlas judgment.",
+          "mappingBasis": "Promoting understanding of development and learning supports explanation. The Atlas adds explicit comparison across theories and schools of thought.",
           "occupationCode": "19-3034.00",
           "occupation": "School Psychologists",
           "occupationUrl": "https://www.onetonline.org/link/summary/19-3034.00"
@@ -2056,7 +2121,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 30,
+      "sourceRow": 29,
       "sourceSubdomainDescription": "Core concepts, theories, and disciplines of the learning sciences that covers how people learn"
     },
     {
@@ -2065,7 +2130,7 @@
       "domain": "d005",
       "domainLabel": "Learning Sciences",
       "subdomainId": "s11",
-      "subdomain": "Foundations of how people learn\nOR\nFoundations and processes of learning",
+      "subdomain": "Foundations of learning",
       "subdomainDescription": "Core concepts, theories, and disciplines of the learning sciences that covers how people learn",
       "label": "Explain learning processes in context",
       "statement": "Explain how ilearning processes interact with social, cultural, and environmental conditions to shape learning in a particular setting.",
@@ -2088,10 +2153,10 @@
       "performanceStatements": [
         {
           "id": "le-079-onet-p1",
-          "label": "Case analysis",
-          "statement": "Use an example to explain how a learner characteristic interacts with a condition in the setting and what difference that interaction may make to learning.",
+          "label": "Contextual explanation grounded in learning science",
+          "statement": "Explain how learning processes interact with conditions in a particular setting.",
           "criteria": [
-            "Explain how learner characteristics interact with conditions in a particular setting, and use that explanation to anticipate a plausible difference in learning across learners or settings."
+            "Use an example to explain how learner processes and social, cultural, or environmental conditions could lead to different outcomes."
           ],
           "parent": "le-079",
           "cycleSteps": [
@@ -2101,10 +2166,10 @@
             5
           ],
           "responsibilities": [],
-          "evidence": "Case analysis",
+          "evidence": "Contextual explanation grounded in learning science",
           "taskId": "7567",
           "fit": "Adapted",
-          "mappingBasis": "Applying learning principles to individual differences informs the example. The Atlas adds the influence of context.",
+          "mappingBasis": "The task applies learning principles and individual differences to training. The Atlas emphasizes explanation and the wider settings in which learning occurs.",
           "occupationCode": "19-3032.00",
           "occupation": "Industrial-Organizational Psychologists",
           "occupationUrl": "https://www.onetonline.org/link/summary/19-3032.00"
@@ -2144,7 +2209,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 31,
+      "sourceRow": 30,
       "sourceSubdomainDescription": "Core concepts, theories, and disciplines of the learning sciences that covers how people learn"
     },
     {
@@ -2177,10 +2242,10 @@
       "performanceStatements": [
         {
           "id": "le-038-onet-p1",
-          "label": "Research evidence brief",
-          "statement": "Weigh study quality and conflicting findings to explain which research findings apply to the learning problem and where uncertainty remains.",
+          "label": "Evidence synthesis with applicability judgment",
+          "statement": "Appraise and synthesize research for a design decision.",
           "criteria": [
-            "Compare relevant studies and syntheses, explain how study quality and conflicting findings affect the conclusion, and state where the result may apply to the learning problem."
+            "Compare relevant sources, explain how quality, conflicting findings, and limits on transfer affect the conclusion, and identify an implication for design."
           ],
           "parent": "le-038",
           "cycleSteps": [
@@ -2190,10 +2255,10 @@
             5
           ],
           "responsibilities": [],
-          "evidence": "Research evidence brief",
+          "evidence": "Evidence synthesis with applicability judgment",
           "taskId": "20224",
           "fit": "Adapted",
-          "mappingBasis": "Reviewing literature is the common activity. The Atlas adds judging study quality and applicability.",
+          "mappingBasis": "Reviewing the literature supplies the research activity. Appraisal, synthesis, and translation to design are wider Atlas expectations.",
           "occupationCode": "19-3032.00",
           "occupation": "Industrial-Organizational Psychologists",
           "occupationUrl": "https://www.onetonline.org/link/summary/19-3032.00"
@@ -2233,7 +2298,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 32,
+      "sourceRow": 31,
       "sourceSubdomainDescription": "Moving from evidence to practice: evaluating and synthesizing learning sciences concepts and findings to interpret what the evidence means, then linking theory to practice and making context-appropriate recommendations that apply and adapt the science to learning solution"
     },
     {
@@ -2265,10 +2330,10 @@
       "performanceStatements": [
         {
           "id": "le-030-onet-p1",
-          "label": "Audience-specific briefing",
-          "statement": "Present the relevant finding or decision and its limits in language and formats that help the intended audience decide how to act.",
+          "label": "Audience-tailored briefing or written explanation",
+          "statement": "Communicate technical ideas, findings, or decisions in a form the audience can use.",
           "criteria": [
-            "Present findings and limitations using language and displays that help the intended audience understand what decision the evidence can inform."
+            "Adapt language and format to a named audience and task, and check that recipients understand the decision or action the information supports."
           ],
           "parent": "le-030",
           "cycleSteps": [
@@ -2278,10 +2343,10 @@
           "responsibilities": [
             "lead"
           ],
-          "evidence": "Audience-specific briefing",
+          "evidence": "Audience-tailored briefing or written explanation",
           "taskId": "21829",
-          "fit": "Close",
-          "mappingBasis": "Both concern presenting technical findings in a form that an intended audience can use.",
+          "fit": "Adapted",
+          "mappingBasis": "The task presents analytic results to end users. The Atlas includes ideas, findings, and decisions from across disciplines.",
           "occupationCode": "15-2051.00",
           "occupation": "Data Scientists",
           "occupationUrl": "https://www.onetonline.org/link/summary/15-2051.00"
@@ -2317,7 +2382,7 @@
           "note": "A usable explanation helps people across disciplines act on the shared work."
         }
       ],
-      "sourceRow": 33,
+      "sourceRow": 32,
       "sourceSubdomainDescription": "Exchanging information clearly and purposefully with diverse audiences, translating between technical and non-technical worlds, and building constructive working relationships within and across multidisciplinary teams, including resolving conflict constructively."
     },
     {
@@ -2354,10 +2419,10 @@
       "performanceStatements": [
         {
           "id": "le-031-onet-p1",
-          "label": "Coordination and handoff record",
-          "statement": "Agree with contributors on their responsibilities and handoffs for a shared deliverable, including who will resolve a gap or conflict.",
+          "label": "Collaboration log and handoff agreement",
+          "statement": "Coordinate collaborative work across specialist roles.",
           "criteria": [
-            "Agree on specialist contributions, responsibilities, and handoffs for a shared deliverable, and resolve or escalate a gap with the accountable owner."
+            "Agree on contributions, handoffs, and a shared decision, then show how the team will revisit it if conditions change."
           ],
           "parent": "le-031",
           "cycleSteps": [
@@ -2367,10 +2432,10 @@
           "responsibilities": [
             "lead"
           ],
-          "evidence": "Coordination and handoff record",
+          "evidence": "Collaboration log and handoff agreement",
           "taskId": "21473",
-          "fit": "Close",
-          "mappingBasis": "Coordinating project activities informs the division of work and handoffs.",
+          "fit": "Adapted",
+          "mappingBasis": "Coordinating project activities maps to shared delivery. The Atlas also requires respect for specialist judgment and revisiting decisions together.",
           "occupationCode": "13-1082.00",
           "occupation": "Project Management Specialists",
           "occupationUrl": "https://www.onetonline.org/link/summary/13-1082.00"
@@ -2406,7 +2471,7 @@
           "note": "The shared goal and documented dependencies let specialists coordinate their contributions."
         }
       ],
-      "sourceRow": 34,
+      "sourceRow": 33,
       "sourceSubdomainDescription": "Exchanging information clearly and purposefully with diverse audiences, translating between technical and non-technical worlds, and building constructive working relationships within and across multidisciplinary teams, including resolving conflict constructively."
     },
     {
@@ -2437,10 +2502,10 @@
       "performanceStatements": [
         {
           "id": "le-072-onet-p1",
-          "label": "Decision and reconsideration record",
-          "statement": "Document the rationale for a shared decision with colleagues and the change in evidence or conditions that would prompt reconsideration.",
+          "label": "Problem statement and decision record",
+          "statement": "Use evidence and shared judgment to solve the underlying problem.",
           "criteria": [
-            "Document a decision reached with colleagues, its rationale, and what new evidence or change in conditions would trigger reconsideration."
+            "Describe the problem with colleagues, compare feasible responses and their evidence, and document what would prompt reconsideration."
           ],
           "parent": "le-072",
           "cycleSteps": [
@@ -2451,13 +2516,13 @@
           "responsibilities": [
             "lead"
           ],
-          "evidence": "Decision and reconsideration record",
-          "taskId": "21476",
-          "fit": "Close",
-          "mappingBasis": "Revisiting a project decision is the common activity.",
-          "occupationCode": "13-1082.00",
-          "occupation": "Project Management Specialists",
-          "occupationUrl": "https://www.onetonline.org/link/summary/13-1082.00"
+          "evidence": "Problem statement and decision record",
+          "taskId": "7277",
+          "fit": "Adapted",
+          "mappingBasis": "Developing alternatives from evidence matches the reasoning. The Atlas adds collaborative problem definition and adaptive review.",
+          "occupationCode": "13-1111.00",
+          "occupation": "Management Analysts",
+          "occupationUrl": "https://www.onetonline.org/link/summary/13-1111.00"
         }
       ],
       "primary": {
@@ -2496,7 +2561,7 @@
           "note": "Shared decisions and review conditions help disciplines act together."
         }
       ],
-      "sourceRow": 35,
+      "sourceRow": 34,
       "sourceSubdomainDescription": "Reasoning rigorously about problems and choices, staying solutions-oriented, and adapting as situations change."
     },
     {
@@ -2529,10 +2594,10 @@
       "performanceStatements": [
         {
           "id": "le-034-onet-p1",
-          "label": "Adoption support plan",
-          "statement": "Work with delivery owners to identify the support people need to adopt a change, who will provide it, and what evidence shows whether use is sustained.",
+          "label": "Adoption plan and follow-up check",
+          "statement": "Organize support for people adopting a change in practice.",
           "criteria": [
-            "With delivery owners, identify what people need to adopt a change, assign responsibility for that support, and check whether it is working in practice."
+            "Identify adoption barriers with delivery owners, assign support responsibilities, and check whether the support helps people use the change."
           ],
           "parent": "le-034",
           "cycleSteps": [
@@ -2541,10 +2606,10 @@
           "responsibilities": [
             "lead"
           ],
-          "evidence": "Adoption support plan",
+          "evidence": "Adoption plan and follow-up check",
           "taskId": "7278",
-          "fit": "Close",
-          "mappingBasis": "Both involve working with the people who must sustain a change in practice.",
+          "fit": "Adapted",
+          "mappingBasis": "Consulting staff about whether a new procedure works is a useful comparison. The Atlas also calls for planning and sustaining adoption.",
           "occupationCode": "13-1111.00",
           "occupation": "Management Analysts",
           "occupationUrl": "https://www.onetonline.org/link/summary/13-1111.00"
@@ -2580,7 +2645,7 @@
           "note": "The support plan identifies who needs help to adopt and sustain a change in practice."
         }
       ],
-      "sourceRow": 36,
+      "sourceRow": 35,
       "sourceSubdomainDescription": "Guiding, influencing and empowering people and work toward shared goals with integrity whether or not one holds formal authority; engaging stakeholders and managing expectations and buy-in; leading change; and connecting learning work to organizational strategy and value."
     },
     {
@@ -2612,10 +2677,10 @@
       "performanceStatements": [
         {
           "id": "le-035-onet-p1",
-          "label": "Investment rationale",
-          "statement": "Connect a proposed learning investment to a learner outcome and an organizational priority, explaining relevant trade-offs to the people deciding whether to support it.",
+          "label": "Stakeholder briefing or business-case rationale",
+          "statement": "Explain how a proposed learning investment supports organizational priorities.",
           "criteria": [
-            "Connect a proposed learning investment to a learner outcome and an organizational priority, and explain the trade-offs to stakeholders who decide whether to support it."
+            "Show stakeholders the connection between the learner outcome, organizational goal, and proposed investment, with relevant benefits and costs."
           ],
           "parent": "le-035",
           "cycleSteps": [
@@ -2625,13 +2690,13 @@
           "responsibilities": [
             "lead"
           ],
-          "evidence": "Investment rationale",
-          "taskId": "6873",
-          "fit": "Close",
-          "mappingBasis": "Grant and budget preparation provides a planning example. The Atlas assesses the case for alignment with learning and organizational goals.",
-          "occupationCode": "25-9031.00",
-          "occupation": "Instructional Coordinators",
-          "occupationUrl": "https://www.onetonline.org/link/summary/25-9031.00"
+          "evidence": "Stakeholder briefing or business-case rationale",
+          "taskId": "20476",
+          "fit": "Adapted",
+          "mappingBasis": "Justifying training expenditure covers one element of the case. The Atlas adds learner outcomes and alignment with organizational priorities.",
+          "occupationCode": "13-1151.00",
+          "occupation": "Training and Development Specialists",
+          "occupationUrl": "https://www.onetonline.org/link/summary/13-1151.00"
         }
       ],
       "primary": {
@@ -2664,7 +2729,7 @@
           "note": "Stakeholder agreement on value enables a defensible investment decision."
         }
       ],
-      "sourceRow": 37,
+      "sourceRow": 36,
       "sourceSubdomainDescription": "Guiding, influencing and empowering people and work toward shared goals with integrity whether or not one holds formal authority; engaging stakeholders and managing expectations and buy-in; leading change; and connecting learning work to organizational strategy and value."
     },
     {
@@ -2698,10 +2763,10 @@
       "performanceStatements": [
         {
           "id": "le-037-onet-p1",
-          "label": "Practice update and rationale",
-          "statement": "Document an update to professional practice and justify it with a relevant change in evidence, technology, risks, or obligations.",
+          "label": "Practice-change note and shared resource",
+          "statement": "Use changes in evidence or practice to improve the work and share lessons.",
           "criteria": [
-            "Use a relevant change in evidence, technology, or obligations to justify and document an update to a current professional practice."
+            "Document an update prompted by evidence, tools, risk, or obligations and show how a lesson or resource was shared with peers."
           ],
           "parent": "le-037",
           "cycleSteps": [
@@ -2710,10 +2775,10 @@
           "responsibilities": [
             "lead"
           ],
-          "evidence": "Practice update and rationale",
+          "evidence": "Practice-change note and shared resource",
           "taskId": "93",
-          "fit": "Close",
-          "mappingBasis": "Keeping up with developments supplies the occupational basis for updating practice.",
+          "fit": "Adapted",
+          "mappingBasis": "Reading current sources supports staying current. The Atlas also calls for changing practice and contributing knowledge or standards to the profession.",
           "occupationCode": "13-1151.00",
           "occupation": "Training and Development Specialists",
           "occupationUrl": "https://www.onetonline.org/link/summary/13-1151.00"
@@ -2743,7 +2808,7 @@
           "note": "Maintaining current professional practice supports credible leadership through a change."
         }
       ],
-      "sourceRow": 38,
+      "sourceRow": 37,
       "sourceSubdomainDescription": "Continuously learning to keep every competency current as tools, evidence and regulations change, and contributing to the knowledge and standards of the profession."
     },
     {
@@ -2783,14 +2848,35 @@
       "requiredKnowledge": [],
       "referenceIds": [],
       "specialistIds": [],
-      "performanceStatements": [],
+      "performanceStatements": [
+        {
+          "id": "le-093-onet-p1",
+          "label": "System map with a traced change effect",
+          "statement": "Use a systems perspective to explain the implications of a proposed change.",
+          "criteria": [
+            "Identify relevant components, boundaries, dependencies, and feedback, then trace a consequence across more than one part of the learning system."
+          ],
+          "parent": "le-093",
+          "cycleSteps": [
+            0
+          ],
+          "responsibilities": [],
+          "evidence": "System map with a traced change effect",
+          "taskId": "7385",
+          "fit": "Adapted",
+          "mappingBasis": "Examining relationships among system components provides the analogue. The Atlas includes qualitative boundaries, people, and ripple effects.",
+          "occupationCode": "15-2031.00",
+          "occupation": "Operations Research Analysts",
+          "occupationUrl": "https://www.onetonline.org/link/summary/15-2031.00"
+        }
+      ],
       "domain": "d009",
       "domainLabel": "Systems Engineering",
       "subdomainId": "s16",
       "subdomain": "Systems Thinking",
       "label": "Apply Systems Thinking",
       "statement": "Incorporates a systems perspective, considering how parts interact, define properties and boundaries, and how changes ripple across the learning ecosystem.",
-      "sourceRow": 39,
+      "sourceRow": 38,
       "sourceSubdomainDescription": "Seeing a learning solution as a system of people, technology, data and pedagogy within a context, and reasoning about it analytically.",
       "subdomainDescription": "Seeing a learning solution as a system of people, technology, data and pedagogy within a context, and reasoning about it analytically."
     },
@@ -2801,7 +2887,7 @@
       "domainLabel": "Systems Engineering",
       "subdomainId": "s33",
       "subdomain": "Requirements and Architecture",
-      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.\n\nStructuring the learning solution, balancing its design attributes, and defining how its parts and data connect.",
+      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.",
       "label": "Define the target learner capability",
       "statement": "Specify what learners must be able to do, under what conditions, and to what standard.",
       "ownership": "The learning engineer makes the target observable with people who understand the work and can judge acceptable performance.",
@@ -2824,20 +2910,20 @@
       "performanceStatements": [
         {
           "id": "le-085-onet-p1",
-          "label": "Learner capability specification",
-          "statement": "Use a representative task to specify what learners must do, under what conditions, and what counts as acceptable performance.",
+          "label": "Performance objective with conditions and standard",
+          "statement": "Define a target learner capability as observable performance.",
           "criteria": [
-            "Use a representative task to specify what learners must do, the conditions under which they must do it, and the standard for acceptable performance."
+            "Use a representative task to specify what learners must do, the conditions, and the standard for acceptable performance."
           ],
           "parent": "le-085",
           "cycleSteps": [
             1
           ],
           "responsibilities": [],
-          "evidence": "Learner capability specification",
+          "evidence": "Performance objective with conditions and standard",
           "taskId": "22441",
           "fit": "Close",
-          "mappingBasis": "Defining a performance objective is directly relevant to specifying the capability learners must demonstrate.",
+          "mappingBasis": "Defining instructional or performance objectives directly matches the capability. The Atlas specifies conditions and a performance standard.",
           "occupationCode": "25-9031.00",
           "occupation": "Instructional Coordinators",
           "occupationUrl": "https://www.onetonline.org/link/summary/25-9031.00"
@@ -2871,7 +2957,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 40,
+      "sourceRow": 39,
       "sourceSubdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions."
     },
     {
@@ -2881,7 +2967,7 @@
       "domainLabel": "Systems Engineering",
       "subdomainId": "s33",
       "subdomain": "Requirements and Architecture",
-      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.\n\nStructuring the learning solution, balancing its design attributes, and defining how its parts and data connect.",
+      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.",
       "label": "Define and trace system requirements",
       "statement": "Translate learner capabilities and stakeholder needs into system requirements that can be traced to design decisions, tests, and acceptance criteria.",
       "ownership": "The learning engineer translates learning and stakeholder needs into traceable requirements with the affected disciplines.",
@@ -2903,10 +2989,10 @@
       "performanceStatements": [
         {
           "id": "le-043-onet-p1",
-          "label": "Requirements trace",
-          "statement": "Trace a stakeholder need and a target learner capability through a testable system requirement and design decision to the evidence required for acceptance.",
+          "label": "Requirements trace with acceptance criteria",
+          "statement": "Trace a system requirement from stakeholder need to acceptance evidence.",
           "criteria": [
-            "Link a stakeholder need and a target learner capability to a checkable system requirement, a design decision, and the evidence needed for acceptance."
+            "Link a stakeholder need and learner capability to a testable requirement, a design decision, a verification method, and acceptance criteria."
           ],
           "parent": "le-043",
           "cycleSteps": [
@@ -2914,10 +3000,10 @@
             4
           ],
           "responsibilities": [],
-          "evidence": "Requirements trace",
+          "evidence": "Requirements trace with acceptance criteria",
           "taskId": "21463",
           "fit": "Adapted",
-          "mappingBasis": "Eliciting requirements is common to both. The Atlas adds traceability to verification and acceptance.",
+          "mappingBasis": "Determining stakeholder requirements supplies the starting point. Traceability through design and test is an additional Atlas requirement.",
           "occupationCode": "13-1082.00",
           "occupation": "Project Management Specialists",
           "occupationUrl": "https://www.onetonline.org/link/summary/13-1082.00"
@@ -2945,7 +3031,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 41,
+      "sourceRow": 40,
       "sourceSubdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions."
     },
     {
@@ -2955,7 +3041,7 @@
       "domainLabel": "Systems Engineering",
       "subdomainId": "s33",
       "subdomain": "Requirements and Architecture",
-      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.\n\nStructuring the learning solution, balancing its design attributes, and defining how its parts and data connect.",
+      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.",
       "label": "Evaluate system alternatives",
       "statement": "Compare solution alternatives with an evidence-based trade study covering learning benefit, usability, cost, risk and life-cycle constraints; confirm each can deliver the required capability; and plan where technology is inserted.\n\nCompare feasible system designs with specialists to justify a choice against requirements and constraints across the system's life.",
       "ownership": "The learning engineer interprets trade-offs with specialists who assess technical feasibility and operational cost.",
@@ -2977,23 +3063,23 @@
       "performanceStatements": [
         {
           "id": "le-044-onet-p1",
-          "label": "Trade-off comparison",
-          "statement": "Justify the recommended system design by comparing its fit to requirements and its trade-offs with those of feasible alternatives.",
+          "label": "Trade study with rationale and specialist review",
+          "statement": "Compare feasible system designs with specialists and recommend an alternative.",
           "criteria": [
-            "Compare feasible configurations on requirements, learning benefit, access, risk, resources, and lifecycle constraints, and explain which trade-off supports the recommendation."
+            "Document how each alternative meets required capability and compare learning benefit, usability, cost, risk, and lifecycle constraints to justify the choice."
           ],
           "parent": "le-044",
           "cycleSteps": [
             2
           ],
           "responsibilities": [],
-          "evidence": "Trade-off comparison",
-          "taskId": "3483",
-          "fit": "Close",
-          "mappingBasis": "Evaluating system costs and benefits informs the wider comparison of alternatives.",
-          "occupationCode": "15-1211.00",
-          "occupation": "Computer Systems Analysts",
-          "occupationUrl": "https://www.onetonline.org/link/summary/15-1211.00"
+          "evidence": "Trade study with rationale and specialist review",
+          "taskId": "20735",
+          "fit": "Adapted",
+          "mappingBasis": "Testing alternate designs for feasibility and operating effects supports trade studies. The Atlas adds learner outcomes and the balance of lifecycle constraints.",
+          "occupationCode": "17-2141.00",
+          "occupation": "Mechanical Engineers",
+          "occupationUrl": "https://www.onetonline.org/link/summary/17-2141.00"
         }
       ],
       "primary": {
@@ -3018,8 +3104,72 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 42,
+      "sourceRow": 41,
       "sourceSubdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions."
+    },
+    {
+      "id": "le-096",
+      "reviewId": "R55",
+      "primary": {
+        "kind": "step",
+        "id": 2
+      },
+      "stages": [
+        2
+      ],
+      "responsibilities": [],
+      "primaryNote": "Select tools once the target capability, learner needs, and delivery constraints can inform the choice.",
+      "placementRationale": "Select tools once the target capability, learner needs, and delivery constraints can inform the choice.",
+      "stagePlacements": [
+        {
+          "id": 2,
+          "role": "primary",
+          "note": "Select tools once the target capability, learner needs, and delivery constraints can inform the choice."
+        }
+      ],
+      "responsibilityPlacements": [],
+      "ownership": "The learning engineer justifies fit to learner and delivery needs with delivery owners and draws on technical and accessibility specialists to assess suitability.",
+      "requiredKnowledge": [
+        "Target learner capability and delivery constraints",
+        "Tool fit, accessibility, and interoperability"
+      ],
+      "specialistIds": [
+        "delivery",
+        "technology",
+        "accessibility"
+      ],
+      "referenceIds": [],
+      "performanceStatements": [
+        {
+          "id": "le-096-onet-p1",
+          "label": "Tool comparison with selection rationale",
+          "statement": "Justify a tool choice against learning and delivery requirements.",
+          "criteria": [
+            "Compare credible options against the target capability, learner needs, and delivery constraints, and record why the selected tool is suitable."
+          ],
+          "parent": "le-096",
+          "cycleSteps": [
+            2
+          ],
+          "responsibilities": [],
+          "evidence": "Tool comparison with selection rationale",
+          "taskId": "14677",
+          "fit": "Close",
+          "mappingBasis": "Investigating component suitability for a specified purpose closely matches selection. The Atlas specifies learning and delivery as the selection criteria.",
+          "occupationCode": "15-1299.08",
+          "occupation": "Computer Systems Engineers/Architects",
+          "occupationUrl": "https://www.onetonline.org/link/summary/15-1299.08"
+        }
+      ],
+      "domain": "d009",
+      "domainLabel": "Systems Engineering",
+      "subdomainId": "s33",
+      "subdomain": "Requirements and Architecture",
+      "label": "Select tools",
+      "statement": "Justify the choice of tools by showing how they fit the target capability, learner needs, and delivery constraints.",
+      "sourceRow": 42,
+      "sourceSubdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.",
+      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions."
     },
     {
       "id": "le-049",
@@ -3028,7 +3178,7 @@
       "domainLabel": "Systems Engineering",
       "subdomainId": "s33",
       "subdomain": "Requirements and Architecture",
-      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.\n\nStructuring the learning solution, balancing its design attributes, and defining how its parts and data connect.",
+      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.",
       "label": "Establish ownership for system risks",
       "statement": "Manage project risks with owned learner-outcome, delivery, privacy, accessibility and integration risks with tracked responses.",
       "ownership": "The learning engineer makes ownership explicit with the teams authorized to accept or resolve each risk.",
@@ -3051,10 +3201,10 @@
       "performanceStatements": [
         {
           "id": "le-049-onet-p1",
-          "label": "Risk and escalation record",
-          "statement": "For a material system risk, identify the responsible owner, who may accept or resolve the risk, and the conditions for escalation.",
+          "label": "Owned risk register with tracked responses",
+          "statement": "Assign and track responses to material learning-system risks.",
           "criteria": [
-            "For a material system risk, document the owner, who can accept or resolve it, and the condition that requires escalation."
+            "Maintain a record of the risk, response, owner, acceptance authority, escalation trigger, and current status."
           ],
           "parent": "le-049",
           "cycleSteps": [
@@ -3064,10 +3214,10 @@
           "responsibilities": [
             "responsible"
           ],
-          "evidence": "Risk and escalation record",
+          "evidence": "Owned risk register with tracked responses",
           "taskId": "16151",
           "fit": "Adapted",
-          "mappingBasis": "Assessing risk to choose a response informs the example. The Atlas specifies ownership and decision authority.",
+          "mappingBasis": "Risk assessments and response strategies match part of the task. The Atlas adds explicit ownership and learner, accessibility, privacy, and integration risks.",
           "occupationCode": "15-1299.09",
           "occupation": "Information Technology Project Managers",
           "occupationUrl": "https://www.onetonline.org/link/summary/15-1299.09"
@@ -3107,161 +3257,6 @@
       "sourceSubdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions."
     },
     {
-      "id": "le-094",
-      "reviewId": "R53",
-      "primary": {
-        "kind": "step",
-        "id": 2
-      },
-      "stages": [
-        2,
-        3
-      ],
-      "responsibilities": [],
-      "primaryNote": "Design the learning system’s architecture and the responsibilities of its components.",
-      "placementRationale": "Design the learning system’s architecture and the responsibilities of its components.",
-      "stagePlacements": [
-        {
-          "id": 2,
-          "role": "primary",
-          "note": "Design the learning system’s architecture and the responsibilities of its components."
-        },
-        {
-          "id": 3,
-          "role": "secondary",
-          "note": "Design the learning system’s architecture and the responsibilities of its components."
-        }
-      ],
-      "responsibilityPlacements": [],
-      "ownership": "Role boundaries are pending review for this new competency.",
-      "requiredKnowledge": [],
-      "referenceIds": [],
-      "specialistIds": [],
-      "performanceStatements": [],
-      "domain": "d009",
-      "domainLabel": "Systems Engineering",
-      "subdomainId": "s33",
-      "subdomain": "Requirements and Architecture",
-      "label": "Specify component responsibilities and interfaces",
-      "statement": "Architect the learning solution with documented component responsibilities, dependencies and interface ownership, using a defined architecting strategy, process and analysis techniques.",
-      "sourceRow": 44,
-      "sourceSubdomainDescription": "Structuring the learning solution, balancing its design attributes, and defining how its parts and data connect.",
-      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.\n\nStructuring the learning solution, balancing its design attributes, and defining how its parts and data connect."
-    },
-    {
-      "id": "le-095",
-      "reviewId": "R54",
-      "primary": {
-        "kind": "step",
-        "id": 2
-      },
-      "stages": [
-        2
-      ],
-      "responsibilities": [],
-      "primaryNote": "Weigh design attributes with the people who have the relevant expertise.",
-      "placementRationale": "Weigh design attributes with the people who have the relevant expertise.",
-      "stagePlacements": [
-        {
-          "id": 2,
-          "role": "primary",
-          "note": "Weigh design attributes with the people who have the relevant expertise."
-        }
-      ],
-      "responsibilityPlacements": [],
-      "ownership": "Role boundaries are pending review for this new competency.",
-      "requiredKnowledge": [],
-      "referenceIds": [],
-      "specialistIds": [],
-      "performanceStatements": [],
-      "domain": "d009",
-      "domainLabel": "Systems Engineering",
-      "subdomainId": "s33",
-      "subdomain": "Requirements and Architecture",
-      "label": "Specify component responsibilities and interfaces",
-      "statement": "Select and balance design attributes (for example usability, accessibility, scalability, sustainability and cost) throughout the design process, and engage the right specialists at the right time.\n\nSpecify what each component must do and what information it must exchange with other components.",
-      "sourceRow": 45,
-      "sourceSubdomainDescription": "Structuring the learning solution, balancing its design attributes, and defining how its parts and data connect.",
-      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.\n\nStructuring the learning solution, balancing its design attributes, and defining how its parts and data connect."
-    },
-    {
-      "id": "le-045",
-      "reviewId": "R38",
-      "domain": "d009",
-      "domainLabel": "Systems Engineering",
-      "subdomainId": "s33",
-      "subdomain": "Requirements and Architecture",
-      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.\n\nStructuring the learning solution, balancing its design attributes, and defining how its parts and data connect.",
-      "label": "Specify component responsibilities and interfaces",
-      "statement": "Define and verify interfaces and data and service exchanges between components and systems, with evidence of preserved identity, semantics and required information against a versioned interface contract.",
-      "ownership": "The learning engineer specifies required exchanges with specialists who define and implement technical details.",
-      "requiredKnowledge": [
-        "Component responsibilities",
-        "Interface contracts and interoperability",
-        "Information semantics and failure handling"
-      ],
-      "specialistIds": [
-        "systems",
-        "technology",
-        "data-engineering"
-      ],
-      "referenceIds": [
-        "acm-cs2023",
-        "sfia9",
-        "incose-competency-2",
-        "nasa-hsi-2021"
-      ],
-      "placementRationale": "Interface specifications identify what crosses each boundary and which component is responsible.",
-      "primaryNote": "Interface specifications identify what crosses each boundary and which component is responsible.",
-      "performanceStatements": [
-        {
-          "id": "le-045-onet-p1",
-          "label": "Interface specification",
-          "statement": "Specify with technical specialists what each component exchanges, when it must arrive, and how the recipient will preserve its meaning and source.",
-          "criteria": [
-            "Specify with technical specialists what each component sends and receives, when the exchange happens, and how the receiving component preserves the information’s meaning and source."
-          ],
-          "parent": "le-045",
-          "cycleSteps": [
-            2,
-            3
-          ],
-          "responsibilities": [],
-          "evidence": "Interface specification",
-          "taskId": "3484",
-          "fit": "Close",
-          "mappingBasis": "Specifying system inputs and the distribution of results informs the interface design.",
-          "occupationCode": "15-1211.00",
-          "occupation": "Computer Systems Analysts",
-          "occupationUrl": "https://www.onetonline.org/link/summary/15-1211.00"
-        }
-      ],
-      "primary": {
-        "kind": "step",
-        "id": 3
-      },
-      "stages": [
-        2,
-        3
-      ],
-      "responsibilities": [],
-      "stagePlacements": [
-        {
-          "id": 2,
-          "role": "secondary",
-          "note": "Defining component responsibilities helps determine the system architecture."
-        },
-        {
-          "id": 3,
-          "role": "primary",
-          "note": "Interface specifications identify what crosses each boundary and which component is responsible."
-        }
-      ],
-      "responsibilityPlacements": [],
-      "sourceRow": 46,
-      "sourceSubdomainDescription": "Structuring the learning solution, balancing its design attributes, and defining how its parts and data connect."
-    },
-    {
       "id": "le-041",
       "reviewId": "R35",
       "domain": "d009",
@@ -3292,10 +3287,10 @@
       "performanceStatements": [
         {
           "id": "le-041-onet-p1",
-          "label": "System model and scenario",
-          "statement": "Use a model of the system boundary, actors, interactions, and feedback to explain a predicted effect of change and the assumptions on which it depends.",
+          "label": "Model and prediction-to-observation record",
+          "statement": "Use evidence to assess a model of learning-system behavior.",
           "criteria": [
-            "Represent the system boundary, actors, interactions, and feedback, and use the model to explain a likely consequence of a change and the assumptions behind it."
+            "Show how people, processes, and components interact in the model, compare a prediction with new observations, and record assumptions and limits."
           ],
           "parent": "le-041",
           "cycleSteps": [
@@ -3303,13 +3298,13 @@
             2
           ],
           "responsibilities": [],
-          "evidence": "System model and scenario",
-          "taskId": "3476",
-          "fit": "Close",
-          "mappingBasis": "The source diagrams system goals and operations. Modeling interactions and predicting effects are Atlas extensions.",
-          "occupationCode": "15-1211.00",
-          "occupation": "Computer Systems Analysts",
-          "occupationUrl": "https://www.onetonline.org/link/summary/15-1211.00"
+          "evidence": "Model and prediction-to-observation record",
+          "taskId": "7380",
+          "fit": "Adapted",
+          "mappingBasis": "Testing models and reformulating them as needed maps to validation. The Atlas adds learning-system interactions and explanation of uncertainty and boundaries.",
+          "occupationCode": "15-2031.00",
+          "occupation": "Operations Research Analysts",
+          "occupationUrl": "https://www.onetonline.org/link/summary/15-2031.00"
         }
       ],
       "primary": {
@@ -3334,7 +3329,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 47,
+      "sourceRow": 44,
       "sourceSubdomainDescription": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators."
     },
     {
@@ -3368,10 +3363,10 @@
       "performanceStatements": [
         {
           "id": "le-087-onet-p1",
-          "label": "Rollout and handoff record",
-          "statement": "Carry out an agreed rollout with technical and delivery owners to confirm that the people responsible for ongoing operation can take over the integrated system.",
+          "label": "Rollout plan, readiness evidence, and ownership record",
+          "statement": "Plan and manage the system rollout with its implementation partners.",
           "criteria": [
-            "The rollout record shows that the required operating conditions were in place, each owner completed their part of the rollout, and the people responsible for day-to-day operation confirmed they could run and support the system."
+            "Sequence launch, dissemination, adoption, and sustainment activities, confirm readiness with owners, and track handoffs and operating support."
           ],
           "parent": "le-087",
           "cycleSteps": [
@@ -3380,10 +3375,10 @@
           "responsibilities": [
             "lead"
           ],
-          "evidence": "Rollout and handoff record",
+          "evidence": "Rollout plan, readiness evidence, and ownership record",
           "taskId": "5318",
           "fit": "Adapted",
-          "mappingBasis": "Both coordinate the implementation of a system plan with the people who carry it out. The Atlas adds readiness for learning delivery and confirmation that operational owners can take over.",
+          "mappingBasis": "Coordinating implementation with staff and vendors is a direct analogue for rollout. The Atlas also addresses adoption and support throughout the lifecycle.",
           "occupationCode": "15-1212.00",
           "occupation": "Information Security Analysts",
           "occupationUrl": "https://www.onetonline.org/link/summary/15-1212.00"
@@ -3413,7 +3408,7 @@
           "note": "Technical, delivery, and operational owners coordinate the rollout and acknowledge their responsibilities at handoff."
         }
       ],
-      "sourceRow": 48,
+      "sourceRow": 45,
       "sourceSubdomainDescription": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators."
     },
     {
@@ -3448,10 +3443,10 @@
       "performanceStatements": [
         {
           "id": "le-086-onet-p1",
-          "label": "Integration issue and resolution record",
-          "statement": "Work with component owners to trace an exchange across interfaces, resolve a mismatch in timing, meaning, or responsibility, and check that the recipient gets what is needed to act.",
+          "label": "Integration trace and retest evidence",
+          "statement": "Coordinate and test an information exchange across system components.",
           "criteria": [
-            "Work with component owners to trace an information exchange across interfaces, resolve a mismatch in timing, meaning, or ownership, and confirm the exchange works after the change."
+            "Trace what crosses an interface, resolve a mismatch in timing, meaning, or ownership with component owners, and confirm the exchange works."
           ],
           "parent": "le-086",
           "cycleSteps": [
@@ -3459,10 +3454,10 @@
             4
           ],
           "responsibilities": [],
-          "evidence": "Integration issue and resolution record",
+          "evidence": "Integration trace and retest evidence",
           "taskId": "3468",
           "fit": "Close",
-          "mappingBasis": "Both concern coordinating the connection between systems so information can be used.",
+          "mappingBasis": "Linking systems to share information closely matches the integration task. The Atlas includes delivery and technical ownership and checks usability of the exchange.",
           "occupationCode": "15-1211.00",
           "occupation": "Computer Systems Analysts",
           "occupationUrl": "https://www.onetonline.org/link/summary/15-1211.00"
@@ -3490,7 +3485,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 49,
+      "sourceRow": 46,
       "sourceSubdomainDescription": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators."
     },
     {
@@ -3523,20 +3518,20 @@
       "performanceStatements": [
         {
           "id": "le-046-onet-p1",
-          "label": "Verification evidence and disposition",
-          "statement": "Trace a test result to its system or interface requirement and use the acceptance criteria to decide whether the requirement is met or a discrepancy needs correction and retesting.",
+          "label": "Verification report linked to requirements",
+          "statement": "Judge whether the integrated system meets a specified requirement.",
           "criteria": [
-            "Trace a system or interface test to its specified requirement, judge whether the result meets the acceptance criteria, and record how any discrepancy will be resolved or retested."
+            "Link the result of a system or interface test to a requirement and its acceptance criteria, and record any discrepancy and retest plan."
           ],
           "parent": "le-046",
           "cycleSteps": [
             4
           ],
           "responsibilities": [],
-          "evidence": "Verification evidence and disposition",
+          "evidence": "Verification report linked to requirements",
           "taskId": "14658",
-          "fit": "Close",
-          "mappingBasis": "Checking a system against stated requirements and documenting deviations are related tasks.",
+          "fit": "Adapted",
+          "mappingBasis": "Identifying deviations from standards supports verification. The Atlas makes evidence, interfaces, and acceptance against specific requirements explicit.",
           "occupationCode": "15-1253.00",
           "occupation": "Software Quality Assurance Analysts and Testers",
           "occupationUrl": "https://www.onetonline.org/link/summary/15-1253.00"
@@ -3558,7 +3553,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 50,
+      "sourceRow": 47,
       "sourceSubdomainDescription": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators."
     },
     {
@@ -3592,10 +3587,10 @@
       "performanceStatements": [
         {
           "id": "le-047-onet-p1",
-          "label": "Representative validation record",
-          "statement": "Use evidence from learners and operators performing representative tasks with the integrated system to identify which needs it meets and which remain unmet.",
+          "label": "Representative-use validation report",
+          "statement": "Use evidence from representative settings to judge whether the system meets user needs.",
           "criteria": [
-            "Use representative learners and operators to test the integrated system under realistic conditions, and explain what the results support about meeting their needs in use."
+            "Review realistic trials with learners and operators, explaining which needs were met and what uncertainty remains."
           ],
           "parent": "le-047",
           "cycleSteps": [
@@ -3603,10 +3598,10 @@
             5
           ],
           "responsibilities": [],
-          "evidence": "Representative validation record",
+          "evidence": "Representative-use validation report",
           "taskId": "14660",
           "fit": "Adapted",
-          "mappingBasis": "User testing is the common method. The Atlas adds the judgment about actual learner and operator needs.",
+          "mappingBasis": "Coordinating user testing provides a way to gather evidence. The Atlas requires a judgment about learners' and operators' needs in use.",
           "occupationCode": "15-1253.00",
           "occupation": "Software Quality Assurance Analysts and Testers",
           "occupationUrl": "https://www.onetonline.org/link/summary/15-1253.00"
@@ -3634,7 +3629,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 51,
+      "sourceRow": 48,
       "sourceSubdomainDescription": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators."
     },
     {
@@ -3667,10 +3662,10 @@
       "performanceStatements": [
         {
           "id": "le-064-onet-p1",
-          "label": "Release and rollback decision record",
-          "statement": "Use the effects of a change and retest results to judge whether it meets release criteria and specify when rollback can be initiated and by whom.",
+          "label": "Governance agreement and release decision record",
+          "statement": "Agree on governance and release conditions with system owners.",
           "criteria": [
-            "Use change impacts and retest evidence to document whether release criteria are met and specify who can initiate rollback and under what conditions."
+            "Document decision rights, escalation paths, review points, and release and rollback conditions, then apply them to a proposed change."
           ],
           "parent": "le-064",
           "cycleSteps": [
@@ -3680,10 +3675,10 @@
           "responsibilities": [
             "responsible"
           ],
-          "evidence": "Release and rollback decision record",
+          "evidence": "Governance agreement and release decision record",
           "taskId": "14649",
-          "fit": "Close",
-          "mappingBasis": "Defining release readiness is common to both. The Atlas also specifies rollback authority.",
+          "fit": "Adapted",
+          "mappingBasis": "Release-readiness standards inform the release decision. Role assignments, escalation, and rollback are additional Atlas responsibilities.",
           "occupationCode": "15-1253.00",
           "occupation": "Software Quality Assurance Analysts and Testers",
           "occupationUrl": "https://www.onetonline.org/link/summary/15-1253.00"
@@ -3719,7 +3714,7 @@
           "note": "A decision record identifies who can approve a release and when to reverse it."
         }
       ],
-      "sourceRow": 52,
+      "sourceRow": 49,
       "sourceSubdomainDescription": "Planning and managing the learning capability from design through operation, change and retirement."
     },
     {
@@ -3752,10 +3747,10 @@
       "performanceStatements": [
         {
           "id": "le-048-onet-p1",
-          "label": "Lifecycle and transition plan",
-          "statement": "Plan with operational owners who will support, take over, and retire the system, accounting for costs, dependencies, and risks at each transition.",
+          "label": "Sustainment and retirement plan with change record",
+          "statement": "Plan how the capability will be supported, handed over, and retired.",
           "criteria": [
-            "With operational owners, specify who will support, hand over, and retire the system, and identify the costs, dependencies, and open risks at each transition."
+            "With operational owners, record lifecycle dependencies, costs, responsibilities, versioned change records, and the transition and retirement conditions."
           ],
           "parent": "le-048",
           "cycleSteps": [
@@ -3765,13 +3760,13 @@
           "responsibilities": [
             "lead"
           ],
-          "evidence": "Lifecycle and transition plan",
-          "taskId": "16170",
+          "evidence": "Sustainment and retirement plan with change record",
+          "taskId": "8951",
           "fit": "Adapted",
-          "mappingBasis": "Project planning provides an analogy for the Atlas focus on ongoing operation and retirement.",
-          "occupationCode": "15-1299.09",
-          "occupation": "Information Technology Project Managers",
-          "occupationUrl": "https://www.onetonline.org/link/summary/15-1299.09"
+          "mappingBasis": "Product-lifecycle logistics and obsolescence are useful parallels. The Atlas adds learning capability continuity, configuration records, and planned retirement.",
+          "occupationCode": "13-1081.00",
+          "occupation": "Logisticians",
+          "occupationUrl": "https://www.onetonline.org/link/summary/13-1081.00"
         }
       ],
       "primary": {
@@ -3804,7 +3799,7 @@
           "note": "Transitions require agreement on who takes over and what support they can provide."
         }
       ],
-      "sourceRow": 53,
+      "sourceRow": 50,
       "sourceSubdomainDescription": "Planning and managing the learning capability from design through operation, change and retirement."
     }
   ],
@@ -4552,34 +4547,6 @@
       ]
     },
     {
-      "a": "le-044",
-      "b": "le-045",
-      "relation": "support",
-      "note": "The selected system design and its trade-offs constrain component boundaries and the exchanges to specify.",
-      "scopeNote": "When moving from a system alternative to component definition.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R36",
-        "R38"
-      ]
-    },
-    {
-      "a": "le-043",
-      "b": "le-045",
-      "relation": "support",
-      "note": "Requirement traces identify which functions and information exchanges each component must support.",
-      "scopeNote": "When requirements allocate responsibilities across components.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R37",
-        "R38"
-      ]
-    },
-    {
       "a": "le-043",
       "b": "le-046",
       "relation": "prerequisite",
@@ -4605,34 +4572,6 @@
       "sourceRows": [
         "R37",
         "R40"
-      ]
-    },
-    {
-      "a": "le-045",
-      "b": "le-086",
-      "relation": "prerequisite",
-      "note": "The responsible endpoints and intended meaning of the exchange must be specified before judging that the planned connection works.",
-      "scopeNote": "Only for a planned exchange between independently defined components or owners.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R38",
-        "R45"
-      ]
-    },
-    {
-      "a": "le-045",
-      "b": "le-046",
-      "relation": "prerequisite",
-      "note": "The particular interface contract supplies the expected behavior against which its test evidence is judged.",
-      "scopeNote": "Only for verification of conformity to a specified interface contract.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R38",
-        "R39"
       ]
     },
     {
@@ -4830,6 +4769,34 @@
         "R05",
         "R46"
       ]
+    },
+    {
+      "a": "le-085",
+      "b": "le-096",
+      "relation": "support",
+      "note": "The target learner capability gives the team a concrete criterion for judging tool fit.",
+      "scopeNote": "When a tool is selected to support practice, feedback, assessment, or delivery.",
+      "status": "Editorial mapping awaiting practitioner review",
+      "direction": "source-to-target",
+      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
+      "sourceRows": [
+        "R44",
+        "R55"
+      ]
+    },
+    {
+      "a": "le-051",
+      "b": "le-096",
+      "relation": "support",
+      "note": "Needs and context analysis identifies learner needs and delivery conditions that tool choices must address.",
+      "scopeNote": "When learner needs or local delivery conditions affect tool selection.",
+      "status": "Editorial mapping awaiting practitioner review",
+      "direction": "source-to-target",
+      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
+      "sourceRows": [
+        "R01",
+        "R55"
+      ]
     }
   ],
   "specialists": [
@@ -4885,6 +4852,7 @@
         "le-034",
         "le-035",
         "le-085",
+        "le-096",
         "le-087",
         "le-086",
         "le-047",
@@ -4968,8 +4936,7 @@
       ],
       "competencyIds": [
         "le-068",
-        "le-019",
-        "le-045"
+        "le-019"
       ]
     },
     {
@@ -4996,7 +4963,8 @@
       ],
       "competencyIds": [
         "le-076",
-        "le-022"
+        "le-022",
+        "le-096"
       ]
     },
     {
@@ -5033,7 +5001,7 @@
         "le-031",
         "le-037",
         "le-044",
-        "le-045",
+        "le-096",
         "le-087",
         "le-086",
         "le-046",
@@ -5053,7 +5021,6 @@
         "le-043",
         "le-044",
         "le-049",
-        "le-045",
         "le-041",
         "le-087",
         "le-086",
@@ -5403,7 +5370,6 @@
       "ids": [
         "le-081",
         "le-019",
-        "le-045",
         "le-041",
         "le-086",
         "le-046"
@@ -5479,7 +5445,6 @@
         "le-068",
         "le-031",
         "le-049",
-        "le-045",
         "le-087",
         "le-086",
         "le-064",
@@ -5510,7 +5475,6 @@
         "le-043",
         "le-044",
         "le-049",
-        "le-045",
         "le-041",
         "le-087",
         "le-086",
@@ -5542,7 +5506,6 @@
         "le-002",
         "le-082",
         "le-005",
-        "le-045",
         "le-041",
         "le-086",
         "le-047"
@@ -5613,6 +5576,20 @@
       "url": "https://www.onetonline.org/link/summary/13-1151.00"
     },
     {
+      "id": "102",
+      "code": "13-1151.00",
+      "occupation": "Training and Development Specialists",
+      "statement": "Develop alternative training methods if expected improvements are not seen.",
+      "url": "https://www.onetonline.org/link/summary/13-1151.00"
+    },
+    {
+      "id": "1780",
+      "code": "27-3041.00",
+      "occupation": "Editors",
+      "statement": "Verify facts, dates, and statistics, using standard reference sources.",
+      "url": "https://www.onetonline.org/link/summary/27-3041.00"
+    },
+    {
       "id": "3468",
       "code": "15-1211.00",
       "occupation": "Computer Systems Analysts",
@@ -5624,27 +5601,6 @@
       "code": "15-1211.00",
       "occupation": "Computer Systems Analysts",
       "statement": "Assess the usefulness of pre-developed application packages and adapt them to a user environment.",
-      "url": "https://www.onetonline.org/link/summary/15-1211.00"
-    },
-    {
-      "id": "3476",
-      "code": "15-1211.00",
-      "occupation": "Computer Systems Analysts",
-      "statement": "Define the goals of the system and devise flow charts and diagrams describing logical operational steps of programs.",
-      "url": "https://www.onetonline.org/link/summary/15-1211.00"
-    },
-    {
-      "id": "3483",
-      "code": "15-1211.00",
-      "occupation": "Computer Systems Analysts",
-      "statement": "Prepare cost-benefit and return-on-investment analyses to aid in decisions on system implementation.",
-      "url": "https://www.onetonline.org/link/summary/15-1211.00"
-    },
-    {
-      "id": "3484",
-      "code": "15-1211.00",
-      "occupation": "Computer Systems Analysts",
-      "statement": "Specify inputs accessed by the system and plan the distribution and use of the results.",
       "url": "https://www.onetonline.org/link/summary/15-1211.00"
     },
     {
@@ -5676,11 +5632,11 @@
       "url": "https://www.onetonline.org/link/summary/25-9031.00"
     },
     {
-      "id": "6873",
-      "code": "25-9031.00",
-      "occupation": "Instructional Coordinators",
-      "statement": "Prepare grant proposals, budgets, and program policies and goals or assist in their preparation.",
-      "url": "https://www.onetonline.org/link/summary/25-9031.00"
+      "id": "7277",
+      "code": "13-1111.00",
+      "occupation": "Management Analysts",
+      "statement": "Analyze data gathered and develop solutions or alternative methods of proceeding.",
+      "url": "https://www.onetonline.org/link/summary/13-1111.00"
     },
     {
       "id": "7278",
@@ -5690,6 +5646,20 @@
       "url": "https://www.onetonline.org/link/summary/13-1111.00"
     },
     {
+      "id": "7380",
+      "code": "15-2031.00",
+      "occupation": "Operations Research Analysts",
+      "statement": "Perform validation and testing of models to ensure adequacy, and reformulate models, as necessary.",
+      "url": "https://www.onetonline.org/link/summary/15-2031.00"
+    },
+    {
+      "id": "7385",
+      "code": "15-2031.00",
+      "occupation": "Operations Research Analysts",
+      "statement": "Break systems into their components, assign numerical values to each component, and examine the mathematical relationships between them.",
+      "url": "https://www.onetonline.org/link/summary/15-2031.00"
+    },
+    {
       "id": "7567",
       "code": "19-3032.00",
       "occupation": "Industrial-Organizational Psychologists",
@@ -5697,11 +5667,25 @@
       "url": "https://www.onetonline.org/link/summary/19-3032.00"
     },
     {
-      "id": "12953",
-      "code": "19-4061.00",
-      "occupation": "Social Science Research Assistants",
-      "statement": "Provide assistance with the preparation of project-related reports, manuscripts, and presentations.",
-      "url": "https://www.onetonline.org/link/summary/19-4061.00"
+      "id": "8951",
+      "code": "13-1081.00",
+      "occupation": "Logisticians",
+      "statement": "Manage the logistical aspects of product life cycles, including coordination or provisioning of samples, and the minimization of obsolescence.",
+      "url": "https://www.onetonline.org/link/summary/13-1081.00"
+    },
+    {
+      "id": "10869",
+      "code": "13-1041.03",
+      "occupation": "Equal Opportunity Representatives and Officers",
+      "statement": "Coordinate, monitor, or revise complaint procedures to ensure timely processing and review of complaints.",
+      "url": "https://www.onetonline.org/link/summary/13-1041.03"
+    },
+    {
+      "id": "10870",
+      "code": "13-1041.03",
+      "occupation": "Equal Opportunity Representatives and Officers",
+      "statement": "Prepare reports of selection, survey, or other statistics and recommendations for corrective action.",
+      "url": "https://www.onetonline.org/link/summary/13-1041.03"
     },
     {
       "id": "12954",
@@ -5732,6 +5716,20 @@
       "url": "https://www.onetonline.org/link/summary/15-1253.00"
     },
     {
+      "id": "14675",
+      "code": "15-1299.08",
+      "occupation": "Computer Systems Engineers/Architects",
+      "statement": "Monitor system operation to detect potential problems.",
+      "url": "https://www.onetonline.org/link/summary/15-1299.08"
+    },
+    {
+      "id": "14677",
+      "code": "15-1299.08",
+      "occupation": "Computer Systems Engineers/Architects",
+      "statement": "Investigate system component suitability for specified purposes, and make recommendations regarding component use.",
+      "url": "https://www.onetonline.org/link/summary/15-1299.08"
+    },
+    {
       "id": "16151",
       "code": "15-1299.09",
       "occupation": "Information Technology Project Managers",
@@ -5746,17 +5744,24 @@
       "url": "https://www.onetonline.org/link/summary/15-1299.09"
     },
     {
-      "id": "16170",
-      "code": "15-1299.09",
-      "occupation": "Information Technology Project Managers",
-      "statement": "Develop or update project plans for information technology projects including information such as project objectives, technologies, systems, information specifications, schedules, funding, and staffing.",
-      "url": "https://www.onetonline.org/link/summary/15-1299.09"
-    },
-    {
       "id": "16386",
       "code": "17-2112.01",
       "occupation": "Human Factors Engineers and Ergonomists",
       "statement": "Establish system operating or training requirements to ensure optimized human-machine interfaces.",
+      "url": "https://www.onetonline.org/link/summary/17-2112.01"
+    },
+    {
+      "id": "16391",
+      "code": "17-2112.01",
+      "occupation": "Human Factors Engineers and Ergonomists",
+      "statement": "Conduct research to evaluate potential solutions related to changes in equipment design, procedures, manpower, personnel, or training.",
+      "url": "https://www.onetonline.org/link/summary/17-2112.01"
+    },
+    {
+      "id": "16396",
+      "code": "17-2112.01",
+      "occupation": "Human Factors Engineers and Ergonomists",
+      "statement": "Advocate for end users in collaboration with other professionals, including engineers, designers, managers, or customers.",
       "url": "https://www.onetonline.org/link/summary/17-2112.01"
     },
     {
@@ -5774,18 +5779,25 @@
       "url": "https://www.onetonline.org/link/summary/13-1151.00"
     },
     {
-      "id": "21451",
-      "code": "13-1041.00",
-      "occupation": "Compliance Officers",
-      "statement": "Confer with or interview officials, technical or professional specialists, or applicants to obtain information or to clarify facts relevant to licensing decisions.",
-      "url": "https://www.onetonline.org/link/summary/13-1041.00"
+      "id": "20476",
+      "code": "13-1151.00",
+      "occupation": "Training and Development Specialists",
+      "statement": "Monitor training costs and prepare budget reports to justify expenditures.",
+      "url": "https://www.onetonline.org/link/summary/13-1151.00"
     },
     {
-      "id": "21457",
-      "code": "13-1041.00",
-      "occupation": "Compliance Officers",
-      "statement": "Prepare correspondence to inform concerned parties of licensing decisions or appeals processes.",
-      "url": "https://www.onetonline.org/link/summary/13-1041.00"
+      "id": "20735",
+      "code": "17-2141.00",
+      "occupation": "Mechanical Engineers",
+      "statement": "Develop or test models of alternate designs or processing methods to assess feasibility, sustainability, operating condition effects, potential new applications, or necessity of modification.",
+      "url": "https://www.onetonline.org/link/summary/17-2141.00"
+    },
+    {
+      "id": "21142",
+      "code": "19-5011.00",
+      "occupation": "Occupational Health and Safety Specialists",
+      "statement": "Analyze incident data to identify trends in injuries, illnesses, accidents, or other hazards.",
+      "url": "https://www.onetonline.org/link/summary/19-5011.00"
     },
     {
       "id": "21461",
@@ -5809,24 +5821,17 @@
       "url": "https://www.onetonline.org/link/summary/13-1082.00"
     },
     {
-      "id": "21476",
-      "code": "13-1082.00",
-      "occupation": "Project Management Specialists",
-      "statement": "Propose, review, or approve modifications to project plans.",
-      "url": "https://www.onetonline.org/link/summary/13-1082.00"
-    },
-    {
-      "id": "21653",
-      "code": "15-1243.00",
-      "occupation": "Database Architects",
-      "statement": "Develop methods for integrating different products so they work properly together, such as customizing commercial databases to fit specific needs.",
-      "url": "https://www.onetonline.org/link/summary/15-1243.00"
-    },
-    {
-      "id": "21825",
+      "id": "21826",
       "code": "15-2051.00",
       "occupation": "Data Scientists",
-      "statement": "Apply sampling techniques to determine groups to be surveyed or use complete enumeration methods.",
+      "statement": "Clean and manipulate raw data using statistical software.",
+      "url": "https://www.onetonline.org/link/summary/15-2051.00"
+    },
+    {
+      "id": "21827",
+      "code": "15-2051.00",
+      "occupation": "Data Scientists",
+      "statement": "Compare models using statistical performance metrics, such as loss functions or proportion of explained variance.",
       "url": "https://www.onetonline.org/link/summary/15-2051.00"
     },
     {
@@ -5837,10 +5842,10 @@
       "url": "https://www.onetonline.org/link/summary/15-2051.00"
     },
     {
-      "id": "21831",
+      "id": "21830",
       "code": "15-2051.00",
       "occupation": "Data Scientists",
-      "statement": "Identify business problems or management objectives that can be addressed through data analysis.",
+      "statement": "Design surveys, opinion polls, or other instruments to collect data.",
       "url": "https://www.onetonline.org/link/summary/15-2051.00"
     },
     {
@@ -5849,6 +5854,13 @@
       "occupation": "Data Scientists",
       "statement": "Identify relationships and trends or any factors that could affect the results of research.",
       "url": "https://www.onetonline.org/link/summary/15-2051.00"
+    },
+    {
+      "id": "22439",
+      "code": "25-9031.00",
+      "occupation": "Instructional Coordinators",
+      "statement": "Assess effectiveness and efficiency of instruction according to ease of instructional technology use and student learning, knowledge transfer, and satisfaction.",
+      "url": "https://www.onetonline.org/link/summary/25-9031.00"
     },
     {
       "id": "22440",
@@ -5870,19 +5882,12 @@
       "occupation": "Instructional Coordinators",
       "statement": "Develop instructional materials, such as lesson plans, handouts, or examinations.",
       "url": "https://www.onetonline.org/link/summary/25-9031.00"
-    },
-    {
-      "id": "22451",
-      "code": "25-9031.00",
-      "occupation": "Instructional Coordinators",
-      "statement": "Recommend changes to curricula or delivery methods, based on information such as instructional effectiveness data, current or future performance requirements, feasibility, and costs.",
-      "url": "https://www.onetonline.org/link/summary/25-9031.00"
     }
   ],
   "sources": [
     {
       "title": "competencies-1208.xlsx",
-      "note": "The Summary worksheet supplies domains, subdomains, titles and competency statements. Worksheet row numbers identify the wording source. Existing evidence and O*NET mappings are supplemental Atlas records."
+      "note": "The final December 8 Summary worksheet supplies the seven domains, subdomains, titles, and 45 competency statements. Source row numbers identify the wording. The Atlas records performance criteria and occupational mappings separately."
     },
     {
       "title": "From Parts to Purpose: A Systems Approach to Learning Engineering",
@@ -5890,7 +5895,7 @@
     },
     {
       "title": "IEEE 1484.20.2-2022 · Recommended Practice for Defining Competencies",
-      "note": "The editorial review used clauses 3.2 and 3.4 to examine the action, its object, the expected outcome, and compound statements. The matrix uses one sentence per competency as an editorial convention. Practitioner validation is a separate step.",
+      "note": "Clauses 3.2 and 3.4 informed earlier reviews of the action, object, and expected outcome. The December 8 matrix preserves the supplied workbook wording, including alternatives and compound statements awaiting editorial review.",
       "url": "https://standards.ieee.org/ieee/1484.20.2/10743/"
     },
     {
@@ -5900,7 +5905,7 @@
     },
     {
       "title": "O*NET Database 30.1 · Task Statements and Occupation Data",
-      "note": "The U.S. Department of Labor, Employment and Training Administration publishes O*NET data under CC BY 4.0. Source task wording is reproduced with attribution. Each Atlas performance statement and criterion adapts a task to learning engineering and records the rationale for the mapping.",
+      "note": "The U.S. Department of Labor, Employment and Training Administration publishes O*NET data under CC BY 4.0. Each of the 45 competencies has a reviewed task comparison, performance criterion, evidence example, and a rationale that distinguishes close matches from adaptations. Source task wording is reproduced with attribution.",
       "url": "https://www.onetcenter.org/dl_files/database/db_30_1_text.zip"
     },
     {
@@ -5912,6 +5917,6 @@
   "competencySource": {
     "file": "competencies-1208.xlsx",
     "sheet": "Summary",
-    "sha256": "fed419c8b5e79a9dc59ec3540f6e6b4d11ae824ea88b8314e602de793de7b3ff"
+    "sha256": "e2ea1b6306bea8857ff69da6d56a5845f93deeb5ad4106e5ecb0270682d5fddb"
   }
 }

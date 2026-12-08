@@ -13,7 +13,7 @@
       "@id": "https://standards.ieee.org/ieee/1484.20.2/10743/",
       "dct:description": {
         "@language": "en",
-        "@value": "The editorial review used clauses 3.2 and 3.4 to examine the action, its object, the expected outcome, and compound statements. The matrix uses one sentence per competency as an editorial convention. Practitioner validation is a separate step."
+        "@value": "Clauses 3.2 and 3.4 informed earlier reviews of the action, object, and expected outcome. The December 8 matrix preserves the supplied workbook wording, including alternatives and compound statements awaiting editorial review."
       },
       "dct:title": {
         "@language": "en",
@@ -35,7 +35,7 @@
       "@id": "https://www.onetcenter.org/dl_files/database/db_30_1_text.zip",
       "dct:description": {
         "@language": "en",
-        "@value": "The U.S. Department of Labor, Employment and Training Administration publishes O*NET data under CC BY 4.0. Source task wording is reproduced with attribution. Each Atlas performance statement and criterion adapts a task to learning engineering and records the rationale for the mapping."
+        "@value": "The U.S. Department of Labor, Employment and Training Administration publishes O*NET data under CC BY 4.0. Each of the 45 competencies has a reviewed task comparison, performance criterion, evidence example, and a rationale that distinguishes close matches from adaptations. Source task wording is reproduced with attribution."
       },
       "dct:title": {
         "@language": "en",
@@ -405,6 +405,9 @@
           "@id": "le:cycle-mapping/le-005-stage-5"
         }
       ],
+      "le:hasPerformanceStatement": {
+        "@id": "le:performance/le-005-onet-p1"
+      },
       "le:inDomain": {
         "@id": "le:domain/d001"
       },
@@ -2384,14 +2387,9 @@
           "@id": "le:competency/le-085"
         }
       ],
-      "le:supports": [
-        {
-          "@id": "le:competency/le-045"
-        },
-        {
-          "@id": "le:competency/le-047"
-        }
-      ],
+      "le:supports": {
+        "@id": "le:competency/le-047"
+      },
       "rdfs:label": {
         "@language": "en",
         "@value": "Define and trace system requirements"
@@ -2497,9 +2495,6 @@
           "@id": "le:competency/le-072"
         }
       ],
-      "le:supports": {
-        "@id": "le:competency/le-045"
-      },
       "rdfs:label": {
         "@language": "en",
         "@value": "Evaluate system alternatives"
@@ -2513,127 +2508,6 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Evaluate system alternatives"
-      }
-    },
-    {
-      "@id": "le:competency/le-045",
-      "@type": [
-        "le:Competency",
-        "skos:Concept"
-      ],
-      "dct:identifier": "le-045",
-      "le:appliedAt": [
-        {
-          "@id": "le:stage/2"
-        },
-        {
-          "@id": "le:stage/3"
-        }
-      ],
-      "le:consultsReference": [
-        {
-          "@id": "le:reference/acm-cs2023"
-        },
-        {
-          "@id": "le:reference/incose-competency-2"
-        },
-        {
-          "@id": "le:reference/nasa-hsi-2021"
-        },
-        {
-          "@id": "le:reference/sfia9"
-        }
-      ],
-      "le:consultsSpecialist": [
-        {
-          "@id": "le:specialist/data-engineering"
-        },
-        {
-          "@id": "le:specialist/systems"
-        },
-        {
-          "@id": "le:specialist/technology"
-        }
-      ],
-      "le:hasCycleMapping": [
-        {
-          "@id": "le:cycle-mapping/le-045-stage-2"
-        },
-        {
-          "@id": "le:cycle-mapping/le-045-stage-3"
-        }
-      ],
-      "le:hasPerformanceStatement": {
-        "@id": "le:performance/le-045-onet-p1"
-      },
-      "le:inDomain": {
-        "@id": "le:domain/d009"
-      },
-      "le:inSubdomain": {
-        "@id": "le:subdomain/s33"
-      },
-      "le:ownership": {
-        "@language": "en",
-        "@value": "The learning engineer specifies required exchanges with specialists who define and implement technical details."
-      },
-      "le:placementRationale": {
-        "@language": "en",
-        "@value": "Interface specifications identify what crosses each boundary and which component is responsible."
-      },
-      "le:primaryPlacement": {
-        "@id": "le:stage/3"
-      },
-      "le:requiredKnowledge": [
-        {
-          "@language": "en",
-          "@value": "Component responsibilities"
-        },
-        {
-          "@language": "en",
-          "@value": "Information semantics and failure handling"
-        },
-        {
-          "@language": "en",
-          "@value": "Interface contracts and interoperability"
-        }
-      ],
-      "le:reviewId": "R38",
-      "le:scopedPrerequisiteFor": [
-        {
-          "@id": "le:competency/le-046"
-        },
-        {
-          "@id": "le:competency/le-086"
-        }
-      ],
-      "le:secondaryStep": {
-        "@id": "le:stage/2"
-      },
-      "le:statement": {
-        "@language": "en",
-        "@value": "Define and verify interfaces and data and service exchanges between components and systems, with evidence of preserved identity, semantics and required information against a versioned interface contract."
-      },
-      "le:supportedBy": [
-        {
-          "@id": "le:competency/le-043"
-        },
-        {
-          "@id": "le:competency/le-044"
-        }
-      ],
-      "rdfs:label": {
-        "@language": "en",
-        "@value": "Specify component responsibilities and interfaces"
-      },
-      "skos:broader": {
-        "@id": "le:subdomain/s33"
-      },
-      "skos:inScheme": {
-        "@id": "le:scheme"
-      },
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Specify component responsibilities and interfaces"
       }
     },
     {
@@ -2671,14 +2545,9 @@
       "le:hasPerformanceStatement": {
         "@id": "le:performance/le-046-onet-p1"
       },
-      "le:hasScopedPrerequisite": [
-        {
-          "@id": "le:competency/le-043"
-        },
-        {
-          "@id": "le:competency/le-045"
-        }
-      ],
+      "le:hasScopedPrerequisite": {
+        "@id": "le:competency/le-043"
+      },
       "le:inDomain": {
         "@id": "le:domain/d009"
       },
@@ -3204,6 +3073,9 @@
         },
         {
           "@id": "le:competency/le-085"
+        },
+        {
+          "@id": "le:competency/le-096"
         }
       ],
       "rdfs:label": {
@@ -3853,7 +3725,7 @@
         "@id": "le:domain/d003"
       },
       "le:inSubdomain": {
-        "@id": "le:subdomain/s21"
+        "@id": "le:subdomain/s35"
       },
       "le:ownership": {
         "@language": "en",
@@ -3899,7 +3771,7 @@
         "@value": "Develop learning solution"
       },
       "skos:broader": {
-        "@id": "le:subdomain/s21"
+        "@id": "le:subdomain/s35"
       },
       "skos:inScheme": {
         "@id": "le:scheme"
@@ -3961,7 +3833,7 @@
         "@id": "le:domain/d003"
       },
       "le:inSubdomain": {
-        "@id": "le:subdomain/s21"
+        "@id": "le:subdomain/s35"
       },
       "le:ownership": {
         "@language": "en",
@@ -4023,7 +3895,7 @@
         "@value": "Deliver learning"
       },
       "skos:broader": {
-        "@id": "le:subdomain/s21"
+        "@id": "le:subdomain/s35"
       },
       "skos:inScheme": {
         "@id": "le:scheme"
@@ -4696,6 +4568,9 @@
         },
         {
           "@id": "le:competency/le-047"
+        },
+        {
+          "@id": "le:competency/le-096"
         }
       ],
       "rdfs:label": {
@@ -4763,9 +4638,6 @@
       ],
       "le:hasPerformanceStatement": {
         "@id": "le:performance/le-086-onet-p1"
-      },
-      "le:hasScopedPrerequisite": {
-        "@id": "le:competency/le-045"
       },
       "le:inDomain": {
         "@id": "le:domain/d009"
@@ -4989,6 +4861,9 @@
           "@id": "le:cycle-mapping/le-088-stage-5"
         }
       ],
+      "le:hasPerformanceStatement": {
+        "@id": "le:performance/le-088-onet-p1"
+      },
       "le:inDomain": {
         "@id": "le:domain/d001"
       },
@@ -5044,6 +4919,9 @@
       },
       "le:hasCycleMapping": {
         "@id": "le:cycle-mapping/le-089-stage-5"
+      },
+      "le:hasPerformanceStatement": {
+        "@id": "le:performance/le-089-onet-p1"
       },
       "le:inDomain": {
         "@id": "le:domain/d001"
@@ -5105,6 +4983,9 @@
           "@id": "le:cycle-mapping/le-090-stage-5"
         }
       ],
+      "le:hasPerformanceStatement": {
+        "@id": "le:performance/le-090-onet-p1"
+      },
       "le:inDomain": {
         "@id": "le:domain/d002"
       },
@@ -5146,78 +5027,6 @@
       }
     },
     {
-      "@id": "le:competency/le-091",
-      "@type": [
-        "le:Competency",
-        "skos:Concept"
-      ],
-      "dct:identifier": "le-091",
-      "le:appliedAt": [
-        {
-          "@id": "le:stage/4"
-        },
-        {
-          "@id": "le:stage/5"
-        }
-      ],
-      "le:contributesToResponsibility": {
-        "@id": "le:responsibility/lead"
-      },
-      "le:hasCycleMapping": [
-        {
-          "@id": "le:cycle-mapping/le-091-responsibility-lead"
-        },
-        {
-          "@id": "le:cycle-mapping/le-091-stage-4"
-        },
-        {
-          "@id": "le:cycle-mapping/le-091-stage-5"
-        }
-      ],
-      "le:inDomain": {
-        "@id": "le:domain/d002"
-      },
-      "le:inSubdomain": {
-        "@id": "le:subdomain/s04"
-      },
-      "le:ownership": {
-        "@language": "en",
-        "@value": "Role boundaries are pending review for this new competency."
-      },
-      "le:placementRationale": {
-        "@language": "en",
-        "@value": "Communicate how analysis informs the team’s decision and its next action."
-      },
-      "le:primaryPlacement": {
-        "@id": "le:stage/5"
-      },
-      "le:reviewId": "R50",
-      "le:secondaryResponsibility": {
-        "@id": "le:responsibility/lead"
-      },
-      "le:secondaryStep": {
-        "@id": "le:stage/4"
-      },
-      "le:statement": {
-        "@language": "en",
-        "@value": "Communicate how data findings  used to inform decisions and  actions"
-      },
-      "rdfs:label": {
-        "@language": "en",
-        "@value": "Communicate how data Informs decisions and actions"
-      },
-      "skos:broader": {
-        "@id": "le:subdomain/s04"
-      },
-      "skos:inScheme": {
-        "@id": "le:scheme"
-      },
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Communicate how data Informs decisions and actions"
-      }
-    },
-    {
       "@id": "le:competency/le-092",
       "@type": [
         "le:Competency",
@@ -5229,6 +5038,9 @@
       },
       "le:hasCycleMapping": {
         "@id": "le:cycle-mapping/le-092-stage-5"
+      },
+      "le:hasPerformanceStatement": {
+        "@id": "le:performance/le-092-onet-p1"
       },
       "le:inDomain": {
         "@id": "le:domain/d003"
@@ -5296,6 +5108,9 @@
           "@id": "le:cycle-mapping/le-093-stage-2"
         }
       ],
+      "le:hasPerformanceStatement": {
+        "@id": "le:performance/le-093-onet-p1"
+      },
       "le:inDomain": {
         "@id": "le:domain/d009"
       },
@@ -5342,80 +5157,31 @@
       }
     },
     {
-      "@id": "le:competency/le-094",
+      "@id": "le:competency/le-096",
       "@type": [
         "le:Competency",
         "skos:Concept"
       ],
-      "dct:identifier": "le-094",
-      "le:appliedAt": [
-        {
-          "@id": "le:stage/2"
-        },
-        {
-          "@id": "le:stage/3"
-        }
-      ],
-      "le:hasCycleMapping": [
-        {
-          "@id": "le:cycle-mapping/le-094-stage-2"
-        },
-        {
-          "@id": "le:cycle-mapping/le-094-stage-3"
-        }
-      ],
-      "le:inDomain": {
-        "@id": "le:domain/d009"
-      },
-      "le:inSubdomain": {
-        "@id": "le:subdomain/s33"
-      },
-      "le:ownership": {
-        "@language": "en",
-        "@value": "Role boundaries are pending review for this new competency."
-      },
-      "le:placementRationale": {
-        "@language": "en",
-        "@value": "Design the learning system’s architecture and the responsibilities of its components."
-      },
-      "le:primaryPlacement": {
-        "@id": "le:stage/2"
-      },
-      "le:reviewId": "R53",
-      "le:secondaryStep": {
-        "@id": "le:stage/3"
-      },
-      "le:statement": {
-        "@language": "en",
-        "@value": "Architect the learning solution with documented component responsibilities, dependencies and interface ownership, using a defined architecting strategy, process and analysis techniques."
-      },
-      "rdfs:label": {
-        "@language": "en",
-        "@value": "Specify component responsibilities and interfaces"
-      },
-      "skos:broader": {
-        "@id": "le:subdomain/s33"
-      },
-      "skos:inScheme": {
-        "@id": "le:scheme"
-      },
-      "skos:prefLabel": {
-        "@language": "en",
-        "@value": "Specify component responsibilities and interfaces"
-      }
-    },
-    {
-      "@id": "le:competency/le-095",
-      "@type": [
-        "le:Competency",
-        "skos:Concept"
-      ],
-      "dct:identifier": "le-095",
+      "dct:identifier": "le-096",
       "le:appliedAt": {
         "@id": "le:stage/2"
       },
+      "le:consultsSpecialist": [
+        {
+          "@id": "le:specialist/accessibility"
+        },
+        {
+          "@id": "le:specialist/delivery"
+        },
+        {
+          "@id": "le:specialist/technology"
+        }
+      ],
       "le:hasCycleMapping": {
-        "@id": "le:cycle-mapping/le-095-stage-2"
+        "@id": "le:cycle-mapping/le-096-stage-2"
+      },
+      "le:hasPerformanceStatement": {
+        "@id": "le:performance/le-096-onet-p1"
       },
       "le:inDomain": {
         "@id": "le:domain/d009"
@@ -5425,23 +5191,41 @@
       },
       "le:ownership": {
         "@language": "en",
-        "@value": "Role boundaries are pending review for this new competency."
+        "@value": "The learning engineer justifies fit to learner and delivery needs with delivery owners and draws on technical and accessibility specialists to assess suitability."
       },
       "le:placementRationale": {
         "@language": "en",
-        "@value": "Weigh design attributes with the people who have the relevant expertise."
+        "@value": "Select tools once the target capability, learner needs, and delivery constraints can inform the choice."
       },
       "le:primaryPlacement": {
         "@id": "le:stage/2"
       },
-      "le:reviewId": "R54",
+      "le:requiredKnowledge": [
+        {
+          "@language": "en",
+          "@value": "Target learner capability and delivery constraints"
+        },
+        {
+          "@language": "en",
+          "@value": "Tool fit, accessibility, and interoperability"
+        }
+      ],
+      "le:reviewId": "R55",
       "le:statement": {
         "@language": "en",
-        "@value": "Select and balance design attributes (for example usability, accessibility, scalability, sustainability and cost) throughout the design process, and engage the right specialists at the right time.\n\nSpecify what each component must do and what information it must exchange with other components."
+        "@value": "Justify the choice of tools by showing how they fit the target capability, learner needs, and delivery constraints."
       },
+      "le:supportedBy": [
+        {
+          "@id": "le:competency/le-051"
+        },
+        {
+          "@id": "le:competency/le-085"
+        }
+      ],
       "rdfs:label": {
         "@language": "en",
-        "@value": "Specify component responsibilities and interfaces"
+        "@value": "Select tools"
       },
       "skos:broader": {
         "@id": "le:subdomain/s33"
@@ -5451,7 +5235,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Specify component responsibilities and interfaces"
+        "@value": "Select tools"
       }
     },
     {
@@ -5510,64 +5294,6 @@
       },
       "rdf:subject": {
         "@id": "le:competency/le-043"
-      }
-    },
-    {
-      "@id": "le:connection/prerequisite-le-045-le-046",
-      "@type": [
-        "le:ScopedConnection",
-        "rdf:Statement"
-      ],
-      "dct:description": {
-        "@language": "en",
-        "@value": "The particular interface contract supplies the expected behavior against which its test evidence is judged."
-      },
-      "dct:provenance": {
-        "@language": "en",
-        "@value": "Interpretation of the two current matrix statements, performance criteria, and evidence examples."
-      },
-      "le:scope": {
-        "@language": "en",
-        "@value": "Only for verification of conformity to a specified interface contract."
-      },
-      "le:status": "Editorial mapping awaiting practitioner review",
-      "rdf:object": {
-        "@id": "le:competency/le-046"
-      },
-      "rdf:predicate": {
-        "@id": "le:scopedPrerequisiteFor"
-      },
-      "rdf:subject": {
-        "@id": "le:competency/le-045"
-      }
-    },
-    {
-      "@id": "le:connection/prerequisite-le-045-le-086",
-      "@type": [
-        "le:ScopedConnection",
-        "rdf:Statement"
-      ],
-      "dct:description": {
-        "@language": "en",
-        "@value": "The responsible endpoints and intended meaning of the exchange must be specified before judging that the planned connection works."
-      },
-      "dct:provenance": {
-        "@language": "en",
-        "@value": "Interpretation of the two current matrix statements, performance criteria, and evidence examples."
-      },
-      "le:scope": {
-        "@language": "en",
-        "@value": "Only for a planned exchange between independently defined components or owners."
-      },
-      "le:status": "Editorial mapping awaiting practitioner review",
-      "rdf:object": {
-        "@id": "le:competency/le-086"
-      },
-      "rdf:predicate": {
-        "@id": "le:scopedPrerequisiteFor"
-      },
-      "rdf:subject": {
-        "@id": "le:competency/le-045"
       }
     },
     {
@@ -6412,35 +6138,6 @@
       }
     },
     {
-      "@id": "le:connection/support-le-043-le-045",
-      "@type": [
-        "le:ScopedConnection",
-        "rdf:Statement"
-      ],
-      "dct:description": {
-        "@language": "en",
-        "@value": "Requirement traces identify which functions and information exchanges each component must support."
-      },
-      "dct:provenance": {
-        "@language": "en",
-        "@value": "Interpretation of the two current matrix statements, performance criteria, and evidence examples."
-      },
-      "le:scope": {
-        "@language": "en",
-        "@value": "When requirements allocate responsibilities across components."
-      },
-      "le:status": "Editorial mapping awaiting practitioner review",
-      "rdf:object": {
-        "@id": "le:competency/le-045"
-      },
-      "rdf:predicate": {
-        "@id": "le:supports"
-      },
-      "rdf:subject": {
-        "@id": "le:competency/le-043"
-      }
-    },
-    {
       "@id": "le:connection/support-le-043-le-047",
       "@type": [
         "le:ScopedConnection",
@@ -6467,35 +6164,6 @@
       },
       "rdf:subject": {
         "@id": "le:competency/le-043"
-      }
-    },
-    {
-      "@id": "le:connection/support-le-044-le-045",
-      "@type": [
-        "le:ScopedConnection",
-        "rdf:Statement"
-      ],
-      "dct:description": {
-        "@language": "en",
-        "@value": "The selected system design and its trade-offs constrain component boundaries and the exchanges to specify."
-      },
-      "dct:provenance": {
-        "@language": "en",
-        "@value": "Interpretation of the two current matrix statements, performance criteria, and evidence examples."
-      },
-      "le:scope": {
-        "@language": "en",
-        "@value": "When moving from a system alternative to component definition."
-      },
-      "le:status": "Editorial mapping awaiting practitioner review",
-      "rdf:object": {
-        "@id": "le:competency/le-045"
-      },
-      "rdf:predicate": {
-        "@id": "le:supports"
-      },
-      "rdf:subject": {
-        "@id": "le:competency/le-044"
       }
     },
     {
@@ -6809,6 +6477,35 @@
       "le:status": "Editorial mapping awaiting practitioner review",
       "rdf:object": {
         "@id": "le:competency/le-085"
+      },
+      "rdf:predicate": {
+        "@id": "le:supports"
+      },
+      "rdf:subject": {
+        "@id": "le:competency/le-051"
+      }
+    },
+    {
+      "@id": "le:connection/support-le-051-le-096",
+      "@type": [
+        "le:ScopedConnection",
+        "rdf:Statement"
+      ],
+      "dct:description": {
+        "@language": "en",
+        "@value": "Needs and context analysis identifies learner needs and delivery conditions that tool choices must address."
+      },
+      "dct:provenance": {
+        "@language": "en",
+        "@value": "Interpretation of the two current matrix statements, performance criteria, and evidence examples."
+      },
+      "le:scope": {
+        "@language": "en",
+        "@value": "When learner needs or local delivery conditions affect tool selection."
+      },
+      "le:status": "Editorial mapping awaiting practitioner review",
+      "rdf:object": {
+        "@id": "le:competency/le-096"
       },
       "rdf:predicate": {
         "@id": "le:supports"
@@ -7447,6 +7144,35 @@
       "le:status": "Editorial mapping awaiting practitioner review",
       "rdf:object": {
         "@id": "le:competency/le-047"
+      },
+      "rdf:predicate": {
+        "@id": "le:supports"
+      },
+      "rdf:subject": {
+        "@id": "le:competency/le-085"
+      }
+    },
+    {
+      "@id": "le:connection/support-le-085-le-096",
+      "@type": [
+        "le:ScopedConnection",
+        "rdf:Statement"
+      ],
+      "dct:description": {
+        "@language": "en",
+        "@value": "The target learner capability gives the team a concrete criterion for judging tool fit."
+      },
+      "dct:provenance": {
+        "@language": "en",
+        "@value": "Interpretation of the two current matrix statements, performance criteria, and evidence examples."
+      },
+      "le:scope": {
+        "@language": "en",
+        "@value": "When a tool is selected to support practice, feedback, assessment, or delivery."
+      },
+      "le:status": "Editorial mapping awaiting practitioner review",
+      "rdf:object": {
+        "@id": "le:competency/le-096"
       },
       "rdf:predicate": {
         "@id": "le:supports"
@@ -8267,30 +7993,6 @@
       "le:placementRole": "Primary"
     },
     {
-      "@id": "le:cycle-mapping/le-045-stage-2",
-      "@type": "le:CycleMapping",
-      "dct:description": {
-        "@language": "en",
-        "@value": "Defining component responsibilities helps determine the system architecture."
-      },
-      "le:mappedPlacement": {
-        "@id": "le:stage/2"
-      },
-      "le:placementRole": "Additional"
-    },
-    {
-      "@id": "le:cycle-mapping/le-045-stage-3",
-      "@type": "le:CycleMapping",
-      "dct:description": {
-        "@language": "en",
-        "@value": "Interface specifications identify what crosses each boundary and which component is responsible."
-      },
-      "le:mappedPlacement": {
-        "@id": "le:stage/3"
-      },
-      "le:placementRole": "Primary"
-    },
-    {
       "@id": "le:cycle-mapping/le-046-stage-4",
       "@type": "le:CycleMapping",
       "dct:description": {
@@ -8987,42 +8689,6 @@
       "le:placementRole": "Additional"
     },
     {
-      "@id": "le:cycle-mapping/le-091-responsibility-lead",
-      "@type": "le:CycleMapping",
-      "dct:description": {
-        "@language": "en",
-        "@value": "Communicate how analysis informs the team’s decision and its next action."
-      },
-      "le:mappedPlacement": {
-        "@id": "le:responsibility/lead"
-      },
-      "le:placementRole": "Additional"
-    },
-    {
-      "@id": "le:cycle-mapping/le-091-stage-4",
-      "@type": "le:CycleMapping",
-      "dct:description": {
-        "@language": "en",
-        "@value": "Communicate how analysis informs the team’s decision and its next action."
-      },
-      "le:mappedPlacement": {
-        "@id": "le:stage/4"
-      },
-      "le:placementRole": "Additional"
-    },
-    {
-      "@id": "le:cycle-mapping/le-091-stage-5",
-      "@type": "le:CycleMapping",
-      "dct:description": {
-        "@language": "en",
-        "@value": "Communicate how analysis informs the team’s decision and its next action."
-      },
-      "le:mappedPlacement": {
-        "@id": "le:stage/5"
-      },
-      "le:placementRole": "Primary"
-    },
-    {
       "@id": "le:cycle-mapping/le-092-stage-5",
       "@type": "le:CycleMapping",
       "dct:description": {
@@ -9071,35 +8737,11 @@
       "le:placementRole": "Additional"
     },
     {
-      "@id": "le:cycle-mapping/le-094-stage-2",
+      "@id": "le:cycle-mapping/le-096-stage-2",
       "@type": "le:CycleMapping",
       "dct:description": {
         "@language": "en",
-        "@value": "Design the learning system’s architecture and the responsibilities of its components."
-      },
-      "le:mappedPlacement": {
-        "@id": "le:stage/2"
-      },
-      "le:placementRole": "Primary"
-    },
-    {
-      "@id": "le:cycle-mapping/le-094-stage-3",
-      "@type": "le:CycleMapping",
-      "dct:description": {
-        "@language": "en",
-        "@value": "Design the learning system’s architecture and the responsibilities of its components."
-      },
-      "le:mappedPlacement": {
-        "@id": "le:stage/3"
-      },
-      "le:placementRole": "Additional"
-    },
-    {
-      "@id": "le:cycle-mapping/le-095-stage-2",
-      "@type": "le:CycleMapping",
-      "dct:description": {
-        "@language": "en",
-        "@value": "Weigh design attributes with the people who have the relevant expertise."
+        "@value": "Select tools once the target capability, learner needs, and delivery constraints can inform the choice."
       },
       "le:mappedPlacement": {
         "@id": "le:stage/2"
@@ -9244,6 +8886,9 @@
         },
         {
           "@id": "le:subdomain/s22"
+        },
+        {
+          "@id": "le:subdomain/s35"
         }
       ],
       "skos:prefLabel": {
@@ -9576,6 +9221,30 @@
       }
     },
     {
+      "@id": "le:occupation/13-1041.03",
+      "@type": "le:Occupation",
+      "dct:identifier": "13-1041.03",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Equal Opportunity Representatives and Officers"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.onetonline.org/link/summary/13-1041.03"
+      }
+    },
+    {
+      "@id": "le:occupation/13-1081.00",
+      "@type": "le:Occupation",
+      "dct:identifier": "13-1081.00",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Logisticians"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.onetonline.org/link/summary/13-1081.00"
+      }
+    },
+    {
       "@id": "le:occupation/13-1082.00",
       "@type": "le:Occupation",
       "dct:identifier": "13-1082.00",
@@ -9636,18 +9305,6 @@
       }
     },
     {
-      "@id": "le:occupation/15-1243.00",
-      "@type": "le:Occupation",
-      "dct:identifier": "15-1243.00",
-      "rdfs:label": {
-        "@language": "en",
-        "@value": "Database Architects"
-      },
-      "rdfs:seeAlso": {
-        "@id": "https://www.onetonline.org/link/summary/15-1243.00"
-      }
-    },
-    {
       "@id": "le:occupation/15-1253.00",
       "@type": "le:Occupation",
       "dct:identifier": "15-1253.00",
@@ -9660,6 +9317,18 @@
       }
     },
     {
+      "@id": "le:occupation/15-1299.08",
+      "@type": "le:Occupation",
+      "dct:identifier": "15-1299.08",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Computer Systems Engineers/Architects"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.onetonline.org/link/summary/15-1299.08"
+      }
+    },
+    {
       "@id": "le:occupation/15-1299.09",
       "@type": "le:Occupation",
       "dct:identifier": "15-1299.09",
@@ -9669,6 +9338,18 @@
       },
       "rdfs:seeAlso": {
         "@id": "https://www.onetonline.org/link/summary/15-1299.09"
+      }
+    },
+    {
+      "@id": "le:occupation/15-2031.00",
+      "@type": "le:Occupation",
+      "dct:identifier": "15-2031.00",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Operations Research Analysts"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.onetonline.org/link/summary/15-2031.00"
       }
     },
     {
@@ -9693,6 +9374,18 @@
       },
       "rdfs:seeAlso": {
         "@id": "https://www.onetonline.org/link/summary/17-2112.01"
+      }
+    },
+    {
+      "@id": "le:occupation/17-2141.00",
+      "@type": "le:Occupation",
+      "dct:identifier": "17-2141.00",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Mechanical Engineers"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.onetonline.org/link/summary/17-2141.00"
       }
     },
     {
@@ -9732,6 +9425,18 @@
       }
     },
     {
+      "@id": "le:occupation/19-5011.00",
+      "@type": "le:Occupation",
+      "dct:identifier": "19-5011.00",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Occupational Health and Safety Specialists"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.onetonline.org/link/summary/19-5011.00"
+      }
+    },
+    {
       "@id": "le:occupation/25-9031.00",
       "@type": "le:Occupation",
       "dct:identifier": "25-9031.00",
@@ -9744,21 +9449,69 @@
       }
     },
     {
-      "@id": "le:onet-task/12953",
+      "@id": "le:occupation/27-3041.00",
+      "@type": "le:Occupation",
+      "dct:identifier": "27-3041.00",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Editors"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.onetonline.org/link/summary/27-3041.00"
+      }
+    },
+    {
+      "@id": "le:onet-task/102",
       "@type": "le:OccupationalTask",
-      "dct:identifier": "12953",
+      "dct:identifier": "102",
       "dct:isPartOf": {
         "@id": "le:source/onet-30.1"
       },
       "le:forOccupation": {
-        "@id": "le:occupation/19-4061.00"
+        "@id": "le:occupation/13-1151.00"
       },
       "le:informsPerformance": {
-        "@id": "le:performance/le-025-onet-p1"
+        "@id": "le:performance/le-092-onet-p1"
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Provide assistance with the preparation of project-related reports, manuscripts, and presentations."
+        "@value": "Develop alternative training methods if expected improvements are not seen."
+      }
+    },
+    {
+      "@id": "le:onet-task/10869",
+      "@type": "le:OccupationalTask",
+      "dct:identifier": "10869",
+      "dct:isPartOf": {
+        "@id": "le:source/onet-30.1"
+      },
+      "le:forOccupation": {
+        "@id": "le:occupation/13-1041.03"
+      },
+      "le:informsPerformance": {
+        "@id": "le:performance/le-084-onet-p1"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Coordinate, monitor, or revise complaint procedures to ensure timely processing and review of complaints."
+      }
+    },
+    {
+      "@id": "le:onet-task/10870",
+      "@type": "le:OccupationalTask",
+      "dct:identifier": "10870",
+      "dct:isPartOf": {
+        "@id": "le:source/onet-30.1"
+      },
+      "le:forOccupation": {
+        "@id": "le:occupation/13-1041.03"
+      },
+      "le:informsPerformance": {
+        "@id": "le:performance/le-022-onet-p1"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Prepare reports of selection, survey, or other statistics and recommendations for corrective action."
       }
     },
     {
@@ -9834,6 +9587,42 @@
       }
     },
     {
+      "@id": "le:onet-task/14675",
+      "@type": "le:OccupationalTask",
+      "dct:identifier": "14675",
+      "dct:isPartOf": {
+        "@id": "le:source/onet-30.1"
+      },
+      "le:forOccupation": {
+        "@id": "le:occupation/15-1299.08"
+      },
+      "le:informsPerformance": {
+        "@id": "le:performance/le-005-onet-p1"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Monitor system operation to detect potential problems."
+      }
+    },
+    {
+      "@id": "le:onet-task/14677",
+      "@type": "le:OccupationalTask",
+      "dct:identifier": "14677",
+      "dct:isPartOf": {
+        "@id": "le:source/onet-30.1"
+      },
+      "le:forOccupation": {
+        "@id": "le:occupation/15-1299.08"
+      },
+      "le:informsPerformance": {
+        "@id": "le:performance/le-096-onet-p1"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Investigate system component suitability for specified purposes, and make recommendations regarding component use."
+      }
+    },
+    {
       "@id": "le:onet-task/16151",
       "@type": "le:OccupationalTask",
       "dct:identifier": "16151",
@@ -9870,24 +9659,6 @@
       }
     },
     {
-      "@id": "le:onet-task/16170",
-      "@type": "le:OccupationalTask",
-      "dct:identifier": "16170",
-      "dct:isPartOf": {
-        "@id": "le:source/onet-30.1"
-      },
-      "le:forOccupation": {
-        "@id": "le:occupation/15-1299.09"
-      },
-      "le:informsPerformance": {
-        "@id": "le:performance/le-048-onet-p1"
-      },
-      "rdfs:label": {
-        "@language": "en",
-        "@value": "Develop or update project plans for information technology projects including information such as project objectives, technologies, systems, information specifications, schedules, funding, and staffing."
-      }
-    },
-    {
       "@id": "le:onet-task/16386",
       "@type": "le:OccupationalTask",
       "dct:identifier": "16386",
@@ -9903,6 +9674,60 @@
       "rdfs:label": {
         "@language": "en",
         "@value": "Establish system operating or training requirements to ensure optimized human-machine interfaces."
+      }
+    },
+    {
+      "@id": "le:onet-task/16391",
+      "@type": "le:OccupationalTask",
+      "dct:identifier": "16391",
+      "dct:isPartOf": {
+        "@id": "le:source/onet-30.1"
+      },
+      "le:forOccupation": {
+        "@id": "le:occupation/17-2112.01"
+      },
+      "le:informsPerformance": {
+        "@id": "le:performance/le-089-onet-p1"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Conduct research to evaluate potential solutions related to changes in equipment design, procedures, manpower, personnel, or training."
+      }
+    },
+    {
+      "@id": "le:onet-task/16396",
+      "@type": "le:OccupationalTask",
+      "dct:identifier": "16396",
+      "dct:isPartOf": {
+        "@id": "le:source/onet-30.1"
+      },
+      "le:forOccupation": {
+        "@id": "le:occupation/17-2112.01"
+      },
+      "le:informsPerformance": {
+        "@id": "le:performance/le-071-onet-p1"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Advocate for end users in collaboration with other professionals, including engineers, designers, managers, or customers."
+      }
+    },
+    {
+      "@id": "le:onet-task/1780",
+      "@type": "le:OccupationalTask",
+      "dct:identifier": "1780",
+      "dct:isPartOf": {
+        "@id": "le:source/onet-30.1"
+      },
+      "le:forOccupation": {
+        "@id": "le:occupation/27-3041.00"
+      },
+      "le:informsPerformance": {
+        "@id": "le:performance/le-025-onet-p1"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Verify facts, dates, and statistics, using standard reference sources."
       }
     },
     {
@@ -9942,39 +9767,57 @@
       }
     },
     {
-      "@id": "le:onet-task/21451",
+      "@id": "le:onet-task/20476",
       "@type": "le:OccupationalTask",
-      "dct:identifier": "21451",
+      "dct:identifier": "20476",
       "dct:isPartOf": {
         "@id": "le:source/onet-30.1"
       },
       "le:forOccupation": {
-        "@id": "le:occupation/13-1041.00"
+        "@id": "le:occupation/13-1151.00"
       },
       "le:informsPerformance": {
-        "@id": "le:performance/le-071-onet-p1"
+        "@id": "le:performance/le-035-onet-p1"
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Confer with or interview officials, technical or professional specialists, or applicants to obtain information or to clarify facts relevant to licensing decisions."
+        "@value": "Monitor training costs and prepare budget reports to justify expenditures."
       }
     },
     {
-      "@id": "le:onet-task/21457",
+      "@id": "le:onet-task/20735",
       "@type": "le:OccupationalTask",
-      "dct:identifier": "21457",
+      "dct:identifier": "20735",
       "dct:isPartOf": {
         "@id": "le:source/onet-30.1"
       },
       "le:forOccupation": {
-        "@id": "le:occupation/13-1041.00"
+        "@id": "le:occupation/17-2141.00"
       },
       "le:informsPerformance": {
-        "@id": "le:performance/le-084-onet-p1"
+        "@id": "le:performance/le-044-onet-p1"
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Prepare correspondence to inform concerned parties of licensing decisions or appeals processes."
+        "@value": "Develop or test models of alternate designs or processing methods to assess feasibility, sustainability, operating condition effects, potential new applications, or necessity of modification."
+      }
+    },
+    {
+      "@id": "le:onet-task/21142",
+      "@type": "le:OccupationalTask",
+      "dct:identifier": "21142",
+      "dct:isPartOf": {
+        "@id": "le:source/onet-30.1"
+      },
+      "le:forOccupation": {
+        "@id": "le:occupation/19-5011.00"
+      },
+      "le:informsPerformance": {
+        "@id": "le:performance/le-088-onet-p1"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Analyze incident data to identify trends in injuries, illnesses, accidents, or other hazards."
       }
     },
     {
@@ -10032,45 +9875,9 @@
       }
     },
     {
-      "@id": "le:onet-task/21476",
+      "@id": "le:onet-task/21826",
       "@type": "le:OccupationalTask",
-      "dct:identifier": "21476",
-      "dct:isPartOf": {
-        "@id": "le:source/onet-30.1"
-      },
-      "le:forOccupation": {
-        "@id": "le:occupation/13-1082.00"
-      },
-      "le:informsPerformance": {
-        "@id": "le:performance/le-072-onet-p1"
-      },
-      "rdfs:label": {
-        "@language": "en",
-        "@value": "Propose, review, or approve modifications to project plans."
-      }
-    },
-    {
-      "@id": "le:onet-task/21653",
-      "@type": "le:OccupationalTask",
-      "dct:identifier": "21653",
-      "dct:isPartOf": {
-        "@id": "le:source/onet-30.1"
-      },
-      "le:forOccupation": {
-        "@id": "le:occupation/15-1243.00"
-      },
-      "le:informsPerformance": {
-        "@id": "le:performance/le-068-onet-p1"
-      },
-      "rdfs:label": {
-        "@language": "en",
-        "@value": "Develop methods for integrating different products so they work properly together, such as customizing commercial databases to fit specific needs."
-      }
-    },
-    {
-      "@id": "le:onet-task/21825",
-      "@type": "le:OccupationalTask",
-      "dct:identifier": "21825",
+      "dct:identifier": "21826",
       "dct:isPartOf": {
         "@id": "le:source/onet-30.1"
       },
@@ -10078,11 +9885,29 @@
         "@id": "le:occupation/15-2051.00"
       },
       "le:informsPerformance": {
-        "@id": "le:performance/le-022-onet-p1"
+        "@id": "le:performance/le-068-onet-p1"
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Apply sampling techniques to determine groups to be surveyed or use complete enumeration methods."
+        "@value": "Clean and manipulate raw data using statistical software."
+      }
+    },
+    {
+      "@id": "le:onet-task/21827",
+      "@type": "le:OccupationalTask",
+      "dct:identifier": "21827",
+      "dct:isPartOf": {
+        "@id": "le:source/onet-30.1"
+      },
+      "le:forOccupation": {
+        "@id": "le:occupation/15-2051.00"
+      },
+      "le:informsPerformance": {
+        "@id": "le:performance/le-090-onet-p1"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Compare models using statistical performance metrics, such as loss functions or proportion of explained variance."
       }
     },
     {
@@ -10104,9 +9929,9 @@
       }
     },
     {
-      "@id": "le:onet-task/21831",
+      "@id": "le:onet-task/21830",
       "@type": "le:OccupationalTask",
-      "dct:identifier": "21831",
+      "dct:identifier": "21830",
       "dct:isPartOf": {
         "@id": "le:source/onet-30.1"
       },
@@ -10118,7 +9943,7 @@
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Identify business problems or management objectives that can be addressed through data analysis."
+        "@value": "Design surveys, opinion polls, or other instruments to collect data."
       }
     },
     {
@@ -10137,6 +9962,24 @@
       "rdfs:label": {
         "@language": "en",
         "@value": "Identify relationships and trends or any factors that could affect the results of research."
+      }
+    },
+    {
+      "@id": "le:onet-task/22439",
+      "@type": "le:OccupationalTask",
+      "dct:identifier": "22439",
+      "dct:isPartOf": {
+        "@id": "le:source/onet-30.1"
+      },
+      "le:forOccupation": {
+        "@id": "le:occupation/25-9031.00"
+      },
+      "le:informsPerformance": {
+        "@id": "le:performance/le-017-onet-p1"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Assess effectiveness and efficiency of instruction according to ease of instructional technology use and student learning, knowledge transfer, and satisfaction."
       }
     },
     {
@@ -10194,24 +10037,6 @@
       }
     },
     {
-      "@id": "le:onet-task/22451",
-      "@type": "le:OccupationalTask",
-      "dct:identifier": "22451",
-      "dct:isPartOf": {
-        "@id": "le:source/onet-30.1"
-      },
-      "le:forOccupation": {
-        "@id": "le:occupation/25-9031.00"
-      },
-      "le:informsPerformance": {
-        "@id": "le:performance/le-017-onet-p1"
-      },
-      "rdfs:label": {
-        "@language": "en",
-        "@value": "Recommend changes to curricula or delivery methods, based on information such as instructional effectiveness data, current or future performance requirements, feasibility, and costs."
-      }
-    },
-    {
       "@id": "le:onet-task/3468",
       "@type": "le:OccupationalTask",
       "dct:identifier": "3468",
@@ -10245,60 +10070,6 @@
       "rdfs:label": {
         "@language": "en",
         "@value": "Assess the usefulness of pre-developed application packages and adapt them to a user environment."
-      }
-    },
-    {
-      "@id": "le:onet-task/3476",
-      "@type": "le:OccupationalTask",
-      "dct:identifier": "3476",
-      "dct:isPartOf": {
-        "@id": "le:source/onet-30.1"
-      },
-      "le:forOccupation": {
-        "@id": "le:occupation/15-1211.00"
-      },
-      "le:informsPerformance": {
-        "@id": "le:performance/le-041-onet-p1"
-      },
-      "rdfs:label": {
-        "@language": "en",
-        "@value": "Define the goals of the system and devise flow charts and diagrams describing logical operational steps of programs."
-      }
-    },
-    {
-      "@id": "le:onet-task/3483",
-      "@type": "le:OccupationalTask",
-      "dct:identifier": "3483",
-      "dct:isPartOf": {
-        "@id": "le:source/onet-30.1"
-      },
-      "le:forOccupation": {
-        "@id": "le:occupation/15-1211.00"
-      },
-      "le:informsPerformance": {
-        "@id": "le:performance/le-044-onet-p1"
-      },
-      "rdfs:label": {
-        "@language": "en",
-        "@value": "Prepare cost-benefit and return-on-investment analyses to aid in decisions on system implementation."
-      }
-    },
-    {
-      "@id": "le:onet-task/3484",
-      "@type": "le:OccupationalTask",
-      "dct:identifier": "3484",
-      "dct:isPartOf": {
-        "@id": "le:source/onet-30.1"
-      },
-      "le:forOccupation": {
-        "@id": "le:occupation/15-1211.00"
-      },
-      "le:informsPerformance": {
-        "@id": "le:performance/le-045-onet-p1"
-      },
-      "rdfs:label": {
-        "@language": "en",
-        "@value": "Specify inputs accessed by the system and plan the distribution and use of the results."
       }
     },
     {
@@ -10374,21 +10145,21 @@
       }
     },
     {
-      "@id": "le:onet-task/6873",
+      "@id": "le:onet-task/7277",
       "@type": "le:OccupationalTask",
-      "dct:identifier": "6873",
+      "dct:identifier": "7277",
       "dct:isPartOf": {
         "@id": "le:source/onet-30.1"
       },
       "le:forOccupation": {
-        "@id": "le:occupation/25-9031.00"
+        "@id": "le:occupation/13-1111.00"
       },
       "le:informsPerformance": {
-        "@id": "le:performance/le-035-onet-p1"
+        "@id": "le:performance/le-072-onet-p1"
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Prepare grant proposals, budgets, and program policies and goals or assist in their preparation."
+        "@value": "Analyze data gathered and develop solutions or alternative methods of proceeding."
       }
     },
     {
@@ -10410,6 +10181,42 @@
       }
     },
     {
+      "@id": "le:onet-task/7380",
+      "@type": "le:OccupationalTask",
+      "dct:identifier": "7380",
+      "dct:isPartOf": {
+        "@id": "le:source/onet-30.1"
+      },
+      "le:forOccupation": {
+        "@id": "le:occupation/15-2031.00"
+      },
+      "le:informsPerformance": {
+        "@id": "le:performance/le-041-onet-p1"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Perform validation and testing of models to ensure adequacy, and reformulate models, as necessary."
+      }
+    },
+    {
+      "@id": "le:onet-task/7385",
+      "@type": "le:OccupationalTask",
+      "dct:identifier": "7385",
+      "dct:isPartOf": {
+        "@id": "le:source/onet-30.1"
+      },
+      "le:forOccupation": {
+        "@id": "le:occupation/15-2031.00"
+      },
+      "le:informsPerformance": {
+        "@id": "le:performance/le-093-onet-p1"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Break systems into their components, assign numerical values to each component, and examine the mathematical relationships between them."
+      }
+    },
+    {
       "@id": "le:onet-task/7567",
       "@type": "le:OccupationalTask",
       "dct:identifier": "7567",
@@ -10425,6 +10232,24 @@
       "rdfs:label": {
         "@language": "en",
         "@value": "Formulate and implement training programs, applying principles of learning and individual differences."
+      }
+    },
+    {
+      "@id": "le:onet-task/8951",
+      "@type": "le:OccupationalTask",
+      "dct:identifier": "8951",
+      "dct:isPartOf": {
+        "@id": "le:source/onet-30.1"
+      },
+      "le:forOccupation": {
+        "@id": "le:occupation/13-1081.00"
+      },
+      "le:informsPerformance": {
+        "@id": "le:performance/le-048-onet-p1"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Manage the logistical aspects of product life cycles, including coordination or provisioning of samples, and the minimization of obsolescence."
       }
     },
     {
@@ -10448,7 +10273,7 @@
     {
       "@id": "le:ontology",
       "@type": "owl:Ontology",
-      "owl:versionInfo": "2026-12-08.matrix48",
+      "owl:versionInfo": "2026-12-08.matrix45",
       "rdfs:label": {
         "@language": "en",
         "@value": "Learning Engineering Atlas"
@@ -10504,7 +10329,7 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "Document which tasks and decisions people and the system may take, who authorizes consequential actions, and who is accountable when the system reaches its limits."
+        "@value": "Record who does each task, who can authorize a consequential action, and who takes responsibility when the system reaches its limits."
       },
       "le:demonstratedAt": [
         {
@@ -10516,14 +10341,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Allocation and authority record"
+        "@value": "Responsibility and decision-authority table"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/16167"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "The source assigns authority to project personnel. The Atlas extends this judgment to authority delegated to a machine."
+        "@value": "The task assigns authority to project personnel. The Atlas extends the allocation to machine agency and human accountability."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -10531,11 +10356,48 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "For a consequential task, specify who performs it, what the system may decide independently, what requires human authorization, and who remains accountable."
+        "@value": "Specify how people and machines share work and decision authority."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Allocation and authority record"
+        "@value": "Responsibility and decision-authority table"
+      }
+    },
+    {
+      "@id": "le:performance/le-005-onet-p1",
+      "@type": "le:PerformanceStatement",
+      "le:carriesResponsibility": {
+        "@id": "le:responsibility/responsible"
+      },
+      "le:criteria": {
+        "@language": "en",
+        "@value": "Use an observation record or log to connect human actions, machine outputs, and conditions to what happened in the overall workflow."
+      },
+      "le:demonstratedAt": {
+        "@id": "le:stage/5"
+      },
+      "le:exampleEvidence": {
+        "@language": "en",
+        "@value": "Annotated workflow observation or event log"
+      },
+      "le:informedByTask": {
+        "@id": "le:onet-task/14675"
+      },
+      "le:mappingBasis": {
+        "@language": "en",
+        "@value": "Operational monitoring transfers to a learning setting with the added requirement to observe human actions alongside machine outputs."
+      },
+      "le:mappingFit": "Adapted",
+      "le:partOfCompetency": {
+        "@id": "le:competency/le-005"
+      },
+      "le:statement": {
+        "@language": "en",
+        "@value": "Monitor how people and machines perform while the system is in use."
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Annotated workflow observation or event log"
       }
     },
     {
@@ -10546,7 +10408,7 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "With the policy owner, document permitted and restricted AI uses and data-sharing limits and check that practitioners can apply the guidance to a representative case."
+        "@value": "Document permitted uses, restrictions, and what information may be shared, then check that practitioners can apply the policy to a representative case."
       },
       "le:demonstratedAt": [
         {
@@ -10558,14 +10420,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Permitted-use guidance"
+        "@value": "AI-use guidance and policy walkthrough"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/21461"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Policy implementation and communication inform the example. Applying them to AI use in learning is an Atlas judgment."
+        "@value": "The task checks that policies are documented and implemented. The AI-use and information-sharing conditions are supplied by the Atlas."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -10573,11 +10435,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Check with the policy owner that the agreed AI uses and data-sharing limits are clear enough for practitioners to decide what is allowed in a representative learning task."
+        "@value": "Agree on conditions for responsible AI use with policy owners."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Permitted-use guidance"
+        "@value": "AI-use guidance and policy walkthrough"
       }
     },
     {
@@ -10585,7 +10447,7 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Specify the decision, the measure that could inform it, and the records needed to calculate or interpret it, and confirm the measure with an analytics specialist."
+        "@value": "Link the question and metric to required data elements, inventory existing sources, and specify what new events or records need to be captured."
       },
       "le:demonstratedAt": [
         {
@@ -10597,26 +10459,26 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Decision and measure specification"
+        "@value": "Measurement plan and instrumentation inventory"
       },
       "le:informedByTask": {
-        "@id": "le:onet-task/21831"
+        "@id": "le:onet-task/21830"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "The source identifies questions that data can address. The Atlas adds joint selection of a learning measure."
+        "@value": "Survey and instrument design informs data capture. The Atlas also covers traces across learning environments and reuse of existing sources."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-007"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Agree with an analytics specialist on a measure and show how it connects a specified learning decision to the records needed to calculate or interpret it."
+        "@value": "Specify what data the team needs and where to collect it."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Decision and measure specification"
+        "@value": "Measurement plan and instrumentation inventory"
       }
     },
     {
@@ -10624,33 +10486,33 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Produce a design in which practice elicits the target capability, feedback supports another attempt, and assessment checks the same capability, with a rationale grounded in learning principles or research."
+        "@value": "Show how objectives, activities, tools, feedback, and assessment fit together, and justify the design using learning evidence, inclusive design, and human factors."
       },
       "le:demonstratedAt": {
         "@id": "le:stage/2"
       },
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Learning design specification"
+        "@value": "Design specification with alignment and rationale"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/20474"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Designing training provides the occupational example. The Atlas specifies how learning activities fit together."
+        "@value": "The task covers planning and designing instruction. The Atlas specifies alignment and evidence-based, inclusive, human-centered design."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-014"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Show where learners practice the target capability, use feedback on another attempt, and demonstrate it in assessment, explaining how learning principles and research support the design."
+        "@value": "Design a learning experience that develops and assesses the intended capability."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Learning design specification"
+        "@value": "Design specification with alignment and rationale"
       }
     },
     {
@@ -10658,7 +10520,7 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Use delivery and learner-performance evidence to justify retaining, revising, or discontinuing the design, and check an implemented revision against the problem it was intended to address."
+        "@value": "Use defined metrics and delivery and learner-performance evidence to justify retaining, revising, or discontinuing the design."
       },
       "le:demonstratedAt": [
         {
@@ -10670,14 +10532,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Design revision and follow-up check"
+        "@value": "Evaluation summary with a decision and rationale"
       },
       "le:informedByTask": {
-        "@id": "le:onet-task/22451"
+        "@id": "le:onet-task/22439"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Evidence of instructional effectiveness informs the recommended change."
+        "@value": "The task directly assesses instructional effectiveness. The Atlas connects evaluation to a decision about the design's future."
       },
       "le:mappingFit": "Close",
       "le:partOfCompetency": {
@@ -10685,11 +10547,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Use delivery and learner evidence to justify keeping, revising, or discontinuing the design and check any revision against the problem it was intended to address."
+        "@value": "Evaluate the design and recommend what to do with it."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Design revision and follow-up check"
+        "@value": "Evaluation summary with a decision and rationale"
       }
     },
     {
@@ -10700,7 +10562,7 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "Document what learner data are collected, why, who may use them, and for what purposes, and confirm applicable rights and consent requirements with the responsible owner."
+        "@value": "Confirm purposes, access, consent, and reuse limits with the people responsible for privacy and stewardship."
       },
       "le:demonstratedAt": [
         {
@@ -10712,14 +10574,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Learner data-use record"
+        "@value": "Data-use and consent decision record"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/12954"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Consent is the source example. The Atlas also addresses purpose, use, and stewardship of learner data."
+        "@value": "Obtaining informed consent is an example of protecting participation. The Atlas covers additional decisions about learner data collection and reuse."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -10727,11 +10589,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Document which learner data may be collected and reused, for which purposes and by whom, and confirm the applicable rights and consent conditions with the responsible owner."
+        "@value": "Document how learner data may be collected and reused."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Learner data-use record"
+        "@value": "Data-use and consent decision record"
       }
     },
     {
@@ -10742,7 +10604,7 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "Identify a likely pathway for exposure or misuse of confidential information and confirm with the responsible specialist that the proposed safeguard addresses it."
+        "@value": "Identify a plausible exposure pathway and confirm with the responsible specialist that the proposed safeguard addresses it."
       },
       "le:demonstratedAt": [
         {
@@ -10754,26 +10616,26 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Data protection review"
+        "@value": "Safeguard review with responsible owner"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/5314"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Protecting information from disclosure is common to both. Technical implementation belongs with the responsible specialist."
+        "@value": "Safeguarding computer files supplies an example. The Atlas includes confidential information across media and emphasizes coordination with specialists."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-019"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Identify how confidential information could be exposed or misused and confirm with the responsible specialist how the proposed safeguard addresses that risk."
+        "@value": "Confirm that safeguards address likely exposure or misuse of confidential information."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Data protection review"
+        "@value": "Safeguard review with responsible owner"
       }
     },
     {
@@ -10784,7 +10646,7 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "Compare representation or outcomes across relevant groups, identify limitations in the data or measure, and justify a change or further investigation based on the evidence."
+        "@value": "Compare access or outcomes across relevant groups, identify limitations in the evidence, and justify a corrective change or further investigation."
       },
       "le:demonstratedAt": [
         {
@@ -10796,14 +10658,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Fairness review and recommendation"
+        "@value": "Group-impact review and recommendation"
       },
       "le:informedByTask": {
-        "@id": "le:onet-task/21825"
+        "@id": "le:onet-task/10870"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Sampling informs questions about representation. The Atlas adds judging effects and recommending a response."
+        "@value": "The task connects group statistics to corrective recommendations in employment. The Atlas applies that reasoning to learning and decision processes."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -10811,11 +10673,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Use a comparison of representation or outcomes across relevant groups to justify a change or further investigation, accounting for limitations in the evidence."
+        "@value": "Use evidence of exclusion or disadvantage to recommend a change."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Fairness review and recommendation"
+        "@value": "Group-impact review and recommendation"
       }
     },
     {
@@ -10826,7 +10688,7 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "Trace consequential claims to their sources, document applicable attribution, permissions, and material limitations, and correct or escalate an unsupported claim."
+        "@value": "Trace claims to the original sources, state material limits and applicable attribution, and correct or escalate unsupported claims."
       },
       "le:demonstratedAt": [
         {
@@ -10838,14 +10700,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Evidence and attribution record"
+        "@value": "Claim-to-source record with limitations"
       },
       "le:informedByTask": {
-        "@id": "le:onet-task/12953"
+        "@id": "le:onet-task/1780"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Preparing reports is the occupational setting. The Atlas supplies the test of evidence and attribution."
+        "@value": "Checking facts against reference sources transfers to learning work. The Atlas also asks for transparent limitations and attribution."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -10853,11 +10715,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Trace a consequential claim to its source, make attribution, permissions, and limits clear, and correct or escalate a claim with inadequate support."
+        "@value": "Make evidence behind consequential claims traceable and checkable."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Evidence and attribution record"
+        "@value": "Claim-to-source record with limitations"
       }
     },
     {
@@ -10868,7 +10730,7 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "Present findings and limitations using language and displays that help the intended audience understand what decision the evidence can inform."
+        "@value": "Adapt language and format to a named audience and task, and check that recipients understand the decision or action the information supports."
       },
       "le:demonstratedAt": [
         {
@@ -10880,26 +10742,26 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Audience-specific briefing"
+        "@value": "Audience-tailored briefing or written explanation"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/21829"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Both concern presenting technical findings in a form that an intended audience can use."
+        "@value": "The task presents analytic results to end users. The Atlas includes ideas, findings, and decisions from across disciplines."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-030"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Present the relevant finding or decision and its limits in language and formats that help the intended audience decide how to act."
+        "@value": "Communicate technical ideas, findings, or decisions in a form the audience can use."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Audience-specific briefing"
+        "@value": "Audience-tailored briefing or written explanation"
       }
     },
     {
@@ -10910,7 +10772,7 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "Agree on specialist contributions, responsibilities, and handoffs for a shared deliverable, and resolve or escalate a gap with the accountable owner."
+        "@value": "Agree on contributions, handoffs, and a shared decision, then show how the team will revisit it if conditions change."
       },
       "le:demonstratedAt": [
         {
@@ -10922,26 +10784,26 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Coordination and handoff record"
+        "@value": "Collaboration log and handoff agreement"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/21473"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Coordinating project activities informs the division of work and handoffs."
+        "@value": "Coordinating project activities maps to shared delivery. The Atlas also requires respect for specialist judgment and revisiting decisions together."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-031"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Agree with contributors on their responsibilities and handoffs for a shared deliverable, including who will resolve a gap or conflict."
+        "@value": "Coordinate collaborative work across specialist roles."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Coordination and handoff record"
+        "@value": "Collaboration log and handoff agreement"
       }
     },
     {
@@ -10952,33 +10814,33 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "With delivery owners, identify what people need to adopt a change, assign responsibility for that support, and check whether it is working in practice."
+        "@value": "Identify adoption barriers with delivery owners, assign support responsibilities, and check whether the support helps people use the change."
       },
       "le:demonstratedAt": {
         "@id": "le:stage/5"
       },
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Adoption support plan"
+        "@value": "Adoption plan and follow-up check"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/7278"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Both involve working with the people who must sustain a change in practice."
+        "@value": "Consulting staff about whether a new procedure works is a useful comparison. The Atlas also calls for planning and sustaining adoption."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-034"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Work with delivery owners to identify the support people need to adopt a change, who will provide it, and what evidence shows whether use is sustained."
+        "@value": "Organize support for people adopting a change in practice."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Adoption support plan"
+        "@value": "Adoption plan and follow-up check"
       }
     },
     {
@@ -10989,7 +10851,7 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "Connect a proposed learning investment to a learner outcome and an organizational priority, and explain the trade-offs to stakeholders who decide whether to support it."
+        "@value": "Show stakeholders the connection between the learner outcome, organizational goal, and proposed investment, with relevant benefits and costs."
       },
       "le:demonstratedAt": [
         {
@@ -11001,26 +10863,26 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Investment rationale"
+        "@value": "Stakeholder briefing or business-case rationale"
       },
       "le:informedByTask": {
-        "@id": "le:onet-task/6873"
+        "@id": "le:onet-task/20476"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Grant and budget preparation provides a planning example. The Atlas assesses the case for alignment with learning and organizational goals."
+        "@value": "Justifying training expenditure covers one element of the case. The Atlas adds learner outcomes and alignment with organizational priorities."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-035"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Connect a proposed learning investment to a learner outcome and an organizational priority, explaining relevant trade-offs to the people deciding whether to support it."
+        "@value": "Explain how a proposed learning investment supports organizational priorities."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Investment rationale"
+        "@value": "Stakeholder briefing or business-case rationale"
       }
     },
     {
@@ -11031,33 +10893,33 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "Use a relevant change in evidence, technology, or obligations to justify and document an update to a current professional practice."
+        "@value": "Document an update prompted by evidence, tools, risk, or obligations and show how a lesson or resource was shared with peers."
       },
       "le:demonstratedAt": {
         "@id": "le:stage/5"
       },
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Practice update and rationale"
+        "@value": "Practice-change note and shared resource"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/93"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Keeping up with developments supplies the occupational basis for updating practice."
+        "@value": "Reading current sources supports staying current. The Atlas also calls for changing practice and contributing knowledge or standards to the profession."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-037"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Document an update to professional practice and justify it with a relevant change in evidence, technology, risks, or obligations."
+        "@value": "Use changes in evidence or practice to improve the work and share lessons."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Practice update and rationale"
+        "@value": "Practice-change note and shared resource"
       }
     },
     {
@@ -11065,7 +10927,7 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Compare relevant studies and syntheses, explain how study quality and conflicting findings affect the conclusion, and state where the result may apply to the learning problem."
+        "@value": "Compare relevant sources, explain how quality, conflicting findings, and limits on transfer affect the conclusion, and identify an implication for design."
       },
       "le:demonstratedAt": [
         {
@@ -11083,14 +10945,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Research evidence brief"
+        "@value": "Evidence synthesis with applicability judgment"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/20224"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Reviewing literature is the common activity. The Atlas adds judging study quality and applicability."
+        "@value": "Reviewing the literature supplies the research activity. Appraisal, synthesis, and translation to design are wider Atlas expectations."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -11098,11 +10960,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Weigh study quality and conflicting findings to explain which research findings apply to the learning problem and where uncertainty remains."
+        "@value": "Appraise and synthesize research for a design decision."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Research evidence brief"
+        "@value": "Evidence synthesis with applicability judgment"
       }
     },
     {
@@ -11110,7 +10972,7 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Represent the system boundary, actors, interactions, and feedback, and use the model to explain a likely consequence of a change and the assumptions behind it."
+        "@value": "Show how people, processes, and components interact in the model, compare a prediction with new observations, and record assumptions and limits."
       },
       "le:demonstratedAt": [
         {
@@ -11122,26 +10984,26 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "System model and scenario"
+        "@value": "Model and prediction-to-observation record"
       },
       "le:informedByTask": {
-        "@id": "le:onet-task/3476"
+        "@id": "le:onet-task/7380"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "The source diagrams system goals and operations. Modeling interactions and predicting effects are Atlas extensions."
+        "@value": "Testing models and reformulating them as needed maps to validation. The Atlas adds learning-system interactions and explanation of uncertainty and boundaries."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-041"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Use a model of the system boundary, actors, interactions, and feedback to explain a predicted effect of change and the assumptions on which it depends."
+        "@value": "Use evidence to assess a model of learning-system behavior."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "System model and scenario"
+        "@value": "Model and prediction-to-observation record"
       }
     },
     {
@@ -11149,7 +11011,7 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Link a stakeholder need and a target learner capability to a checkable system requirement, a design decision, and the evidence needed for acceptance."
+        "@value": "Link a stakeholder need and learner capability to a testable requirement, a design decision, a verification method, and acceptance criteria."
       },
       "le:demonstratedAt": [
         {
@@ -11161,14 +11023,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Requirements trace"
+        "@value": "Requirements trace with acceptance criteria"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/21463"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Eliciting requirements is common to both. The Atlas adds traceability to verification and acceptance."
+        "@value": "Determining stakeholder requirements supplies the starting point. Traceability through design and test is an additional Atlas requirement."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -11176,11 +11038,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Trace a stakeholder need and a target learner capability through a testable system requirement and design decision to the evidence required for acceptance."
+        "@value": "Trace a system requirement from stakeholder need to acceptance evidence."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Requirements trace"
+        "@value": "Requirements trace with acceptance criteria"
       }
     },
     {
@@ -11188,72 +11050,33 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Compare feasible configurations on requirements, learning benefit, access, risk, resources, and lifecycle constraints, and explain which trade-off supports the recommendation."
+        "@value": "Document how each alternative meets required capability and compare learning benefit, usability, cost, risk, and lifecycle constraints to justify the choice."
       },
       "le:demonstratedAt": {
         "@id": "le:stage/2"
       },
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Trade-off comparison"
+        "@value": "Trade study with rationale and specialist review"
       },
       "le:informedByTask": {
-        "@id": "le:onet-task/3483"
+        "@id": "le:onet-task/20735"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Evaluating system costs and benefits informs the wider comparison of alternatives."
+        "@value": "Testing alternate designs for feasibility and operating effects supports trade studies. The Atlas adds learner outcomes and the balance of lifecycle constraints."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-044"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Justify the recommended system design by comparing its fit to requirements and its trade-offs with those of feasible alternatives."
+        "@value": "Compare feasible system designs with specialists and recommend an alternative."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Trade-off comparison"
-      }
-    },
-    {
-      "@id": "le:performance/le-045-onet-p1",
-      "@type": "le:PerformanceStatement",
-      "le:criteria": {
-        "@language": "en",
-        "@value": "Specify with technical specialists what each component sends and receives, when the exchange happens, and how the receiving component preserves the information’s meaning and source."
-      },
-      "le:demonstratedAt": [
-        {
-          "@id": "le:stage/2"
-        },
-        {
-          "@id": "le:stage/3"
-        }
-      ],
-      "le:exampleEvidence": {
-        "@language": "en",
-        "@value": "Interface specification"
-      },
-      "le:informedByTask": {
-        "@id": "le:onet-task/3484"
-      },
-      "le:mappingBasis": {
-        "@language": "en",
-        "@value": "Specifying system inputs and the distribution of results informs the interface design."
-      },
-      "le:mappingFit": "Close",
-      "le:partOfCompetency": {
-        "@id": "le:competency/le-045"
-      },
-      "le:statement": {
-        "@language": "en",
-        "@value": "Specify with technical specialists what each component exchanges, when it must arrive, and how the recipient will preserve its meaning and source."
-      },
-      "rdfs:label": {
-        "@language": "en",
-        "@value": "Interface specification"
+        "@value": "Trade study with rationale and specialist review"
       }
     },
     {
@@ -11261,33 +11084,33 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Trace a system or interface test to its specified requirement, judge whether the result meets the acceptance criteria, and record how any discrepancy will be resolved or retested."
+        "@value": "Link the result of a system or interface test to a requirement and its acceptance criteria, and record any discrepancy and retest plan."
       },
       "le:demonstratedAt": {
         "@id": "le:stage/4"
       },
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Verification evidence and disposition"
+        "@value": "Verification report linked to requirements"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/14658"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Checking a system against stated requirements and documenting deviations are related tasks."
+        "@value": "Identifying deviations from standards supports verification. The Atlas makes evidence, interfaces, and acceptance against specific requirements explicit."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-046"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Trace a test result to its system or interface requirement and use the acceptance criteria to decide whether the requirement is met or a discrepancy needs correction and retesting."
+        "@value": "Judge whether the integrated system meets a specified requirement."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Verification evidence and disposition"
+        "@value": "Verification report linked to requirements"
       }
     },
     {
@@ -11295,7 +11118,7 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Use representative learners and operators to test the integrated system under realistic conditions, and explain what the results support about meeting their needs in use."
+        "@value": "Review realistic trials with learners and operators, explaining which needs were met and what uncertainty remains."
       },
       "le:demonstratedAt": [
         {
@@ -11307,14 +11130,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Representative validation record"
+        "@value": "Representative-use validation report"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/14660"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "User testing is the common method. The Atlas adds the judgment about actual learner and operator needs."
+        "@value": "Coordinating user testing provides a way to gather evidence. The Atlas requires a judgment about learners' and operators' needs in use."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -11322,11 +11145,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Use evidence from learners and operators performing representative tasks with the integrated system to identify which needs it meets and which remain unmet."
+        "@value": "Use evidence from representative settings to judge whether the system meets user needs."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Representative validation record"
+        "@value": "Representative-use validation report"
       }
     },
     {
@@ -11337,7 +11160,7 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "With operational owners, specify who will support, hand over, and retire the system, and identify the costs, dependencies, and open risks at each transition."
+        "@value": "With operational owners, record lifecycle dependencies, costs, responsibilities, versioned change records, and the transition and retirement conditions."
       },
       "le:demonstratedAt": [
         {
@@ -11349,14 +11172,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Lifecycle and transition plan"
+        "@value": "Sustainment and retirement plan with change record"
       },
       "le:informedByTask": {
-        "@id": "le:onet-task/16170"
+        "@id": "le:onet-task/8951"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Project planning provides an analogy for the Atlas focus on ongoing operation and retirement."
+        "@value": "Product-lifecycle logistics and obsolescence are useful parallels. The Atlas adds learning capability continuity, configuration records, and planned retirement."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -11364,11 +11187,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Plan with operational owners who will support, take over, and retire the system, accounting for costs, dependencies, and risks at each transition."
+        "@value": "Plan how the capability will be supported, handed over, and retired."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Lifecycle and transition plan"
+        "@value": "Sustainment and retirement plan with change record"
       }
     },
     {
@@ -11379,7 +11202,7 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "For a material system risk, document the owner, who can accept or resolve it, and the condition that requires escalation."
+        "@value": "Maintain a record of the risk, response, owner, acceptance authority, escalation trigger, and current status."
       },
       "le:demonstratedAt": [
         {
@@ -11391,14 +11214,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Risk and escalation record"
+        "@value": "Owned risk register with tracked responses"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/16151"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Assessing risk to choose a response informs the example. The Atlas specifies ownership and decision authority."
+        "@value": "Risk assessments and response strategies match part of the task. The Atlas adds explicit ownership and learner, accessibility, privacy, and integration risks."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -11406,11 +11229,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "For a material system risk, identify the responsible owner, who may accept or resolve the risk, and the conditions for escalation."
+        "@value": "Assign and track responses to material learning-system risks."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Risk and escalation record"
+        "@value": "Owned risk register with tracked responses"
       }
     },
     {
@@ -11418,21 +11241,21 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Use evidence from learners, representative tasks, and delivery conditions to document a performance gap and distinguish needs a learning intervention can address from barriers requiring another response."
+        "@value": "Use evidence from learners, tasks, and delivery conditions to distinguish a learning need from barriers requiring another response."
       },
       "le:demonstratedAt": {
         "@id": "le:stage/0"
       },
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Needs assessment"
+        "@value": "Needs, cause, and task analysis"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/22440"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Both consider evidence of a learning need before choosing a response."
+        "@value": "The task directly covers needs assessment for instructional design. The Atlas calls out cause, learner, and performance-context analysis."
       },
       "le:mappingFit": "Close",
       "le:partOfCompetency": {
@@ -11440,11 +11263,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Use evidence from learners, representative tasks, and delivery conditions to document a performance gap and distinguish the barriers a learning intervention can address."
+        "@value": "Determine the learner and performance needs the design should address."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Needs assessment"
+        "@value": "Needs, cause, and task analysis"
       }
     },
     {
@@ -11455,7 +11278,7 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "Use change impacts and retest evidence to document whether release criteria are met and specify who can initiate rollback and under what conditions."
+        "@value": "Document decision rights, escalation paths, review points, and release and rollback conditions, then apply them to a proposed change."
       },
       "le:demonstratedAt": [
         {
@@ -11467,26 +11290,26 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Release and rollback decision record"
+        "@value": "Governance agreement and release decision record"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/14649"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Defining release readiness is common to both. The Atlas also specifies rollback authority."
+        "@value": "Release-readiness standards inform the release decision. Role assignments, escalation, and rollback are additional Atlas responsibilities."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-064"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Use the effects of a change and retest results to judge whether it meets release criteria and specify when rollback can be initiated and by whom."
+        "@value": "Agree on governance and release conditions with system owners."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Release and rollback decision record"
+        "@value": "Governance agreement and release decision record"
       }
     },
     {
@@ -11494,33 +11317,33 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "With data specialists, compare sample records across sources and check that identifiers, definitions, and missing values are handled consistently before judging whether the combined data support the intended analysis."
+        "@value": "Trace a sample record through collection, validation, cleaning, and integration, explaining how standards and decisions about identifiers affect the result."
       },
       "le:demonstratedAt": {
         "@id": "le:stage/3"
       },
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Data reconciliation example"
+        "@value": "Annotated data lineage or sample-record walkthrough"
       },
       "le:informedByTask": {
-        "@id": "le:onet-task/21653"
+        "@id": "le:onet-task/21826"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "The source integrates database products. The Atlas asks whether the combined records retain their meaning for analysis."
+        "@value": "The task covers cleaning and manipulating raw records. The Atlas emphasizes explaining the pipeline and checking how standards support integration with specialists."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-068"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Use evidence from the source records to justify with data specialists which records can be combined and how differences across sources limit the conclusions."
+        "@value": "Explain how learning data become a consistent dataset."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Data reconciliation example"
+        "@value": "Annotated data lineage or sample-record walkthrough"
       }
     },
     {
@@ -11528,7 +11351,7 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Explain what the analysis supports for the decision, identify a plausible alternative explanation or limitation, and state what further evidence could change the interpretation."
+        "@value": "Use a visualization or other result to explain a pattern in context, identify a plausible alternative explanation, and specify a useful next test or refinement."
       },
       "le:demonstratedAt": [
         {
@@ -11540,26 +11363,26 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Interpretation brief"
+        "@value": "Annotated visualization and interpretation note"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/21832"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Examining factors that affect results supports an interpretation with stated limits."
+        "@value": "The task covers patterns and factors affecting results. The Atlas connects them to the learning context and the next design decision."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-069"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Explain what an analysis supports for a decision, identify a plausible alternative explanation or limitation, and state what further evidence could change the conclusion."
+        "@value": "Interpret learning-data findings for the next iteration."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Interpretation brief"
+        "@value": "Annotated visualization and interpretation note"
       }
     },
     {
@@ -11570,7 +11393,7 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "Document the perspectives consulted, the competing benefits, harms, and obligations, and why the chosen action is justified for affected people."
+        "@value": "Record whose perspectives were considered, compare benefits, harms, and obligations, and explain the decision to the people it affects."
       },
       "le:demonstratedAt": [
         {
@@ -11582,14 +11405,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Ethical decision rationale"
+        "@value": "Ethical decision record"
       },
       "le:informedByTask": {
-        "@id": "le:onet-task/21451"
+        "@id": "le:onet-task/16396"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "The source gathers perspectives for a decision. The ethical analysis and justification are the Atlas contribution."
+        "@value": "Advocating for end users with other professionals supports the perspective-taking component. Weighing competing obligations is an Atlas judgment beyond the occupational task."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -11597,11 +11420,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Explain why a decision is defensible in light of the perspectives consulted and the competing benefits, harms, and obligations for affected people."
+        "@value": "Justify a consequential choice with evidence and affected people's perspectives."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Ethical decision rationale"
+        "@value": "Ethical decision record"
       }
     },
     {
@@ -11612,7 +11435,7 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "Document a decision reached with colleagues, its rationale, and what new evidence or change in conditions would trigger reconsideration."
+        "@value": "Describe the problem with colleagues, compare feasible responses and their evidence, and document what would prompt reconsideration."
       },
       "le:demonstratedAt": [
         {
@@ -11627,26 +11450,26 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Decision and reconsideration record"
+        "@value": "Problem statement and decision record"
       },
       "le:informedByTask": {
-        "@id": "le:onet-task/21476"
+        "@id": "le:onet-task/7277"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Revisiting a project decision is the common activity."
+        "@value": "Developing alternatives from evidence matches the reasoning. The Atlas adds collaborative problem definition and adaptive review."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-072"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Document the rationale for a shared decision with colleagues and the change in evidence or conditions that would prompt reconsideration."
+        "@value": "Use evidence and shared judgment to solve the underlying problem."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Decision and reconsideration record"
+        "@value": "Problem statement and decision record"
       }
     },
     {
@@ -11654,7 +11477,7 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Build a version that a representative learner or facilitator can use for the specified activity, and check that practice, feedback, and assessment work as designed."
+        "@value": "Produce or direct a build and check the resulting materials against the design's multimedia, accessibility, and quality criteria."
       },
       "le:demonstratedAt": [
         {
@@ -11666,14 +11489,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Working prototype or package"
+        "@value": "Developed materials and a quality review"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/22444"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Developing instructional materials is one example of building a learning solution."
+        "@value": "Developing instructional materials is a direct task match. The Atlas adds checks for the specified quality, media, and accessibility principles."
       },
       "le:mappingFit": "Close",
       "le:partOfCompetency": {
@@ -11681,11 +11504,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Check that a representative learner or facilitator can use the solution to carry out the intended activity with practice, feedback, and assessment as specified."
+        "@value": "Develop learning materials and content to the design specifications."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Working prototype or package"
+        "@value": "Developed materials and a quality review"
       }
     },
     {
@@ -11696,33 +11519,33 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "Work with delivery owners to adapt materials or guidance to local conditions while preserving the intended learning activity, and document changes that could affect learning."
+        "@value": "Confirm that delivery owners can use the materials and guidance, and record local changes that could affect learning."
       },
       "le:demonstratedAt": {
         "@id": "le:stage/5"
       },
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Delivery guidance and adaptation record"
+        "@value": "Facilitator briefing and delivery-support log"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/6865"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Both concern supporting the people who put an instructional design into use."
+        "@value": "The advisory task parallels supporting implementation. The Atlas focuses on the approved design and the handoff to people who deliver it."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-077"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Adapt materials or guidance with delivery staff, identifying which parts of the learning activity they need to preserve and which changes could affect learning."
+        "@value": "Support the delivery owners in putting the design into use."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Delivery guidance and adaptation record"
+        "@value": "Facilitator briefing and delivery-support log"
       }
     },
     {
@@ -11730,7 +11553,7 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Compare how two learning theories explain the same observation, identifying the relevant concepts and what each explanation leaves uncertain."
+        "@value": "Use two theories to explain the same learning observation, identifying their core concepts and where their accounts differ."
       },
       "le:demonstratedAt": [
         {
@@ -11745,14 +11568,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Comparative explanation"
+        "@value": "Comparison of explanations for one learning case"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/5451"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Explaining development and learning is the occupational example. Comparing theories is an Atlas judgment."
+        "@value": "Promoting understanding of development and learning supports explanation. The Atlas adds explicit comparison across theories and schools of thought."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -11760,11 +11583,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Apply core concepts from two learning theories to the same observation and explain what each theory accounts for and what remains uncertain."
+        "@value": "Explain and compare theories of learning in accessible terms."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Comparative explanation"
+        "@value": "Comparison of explanations for one learning case"
       }
     },
     {
@@ -11772,7 +11595,7 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Explain how learner characteristics interact with conditions in a particular setting, and use that explanation to anticipate a plausible difference in learning across learners or settings."
+        "@value": "Use an example to explain how learner processes and social, cultural, or environmental conditions could lead to different outcomes."
       },
       "le:demonstratedAt": [
         {
@@ -11790,14 +11613,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Case analysis"
+        "@value": "Contextual explanation grounded in learning science"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/7567"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Applying learning principles to individual differences informs the example. The Atlas adds the influence of context."
+        "@value": "The task applies learning principles and individual differences to training. The Atlas emphasizes explanation and the wider settings in which learning occurs."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -11805,11 +11628,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Use an example to explain how a learner characteristic interacts with a condition in the setting and what difference that interaction may make to learning."
+        "@value": "Explain how learning processes interact with conditions in a particular setting."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Case analysis"
+        "@value": "Contextual explanation grounded in learning science"
       }
     },
     {
@@ -11817,7 +11640,7 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Use representative tasks or documented test results to identify what a system can reliably do in the intended setting, what failure would matter, and what requires further testing or specialist judgment."
+        "@value": "Use representative tasks or test evidence to identify what the system reliably does, which failures matter to learners, and where specialist judgment is needed."
       },
       "le:demonstratedAt": [
         {
@@ -11829,26 +11652,26 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "System capability assessment"
+        "@value": "Capability assessment with representative evidence"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/3475"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Assessing a system for a user's setting is common to both."
+        "@value": "Application assessment in a user environment informs the review. Learning consequences and reliability limits come from the Atlas."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-081"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Use representative tasks or documented tests to identify what the system reliably does, a consequential failure, and an uncertainty that needs testing or specialist judgment."
+        "@value": "Assess system capabilities in the intended learning setting."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "System capability assessment"
+        "@value": "Capability assessment with representative evidence"
       }
     },
     {
@@ -11856,7 +11679,7 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Walk through a representative handoff and show that the receiving person or system gets the information needed to act and that a person can correct or take over the work."
+        "@value": "Walk through a normal handoff and an exception, showing that the recipient can act and that a person can review, correct, or take over."
       },
       "le:demonstratedAt": [
         {
@@ -11871,26 +11694,26 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Handoff scenario or workflow"
+        "@value": "Handoff walkthrough and exception record"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/16386"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Both address how an interface supports the work of people and systems."
+        "@value": "Human-machine operating requirements inform the design. Transfer of control, takeover, and review are Atlas-specific checks."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-082"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Demonstrate a representative handoff in which the recipient receives what is needed to act and a person can review, correct, or take over the work."
+        "@value": "Demonstrate a handoff between a person and a machine."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Handoff scenario or workflow"
+        "@value": "Handoff walkthrough and exception record"
       }
     },
     {
@@ -11901,7 +11724,7 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "Walk through a consequential decision from the affected person’s perspective and verify that they can identify who reviews a challenge, how to submit it, and how correction is communicated."
+        "@value": "Walk through a case to check that an affected person can find the appeal channel, identify the reviewer, and receive a response or correction."
       },
       "le:demonstratedAt": [
         {
@@ -11913,26 +11736,26 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Recourse procedure and walkthrough"
+        "@value": "Appeal procedure and walkthrough"
       },
       "le:informedByTask": {
-        "@id": "le:onet-task/21457"
+        "@id": "le:onet-task/10869"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Explaining an appeals process is the source activity. The Atlas also calls for establishing a usable route to correction."
+        "@value": "Complaint procedures provide an analogue for review. The Atlas addresses learning decisions and a route to correction with the responsible owner."
       },
-      "le:mappingFit": "Close",
+      "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
         "@id": "le:competency/le-084"
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Walk through the review process with an affected person to check that they can identify who handles a challenge, how to submit it, and how a correction is communicated."
+        "@value": "Establish a route for affected people to challenge consequential decisions."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Recourse procedure and walkthrough"
+        "@value": "Appeal procedure and walkthrough"
       }
     },
     {
@@ -11940,21 +11763,21 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Use a representative task to specify what learners must do, the conditions under which they must do it, and the standard for acceptable performance."
+        "@value": "Use a representative task to specify what learners must do, the conditions, and the standard for acceptable performance."
       },
       "le:demonstratedAt": {
         "@id": "le:stage/1"
       },
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Learner capability specification"
+        "@value": "Performance objective with conditions and standard"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/22441"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Defining a performance objective is directly relevant to specifying the capability learners must demonstrate."
+        "@value": "Defining instructional or performance objectives directly matches the capability. The Atlas specifies conditions and a performance standard."
       },
       "le:mappingFit": "Close",
       "le:partOfCompetency": {
@@ -11962,11 +11785,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Use a representative task to specify what learners must do, under what conditions, and what counts as acceptable performance."
+        "@value": "Define a target learner capability as observable performance."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Learner capability specification"
+        "@value": "Performance objective with conditions and standard"
       }
     },
     {
@@ -11974,7 +11797,7 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Work with component owners to trace an information exchange across interfaces, resolve a mismatch in timing, meaning, or ownership, and confirm the exchange works after the change."
+        "@value": "Trace what crosses an interface, resolve a mismatch in timing, meaning, or ownership with component owners, and confirm the exchange works."
       },
       "le:demonstratedAt": [
         {
@@ -11986,14 +11809,14 @@
       ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Integration issue and resolution record"
+        "@value": "Integration trace and retest evidence"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/3468"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Both concern coordinating the connection between systems so information can be used."
+        "@value": "Linking systems to share information closely matches the integration task. The Atlas includes delivery and technical ownership and checks usability of the exchange."
       },
       "le:mappingFit": "Close",
       "le:partOfCompetency": {
@@ -12001,11 +11824,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Work with component owners to trace an exchange across interfaces, resolve a mismatch in timing, meaning, or responsibility, and check that the recipient gets what is needed to act."
+        "@value": "Coordinate and test an information exchange across system components."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Integration issue and resolution record"
+        "@value": "Integration trace and retest evidence"
       }
     },
     {
@@ -12016,21 +11839,21 @@
       },
       "le:criteria": {
         "@language": "en",
-        "@value": "The rollout record shows that the required operating conditions were in place, each owner completed their part of the rollout, and the people responsible for day-to-day operation confirmed they could run and support the system."
+        "@value": "Sequence launch, dissemination, adoption, and sustainment activities, confirm readiness with owners, and track handoffs and operating support."
       },
       "le:demonstratedAt": {
         "@id": "le:stage/5"
       },
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Rollout and handoff record"
+        "@value": "Rollout plan, readiness evidence, and ownership record"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/5318"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Both coordinate the implementation of a system plan with the people who carry it out. The Atlas adds readiness for learning delivery and confirmation that operational owners can take over."
+        "@value": "Coordinating implementation with staff and vendors is a direct analogue for rollout. The Atlas also addresses adoption and support throughout the lifecycle."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -12038,11 +11861,218 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Carry out an agreed rollout with technical and delivery owners to confirm that the people responsible for ongoing operation can take over the integrated system."
+        "@value": "Plan and manage the system rollout with its implementation partners."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Rollout and handoff record"
+        "@value": "Rollout plan, readiness evidence, and ownership record"
+      }
+    },
+    {
+      "@id": "le:performance/le-088-onet-p1",
+      "@type": "le:PerformanceStatement",
+      "le:carriesResponsibility": {
+        "@id": "le:responsibility/responsible"
+      },
+      "le:criteria": {
+        "@language": "en",
+        "@value": "Compare observed outcomes with the risks already identified and flag an unexpected pattern or possible consequence for investigation."
+      },
+      "le:demonstratedAt": {
+        "@id": "le:stage/5"
+      },
+      "le:exampleEvidence": {
+        "@language": "en",
+        "@value": "Risk review with linked observations"
+      },
+      "le:informedByTask": {
+        "@id": "le:onet-task/21142"
+      },
+      "le:mappingBasis": {
+        "@language": "en",
+        "@value": "The task identifies hazard trends from incidents. The Atlas applies the reasoning to known and emerging consequences of human-machine work."
+      },
+      "le:mappingFit": "Adapted",
+      "le:partOfCompetency": {
+        "@id": "le:competency/le-088"
+      },
+      "le:statement": {
+        "@language": "en",
+        "@value": "Identify known and emerging risks from evidence of system performance."
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Risk review with linked observations"
+      }
+    },
+    {
+      "@id": "le:performance/le-089-onet-p1",
+      "@type": "le:PerformanceStatement",
+      "le:criteria": {
+        "@language": "en",
+        "@value": "Explain a change to roles, authority, or handoffs and show how the team will check its effect in a representative workflow."
+      },
+      "le:demonstratedAt": {
+        "@id": "le:stage/5"
+      },
+      "le:exampleEvidence": {
+        "@language": "en",
+        "@value": "Revised assignment and handoff with follow-up check"
+      },
+      "le:informedByTask": {
+        "@id": "le:onet-task/16391"
+      },
+      "le:mappingBasis": {
+        "@language": "en",
+        "@value": "The task evaluates changes to equipment, staffing, and procedures. The Atlas adds machine agency and responsibility for the revised workflow."
+      },
+      "le:mappingFit": "Adapted",
+      "le:partOfCompetency": {
+        "@id": "le:competency/le-089"
+      },
+      "le:statement": {
+        "@language": "en",
+        "@value": "Recalibrate human-machine roles based on evidence from use."
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Revised assignment and handoff with follow-up check"
+      }
+    },
+    {
+      "@id": "le:performance/le-090-onet-p1",
+      "@type": "le:PerformanceStatement",
+      "le:criteria": {
+        "@language": "en",
+        "@value": "For a learning question, explain in plain language what two suitable approaches can show, what they might miss, and how the results could inform action."
+      },
+      "le:demonstratedAt": {
+        "@id": "le:stage/4"
+      },
+      "le:exampleEvidence": {
+        "@language": "en",
+        "@value": "Plain-language analysis comparison"
+      },
+      "le:informedByTask": {
+        "@id": "le:onet-task/21827"
+      },
+      "le:mappingBasis": {
+        "@language": "en",
+        "@value": "Comparing models on appropriate measures illustrates methodological judgment. The Atlas requires a broader explanation for decision-makers, with technical analysis owned by specialists as needed."
+      },
+      "le:mappingFit": "Adapted",
+      "le:partOfCompetency": {
+        "@id": "le:competency/le-090"
+      },
+      "le:statement": {
+        "@language": "en",
+        "@value": "Explain what different analysis approaches can support."
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Plain-language analysis comparison"
+      }
+    },
+    {
+      "@id": "le:performance/le-092-onet-p1",
+      "@type": "le:PerformanceStatement",
+      "le:criteria": {
+        "@language": "en",
+        "@value": "Tie each material revision to a finding, then compare the revised version with the prior version using an agreed measure."
+      },
+      "le:demonstratedAt": {
+        "@id": "le:stage/5"
+      },
+      "le:exampleEvidence": {
+        "@language": "en",
+        "@value": "Revision record and follow-up results"
+      },
+      "le:informedByTask": {
+        "@id": "le:onet-task/102"
+      },
+      "le:mappingBasis": {
+        "@language": "en",
+        "@value": "Developing an alternative when expected improvement is absent closely matches evidence-driven revision. The Atlas makes the follow-up check explicit."
+      },
+      "le:mappingFit": "Close",
+      "le:partOfCompetency": {
+        "@id": "le:competency/le-092"
+      },
+      "le:statement": {
+        "@language": "en",
+        "@value": "Revise the design in response to evaluation findings."
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Revision record and follow-up results"
+      }
+    },
+    {
+      "@id": "le:performance/le-093-onet-p1",
+      "@type": "le:PerformanceStatement",
+      "le:criteria": {
+        "@language": "en",
+        "@value": "Identify relevant components, boundaries, dependencies, and feedback, then trace a consequence across more than one part of the learning system."
+      },
+      "le:demonstratedAt": {
+        "@id": "le:stage/0"
+      },
+      "le:exampleEvidence": {
+        "@language": "en",
+        "@value": "System map with a traced change effect"
+      },
+      "le:informedByTask": {
+        "@id": "le:onet-task/7385"
+      },
+      "le:mappingBasis": {
+        "@language": "en",
+        "@value": "Examining relationships among system components provides the analogue. The Atlas includes qualitative boundaries, people, and ripple effects."
+      },
+      "le:mappingFit": "Adapted",
+      "le:partOfCompetency": {
+        "@id": "le:competency/le-093"
+      },
+      "le:statement": {
+        "@language": "en",
+        "@value": "Use a systems perspective to explain the implications of a proposed change."
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "System map with a traced change effect"
+      }
+    },
+    {
+      "@id": "le:performance/le-096-onet-p1",
+      "@type": "le:PerformanceStatement",
+      "le:criteria": {
+        "@language": "en",
+        "@value": "Compare credible options against the target capability, learner needs, and delivery constraints, and record why the selected tool is suitable."
+      },
+      "le:demonstratedAt": {
+        "@id": "le:stage/2"
+      },
+      "le:exampleEvidence": {
+        "@language": "en",
+        "@value": "Tool comparison with selection rationale"
+      },
+      "le:informedByTask": {
+        "@id": "le:onet-task/14677"
+      },
+      "le:mappingBasis": {
+        "@language": "en",
+        "@value": "Investigating component suitability for a specified purpose closely matches selection. The Atlas specifies learning and delivery as the selection criteria."
+      },
+      "le:mappingFit": "Close",
+      "le:partOfCompetency": {
+        "@id": "le:competency/le-096"
+      },
+      "le:statement": {
+        "@language": "en",
+        "@value": "Justify a tool choice against learning and delivery requirements."
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Tool comparison with selection rationale"
       }
     },
     {
@@ -12121,9 +12151,6 @@
         },
         {
           "@id": "le:competency/le-041"
-        },
-        {
-          "@id": "le:competency/le-045"
         },
         {
           "@id": "le:competency/le-046"
@@ -12611,9 +12638,6 @@
           "@id": "le:competency/le-044"
         },
         {
-          "@id": "le:competency/le-045"
-        },
-        {
           "@id": "le:competency/le-046"
         },
         {
@@ -12743,9 +12767,6 @@
           "@id": "le:competency/le-041"
         },
         {
-          "@id": "le:competency/le-045"
-        },
-        {
           "@id": "le:competency/le-047"
         },
         {
@@ -12846,9 +12867,6 @@
       "le:referenceForCompetency": [
         {
           "@id": "le:competency/le-031"
-        },
-        {
-          "@id": "le:competency/le-045"
         },
         {
           "@id": "le:competency/le-048"
@@ -13343,7 +13361,7 @@
       "@id": "le:source/competencies-1208.xlsx",
       "dct:description": {
         "@language": "en",
-        "@value": "The Summary worksheet supplies domains, subdomains, titles and competency statements. Worksheet row numbers identify the wording source. Existing evidence and O*NET mappings are supplemental Atlas records."
+        "@value": "The final December 8 Summary worksheet supplies the seven domains, subdomains, titles, and 45 competency statements. Source row numbers identify the wording. The Atlas records performance criteria and occupational mappings separately."
       },
       "dct:title": {
         "@language": "en",
@@ -13394,6 +13412,9 @@
         },
         {
           "@id": "le:competency/le-076"
+        },
+        {
+          "@id": "le:competency/le-096"
         }
       ],
       "rdfs:label": {
@@ -13453,9 +13474,6 @@
       "le:supportsCompetency": [
         {
           "@id": "le:competency/le-019"
-        },
-        {
-          "@id": "le:competency/le-045"
         },
         {
           "@id": "le:competency/le-068"
@@ -13535,6 +13553,9 @@
         },
         {
           "@id": "le:competency/le-087"
+        },
+        {
+          "@id": "le:competency/le-096"
         }
       ],
       "rdfs:label": {
@@ -13970,9 +13991,6 @@
           "@id": "le:competency/le-044"
         },
         {
-          "@id": "le:competency/le-045"
-        },
-        {
           "@id": "le:competency/le-046"
         },
         {
@@ -14034,9 +14052,6 @@
           "@id": "le:competency/le-044"
         },
         {
-          "@id": "le:competency/le-045"
-        },
-        {
           "@id": "le:competency/le-046"
         },
         {
@@ -14053,6 +14068,9 @@
         },
         {
           "@id": "le:competency/le-087"
+        },
+        {
+          "@id": "le:competency/le-096"
         }
       ],
       "rdfs:label": {
@@ -14278,9 +14296,6 @@
         },
         {
           "@id": "le:competency/le-090"
-        },
-        {
-          "@id": "le:competency/le-091"
         }
       ],
       "skos:prefLabel": {
@@ -14303,7 +14318,7 @@
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Foundations of how people learn\nOR\nFoundations and processes of learning"
+        "@value": "Foundations of learning"
       },
       "skos:broader": {
         "@id": "le:domain/d005"
@@ -14321,7 +14336,7 @@
       ],
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Foundations of how people learn\nOR\nFoundations and processes of learning"
+        "@value": "Foundations of learning"
       }
     },
     {
@@ -14500,14 +14515,14 @@
       ],
       "dct:description": {
         "@language": "en",
-        "@value": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
+        "@value": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design."
       },
       "le:inDomain": {
         "@id": "le:domain/d003"
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Design & Development"
+        "@value": "Design"
       },
       "skos:broader": {
         "@id": "le:domain/d003"
@@ -14521,17 +14536,11 @@
         },
         {
           "@id": "le:competency/le-051"
-        },
-        {
-          "@id": "le:competency/le-076"
-        },
-        {
-          "@id": "le:competency/le-077"
         }
       ],
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Design & Development"
+        "@value": "Design"
       }
     },
     {
@@ -14684,10 +14693,6 @@
         "le:Subdomain",
         "skos:Concept"
       ],
-      "dct:description": {
-        "@language": "en",
-        "@value": "Give learners understandable choices about the collection and use of their data."
-      },
       "le:inDomain": {
         "@id": "le:domain/d004"
       },
@@ -14715,10 +14720,6 @@
         "le:Subdomain",
         "skos:Concept"
       ],
-      "dct:description": {
-        "@language": "en",
-        "@value": "Examine who benefits or bears a burden and justify decisions that materially affect people."
-      },
       "le:inDomain": {
         "@id": "le:domain/d004"
       },
@@ -14751,10 +14752,6 @@
         "le:Subdomain",
         "skos:Concept"
       ],
-      "dct:description": {
-        "@language": "en",
-        "@value": "Establish safeguards for confidential information and AI use and give affected people a route to challenge decisions."
-      },
       "le:inDomain": {
         "@id": "le:domain/d004"
       },
@@ -14790,10 +14787,6 @@
         "le:Subdomain",
         "skos:Concept"
       ],
-      "dct:description": {
-        "@language": "en",
-        "@value": "Represent sources, contributions, and the strength of evidence honestly."
-      },
       "le:inDomain": {
         "@id": "le:domain/d004"
       },
@@ -14859,7 +14852,7 @@
       ],
       "dct:description": {
         "@language": "en",
-        "@value": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.\n\nStructuring the learning solution, balancing its design attributes, and defining how its parts and data connect."
+        "@value": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions."
       },
       "le:inDomain": {
         "@id": "le:domain/d009"
@@ -14882,19 +14875,13 @@
           "@id": "le:competency/le-044"
         },
         {
-          "@id": "le:competency/le-045"
-        },
-        {
           "@id": "le:competency/le-049"
         },
         {
           "@id": "le:competency/le-085"
         },
         {
-          "@id": "le:competency/le-094"
-        },
-        {
-          "@id": "le:competency/le-095"
+          "@id": "le:competency/le-096"
         }
       ],
       "skos:prefLabel": {
@@ -14945,6 +14932,42 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "System Behavior, Integration, Verification, and Validation"
+      }
+    },
+    {
+      "@id": "le:subdomain/s35",
+      "@type": [
+        "le:Subdomain",
+        "skos:Concept"
+      ],
+      "dct:description": {
+        "@language": "en",
+        "@value": "create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
+      },
+      "le:inDomain": {
+        "@id": "le:domain/d003"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Development"
+      },
+      "skos:broader": {
+        "@id": "le:domain/d003"
+      },
+      "skos:inScheme": {
+        "@id": "le:scheme"
+      },
+      "skos:narrower": [
+        {
+          "@id": "le:competency/le-076"
+        },
+        {
+          "@id": "le:competency/le-077"
+        }
+      ],
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Development"
       }
     },
     {

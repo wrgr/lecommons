@@ -683,34 +683,6 @@
       "Reference title": "Systems Engineering Competency Framework,2nd Edition"
     },
     {
-      "Competency ID": "le-045",
-      "Matrix row": "R38",
-      "Competency title": "Specify component responsibilities and interfaces",
-      "Reference ID": "acm-cs2023",
-      "Reference title": "Computer Science Curricula 2023"
-    },
-    {
-      "Competency ID": "le-045",
-      "Matrix row": "R38",
-      "Competency title": "Specify component responsibilities and interfaces",
-      "Reference ID": "sfia9",
-      "Reference title": "SFIA 9"
-    },
-    {
-      "Competency ID": "le-045",
-      "Matrix row": "R38",
-      "Competency title": "Specify component responsibilities and interfaces",
-      "Reference ID": "incose-competency-2",
-      "Reference title": "Systems Engineering Competency Framework,2nd Edition"
-    },
-    {
-      "Competency ID": "le-045",
-      "Matrix row": "R38",
-      "Competency title": "Specify component responsibilities and interfaces",
-      "Reference ID": "nasa-hsi-2021",
-      "Reference title": "NASA Human Systems Integration Handbook"
-    },
-    {
       "Competency ID": "le-041",
       "Matrix row": "R35",
       "Competency title": "Model learning-system behavior",
