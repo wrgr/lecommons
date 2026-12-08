@@ -1,6 +1,6 @@
 {
   "title": "Learning Engineering Atlas",
-  "version": "2026-12-08.matrix45",
+  "version": "2026-12-08.matrix45.1",
   "reviewDate": "2026-12-08",
   "date": "2026-12-08",
   "status": "Current competency wording from the final December 8 workbook. O*NET 30.1 task comparisons and Atlas performance criteria were reviewed for all 45 competencies.",
@@ -511,7 +511,7 @@
       "subdomainId": "s24",
       "subdomain": "Coordination and Work Direction",
       "subdomainDescription": "Communicating clearly with AI tools and making sense of what they communicate back. It covers expressing intent and context, refining outputs through dialogue, interpreting what AI systems report about their reasoning and status, and building AI into everyday professional practice.z\n\nCritically assessing AI outputs, insights and media before they shape learning materials, research findings, analyses or decisions. It covers verifying accuracy, appraising quality and pedagogical fit, questioning how AI reached its conclusions, and judging the provenance of content.",
-      "label": "Monitoring performance",
+      "label": "Monitor performance",
       "statement": "Observe human and machine actions and outputs in the context of overall system operation.",
       "ownership": "The learning engineer monitors the interaction and acts or escalates within the agreed operational authority.",
       "requiredKnowledge": [
@@ -5887,7 +5887,7 @@
   "sources": [
     {
       "title": "competencies-1208.xlsx",
-      "note": "The final December 8 Summary worksheet supplies the seven domains, subdomains, titles, and 45 competency statements. Source row numbers identify the wording. The Atlas records performance criteria and occupational mappings separately."
+      "note": "The final December 8 Summary worksheet supplies the seven domains, subdomains, titles, and 45 competency statements. Source row numbers identify the wording. The Atlas records performance criteria and occupational mappings separately. The Atlas shortened the title in Summary row 8 to “Monitor performance” after import."
     },
     {
       "title": "From Parts to Purpose: A Systems Approach to Learning Engineering",

@@ -455,7 +455,7 @@
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Monitoring performance"
+        "@value": "Monitor performance"
       },
       "skos:broader": {
         "@id": "le:subdomain/s24"
@@ -465,7 +465,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Monitoring performance"
+        "@value": "Monitor performance"
       }
     },
     {
@@ -10273,7 +10273,7 @@
     {
       "@id": "le:ontology",
       "@type": "owl:Ontology",
-      "owl:versionInfo": "2026-12-08.matrix45",
+      "owl:versionInfo": "2026-12-08.matrix45.1",
       "rdfs:label": {
         "@language": "en",
         "@value": "Learning Engineering Atlas"
@@ -13361,7 +13361,7 @@
       "@id": "le:source/competencies-1208.xlsx",
       "dct:description": {
         "@language": "en",
-        "@value": "The final December 8 Summary worksheet supplies the seven domains, subdomains, titles, and 45 competency statements. Source row numbers identify the wording. The Atlas records performance criteria and occupational mappings separately."
+        "@value": "The final December 8 Summary worksheet supplies the seven domains, subdomains, titles, and 45 competency statements. Source row numbers identify the wording. The Atlas records performance criteria and occupational mappings separately. The Atlas shortened the title in Summary row 8 to “Monitor performance” after import."
       },
       "dct:title": {
         "@language": "en",

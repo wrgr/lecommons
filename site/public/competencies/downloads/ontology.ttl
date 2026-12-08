@@ -1826,7 +1826,7 @@ le:informsPerformance a owl:ObjectProperty ;
 
 le:ontology a owl:Ontology ;
     rdfs:label "Learning Engineering Atlas"@en ;
-    owl:versionInfo "2026-12-08.matrix45" .
+    owl:versionInfo "2026-12-08.matrix45.1" .
 
 le:overlapsWith a owl:ObjectProperty,
         owl:SymmetricProperty ;
@@ -1844,7 +1844,7 @@ le:referenceForCompetency a owl:ObjectProperty ;
     rdfs:domain le:FrameworkReference ;
     rdfs:range le:Competency .
 
-<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#source/competencies-1208.xlsx> dct:description "The final December 8 Summary worksheet supplies the seven domains, subdomains, titles, and 45 competency statements. Source row numbers identify the wording. The Atlas records performance criteria and occupational mappings separately."@en ;
+<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#source/competencies-1208.xlsx> dct:description "The final December 8 Summary worksheet supplies the seven domains, subdomains, titles, and 45 competency statements. Source row numbers identify the wording. The Atlas records performance criteria and occupational mappings separately. The Atlas shortened the title in Summary row 8 to “Monitor performance” after import."@en ;
     dct:title "competencies-1208.xlsx"@en .
 
 le:supportedBy a owl:ObjectProperty ;
@@ -3387,11 +3387,11 @@ le:CycleStep a owl:Class ;
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-005> a skos:Concept,
         le:Competency ;
-    rdfs:label "Monitoring performance"@en ;
+    rdfs:label "Monitor performance"@en ;
     dct:identifier "le-005" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s24> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Monitoring performance"@en ;
+    skos:prefLabel "Monitor performance"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:consultsReference <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/nasa-hsi-2021>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/unesco-ai-teachers> ;
