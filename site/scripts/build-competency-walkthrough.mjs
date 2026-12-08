@@ -19,7 +19,7 @@ for (const step of narrative.case.stages) assert.ok(step.domains.every(id => dom
 const references = new Map(atlas.references.map(reference => [reference.id, reference]));
 const tasks = new Map(atlas.onetTasks.map(task => [task.id, task]));
 const competencies = atlas.competencies.map(row => {
-  const {id, domain, subdomain, label, statement} = row;
+  const {id, domain, subdomain, label, statement, sourceRow} = row;
   assert.ok(domainIds.has(domain) && label && statement);
   const comparisons = row.referenceIds.map(referenceId => {
     const reference = references.get(referenceId);
@@ -28,15 +28,18 @@ const competencies = atlas.competencies.map(row => {
       accessNote: referenceId === 'aea-evaluator' ? 'Publisher access may be restricted.' : undefined};
   });
   const [performance] = row.performanceStatements;
-  const task = tasks.get(performance.taskId);
-  assert.ok(task, `Missing O*NET task ${performance.taskId} for ${id}`);
-  assert.equal(task.code, performance.occupationCode);
-  assert.match(task.id, /^\d+$/);
-  assert.match(task.code, /^\d\d-\d{4}\.\d\d$/);
-  const url = `https://www.onetonline.org/link/moreinfo/task/${task.id}?r=details&j=${task.code}`;
-  return {id, domain, subdomain, label, statement, sources: {
+  const task = performance ? tasks.get(performance.taskId) : null;
+  if (performance) {
+    assert.ok(task, `Missing O*NET task ${performance.taskId} for ${id}`);
+    assert.equal(task.code, performance.occupationCode);
+    assert.match(task.id, /^\d+$/);
+    assert.match(task.code, /^\d\d-\d{4}\.\d\d$/);
+  }
+  return {id, domain, subdomain, label, statement, sourceRow, sources: {
     matrix: `https://lecommons.org/competencies/#explore/${encodeURIComponent(id)}`,
-    comparisons, task: {id: task.id, occupation: task.occupation, url},
+    workbookRow: atlas.competencySource && sourceRow ? `${atlas.competencySource.file} · ${atlas.competencySource.sheet} row ${sourceRow}` : undefined,
+    comparisons, task: task ? {id: task.id, occupation: task.occupation,
+      url: `https://www.onetonline.org/link/moreinfo/task/${task.id}?r=details&j=${task.code}`} : null,
   }};
 });
 
@@ -47,9 +50,10 @@ function writeSourceIndex() {
       '| Competency | Matrix wording | Original comparison references | O*NET task for the criterion |',
       '| --- | --- | --- | --- |');
     for (const row of competencies.filter(row => row.domain === domain.id)) {
-      const {matrix, comparisons, task} = row.sources;
+      const {matrix, comparisons, task, workbookRow} = row.sources;
       const links = comparisons.map(r => `[${r.title}](${r.url})${r.accessNote ? ' †' : ''}`);
-      index.push(`| ${row.label} | [${row.id}](${matrix}) | ${links.join(' · ') || 'None recorded'} | [${task.id} · ${task.occupation}](${task.url}) |`);
+      const taskLink = task ? `[${task.id} · ${task.occupation}](${task.url})` : 'Pending review';
+      index.push(`| ${row.label} | [${row.id}](${matrix})${workbookRow ? `<br>${workbookRow}` : ''} | ${links.join(' · ') || 'None recorded'} | ${taskLink} |`);
     }
     index.push('');
   }

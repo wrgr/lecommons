@@ -5,7 +5,7 @@
 h1,h2{line-height:1.2}h2{margin-top:2rem}a{color:#145c69}code{overflow-wrap:anywhere}
 table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #bbc9cb;padding:.6rem;text-align:left;vertical-align:top}</style>
 </head><body><main><h1>Learning Engineering Atlas ontology</h1>
-<p>The Atlas groups 46 competencies into 23 subdomains and 7 domains.
+<p>The Atlas groups 48 competencies into 20 subdomains and 7 domains.
 Each competency has an observable performance statement, an evidence criterion, and an example of work that could show the performance.</p>
 <nav aria-label="Files"><a href="ontology.ttl">Turtle</a> · <a href="ontology.jsonld">JSON-LD</a> ·
 <a href="shapes.ttl">SHACL shapes</a> · <a href="ontology-validation.json">Validation results</a> · <a href="ontology-visual-guide.pdf">Visual guide (PDF)</a> · <a href="ontology-visual-guide.png">Visual guide (PNG)</a></nav>
@@ -21,7 +21,7 @@ The Atlas records whether the occupational task is a close or adapted fit and ex
 <tr><td><code>overlapsWith</code></td><td>The two competencies share a feature of the work. Follow the scope note to see what they share.</td></tr>
 <tr><td><code>scopedPrerequisiteFor</code></td><td>Under the stated conditions, the first competency provides something needed for the second.</td></tr>
 </tbody></table>
-<p>Each of the 99 connections has an RDF statement with its source, predicate, target, rationale, scope and review status.
+<p>Each of the 73 connections has an RDF statement with its source, predicate, target, rationale, scope and review status.
 The graph includes a return link for navigation. Overlap is symmetric. Support and conditional prerequisite links retain their direction.</p>
 <h2>Locating work in the cycle</h2><p>Each competency has one primary placement, in a step, in a continuing responsibility,
 or across several steps without a single primary step. <code>appliedAt</code> records all mapped steps and <code>contributesToResponsibility</code> records the associated ongoing responsibilities.

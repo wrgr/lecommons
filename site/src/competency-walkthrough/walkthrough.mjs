@@ -80,12 +80,12 @@ export function bootWalkthrough(doc, win, data) {
   }
   function statementSources(row) {
     if (!row.sources) return '';
-    const {matrix, comparisons, task} = row.sources;
+    const {matrix, comparisons, task, workbookRow} = row.sources;
     const comparisonLinks = comparisons.map(reference => `<li><a href="${escape(reference.url)}">${escape(reference.title)}</a>${reference.accessNote ? ` <small>${escape(reference.accessNote)}</small>` : ''}</li>`).join('');
     return `<details class="statement-sources"><summary aria-label="Sources for ${escape(row.label)}">Sources</summary>
-      <dl><div><dt>Exact wording</dt><dd><a href="${escape(matrix)}">Reference matrix · ${escape(row.id)}</a></dd></div>
+      <dl><div><dt>Exact wording</dt><dd><a href="${escape(matrix)}">Reference matrix · ${escape(row.id)}</a>${workbookRow ? `<br>${escape(workbookRow)}` : ''}</dd></div>
       <div><dt>Original comparison references</dt><dd>${comparisonLinks ? `<ul>${comparisonLinks}</ul>` : 'None recorded for this competency.'}</dd></div>
-      <div><dt>Original task behind the performance criterion</dt><dd><a href="${escape(task.url)}">O*NET task ${escape(task.id)} · ${escape(task.occupation)}</a></dd></div></dl></details>`;
+      <div><dt>Original task behind the performance criterion</dt><dd>${task ? `<a href="${escape(task.url)}">O*NET task ${escape(task.id)} · ${escape(task.occupation)}</a>` : 'O*NET mapping pending review.'}</dd></div></dl></details>`;
   }
   function scanRows(domain, rows) {
     const groups = new Map();
@@ -100,12 +100,16 @@ export function bootWalkthrough(doc, win, data) {
     const d = domains.get(state.domain);
     const rows = state.rows.filter(row => row.domain === d.id);
     const row = rows[state.competency];
+    const choices = rows.map((c, i) => {
+      const repeated = rows.some(other => other !== c && other.label === c.label);
+      return option(i, repeated ? `${c.label} · row ${c.sourceRow ?? i + 1}` : c.label, state.competency);
+    }).join('');
     return `${intro('The competencies', 'A competency describes what someone can demonstrate in practice. Read one statement for discussion or scan all the competencies in a domain.')}
       <div class="table-status"><p class="source-line">${state.rows.length} ${state.rows.length === 1 ? 'competency' : 'competencies'} · ${state.pasted ? 'Pasted meeting table' : 'Reference matrix'}</p>
         <div class="view-options" aria-label="Competency view"><button id="show-statement" type="button" data-matrix-view="statement" aria-pressed="${!state.scan}">One statement</button><button id="show-domain" type="button" data-matrix-view="domain" aria-pressed="${state.scan}">Whole domain</button></div></div>
       <div class="matrix-controls">
         <label>Domain<select id="matrix-domain">${[...domains.values()].map(item => option(item.id, item.label, state.domain)).join('')}</select></label>
-        ${!state.scan ? `<label>Competency<select id="matrix-item"${rows.length ? '' : ' disabled'}>${rows.length ? rows.map((c,i) => option(i,c.label,state.competency)).join('') : '<option>No competencies in this domain</option>'}</select></label>` : ''}
+        ${!state.scan ? `<label>Competency<select id="matrix-item"${rows.length ? '' : ' disabled'}>${choices || '<option>No competencies in this domain</option>'}</select></label>` : ''}
       </div>
       ${!row ? `<p class="matrix-statement empty">The meeting table has no entries for ${escape(d.label)}.</p>` : state.scan ? scanRows(d, rows) : `<article class="detail matrix-statement" style="--accent:${d.accent}" aria-live="polite"><p class="subdomain">${escape(row.subdomain)}</p>
         <h2 id="matrix-title">${escape(row.label)}</h2><div class="statement-content"><p>${escape(row.statement)}</p>${statementSources(row)}</div>

@@ -1,4 +1,4 @@
-import data from './data.js?v=fd3e8c9ad4bc';
+import data from './data.js?v=9a66bdc794c8';
 export {relationLabel as relationshipLabel} from './model.js';
 
 const byCompetency = new Map(data.competencies.map(row => [row.id, row]));
@@ -19,6 +19,7 @@ export function renderPerformanceContent(item, escape) {
 }
 
 export function renderPerformanceStatements(row, escape) {
+  if (!row.performanceStatements.length) return '<p class="muted">Performance criterion and O*NET mapping are pending review.</p>';
   return `<div class="performance-statements">${row.performanceStatements.map(item =>
     `<section data-performance-id="${escape(item.id)}" class="performance-group"><h4>Performance statement</h4>${renderPerformanceContent(item, escape)}</section>`
   ).join('')}</div>`;

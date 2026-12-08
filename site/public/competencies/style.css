@@ -564,6 +564,8 @@ footer { display:flex; flex-wrap:wrap; gap:1rem; justify-content:space-between; 
   .onet-quote { border-radius:9px 9px 0 0; }
 }
 
+.current-sheet td:nth-child(2), .current-sheet td:nth-child(4), .current-inspector > header p {white-space:pre-line}
+
 .atlas-entry{width:100%;max-width:1200px;padding-block:clamp(30px,6vw,72px)}
 .atlas-entry-intro{background:#143b46;color:#eef7f5;border-radius:12px;padding:clamp(24px,5vw,58px)}
 .atlas-entry-intro h1{color:white;font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.04;margin:0 0 12px}

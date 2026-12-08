@@ -1,11 +1,11 @@
-import data from './data.js?v=fd3e8c9ad4bc';
-import {escape, byId, relationLabel, relatedTo, placementLabel} from './model.js?v=fd3e8c9ad4bc';
-import {renderPerformanceStatements,renderCompetencyRequirements} from './performance-view.js?v=fd3e8c9ad4bc';
+import data from './data.js?v=9a66bdc794c8';
+import {escape, byId, relationLabel, relatedTo, placementLabel} from './model.js?v=9a66bdc794c8';
+import {renderPerformanceStatements,renderCompetencyRequirements} from './performance-view.js?v=9a66bdc794c8';
 
 const headings = ['Domain','Subdomain','Competency title','Competency statement'];
 export const coreRows = rows => [headings, ...rows.map(row => [row.domainLabel, row.subdomain, row.label, row.statement])];
 export const coreCSV = rows => coreRows(rows).map(values => values.map(s => '"' + s.replaceAll('"','""') + '"').join(',')).join('\r\n') + '\r\n';
-export const coreTSV = rows => coreRows(rows).map(values => values.join('\t')).join('\n') + '\n';
+export const coreTSV = rows => coreRows(rows).map(values => values.map(s => /[\t\r\n"]/.test(s) ? '"' + s.replaceAll('"', '""') + '"' : s).join('\t')).join('\n') + '\n';
 export const option = (value, label, current) => `<option value="${escape(value)}"${String(value) === String(current) ? ' selected' : ''}>${escape(label)}</option>`;
 export const linkToRow = row => `<a href="#explore/${row.id}">${escape(row.label)}</a>`;
 

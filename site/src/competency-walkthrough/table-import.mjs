@@ -179,7 +179,7 @@ export function parseCompetencyTable(text, domains) {
     if (!domainId) {
       throw new Error(`Row ${rowNumber} has an unknown domain “${preview(row.domain)}”. Choose a domain from the Atlas list (${domains.map(domain => domain.label).join(', ')}).`);
     }
-    const identity = JSON.stringify([domainId, identityText(row.subdomain), identityText(row.label)]);
+    const identity = JSON.stringify([domainId, identityText(row.subdomain), identityText(row.label), identityText(row.statement)]);
     if (existing.has(identity)) {
       throw new Error(`Row ${rowNumber} repeats “${preview(row.label)}” from row ${existing.get(identity)} in the same domain and subdomain. Keep one row for that competency.`);
     }

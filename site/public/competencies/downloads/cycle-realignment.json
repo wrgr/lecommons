@@ -6,99 +6,9 @@
   },
   "primaryPlacements": [
     {
-      "Competency ID": "le-051",
-      "Matrix row": "R01",
-      "Domain": "Design",
-      "Competency title": "Analyze learning and performance needs",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Frame the Problem and System",
-      "Rationale": "The needs assessment establishes whose performance is at issue and which barriers learning can address."
-    },
-    {
-      "Competency ID": "le-075",
-      "Matrix row": "R02",
-      "Domain": "Design",
-      "Competency title": "Select a learning approach and tools",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Architect and Choose the Solution",
-      "Rationale": "The comparison justifies a feasible approach and choice of tools against the target and setting."
-    },
-    {
-      "Competency ID": "le-014",
-      "Matrix row": "R03",
-      "Domain": "Design",
-      "Competency title": "Design the learning experience",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Architect and Choose the Solution",
-      "Rationale": "The design specification aligns activities, feedback, and assessment with the target capability."
-    },
-    {
-      "Competency ID": "le-076",
-      "Matrix row": "R04",
-      "Domain": "Design",
-      "Competency title": "Develop the learning solution",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Architect and Choose the Solution",
-      "Rationale": "Developing the solution gives the team a usable realization of the selected design."
-    },
-    {
-      "Competency ID": "le-077",
-      "Matrix row": "R05",
-      "Domain": "Design",
-      "Competency title": "Support implementation",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Operate, Measure, and Iterate",
-      "Rationale": "Delivery owners use the guidance and adaptations in their setting."
-    },
-    {
-      "Competency ID": "le-017",
-      "Matrix row": "R06",
-      "Domain": "Design",
-      "Competency title": "Evaluate and improve designs",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Operate, Measure, and Iterate",
-      "Rationale": "Delivery and performance evidence guide a decision to retain, revise, or discontinue a design."
-    },
-    {
-      "Competency ID": "le-078",
-      "Matrix row": "R07",
-      "Domain": "Learning Sciences",
-      "Competency title": "Explain core concepts and theories of learning",
-      "Type": "Across technical steps",
-      "Primary placement or across steps": "Across steps (no single primary)",
-      "Rationale": "Comparing theories can explain a learning difficulty, a proposed activity, or an unexpected learner response."
-    },
-    {
-      "Competency ID": "le-079",
-      "Matrix row": "R08",
-      "Domain": "Learning Sciences",
-      "Competency title": "Explain learning processes in context",
-      "Type": "Across technical steps",
-      "Primary placement or across steps": "Across steps (no single primary)",
-      "Rationale": "Individual and contextual conditions shape the problem frame, design decisions, and interpretation of performance in a tryout or in operation."
-    },
-    {
-      "Competency ID": "le-080",
-      "Matrix row": "R09",
-      "Domain": "Learning Sciences",
-      "Competency title": "Interpret evidence of learning",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Verify and Validate",
-      "Rationale": "Interpreting an actual learner response identifies the strength and limit of a learning claim."
-    },
-    {
-      "Competency ID": "le-038",
-      "Matrix row": "R10",
-      "Domain": "Learning Sciences",
-      "Competency title": "Appraise and synthesize existing research",
-      "Type": "Across technical steps",
-      "Primary placement or across steps": "Across steps (no single primary)",
-      "Rationale": "A synthesis of existing studies can inform problem framing and design, qualify a claim from local validation, or justify revisiting a design in operation."
-    },
-    {
       "Competency ID": "le-081",
       "Matrix row": "R11",
-      "Domain": "Human–Machine Teaming",
+      "Domain": "AI / Human Machine Teaming",
       "Competency title": "Judge what a system can do in context",
       "Type": "Technical step",
       "Primary placement or across steps": "Architect and Choose the Solution",
@@ -107,7 +17,7 @@
     {
       "Competency ID": "le-002",
       "Matrix row": "R12",
-      "Domain": "Human–Machine Teaming",
+      "Domain": "AI / Human Machine Teaming",
       "Competency title": "Allocate work and decision authority",
       "Type": "Technical step",
       "Primary placement or across steps": "Architect and Choose the Solution",
@@ -116,74 +26,137 @@
     {
       "Competency ID": "le-082",
       "Matrix row": "R13",
-      "Domain": "Human–Machine Teaming",
-      "Competency title": "Design coordination and handoffs",
+      "Domain": "AI / Human Machine Teaming",
+      "Competency title": "Design coordination",
       "Type": "Technical step",
       "Primary placement or across steps": "Architect and Choose the Solution",
       "Rationale": "A scenario describes how information and control move between a person and a machine."
     },
     {
-      "Competency ID": "le-067",
-      "Matrix row": "R14",
-      "Domain": "Human–Machine Teaming",
-      "Competency title": "Direct and refine machine-assisted work",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Operate, Measure, and Iterate",
-      "Rationale": "During use the operator adjusts the system's work and checks the resulting output."
-    },
-    {
-      "Competency ID": "le-083",
-      "Matrix row": "R15",
-      "Domain": "Human–Machine Teaming",
-      "Competency title": "Validate human oversight and recovery",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Verify and Validate",
-      "Rationale": "An oversight test examines whether people can detect an error and restore acceptable performance."
-    },
-    {
       "Competency ID": "le-005",
       "Matrix row": "R16",
-      "Domain": "Human–Machine Teaming",
-      "Competency title": "Monitor reliance and intervene",
+      "Domain": "AI / Human Machine Teaming",
+      "Competency title": "Monitoring performance",
       "Type": "Technical step",
       "Primary placement or across steps": "Operate, Measure, and Iterate",
       "Rationale": "Monitoring actual use triggers a human response to an error or misplaced reliance."
     },
     {
+      "Competency ID": "le-088",
+      "Matrix row": "R47",
+      "Domain": "AI / Human Machine Teaming",
+      "Competency title": "Risk management",
+      "Type": "Technical step",
+      "Primary placement or across steps": "Operate, Measure, and Iterate",
+      "Rationale": "Review observed performance against known risks and emerging consequences."
+    },
+    {
+      "Competency ID": "le-089",
+      "Matrix row": "R48",
+      "Domain": "AI / Human Machine Teaming",
+      "Competency title": "Adaptation",
+      "Type": "Technical step",
+      "Primary placement or across steps": "Operate, Measure, and Iterate",
+      "Rationale": "Adjust system agency and coordination when evidence from use warrants a change."
+    },
+    {
       "Competency ID": "le-007",
       "Matrix row": "R17",
       "Domain": "Data and Analytics",
-      "Competency title": "Define measures for learning decisions",
+      "Competency title": "Frame the question and instrument data",
       "Type": "Technical step",
       "Primary placement or across steps": "Define Capability and Requirements",
       "Rationale": "The measure specification defines what evidence a named decision requires."
     },
     {
-      "Competency ID": "le-008",
-      "Matrix row": "R18",
-      "Domain": "Data and Analytics",
-      "Competency title": "Plan and monitor data collection",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Connect and Instrument",
-      "Rationale": "The collection plan and sample records show whether intended events are captured."
-    },
-    {
       "Competency ID": "le-068",
       "Matrix row": "R19",
       "Domain": "Data and Analytics",
-      "Competency title": "Assess the fitness of integrated learning data",
+      "Competency title": "Collect and prepare data",
       "Type": "Technical step",
       "Primary placement or across steps": "Connect and Instrument",
       "Rationale": "Comparing records from different sources shows whether the combined values retain their meaning."
     },
     {
+      "Competency ID": "le-090",
+      "Matrix row": "R49",
+      "Domain": "Data and Analytics",
+      "Competency title": "Explain data analysis",
+      "Type": "Technical step",
+      "Primary placement or across steps": "Verify and Validate",
+      "Rationale": "Understand what an analysis supports before acting on its findings."
+    },
+    {
       "Competency ID": "le-069",
       "Matrix row": "R20",
       "Domain": "Data and Analytics",
-      "Competency title": "Interpret learning-data analyses",
+      "Competency title": "Intepret data findings",
       "Type": "Technical step",
       "Primary placement or across steps": "Operate, Measure, and Iterate",
       "Rationale": "The interpretation explains what an analysis supports for a decision about ongoing work."
+    },
+    {
+      "Competency ID": "le-091",
+      "Matrix row": "R50",
+      "Domain": "Data and Analytics",
+      "Competency title": "Communicate how data Informs decisions and actions",
+      "Type": "Technical step",
+      "Primary placement or across steps": "Operate, Measure, and Iterate",
+      "Rationale": "Communicate how analysis informs the team’s decision and its next action."
+    },
+    {
+      "Competency ID": "le-051",
+      "Matrix row": "R01",
+      "Domain": "Design",
+      "Competency title": "Analyze learner and context",
+      "Type": "Technical step",
+      "Primary placement or across steps": "Frame the Problem and System",
+      "Rationale": "The needs assessment establishes whose performance is at issue and which barriers learning can address."
+    },
+    {
+      "Competency ID": "le-014",
+      "Matrix row": "R03",
+      "Domain": "Design",
+      "Competency title": "Design learning",
+      "Type": "Technical step",
+      "Primary placement or across steps": "Architect and Choose the Solution",
+      "Rationale": "The design specification aligns activities, feedback, and assessment with the target capability."
+    },
+    {
+      "Competency ID": "le-076",
+      "Matrix row": "R04",
+      "Domain": "Design",
+      "Competency title": "Develop learning solution",
+      "Type": "Technical step",
+      "Primary placement or across steps": "Architect and Choose the Solution",
+      "Rationale": "Developing the solution gives the team a usable realization of the selected design."
+    },
+    {
+      "Competency ID": "le-077",
+      "Matrix row": "R05",
+      "Domain": "Design",
+      "Competency title": "Deliver learning",
+      "Type": "Technical step",
+      "Primary placement or across steps": "Operate, Measure, and Iterate",
+      "Rationale": "Delivery owners use the guidance and adaptations in their setting."
+    },
+    {
+      "Competency ID": "le-017",
+      "Matrix row": "R06",
+      "Domain": "Design",
+      "Competency title": "Evaluate and translate findings",
+      "Type": "Technical step",
+      "Primary placement or across steps": "Operate, Measure, and Iterate",
+      "Rationale": "Delivery and performance evidence guide a decision to retain, revise, or discontinue a design."
+    },
+    {
+      "Competency ID": "le-092",
+      "Matrix row": "R51",
+      "Domain": "Design",
+      "Competency title": "Iterate & revise",
+      "Type": "Technical step",
+      "Primary placement or across steps": "Operate, Measure, and Iterate",
+      "Rationale": "Use evaluation findings to revise the design and check the effect of the revision."
     },
     {
       "Competency ID": "le-018",
@@ -198,7 +171,7 @@
       "Competency ID": "le-022",
       "Matrix row": "R22",
       "Domain": "Ethics",
-      "Competency title": "Identify and address inequitable effects",
+      "Competency title": "Address inequitable effects",
       "Type": "Continuing responsibility",
       "Primary placement or across steps": "Be Responsible by Design",
       "Rationale": "The review identifies who is disadvantaged and what should change."
@@ -234,7 +207,7 @@
       "Competency ID": "le-084",
       "Matrix row": "R26",
       "Domain": "Ethics",
-      "Competency title": "Provide recourse for consequential decisions",
+      "Competency title": "Provide a way to challenge decisions",
       "Type": "Continuing responsibility",
       "Primary placement or across steps": "Be Responsible by Design",
       "Rationale": "The affected person can find and use the route to reconsideration or correction."
@@ -249,6 +222,33 @@
       "Rationale": "Documenting evidence and its limits lets others check a professional claim."
     },
     {
+      "Competency ID": "le-078",
+      "Matrix row": "R07",
+      "Domain": "Learning Sciences",
+      "Competency title": "Explain core concepts and theories of learning",
+      "Type": "Across technical steps",
+      "Primary placement or across steps": "Across steps (no single primary)",
+      "Rationale": "Comparing theories can explain a learning difficulty, a proposed activity, or an unexpected learner response."
+    },
+    {
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Domain": "Learning Sciences",
+      "Competency title": "Explain learning processes in context",
+      "Type": "Across technical steps",
+      "Primary placement or across steps": "Across steps (no single primary)",
+      "Rationale": "Individual and contextual conditions shape the problem frame, design decisions, and interpretation of performance in a tryout or in operation."
+    },
+    {
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Domain": "Learning Sciences",
+      "Competency title": "Appraise and synthesize existing research",
+      "Type": "Across technical steps",
+      "Primary placement or across steps": "Across steps (no single primary)",
+      "Rationale": "A synthesis of existing studies can inform problem framing and design, qualify a claim from local validation, or justify revisiting a design in operation."
+    },
+    {
       "Competency ID": "le-030",
       "Matrix row": "R28",
       "Domain": "Professional Skills",
@@ -261,7 +261,7 @@
       "Competency ID": "le-031",
       "Matrix row": "R29",
       "Domain": "Professional Skills",
-      "Competency title": "Coordinate interdisciplinary contributions",
+      "Competency title": "Coordination and Collaboration",
       "Type": "Continuing responsibility",
       "Primary placement or across steps": "Lead the Team and the Change",
       "Rationale": "The shared goal and documented dependencies let specialists coordinate their contributions."
@@ -270,19 +270,10 @@
       "Competency ID": "le-072",
       "Matrix row": "R30",
       "Domain": "Professional Skills",
-      "Competency title": "Make and revisit decisions with colleagues",
+      "Competency title": "Critical Thinking, Decision-Making and Problem-Solving",
       "Type": "Continuing responsibility",
       "Primary placement or across steps": "Lead the Team and the Change",
       "Rationale": "Shared decisions and review conditions help disciplines act together."
-    },
-    {
-      "Competency ID": "le-035",
-      "Matrix row": "R31",
-      "Domain": "Professional Skills",
-      "Competency title": "Align learning priorities with organizational goals",
-      "Type": "Continuing responsibility",
-      "Primary placement or across steps": "Lead the Team and the Change",
-      "Rationale": "Stakeholder agreement on value enables a defensible investment decision."
     },
     {
       "Competency ID": "le-034",
@@ -294,6 +285,15 @@
       "Rationale": "The support plan identifies who needs help to adopt and sustain a change in practice."
     },
     {
+      "Competency ID": "le-035",
+      "Matrix row": "R31",
+      "Domain": "Professional Skills",
+      "Competency title": "Align learning priorities with organizational goals",
+      "Type": "Continuing responsibility",
+      "Primary placement or across steps": "Lead the Team and the Change",
+      "Rationale": "Stakeholder agreement on value enables a defensible investment decision."
+    },
+    {
       "Competency ID": "le-037",
       "Matrix row": "R33",
       "Domain": "Professional Skills",
@@ -303,31 +303,13 @@
       "Rationale": "Maintaining current professional practice supports credible leadership through a change."
     },
     {
-      "Competency ID": "le-073",
-      "Matrix row": "R34",
-      "Domain": "Professional Skills",
-      "Competency title": "Share knowledge that others can use",
-      "Type": "Continuing responsibility",
-      "Primary placement or across steps": "Lead the Team and the Change",
-      "Rationale": "A contextualized lesson allows other practitioners to decide where the experience applies."
-    },
-    {
-      "Competency ID": "le-041",
-      "Matrix row": "R35",
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
       "Domain": "Systems Engineering",
-      "Competency title": "Model learning-system behavior",
+      "Competency title": "Apply Systems Thinking",
       "Type": "Technical step",
       "Primary placement or across steps": "Frame the Problem and System",
-      "Rationale": "A model identifies people, processes, components, and relationships within the problem boundary."
-    },
-    {
-      "Competency ID": "le-044",
-      "Matrix row": "R36",
-      "Domain": "Systems Engineering",
-      "Competency title": "Evaluate system alternatives",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Architect and Choose the Solution",
-      "Rationale": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
+      "Rationale": "Consider system boundaries and the interactions that shape the problem."
     },
     {
       "Competency ID": "le-085",
@@ -348,6 +330,42 @@
       "Rationale": "Requirements link learner capabilities and stakeholder needs to acceptance conditions."
     },
     {
+      "Competency ID": "le-044",
+      "Matrix row": "R36",
+      "Domain": "Systems Engineering",
+      "Competency title": "Evaluate system alternatives",
+      "Type": "Technical step",
+      "Primary placement or across steps": "Architect and Choose the Solution",
+      "Rationale": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
+    },
+    {
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Domain": "Systems Engineering",
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Continuing responsibility",
+      "Primary placement or across steps": "Be Responsible by Design",
+      "Rationale": "The risk record assigns authority, escalation conditions, and responsibility for resolution."
+    },
+    {
+      "Competency ID": "le-094",
+      "Matrix row": "R53",
+      "Domain": "Systems Engineering",
+      "Competency title": "Specify component responsibilities and interfaces",
+      "Type": "Technical step",
+      "Primary placement or across steps": "Architect and Choose the Solution",
+      "Rationale": "Design the learning system’s architecture and the responsibilities of its components."
+    },
+    {
+      "Competency ID": "le-095",
+      "Matrix row": "R54",
+      "Domain": "Systems Engineering",
+      "Competency title": "Specify component responsibilities and interfaces",
+      "Type": "Technical step",
+      "Primary placement or across steps": "Architect and Choose the Solution",
+      "Rationale": "Weigh design attributes with the people who have the relevant expertise."
+    },
+    {
       "Competency ID": "le-045",
       "Matrix row": "R38",
       "Domain": "Systems Engineering",
@@ -355,6 +373,24 @@
       "Type": "Technical step",
       "Primary placement or across steps": "Connect and Instrument",
       "Rationale": "Interface specifications identify what crosses each boundary and which component is responsible."
+    },
+    {
+      "Competency ID": "le-041",
+      "Matrix row": "R35",
+      "Domain": "Systems Engineering",
+      "Competency title": "Model learning-system behavior",
+      "Type": "Technical step",
+      "Primary placement or across steps": "Frame the Problem and System",
+      "Rationale": "A model identifies people, processes, components, and relationships within the problem boundary."
+    },
+    {
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Domain": "Systems Engineering",
+      "Competency title": "implementation",
+      "Type": "Technical step",
+      "Primary placement or across steps": "Operate, Measure, and Iterate",
+      "Rationale": "After release approval, the team puts the integrated system into use and confirms that operational owners can run and support it."
     },
     {
       "Competency ID": "le-086",
@@ -384,13 +420,13 @@
       "Rationale": "Evidence from learners and operators determines whether the integrated system meets needs in context."
     },
     {
-      "Competency ID": "le-087",
-      "Matrix row": "R46",
+      "Competency ID": "le-064",
+      "Matrix row": "R43",
       "Domain": "Systems Engineering",
-      "Competency title": "Implement the learning system",
+      "Competency title": "Govern system changes and releases",
       "Type": "Technical step",
       "Primary placement or across steps": "Operate, Measure, and Iterate",
-      "Rationale": "After release approval, the team puts the integrated system into use and confirms that operational owners can run and support it."
+      "Rationale": "Release and rollback conditions govern changes to the operating system."
     },
     {
       "Competency ID": "le-048",
@@ -400,306 +436,13 @@
       "Type": "Technical step",
       "Primary placement or across steps": "Operate, Measure, and Iterate",
       "Rationale": "Operational owners need support, handover, and retirement plans they can execute."
-    },
-    {
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Domain": "Systems Engineering",
-      "Competency title": "Establish ownership for system risks",
-      "Type": "Continuing responsibility",
-      "Primary placement or across steps": "Be Responsible by Design",
-      "Rationale": "The risk record assigns authority, escalation conditions, and responsibility for resolution."
-    },
-    {
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
-      "Domain": "Systems Engineering",
-      "Competency title": "Govern system changes and releases",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Operate, Measure, and Iterate",
-      "Rationale": "Release and rollback conditions govern changes to the operating system."
     }
   ],
   "placements": [
     {
-      "Competency ID": "le-051",
-      "Matrix row": "R01",
-      "Domain": "Design",
-      "Competency title": "Analyze learning and performance needs",
-      "Type": "Technical step",
-      "Step number or responsibility key": "1",
-      "Cycle placement": "Frame the Problem and System",
-      "Relationship to the work": "Primary",
-      "Rationale": "The needs assessment establishes whose performance is at issue and which barriers learning can address."
-    },
-    {
-      "Competency ID": "le-051",
-      "Matrix row": "R01",
-      "Domain": "Design",
-      "Competency title": "Analyze learning and performance needs",
-      "Type": "Technical step",
-      "Step number or responsibility key": "2",
-      "Cycle placement": "Define Capability and Requirements",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Evidence of a gap helps specify the performance to be expected."
-    },
-    {
-      "Competency ID": "le-075",
-      "Matrix row": "R02",
-      "Domain": "Design",
-      "Competency title": "Select a learning approach and tools",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Relationship to the work": "Primary",
-      "Rationale": "The comparison justifies a feasible approach and choice of tools against the target and setting."
-    },
-    {
-      "Competency ID": "le-014",
-      "Matrix row": "R03",
-      "Domain": "Design",
-      "Competency title": "Design the learning experience",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Relationship to the work": "Primary",
-      "Rationale": "The design specification aligns activities, feedback, and assessment with the target capability."
-    },
-    {
-      "Competency ID": "le-014",
-      "Matrix row": "R03",
-      "Domain": "Design",
-      "Competency title": "Design the learning experience",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Relationship to the work": "Secondary",
-      "Rationale": "The planned performance and assessment tasks identify what a tryout should reveal."
-    },
-    {
-      "Competency ID": "le-076",
-      "Matrix row": "R04",
-      "Domain": "Design",
-      "Competency title": "Develop the learning solution",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Relationship to the work": "Primary",
-      "Rationale": "Developing the solution gives the team a usable realization of the selected design."
-    },
-    {
-      "Competency ID": "le-076",
-      "Matrix row": "R04",
-      "Domain": "Design",
-      "Competency title": "Develop the learning solution",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Relationship to the work": "Secondary",
-      "Rationale": "A learner or facilitator can try the working solution and expose discrepancies from the design."
-    },
-    {
-      "Competency ID": "le-077",
-      "Matrix row": "R05",
-      "Domain": "Design",
-      "Competency title": "Support implementation",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Representative delivery trials can reveal adaptations that guidance should cover."
-    },
-    {
-      "Competency ID": "le-077",
-      "Matrix row": "R05",
-      "Domain": "Design",
-      "Competency title": "Support implementation",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Relationship to the work": "Primary",
-      "Rationale": "Delivery owners use the guidance and adaptations in their setting."
-    },
-    {
-      "Competency ID": "le-077",
-      "Matrix row": "R05",
-      "Domain": "Design",
-      "Competency title": "Support implementation",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "lead",
-      "Cycle placement": "Lead the Team and the Change",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Explicit handoffs and support make it possible for delivery owners to act."
-    },
-    {
-      "Competency ID": "le-017",
-      "Matrix row": "R06",
-      "Domain": "Design",
-      "Competency title": "Evaluate and improve designs",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Representative tryouts can supply evidence for a proposed revision."
-    },
-    {
-      "Competency ID": "le-017",
-      "Matrix row": "R06",
-      "Domain": "Design",
-      "Competency title": "Evaluate and improve designs",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Relationship to the work": "Primary",
-      "Rationale": "Delivery and performance evidence guide a decision to retain, revise, or discontinue a design."
-    },
-    {
-      "Competency ID": "le-078",
-      "Matrix row": "R07",
-      "Domain": "Learning Sciences",
-      "Competency title": "Explain core concepts and theories of learning",
-      "Type": "Technical step",
-      "Step number or responsibility key": "1",
-      "Cycle placement": "Frame the Problem and System",
-      "Relationship to the work": "Across steps",
-      "Rationale": "Contrasting theories can clarify competing explanations of an observed learning difficulty."
-    },
-    {
-      "Competency ID": "le-078",
-      "Matrix row": "R07",
-      "Domain": "Learning Sciences",
-      "Competency title": "Explain core concepts and theories of learning",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Relationship to the work": "Across steps",
-      "Rationale": "Comparing theories helps explain how a proposed activity could support learning."
-    },
-    {
-      "Competency ID": "le-078",
-      "Matrix row": "R07",
-      "Domain": "Learning Sciences",
-      "Competency title": "Explain core concepts and theories of learning",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Relationship to the work": "Across steps",
-      "Rationale": "Two theoretical accounts may predict different interpretations of the same learner response."
-    },
-    {
-      "Competency ID": "le-079",
-      "Matrix row": "R08",
-      "Domain": "Learning Sciences",
-      "Competency title": "Explain learning processes in context",
-      "Type": "Technical step",
-      "Step number or responsibility key": "1",
-      "Cycle placement": "Frame the Problem and System",
-      "Relationship to the work": "Across steps",
-      "Rationale": "An account of learners and context helps distinguish a learning difficulty from a situational barrier."
-    },
-    {
-      "Competency ID": "le-079",
-      "Matrix row": "R08",
-      "Domain": "Learning Sciences",
-      "Competency title": "Explain learning processes in context",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Relationship to the work": "Across steps",
-      "Rationale": "Interactions among learners, tasks, and settings inform choices about practice and support."
-    },
-    {
-      "Competency ID": "le-079",
-      "Matrix row": "R08",
-      "Domain": "Learning Sciences",
-      "Competency title": "Explain learning processes in context",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Relationship to the work": "Across steps",
-      "Rationale": "Conditions that shaped a learner's response affect what can be concluded from representative use."
-    },
-    {
-      "Competency ID": "le-079",
-      "Matrix row": "R08",
-      "Domain": "Learning Sciences",
-      "Competency title": "Explain learning processes in context",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Relationship to the work": "Across steps",
-      "Rationale": "Contextual differences can help explain why a design performs differently after rollout."
-    },
-    {
-      "Competency ID": "le-080",
-      "Matrix row": "R09",
-      "Domain": "Learning Sciences",
-      "Competency title": "Interpret evidence of learning",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Relationship to the work": "Primary",
-      "Rationale": "Interpreting an actual learner response identifies the strength and limit of a learning claim."
-    },
-    {
-      "Competency ID": "le-080",
-      "Matrix row": "R09",
-      "Domain": "Learning Sciences",
-      "Competency title": "Interpret evidence of learning",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Learner work from delivery helps distinguish progress from a change in task conditions."
-    },
-    {
-      "Competency ID": "le-038",
-      "Matrix row": "R10",
-      "Domain": "Learning Sciences",
-      "Competency title": "Appraise and synthesize existing research",
-      "Type": "Technical step",
-      "Step number or responsibility key": "1",
-      "Cycle placement": "Frame the Problem and System",
-      "Relationship to the work": "Across steps",
-      "Rationale": "Existing findings help size up competing explanations of a learning problem."
-    },
-    {
-      "Competency ID": "le-038",
-      "Matrix row": "R10",
-      "Domain": "Learning Sciences",
-      "Competency title": "Appraise and synthesize existing research",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Relationship to the work": "Across steps",
-      "Rationale": "A synthesis identifies claims that can inform an approach and the contexts in which they hold."
-    },
-    {
-      "Competency ID": "le-038",
-      "Matrix row": "R10",
-      "Domain": "Learning Sciences",
-      "Competency title": "Appraise and synthesize existing research",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Relationship to the work": "Across steps",
-      "Rationale": "Published findings can help interpret or challenge claims made from local evidence."
-    },
-    {
-      "Competency ID": "le-038",
-      "Matrix row": "R10",
-      "Domain": "Learning Sciences",
-      "Competency title": "Appraise and synthesize existing research",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Relationship to the work": "Across steps",
-      "Rationale": "New or conflicting research can warrant revisiting a design decision."
-    },
-    {
       "Competency ID": "le-081",
       "Matrix row": "R11",
-      "Domain": "Human–Machine Teaming",
+      "Domain": "AI / Human Machine Teaming",
       "Competency title": "Judge what a system can do in context",
       "Type": "Technical step",
       "Step number or responsibility key": "3",
@@ -710,7 +453,7 @@
     {
       "Competency ID": "le-081",
       "Matrix row": "R11",
-      "Domain": "Human–Machine Teaming",
+      "Domain": "AI / Human Machine Teaming",
       "Competency title": "Judge what a system can do in context",
       "Type": "Technical step",
       "Step number or responsibility key": "5",
@@ -721,7 +464,7 @@
     {
       "Competency ID": "le-002",
       "Matrix row": "R12",
-      "Domain": "Human–Machine Teaming",
+      "Domain": "AI / Human Machine Teaming",
       "Competency title": "Allocate work and decision authority",
       "Type": "Technical step",
       "Step number or responsibility key": "2",
@@ -732,7 +475,7 @@
     {
       "Competency ID": "le-002",
       "Matrix row": "R12",
-      "Domain": "Human–Machine Teaming",
+      "Domain": "AI / Human Machine Teaming",
       "Competency title": "Allocate work and decision authority",
       "Type": "Technical step",
       "Step number or responsibility key": "3",
@@ -743,7 +486,7 @@
     {
       "Competency ID": "le-002",
       "Matrix row": "R12",
-      "Domain": "Human–Machine Teaming",
+      "Domain": "AI / Human Machine Teaming",
       "Competency title": "Allocate work and decision authority",
       "Type": "Continuing responsibility",
       "Step number or responsibility key": "responsible",
@@ -754,8 +497,8 @@
     {
       "Competency ID": "le-082",
       "Matrix row": "R13",
-      "Domain": "Human–Machine Teaming",
-      "Competency title": "Design coordination and handoffs",
+      "Domain": "AI / Human Machine Teaming",
+      "Competency title": "Design coordination",
       "Type": "Technical step",
       "Step number or responsibility key": "3",
       "Cycle placement": "Architect and Choose the Solution",
@@ -765,8 +508,8 @@
     {
       "Competency ID": "le-082",
       "Matrix row": "R13",
-      "Domain": "Human–Machine Teaming",
-      "Competency title": "Design coordination and handoffs",
+      "Domain": "AI / Human Machine Teaming",
+      "Competency title": "Design coordination",
       "Type": "Technical step",
       "Step number or responsibility key": "4",
       "Cycle placement": "Connect and Instrument",
@@ -776,8 +519,8 @@
     {
       "Competency ID": "le-082",
       "Matrix row": "R13",
-      "Domain": "Human–Machine Teaming",
-      "Competency title": "Design coordination and handoffs",
+      "Domain": "AI / Human Machine Teaming",
+      "Competency title": "Design coordination",
       "Type": "Technical step",
       "Step number or responsibility key": "5",
       "Cycle placement": "Verify and Validate",
@@ -785,65 +528,10 @@
       "Rationale": "The handoff scenario can be exercised to see if people can correct or take over."
     },
     {
-      "Competency ID": "le-067",
-      "Matrix row": "R14",
-      "Domain": "Human–Machine Teaming",
-      "Competency title": "Direct and refine machine-assisted work",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Trial runs show whether available controls can bring machine-assisted work within the acceptance criteria."
-    },
-    {
-      "Competency ID": "le-067",
-      "Matrix row": "R14",
-      "Domain": "Human–Machine Teaming",
-      "Competency title": "Direct and refine machine-assisted work",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Relationship to the work": "Primary",
-      "Rationale": "During use the operator adjusts the system's work and checks the resulting output."
-    },
-    {
-      "Competency ID": "le-083",
-      "Matrix row": "R15",
-      "Domain": "Human–Machine Teaming",
-      "Competency title": "Validate human oversight and recovery",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Relationship to the work": "Primary",
-      "Rationale": "An oversight test examines whether people can detect an error and restore acceptable performance."
-    },
-    {
-      "Competency ID": "le-083",
-      "Matrix row": "R15",
-      "Domain": "Human–Machine Teaming",
-      "Competency title": "Validate human oversight and recovery",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Changes in operators or conditions can require the oversight and recovery test to be repeated."
-    },
-    {
-      "Competency ID": "le-083",
-      "Matrix row": "R15",
-      "Domain": "Human–Machine Teaming",
-      "Competency title": "Validate human oversight and recovery",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "responsible",
-      "Cycle placement": "Be Responsible by Design",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Test evidence informs whether reliance on the oversight arrangement is justified."
-    },
-    {
       "Competency ID": "le-005",
       "Matrix row": "R16",
-      "Domain": "Human–Machine Teaming",
-      "Competency title": "Monitor reliance and intervene",
+      "Domain": "AI / Human Machine Teaming",
+      "Competency title": "Monitoring performance",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
@@ -853,8 +541,8 @@
     {
       "Competency ID": "le-005",
       "Matrix row": "R16",
-      "Domain": "Human–Machine Teaming",
-      "Competency title": "Monitor reliance and intervene",
+      "Domain": "AI / Human Machine Teaming",
+      "Competency title": "Monitoring performance",
       "Type": "Continuing responsibility",
       "Step number or responsibility key": "responsible",
       "Cycle placement": "Be Responsible by Design",
@@ -862,10 +550,54 @@
       "Rationale": "Intervention protects learners when observed reliance exceeds demonstrated capability."
     },
     {
+      "Competency ID": "le-088",
+      "Matrix row": "R47",
+      "Domain": "AI / Human Machine Teaming",
+      "Competency title": "Risk management",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Review observed performance against known risks and emerging consequences."
+    },
+    {
+      "Competency ID": "le-088",
+      "Matrix row": "R47",
+      "Domain": "AI / Human Machine Teaming",
+      "Competency title": "Risk management",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Relationship to the work": "Primary",
+      "Rationale": "Review observed performance against known risks and emerging consequences."
+    },
+    {
+      "Competency ID": "le-088",
+      "Matrix row": "R47",
+      "Domain": "AI / Human Machine Teaming",
+      "Competency title": "Risk management",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Review observed performance against known risks and emerging consequences."
+    },
+    {
+      "Competency ID": "le-089",
+      "Matrix row": "R48",
+      "Domain": "AI / Human Machine Teaming",
+      "Competency title": "Adaptation",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Relationship to the work": "Primary",
+      "Rationale": "Adjust system agency and coordination when evidence from use warrants a change."
+    },
+    {
       "Competency ID": "le-007",
       "Matrix row": "R17",
       "Domain": "Data and Analytics",
-      "Competency title": "Define measures for learning decisions",
+      "Competency title": "Frame the question and instrument data",
       "Type": "Technical step",
       "Step number or responsibility key": "2",
       "Cycle placement": "Define Capability and Requirements",
@@ -876,7 +608,7 @@
       "Competency ID": "le-007",
       "Matrix row": "R17",
       "Domain": "Data and Analytics",
-      "Competency title": "Define measures for learning decisions",
+      "Competency title": "Frame the question and instrument data",
       "Type": "Technical step",
       "Step number or responsibility key": "4",
       "Cycle placement": "Connect and Instrument",
@@ -884,32 +616,10 @@
       "Rationale": "Data collection plans use the measure definition to identify the records needed."
     },
     {
-      "Competency ID": "le-008",
-      "Matrix row": "R18",
-      "Domain": "Data and Analytics",
-      "Competency title": "Plan and monitor data collection",
-      "Type": "Technical step",
-      "Step number or responsibility key": "4",
-      "Cycle placement": "Connect and Instrument",
-      "Relationship to the work": "Primary",
-      "Rationale": "The collection plan and sample records show whether intended events are captured."
-    },
-    {
-      "Competency ID": "le-008",
-      "Matrix row": "R18",
-      "Domain": "Data and Analytics",
-      "Competency title": "Plan and monitor data collection",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Monitoring live collection identifies changes or gaps that threaten the intended measure."
-    },
-    {
       "Competency ID": "le-068",
       "Matrix row": "R19",
       "Domain": "Data and Analytics",
-      "Competency title": "Assess the fitness of integrated learning data",
+      "Competency title": "Collect and prepare data",
       "Type": "Technical step",
       "Step number or responsibility key": "4",
       "Cycle placement": "Connect and Instrument",
@@ -920,7 +630,7 @@
       "Competency ID": "le-068",
       "Matrix row": "R19",
       "Domain": "Data and Analytics",
-      "Competency title": "Assess the fitness of integrated learning data",
+      "Competency title": "Collect and prepare data",
       "Type": "Technical step",
       "Step number or responsibility key": "5",
       "Cycle placement": "Verify and Validate",
@@ -928,10 +638,32 @@
       "Rationale": "Reconciliation of records can establish the limits of a planned comparison."
     },
     {
+      "Competency ID": "le-090",
+      "Matrix row": "R49",
+      "Domain": "Data and Analytics",
+      "Competency title": "Explain data analysis",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Relationship to the work": "Primary",
+      "Rationale": "Understand what an analysis supports before acting on its findings."
+    },
+    {
+      "Competency ID": "le-090",
+      "Matrix row": "R49",
+      "Domain": "Data and Analytics",
+      "Competency title": "Explain data analysis",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Understand what an analysis supports before acting on its findings."
+    },
+    {
       "Competency ID": "le-069",
       "Matrix row": "R20",
       "Domain": "Data and Analytics",
-      "Competency title": "Interpret learning-data analyses",
+      "Competency title": "Intepret data findings",
       "Type": "Technical step",
       "Step number or responsibility key": "5",
       "Cycle placement": "Verify and Validate",
@@ -942,12 +674,177 @@
       "Competency ID": "le-069",
       "Matrix row": "R20",
       "Domain": "Data and Analytics",
-      "Competency title": "Interpret learning-data analyses",
+      "Competency title": "Intepret data findings",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
       "Relationship to the work": "Primary",
       "Rationale": "The interpretation explains what an analysis supports for a decision about ongoing work."
+    },
+    {
+      "Competency ID": "le-091",
+      "Matrix row": "R50",
+      "Domain": "Data and Analytics",
+      "Competency title": "Communicate how data Informs decisions and actions",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Communicate how analysis informs the team’s decision and its next action."
+    },
+    {
+      "Competency ID": "le-091",
+      "Matrix row": "R50",
+      "Domain": "Data and Analytics",
+      "Competency title": "Communicate how data Informs decisions and actions",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Relationship to the work": "Primary",
+      "Rationale": "Communicate how analysis informs the team’s decision and its next action."
+    },
+    {
+      "Competency ID": "le-091",
+      "Matrix row": "R50",
+      "Domain": "Data and Analytics",
+      "Competency title": "Communicate how data Informs decisions and actions",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Communicate how analysis informs the team’s decision and its next action."
+    },
+    {
+      "Competency ID": "le-051",
+      "Matrix row": "R01",
+      "Domain": "Design",
+      "Competency title": "Analyze learner and context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Relationship to the work": "Primary",
+      "Rationale": "The needs assessment establishes whose performance is at issue and which barriers learning can address."
+    },
+    {
+      "Competency ID": "le-051",
+      "Matrix row": "R01",
+      "Domain": "Design",
+      "Competency title": "Analyze learner and context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Evidence of a gap helps specify the performance to be expected."
+    },
+    {
+      "Competency ID": "le-014",
+      "Matrix row": "R03",
+      "Domain": "Design",
+      "Competency title": "Design learning",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Relationship to the work": "Primary",
+      "Rationale": "The design specification aligns activities, feedback, and assessment with the target capability."
+    },
+    {
+      "Competency ID": "le-014",
+      "Matrix row": "R03",
+      "Domain": "Design",
+      "Competency title": "Design learning",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Relationship to the work": "Secondary",
+      "Rationale": "The planned performance and assessment tasks identify what a tryout should reveal."
+    },
+    {
+      "Competency ID": "le-076",
+      "Matrix row": "R04",
+      "Domain": "Design",
+      "Competency title": "Develop learning solution",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Relationship to the work": "Primary",
+      "Rationale": "Developing the solution gives the team a usable realization of the selected design."
+    },
+    {
+      "Competency ID": "le-076",
+      "Matrix row": "R04",
+      "Domain": "Design",
+      "Competency title": "Develop learning solution",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Relationship to the work": "Secondary",
+      "Rationale": "A learner or facilitator can try the working solution and expose discrepancies from the design."
+    },
+    {
+      "Competency ID": "le-077",
+      "Matrix row": "R05",
+      "Domain": "Design",
+      "Competency title": "Deliver learning",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Representative delivery trials can reveal adaptations that guidance should cover."
+    },
+    {
+      "Competency ID": "le-077",
+      "Matrix row": "R05",
+      "Domain": "Design",
+      "Competency title": "Deliver learning",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Relationship to the work": "Primary",
+      "Rationale": "Delivery owners use the guidance and adaptations in their setting."
+    },
+    {
+      "Competency ID": "le-077",
+      "Matrix row": "R05",
+      "Domain": "Design",
+      "Competency title": "Deliver learning",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Explicit handoffs and support make it possible for delivery owners to act."
+    },
+    {
+      "Competency ID": "le-017",
+      "Matrix row": "R06",
+      "Domain": "Design",
+      "Competency title": "Evaluate and translate findings",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Representative tryouts can supply evidence for a proposed revision."
+    },
+    {
+      "Competency ID": "le-017",
+      "Matrix row": "R06",
+      "Domain": "Design",
+      "Competency title": "Evaluate and translate findings",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Relationship to the work": "Primary",
+      "Rationale": "Delivery and performance evidence guide a decision to retain, revise, or discontinue a design."
+    },
+    {
+      "Competency ID": "le-092",
+      "Matrix row": "R51",
+      "Domain": "Design",
+      "Competency title": "Iterate & revise",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Relationship to the work": "Primary",
+      "Rationale": "Use evaluation findings to revise the design and check the effect of the revision."
     },
     {
       "Competency ID": "le-018",
@@ -986,7 +883,7 @@
       "Competency ID": "le-022",
       "Matrix row": "R22",
       "Domain": "Ethics",
-      "Competency title": "Identify and address inequitable effects",
+      "Competency title": "Address inequitable effects",
       "Type": "Technical step",
       "Step number or responsibility key": "1",
       "Cycle placement": "Frame the Problem and System",
@@ -997,7 +894,7 @@
       "Competency ID": "le-022",
       "Matrix row": "R22",
       "Domain": "Ethics",
-      "Competency title": "Identify and address inequitable effects",
+      "Competency title": "Address inequitable effects",
       "Type": "Technical step",
       "Step number or responsibility key": "5",
       "Cycle placement": "Verify and Validate",
@@ -1008,7 +905,7 @@
       "Competency ID": "le-022",
       "Matrix row": "R22",
       "Domain": "Ethics",
-      "Competency title": "Identify and address inequitable effects",
+      "Competency title": "Address inequitable effects",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
@@ -1019,7 +916,7 @@
       "Competency ID": "le-022",
       "Matrix row": "R22",
       "Domain": "Ethics",
-      "Competency title": "Identify and address inequitable effects",
+      "Competency title": "Address inequitable effects",
       "Type": "Continuing responsibility",
       "Step number or responsibility key": "responsible",
       "Cycle placement": "Be Responsible by Design",
@@ -1151,7 +1048,7 @@
       "Competency ID": "le-084",
       "Matrix row": "R26",
       "Domain": "Ethics",
-      "Competency title": "Provide recourse for consequential decisions",
+      "Competency title": "Provide a way to challenge decisions",
       "Type": "Technical step",
       "Step number or responsibility key": "3",
       "Cycle placement": "Architect and Choose the Solution",
@@ -1162,7 +1059,7 @@
       "Competency ID": "le-084",
       "Matrix row": "R26",
       "Domain": "Ethics",
-      "Competency title": "Provide recourse for consequential decisions",
+      "Competency title": "Provide a way to challenge decisions",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
@@ -1173,7 +1070,7 @@
       "Competency ID": "le-084",
       "Matrix row": "R26",
       "Domain": "Ethics",
-      "Competency title": "Provide recourse for consequential decisions",
+      "Competency title": "Provide a way to challenge decisions",
       "Type": "Continuing responsibility",
       "Step number or responsibility key": "responsible",
       "Cycle placement": "Be Responsible by Design",
@@ -1214,6 +1111,127 @@
       "Rationale": "Documenting evidence and its limits lets others check a professional claim."
     },
     {
+      "Competency ID": "le-078",
+      "Matrix row": "R07",
+      "Domain": "Learning Sciences",
+      "Competency title": "Explain core concepts and theories of learning",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Relationship to the work": "Across steps",
+      "Rationale": "Contrasting theories can clarify competing explanations of an observed learning difficulty."
+    },
+    {
+      "Competency ID": "le-078",
+      "Matrix row": "R07",
+      "Domain": "Learning Sciences",
+      "Competency title": "Explain core concepts and theories of learning",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Relationship to the work": "Across steps",
+      "Rationale": "Comparing theories helps explain how a proposed activity could support learning."
+    },
+    {
+      "Competency ID": "le-078",
+      "Matrix row": "R07",
+      "Domain": "Learning Sciences",
+      "Competency title": "Explain core concepts and theories of learning",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Relationship to the work": "Across steps",
+      "Rationale": "Two theoretical accounts may predict different interpretations of the same learner response."
+    },
+    {
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Domain": "Learning Sciences",
+      "Competency title": "Explain learning processes in context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Relationship to the work": "Across steps",
+      "Rationale": "An account of learners and context helps distinguish a learning difficulty from a situational barrier."
+    },
+    {
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Domain": "Learning Sciences",
+      "Competency title": "Explain learning processes in context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Relationship to the work": "Across steps",
+      "Rationale": "Interactions among learners, tasks, and settings inform choices about practice and support."
+    },
+    {
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Domain": "Learning Sciences",
+      "Competency title": "Explain learning processes in context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Relationship to the work": "Across steps",
+      "Rationale": "Conditions that shaped a learner's response affect what can be concluded from representative use."
+    },
+    {
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Domain": "Learning Sciences",
+      "Competency title": "Explain learning processes in context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Relationship to the work": "Across steps",
+      "Rationale": "Contextual differences can help explain why a design performs differently after rollout."
+    },
+    {
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Domain": "Learning Sciences",
+      "Competency title": "Appraise and synthesize existing research",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Relationship to the work": "Across steps",
+      "Rationale": "Existing findings help size up competing explanations of a learning problem."
+    },
+    {
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Domain": "Learning Sciences",
+      "Competency title": "Appraise and synthesize existing research",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Relationship to the work": "Across steps",
+      "Rationale": "A synthesis identifies claims that can inform an approach and the contexts in which they hold."
+    },
+    {
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Domain": "Learning Sciences",
+      "Competency title": "Appraise and synthesize existing research",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Relationship to the work": "Across steps",
+      "Rationale": "Published findings can help interpret or challenge claims made from local evidence."
+    },
+    {
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Domain": "Learning Sciences",
+      "Competency title": "Appraise and synthesize existing research",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Relationship to the work": "Across steps",
+      "Rationale": "New or conflicting research can warrant revisiting a design decision."
+    },
+    {
       "Competency ID": "le-030",
       "Matrix row": "R28",
       "Domain": "Professional Skills",
@@ -1250,7 +1268,7 @@
       "Competency ID": "le-031",
       "Matrix row": "R29",
       "Domain": "Professional Skills",
-      "Competency title": "Coordinate interdisciplinary contributions",
+      "Competency title": "Coordination and Collaboration",
       "Type": "Technical step",
       "Step number or responsibility key": "4",
       "Cycle placement": "Connect and Instrument",
@@ -1261,7 +1279,7 @@
       "Competency ID": "le-031",
       "Matrix row": "R29",
       "Domain": "Professional Skills",
-      "Competency title": "Coordinate interdisciplinary contributions",
+      "Competency title": "Coordination and Collaboration",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
@@ -1272,7 +1290,7 @@
       "Competency ID": "le-031",
       "Matrix row": "R29",
       "Domain": "Professional Skills",
-      "Competency title": "Coordinate interdisciplinary contributions",
+      "Competency title": "Coordination and Collaboration",
       "Type": "Continuing responsibility",
       "Step number or responsibility key": "lead",
       "Cycle placement": "Lead the Team and the Change",
@@ -1283,7 +1301,7 @@
       "Competency ID": "le-072",
       "Matrix row": "R30",
       "Domain": "Professional Skills",
-      "Competency title": "Make and revisit decisions with colleagues",
+      "Competency title": "Critical Thinking, Decision-Making and Problem-Solving",
       "Type": "Technical step",
       "Step number or responsibility key": "1",
       "Cycle placement": "Frame the Problem and System",
@@ -1294,7 +1312,7 @@
       "Competency ID": "le-072",
       "Matrix row": "R30",
       "Domain": "Professional Skills",
-      "Competency title": "Make and revisit decisions with colleagues",
+      "Competency title": "Critical Thinking, Decision-Making and Problem-Solving",
       "Type": "Technical step",
       "Step number or responsibility key": "3",
       "Cycle placement": "Architect and Choose the Solution",
@@ -1305,7 +1323,7 @@
       "Competency ID": "le-072",
       "Matrix row": "R30",
       "Domain": "Professional Skills",
-      "Competency title": "Make and revisit decisions with colleagues",
+      "Competency title": "Critical Thinking, Decision-Making and Problem-Solving",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
@@ -1316,45 +1334,12 @@
       "Competency ID": "le-072",
       "Matrix row": "R30",
       "Domain": "Professional Skills",
-      "Competency title": "Make and revisit decisions with colleagues",
+      "Competency title": "Critical Thinking, Decision-Making and Problem-Solving",
       "Type": "Continuing responsibility",
       "Step number or responsibility key": "lead",
       "Cycle placement": "Lead the Team and the Change",
       "Relationship to the work": "Primary",
       "Rationale": "Shared decisions and review conditions help disciplines act together."
-    },
-    {
-      "Competency ID": "le-035",
-      "Matrix row": "R31",
-      "Domain": "Professional Skills",
-      "Competency title": "Align learning priorities with organizational goals",
-      "Type": "Technical step",
-      "Step number or responsibility key": "1",
-      "Cycle placement": "Frame the Problem and System",
-      "Relationship to the work": "Secondary",
-      "Rationale": "An investment rationale establishes why the learning problem warrants organizational attention."
-    },
-    {
-      "Competency ID": "le-035",
-      "Matrix row": "R31",
-      "Domain": "Professional Skills",
-      "Competency title": "Align learning priorities with organizational goals",
-      "Type": "Technical step",
-      "Step number or responsibility key": "2",
-      "Cycle placement": "Define Capability and Requirements",
-      "Relationship to the work": "Secondary",
-      "Rationale": "The desired learner and organizational outcomes help define the success conditions."
-    },
-    {
-      "Competency ID": "le-035",
-      "Matrix row": "R31",
-      "Domain": "Professional Skills",
-      "Competency title": "Align learning priorities with organizational goals",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "lead",
-      "Cycle placement": "Lead the Team and the Change",
-      "Relationship to the work": "Primary",
-      "Rationale": "Stakeholder agreement on value enables a defensible investment decision."
     },
     {
       "Competency ID": "le-034",
@@ -1390,6 +1375,39 @@
       "Rationale": "The support plan identifies who needs help to adopt and sustain a change in practice."
     },
     {
+      "Competency ID": "le-035",
+      "Matrix row": "R31",
+      "Domain": "Professional Skills",
+      "Competency title": "Align learning priorities with organizational goals",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Relationship to the work": "Secondary",
+      "Rationale": "An investment rationale establishes why the learning problem warrants organizational attention."
+    },
+    {
+      "Competency ID": "le-035",
+      "Matrix row": "R31",
+      "Domain": "Professional Skills",
+      "Competency title": "Align learning priorities with organizational goals",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Relationship to the work": "Secondary",
+      "Rationale": "The desired learner and organizational outcomes help define the success conditions."
+    },
+    {
+      "Competency ID": "le-035",
+      "Matrix row": "R31",
+      "Domain": "Professional Skills",
+      "Competency title": "Align learning priorities with organizational goals",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Relationship to the work": "Primary",
+      "Rationale": "Stakeholder agreement on value enables a defensible investment decision."
+    },
+    {
       "Competency ID": "le-037",
       "Matrix row": "R33",
       "Domain": "Professional Skills",
@@ -1412,70 +1430,37 @@
       "Rationale": "Maintaining current professional practice supports credible leadership through a change."
     },
     {
-      "Competency ID": "le-073",
-      "Matrix row": "R34",
-      "Domain": "Professional Skills",
-      "Competency title": "Share knowledge that others can use",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Lessons from delivery or iteration can be documented with the conditions under which they were observed."
-    },
-    {
-      "Competency ID": "le-073",
-      "Matrix row": "R34",
-      "Domain": "Professional Skills",
-      "Competency title": "Share knowledge that others can use",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "lead",
-      "Cycle placement": "Lead the Team and the Change",
-      "Relationship to the work": "Primary",
-      "Rationale": "A contextualized lesson allows other practitioners to decide where the experience applies."
-    },
-    {
-      "Competency ID": "le-041",
-      "Matrix row": "R35",
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
       "Domain": "Systems Engineering",
-      "Competency title": "Model learning-system behavior",
+      "Competency title": "Apply Systems Thinking",
       "Type": "Technical step",
       "Step number or responsibility key": "1",
       "Cycle placement": "Frame the Problem and System",
       "Relationship to the work": "Primary",
-      "Rationale": "A model identifies people, processes, components, and relationships within the problem boundary."
+      "Rationale": "Consider system boundaries and the interactions that shape the problem."
     },
     {
-      "Competency ID": "le-041",
-      "Matrix row": "R35",
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
       "Domain": "Systems Engineering",
-      "Competency title": "Model learning-system behavior",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Testing a modeled change can expose assumptions that distinguish system choices."
-    },
-    {
-      "Competency ID": "le-044",
-      "Matrix row": "R36",
-      "Domain": "Systems Engineering",
-      "Competency title": "Evaluate system alternatives",
+      "Competency title": "Apply Systems Thinking",
       "Type": "Technical step",
       "Step number or responsibility key": "2",
       "Cycle placement": "Define Capability and Requirements",
       "Relationship to the work": "Secondary",
-      "Rationale": "System alternatives can reveal conflicting or missing requirements."
+      "Rationale": "Consider system boundaries and the interactions that shape the problem."
     },
     {
-      "Competency ID": "le-044",
-      "Matrix row": "R36",
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
       "Domain": "Systems Engineering",
-      "Competency title": "Evaluate system alternatives",
+      "Competency title": "Apply Systems Thinking",
       "Type": "Technical step",
       "Step number or responsibility key": "3",
       "Cycle placement": "Architect and Choose the Solution",
-      "Relationship to the work": "Primary",
-      "Rationale": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
+      "Relationship to the work": "Secondary",
+      "Rationale": "Consider system boundaries and the interactions that shape the problem."
     },
     {
       "Competency ID": "le-085",
@@ -1533,6 +1518,94 @@
       "Rationale": "Traces identify which tests support acceptance of a specified requirement."
     },
     {
+      "Competency ID": "le-044",
+      "Matrix row": "R36",
+      "Domain": "Systems Engineering",
+      "Competency title": "Evaluate system alternatives",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Relationship to the work": "Secondary",
+      "Rationale": "System alternatives can reveal conflicting or missing requirements."
+    },
+    {
+      "Competency ID": "le-044",
+      "Matrix row": "R36",
+      "Domain": "Systems Engineering",
+      "Competency title": "Evaluate system alternatives",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Relationship to the work": "Primary",
+      "Rationale": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
+    },
+    {
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Domain": "Systems Engineering",
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Risk authority and escalation conditions can be established as requirements."
+    },
+    {
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Domain": "Systems Engineering",
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Assigned authority determines who can respond when a risk materializes."
+    },
+    {
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Domain": "Systems Engineering",
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Relationship to the work": "Primary",
+      "Rationale": "The risk record assigns authority, escalation conditions, and responsibility for resolution."
+    },
+    {
+      "Competency ID": "le-094",
+      "Matrix row": "R53",
+      "Domain": "Systems Engineering",
+      "Competency title": "Specify component responsibilities and interfaces",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Relationship to the work": "Primary",
+      "Rationale": "Design the learning system’s architecture and the responsibilities of its components."
+    },
+    {
+      "Competency ID": "le-094",
+      "Matrix row": "R53",
+      "Domain": "Systems Engineering",
+      "Competency title": "Specify component responsibilities and interfaces",
+      "Type": "Technical step",
+      "Step number or responsibility key": "4",
+      "Cycle placement": "Connect and Instrument",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Design the learning system’s architecture and the responsibilities of its components."
+    },
+    {
+      "Competency ID": "le-095",
+      "Matrix row": "R54",
+      "Domain": "Systems Engineering",
+      "Competency title": "Specify component responsibilities and interfaces",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Relationship to the work": "Primary",
+      "Rationale": "Weigh design attributes with the people who have the relevant expertise."
+    },
+    {
       "Competency ID": "le-045",
       "Matrix row": "R38",
       "Domain": "Systems Engineering",
@@ -1553,6 +1626,50 @@
       "Cycle placement": "Connect and Instrument",
       "Relationship to the work": "Primary",
       "Rationale": "Interface specifications identify what crosses each boundary and which component is responsible."
+    },
+    {
+      "Competency ID": "le-041",
+      "Matrix row": "R35",
+      "Domain": "Systems Engineering",
+      "Competency title": "Model learning-system behavior",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Relationship to the work": "Primary",
+      "Rationale": "A model identifies people, processes, components, and relationships within the problem boundary."
+    },
+    {
+      "Competency ID": "le-041",
+      "Matrix row": "R35",
+      "Domain": "Systems Engineering",
+      "Competency title": "Model learning-system behavior",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Testing a modeled change can expose assumptions that distinguish system choices."
+    },
+    {
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Domain": "Systems Engineering",
+      "Competency title": "implementation",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Relationship to the work": "Primary",
+      "Rationale": "After release approval, the team puts the integrated system into use and confirms that operational owners can run and support it."
+    },
+    {
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Domain": "Systems Engineering",
+      "Competency title": "implementation",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Technical, delivery, and operational owners coordinate the rollout and acknowledge their responsibilities at handoff."
     },
     {
       "Competency ID": "le-086",
@@ -1610,26 +1727,37 @@
       "Rationale": "Evidence from actual operation can reveal conditions the validation judgment must revisit."
     },
     {
-      "Competency ID": "le-087",
-      "Matrix row": "R46",
+      "Competency ID": "le-064",
+      "Matrix row": "R43",
       "Domain": "Systems Engineering",
-      "Competency title": "Implement the learning system",
+      "Competency title": "Govern system changes and releases",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Verification or validation results can form part of a release condition."
+    },
+    {
+      "Competency ID": "le-064",
+      "Matrix row": "R43",
+      "Domain": "Systems Engineering",
+      "Competency title": "Govern system changes and releases",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
       "Relationship to the work": "Primary",
-      "Rationale": "After release approval, the team puts the integrated system into use and confirms that operational owners can run and support it."
+      "Rationale": "Release and rollback conditions govern changes to the operating system."
     },
     {
-      "Competency ID": "le-087",
-      "Matrix row": "R46",
+      "Competency ID": "le-064",
+      "Matrix row": "R43",
       "Domain": "Systems Engineering",
-      "Competency title": "Implement the learning system",
+      "Competency title": "Govern system changes and releases",
       "Type": "Continuing responsibility",
-      "Step number or responsibility key": "lead",
-      "Cycle placement": "Lead the Team and the Change",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
       "Relationship to the work": "Secondary",
-      "Rationale": "Technical, delivery, and operational owners coordinate the rollout and acknowledge their responsibilities at handoff."
+      "Rationale": "A decision record identifies who can approve a release and when to reverse it."
     },
     {
       "Competency ID": "le-048",
@@ -1663,295 +1791,9 @@
       "Cycle placement": "Lead the Team and the Change",
       "Relationship to the work": "Secondary",
       "Rationale": "Transitions require agreement on who takes over and what support they can provide."
-    },
-    {
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Domain": "Systems Engineering",
-      "Competency title": "Establish ownership for system risks",
-      "Type": "Technical step",
-      "Step number or responsibility key": "2",
-      "Cycle placement": "Define Capability and Requirements",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Risk authority and escalation conditions can be established as requirements."
-    },
-    {
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Domain": "Systems Engineering",
-      "Competency title": "Establish ownership for system risks",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Assigned authority determines who can respond when a risk materializes."
-    },
-    {
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Domain": "Systems Engineering",
-      "Competency title": "Establish ownership for system risks",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "responsible",
-      "Cycle placement": "Be Responsible by Design",
-      "Relationship to the work": "Primary",
-      "Rationale": "The risk record assigns authority, escalation conditions, and responsibility for resolution."
-    },
-    {
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
-      "Domain": "Systems Engineering",
-      "Competency title": "Govern system changes and releases",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Verification or validation results can form part of a release condition."
-    },
-    {
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
-      "Domain": "Systems Engineering",
-      "Competency title": "Govern system changes and releases",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Relationship to the work": "Primary",
-      "Rationale": "Release and rollback conditions govern changes to the operating system."
-    },
-    {
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
-      "Domain": "Systems Engineering",
-      "Competency title": "Govern system changes and releases",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "responsible",
-      "Cycle placement": "Be Responsible by Design",
-      "Relationship to the work": "Secondary",
-      "Rationale": "A decision record identifies who can approve a release and when to reverse it."
     }
   ],
   "performanceCycleLinks": [
-    {
-      "Performance ID": "le-051-onet-p1",
-      "Competency ID": "le-051",
-      "Matrix row": "R01",
-      "Competency title": "Analyze learning and performance needs",
-      "Type": "Technical step",
-      "Step number or responsibility key": "1",
-      "Cycle placement": "Frame the Problem and System",
-      "Context for the competency placement": "The needs assessment establishes whose performance is at issue and which barriers learning can address."
-    },
-    {
-      "Performance ID": "le-075-onet-p1",
-      "Competency ID": "le-075",
-      "Matrix row": "R02",
-      "Competency title": "Select a learning approach and tools",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Context for the competency placement": "The comparison justifies a feasible approach and choice of tools against the target and setting."
-    },
-    {
-      "Performance ID": "le-014-onet-p1",
-      "Competency ID": "le-014",
-      "Matrix row": "R03",
-      "Competency title": "Design the learning experience",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Context for the competency placement": "The design specification aligns activities, feedback, and assessment with the target capability."
-    },
-    {
-      "Performance ID": "le-076-onet-p1",
-      "Competency ID": "le-076",
-      "Matrix row": "R04",
-      "Competency title": "Develop the learning solution",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Context for the competency placement": "Developing the solution gives the team a usable realization of the selected design."
-    },
-    {
-      "Performance ID": "le-076-onet-p1",
-      "Competency ID": "le-076",
-      "Matrix row": "R04",
-      "Competency title": "Develop the learning solution",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Context for the competency placement": "A learner or facilitator can try the working solution and expose discrepancies from the design."
-    },
-    {
-      "Performance ID": "le-077-onet-p1",
-      "Competency ID": "le-077",
-      "Matrix row": "R05",
-      "Competency title": "Support implementation",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Delivery owners use the guidance and adaptations in their setting."
-    },
-    {
-      "Performance ID": "le-077-onet-p1",
-      "Competency ID": "le-077",
-      "Matrix row": "R05",
-      "Competency title": "Support implementation",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "lead",
-      "Cycle placement": "Lead the Team and the Change",
-      "Context for the competency placement": "Explicit handoffs and support make it possible for delivery owners to act."
-    },
-    {
-      "Performance ID": "le-017-onet-p1",
-      "Competency ID": "le-017",
-      "Matrix row": "R06",
-      "Competency title": "Evaluate and improve designs",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Context for the competency placement": "Representative tryouts can supply evidence for a proposed revision."
-    },
-    {
-      "Performance ID": "le-017-onet-p1",
-      "Competency ID": "le-017",
-      "Matrix row": "R06",
-      "Competency title": "Evaluate and improve designs",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Delivery and performance evidence guide a decision to retain, revise, or discontinue a design."
-    },
-    {
-      "Performance ID": "le-078-onet-p1",
-      "Competency ID": "le-078",
-      "Matrix row": "R07",
-      "Competency title": "Explain core concepts and theories of learning",
-      "Type": "Technical step",
-      "Step number or responsibility key": "1",
-      "Cycle placement": "Frame the Problem and System",
-      "Context for the competency placement": "Contrasting theories can clarify competing explanations of an observed learning difficulty."
-    },
-    {
-      "Performance ID": "le-078-onet-p1",
-      "Competency ID": "le-078",
-      "Matrix row": "R07",
-      "Competency title": "Explain core concepts and theories of learning",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Context for the competency placement": "Comparing theories helps explain how a proposed activity could support learning."
-    },
-    {
-      "Performance ID": "le-078-onet-p1",
-      "Competency ID": "le-078",
-      "Matrix row": "R07",
-      "Competency title": "Explain core concepts and theories of learning",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Context for the competency placement": "Two theoretical accounts may predict different interpretations of the same learner response."
-    },
-    {
-      "Performance ID": "le-079-onet-p1",
-      "Competency ID": "le-079",
-      "Matrix row": "R08",
-      "Competency title": "Explain learning processes in context",
-      "Type": "Technical step",
-      "Step number or responsibility key": "1",
-      "Cycle placement": "Frame the Problem and System",
-      "Context for the competency placement": "An account of learners and context helps distinguish a learning difficulty from a situational barrier."
-    },
-    {
-      "Performance ID": "le-079-onet-p1",
-      "Competency ID": "le-079",
-      "Matrix row": "R08",
-      "Competency title": "Explain learning processes in context",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Context for the competency placement": "Interactions among learners, tasks, and settings inform choices about practice and support."
-    },
-    {
-      "Performance ID": "le-079-onet-p1",
-      "Competency ID": "le-079",
-      "Matrix row": "R08",
-      "Competency title": "Explain learning processes in context",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Context for the competency placement": "Conditions that shaped a learner's response affect what can be concluded from representative use."
-    },
-    {
-      "Performance ID": "le-079-onet-p1",
-      "Competency ID": "le-079",
-      "Matrix row": "R08",
-      "Competency title": "Explain learning processes in context",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Contextual differences can help explain why a design performs differently after rollout."
-    },
-    {
-      "Performance ID": "le-080-onet-p1",
-      "Competency ID": "le-080",
-      "Matrix row": "R09",
-      "Competency title": "Interpret evidence of learning",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Context for the competency placement": "Interpreting an actual learner response identifies the strength and limit of a learning claim."
-    },
-    {
-      "Performance ID": "le-080-onet-p1",
-      "Competency ID": "le-080",
-      "Matrix row": "R09",
-      "Competency title": "Interpret evidence of learning",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Learner work from delivery helps distinguish progress from a change in task conditions."
-    },
-    {
-      "Performance ID": "le-038-onet-p1",
-      "Competency ID": "le-038",
-      "Matrix row": "R10",
-      "Competency title": "Appraise and synthesize existing research",
-      "Type": "Technical step",
-      "Step number or responsibility key": "1",
-      "Cycle placement": "Frame the Problem and System",
-      "Context for the competency placement": "Existing findings help size up competing explanations of a learning problem."
-    },
-    {
-      "Performance ID": "le-038-onet-p1",
-      "Competency ID": "le-038",
-      "Matrix row": "R10",
-      "Competency title": "Appraise and synthesize existing research",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Context for the competency placement": "A synthesis identifies claims that can inform an approach and the contexts in which they hold."
-    },
-    {
-      "Performance ID": "le-038-onet-p1",
-      "Competency ID": "le-038",
-      "Matrix row": "R10",
-      "Competency title": "Appraise and synthesize existing research",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Context for the competency placement": "Published findings can help interpret or challenge claims made from local evidence."
-    },
-    {
-      "Performance ID": "le-038-onet-p1",
-      "Competency ID": "le-038",
-      "Matrix row": "R10",
-      "Competency title": "Appraise and synthesize existing research",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "New or conflicting research can warrant revisiting a design decision."
-    },
     {
       "Performance ID": "le-081-onet-p1",
       "Competency ID": "le-081",
@@ -2006,7 +1848,7 @@
       "Performance ID": "le-082-onet-p1",
       "Competency ID": "le-082",
       "Matrix row": "R13",
-      "Competency title": "Design coordination and handoffs",
+      "Competency title": "Design coordination",
       "Type": "Technical step",
       "Step number or responsibility key": "3",
       "Cycle placement": "Architect and Choose the Solution",
@@ -2016,7 +1858,7 @@
       "Performance ID": "le-082-onet-p1",
       "Competency ID": "le-082",
       "Matrix row": "R13",
-      "Competency title": "Design coordination and handoffs",
+      "Competency title": "Design coordination",
       "Type": "Technical step",
       "Step number or responsibility key": "4",
       "Cycle placement": "Connect and Instrument",
@@ -2026,77 +1868,17 @@
       "Performance ID": "le-082-onet-p1",
       "Competency ID": "le-082",
       "Matrix row": "R13",
-      "Competency title": "Design coordination and handoffs",
+      "Competency title": "Design coordination",
       "Type": "Technical step",
       "Step number or responsibility key": "5",
       "Cycle placement": "Verify and Validate",
       "Context for the competency placement": "The handoff scenario can be exercised to see if people can correct or take over."
     },
     {
-      "Performance ID": "le-067-onet-p1",
-      "Competency ID": "le-067",
-      "Matrix row": "R14",
-      "Competency title": "Direct and refine machine-assisted work",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Context for the competency placement": "Trial runs show whether available controls can bring machine-assisted work within the acceptance criteria."
-    },
-    {
-      "Performance ID": "le-067-onet-p1",
-      "Competency ID": "le-067",
-      "Matrix row": "R14",
-      "Competency title": "Direct and refine machine-assisted work",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "During use the operator adjusts the system's work and checks the resulting output."
-    },
-    {
-      "Performance ID": "le-083-onet-p1",
-      "Competency ID": "le-083",
-      "Matrix row": "R15",
-      "Competency title": "Validate human oversight and recovery",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Context for the competency placement": "An oversight test examines whether people can detect an error and restore acceptable performance."
-    },
-    {
-      "Performance ID": "le-083-onet-p1",
-      "Competency ID": "le-083",
-      "Matrix row": "R15",
-      "Competency title": "Validate human oversight and recovery",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "responsible",
-      "Cycle placement": "Be Responsible by Design",
-      "Context for the competency placement": "Test evidence informs whether reliance on the oversight arrangement is justified."
-    },
-    {
-      "Performance ID": "le-005-onet-p1",
-      "Competency ID": "le-005",
-      "Matrix row": "R16",
-      "Competency title": "Monitor reliance and intervene",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Monitoring actual use triggers a human response to an error or misplaced reliance."
-    },
-    {
-      "Performance ID": "le-005-onet-p1",
-      "Competency ID": "le-005",
-      "Matrix row": "R16",
-      "Competency title": "Monitor reliance and intervene",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "responsible",
-      "Cycle placement": "Be Responsible by Design",
-      "Context for the competency placement": "Intervention protects learners when observed reliance exceeds demonstrated capability."
-    },
-    {
       "Performance ID": "le-007-onet-p1",
       "Competency ID": "le-007",
       "Matrix row": "R17",
-      "Competency title": "Define measures for learning decisions",
+      "Competency title": "Frame the question and instrument data",
       "Type": "Technical step",
       "Step number or responsibility key": "2",
       "Cycle placement": "Define Capability and Requirements",
@@ -2106,37 +1888,17 @@
       "Performance ID": "le-007-onet-p1",
       "Competency ID": "le-007",
       "Matrix row": "R17",
-      "Competency title": "Define measures for learning decisions",
+      "Competency title": "Frame the question and instrument data",
       "Type": "Technical step",
       "Step number or responsibility key": "4",
       "Cycle placement": "Connect and Instrument",
       "Context for the competency placement": "Data collection plans use the measure definition to identify the records needed."
     },
     {
-      "Performance ID": "le-008-onet-p1",
-      "Competency ID": "le-008",
-      "Matrix row": "R18",
-      "Competency title": "Plan and monitor data collection",
-      "Type": "Technical step",
-      "Step number or responsibility key": "4",
-      "Cycle placement": "Connect and Instrument",
-      "Context for the competency placement": "The collection plan and sample records show whether intended events are captured."
-    },
-    {
-      "Performance ID": "le-008-onet-p1",
-      "Competency ID": "le-008",
-      "Matrix row": "R18",
-      "Competency title": "Plan and monitor data collection",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Monitoring live collection identifies changes or gaps that threaten the intended measure."
-    },
-    {
       "Performance ID": "le-068-onet-p1",
       "Competency ID": "le-068",
       "Matrix row": "R19",
-      "Competency title": "Assess the fitness of integrated learning data",
+      "Competency title": "Collect and prepare data",
       "Type": "Technical step",
       "Step number or responsibility key": "4",
       "Cycle placement": "Connect and Instrument",
@@ -2146,7 +1908,7 @@
       "Performance ID": "le-069-onet-p1",
       "Competency ID": "le-069",
       "Matrix row": "R20",
-      "Competency title": "Interpret learning-data analyses",
+      "Competency title": "Intepret data findings",
       "Type": "Technical step",
       "Step number or responsibility key": "5",
       "Cycle placement": "Verify and Validate",
@@ -2156,11 +1918,91 @@
       "Performance ID": "le-069-onet-p1",
       "Competency ID": "le-069",
       "Matrix row": "R20",
-      "Competency title": "Interpret learning-data analyses",
+      "Competency title": "Intepret data findings",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
       "Context for the competency placement": "The interpretation explains what an analysis supports for a decision about ongoing work."
+    },
+    {
+      "Performance ID": "le-051-onet-p1",
+      "Competency ID": "le-051",
+      "Matrix row": "R01",
+      "Competency title": "Analyze learner and context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Context for the competency placement": "The needs assessment establishes whose performance is at issue and which barriers learning can address."
+    },
+    {
+      "Performance ID": "le-014-onet-p1",
+      "Competency ID": "le-014",
+      "Matrix row": "R03",
+      "Competency title": "Design learning",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "The design specification aligns activities, feedback, and assessment with the target capability."
+    },
+    {
+      "Performance ID": "le-076-onet-p1",
+      "Competency ID": "le-076",
+      "Matrix row": "R04",
+      "Competency title": "Develop learning solution",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "Developing the solution gives the team a usable realization of the selected design."
+    },
+    {
+      "Performance ID": "le-076-onet-p1",
+      "Competency ID": "le-076",
+      "Matrix row": "R04",
+      "Competency title": "Develop learning solution",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "A learner or facilitator can try the working solution and expose discrepancies from the design."
+    },
+    {
+      "Performance ID": "le-077-onet-p1",
+      "Competency ID": "le-077",
+      "Matrix row": "R05",
+      "Competency title": "Deliver learning",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Delivery owners use the guidance and adaptations in their setting."
+    },
+    {
+      "Performance ID": "le-077-onet-p1",
+      "Competency ID": "le-077",
+      "Matrix row": "R05",
+      "Competency title": "Deliver learning",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Context for the competency placement": "Explicit handoffs and support make it possible for delivery owners to act."
+    },
+    {
+      "Performance ID": "le-017-onet-p1",
+      "Competency ID": "le-017",
+      "Matrix row": "R06",
+      "Competency title": "Evaluate and translate findings",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Representative tryouts can supply evidence for a proposed revision."
+    },
+    {
+      "Performance ID": "le-017-onet-p1",
+      "Competency ID": "le-017",
+      "Matrix row": "R06",
+      "Competency title": "Evaluate and translate findings",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Delivery and performance evidence guide a decision to retain, revise, or discontinue a design."
     },
     {
       "Performance ID": "le-018-onet-p1",
@@ -2196,7 +2038,7 @@
       "Performance ID": "le-022-onet-p1",
       "Competency ID": "le-022",
       "Matrix row": "R22",
-      "Competency title": "Identify and address inequitable effects",
+      "Competency title": "Address inequitable effects",
       "Type": "Technical step",
       "Step number or responsibility key": "5",
       "Cycle placement": "Verify and Validate",
@@ -2206,7 +2048,7 @@
       "Performance ID": "le-022-onet-p1",
       "Competency ID": "le-022",
       "Matrix row": "R22",
-      "Competency title": "Identify and address inequitable effects",
+      "Competency title": "Address inequitable effects",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
@@ -2216,7 +2058,7 @@
       "Performance ID": "le-022-onet-p1",
       "Competency ID": "le-022",
       "Matrix row": "R22",
-      "Competency title": "Identify and address inequitable effects",
+      "Competency title": "Address inequitable effects",
       "Type": "Continuing responsibility",
       "Step number or responsibility key": "responsible",
       "Cycle placement": "Be Responsible by Design",
@@ -2316,7 +2158,7 @@
       "Performance ID": "le-084-onet-p1",
       "Competency ID": "le-084",
       "Matrix row": "R26",
-      "Competency title": "Provide recourse for consequential decisions",
+      "Competency title": "Provide a way to challenge decisions",
       "Type": "Technical step",
       "Step number or responsibility key": "3",
       "Cycle placement": "Architect and Choose the Solution",
@@ -2326,7 +2168,7 @@
       "Performance ID": "le-084-onet-p1",
       "Competency ID": "le-084",
       "Matrix row": "R26",
-      "Competency title": "Provide recourse for consequential decisions",
+      "Competency title": "Provide a way to challenge decisions",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
@@ -2336,7 +2178,7 @@
       "Performance ID": "le-084-onet-p1",
       "Competency ID": "le-084",
       "Matrix row": "R26",
-      "Competency title": "Provide recourse for consequential decisions",
+      "Competency title": "Provide a way to challenge decisions",
       "Type": "Continuing responsibility",
       "Step number or responsibility key": "responsible",
       "Cycle placement": "Be Responsible by Design",
@@ -2373,6 +2215,116 @@
       "Context for the competency placement": "Documenting evidence and its limits lets others check a professional claim."
     },
     {
+      "Performance ID": "le-078-onet-p1",
+      "Competency ID": "le-078",
+      "Matrix row": "R07",
+      "Competency title": "Explain core concepts and theories of learning",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Context for the competency placement": "Contrasting theories can clarify competing explanations of an observed learning difficulty."
+    },
+    {
+      "Performance ID": "le-078-onet-p1",
+      "Competency ID": "le-078",
+      "Matrix row": "R07",
+      "Competency title": "Explain core concepts and theories of learning",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "Comparing theories helps explain how a proposed activity could support learning."
+    },
+    {
+      "Performance ID": "le-078-onet-p1",
+      "Competency ID": "le-078",
+      "Matrix row": "R07",
+      "Competency title": "Explain core concepts and theories of learning",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Two theoretical accounts may predict different interpretations of the same learner response."
+    },
+    {
+      "Performance ID": "le-079-onet-p1",
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Competency title": "Explain learning processes in context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Context for the competency placement": "An account of learners and context helps distinguish a learning difficulty from a situational barrier."
+    },
+    {
+      "Performance ID": "le-079-onet-p1",
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Competency title": "Explain learning processes in context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "Interactions among learners, tasks, and settings inform choices about practice and support."
+    },
+    {
+      "Performance ID": "le-079-onet-p1",
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Competency title": "Explain learning processes in context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Conditions that shaped a learner's response affect what can be concluded from representative use."
+    },
+    {
+      "Performance ID": "le-079-onet-p1",
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Competency title": "Explain learning processes in context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Contextual differences can help explain why a design performs differently after rollout."
+    },
+    {
+      "Performance ID": "le-038-onet-p1",
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Competency title": "Appraise and synthesize existing research",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Context for the competency placement": "Existing findings help size up competing explanations of a learning problem."
+    },
+    {
+      "Performance ID": "le-038-onet-p1",
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Competency title": "Appraise and synthesize existing research",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "A synthesis identifies claims that can inform an approach and the contexts in which they hold."
+    },
+    {
+      "Performance ID": "le-038-onet-p1",
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Competency title": "Appraise and synthesize existing research",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Published findings can help interpret or challenge claims made from local evidence."
+    },
+    {
+      "Performance ID": "le-038-onet-p1",
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Competency title": "Appraise and synthesize existing research",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "New or conflicting research can warrant revisiting a design decision."
+    },
+    {
       "Performance ID": "le-030-onet-p1",
       "Competency ID": "le-030",
       "Matrix row": "R28",
@@ -2406,7 +2358,7 @@
       "Performance ID": "le-031-onet-p1",
       "Competency ID": "le-031",
       "Matrix row": "R29",
-      "Competency title": "Coordinate interdisciplinary contributions",
+      "Competency title": "Coordination and Collaboration",
       "Type": "Technical step",
       "Step number or responsibility key": "4",
       "Cycle placement": "Connect and Instrument",
@@ -2416,7 +2368,7 @@
       "Performance ID": "le-031-onet-p1",
       "Competency ID": "le-031",
       "Matrix row": "R29",
-      "Competency title": "Coordinate interdisciplinary contributions",
+      "Competency title": "Coordination and Collaboration",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
@@ -2426,7 +2378,7 @@
       "Performance ID": "le-031-onet-p1",
       "Competency ID": "le-031",
       "Matrix row": "R29",
-      "Competency title": "Coordinate interdisciplinary contributions",
+      "Competency title": "Coordination and Collaboration",
       "Type": "Continuing responsibility",
       "Step number or responsibility key": "lead",
       "Cycle placement": "Lead the Team and the Change",
@@ -2436,7 +2388,7 @@
       "Performance ID": "le-072-onet-p1",
       "Competency ID": "le-072",
       "Matrix row": "R30",
-      "Competency title": "Make and revisit decisions with colleagues",
+      "Competency title": "Critical Thinking, Decision-Making and Problem-Solving",
       "Type": "Technical step",
       "Step number or responsibility key": "1",
       "Cycle placement": "Frame the Problem and System",
@@ -2446,7 +2398,7 @@
       "Performance ID": "le-072-onet-p1",
       "Competency ID": "le-072",
       "Matrix row": "R30",
-      "Competency title": "Make and revisit decisions with colleagues",
+      "Competency title": "Critical Thinking, Decision-Making and Problem-Solving",
       "Type": "Technical step",
       "Step number or responsibility key": "3",
       "Cycle placement": "Architect and Choose the Solution",
@@ -2456,7 +2408,7 @@
       "Performance ID": "le-072-onet-p1",
       "Competency ID": "le-072",
       "Matrix row": "R30",
-      "Competency title": "Make and revisit decisions with colleagues",
+      "Competency title": "Critical Thinking, Decision-Making and Problem-Solving",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
@@ -2466,11 +2418,31 @@
       "Performance ID": "le-072-onet-p1",
       "Competency ID": "le-072",
       "Matrix row": "R30",
-      "Competency title": "Make and revisit decisions with colleagues",
+      "Competency title": "Critical Thinking, Decision-Making and Problem-Solving",
       "Type": "Continuing responsibility",
       "Step number or responsibility key": "lead",
       "Cycle placement": "Lead the Team and the Change",
       "Context for the competency placement": "Shared decisions and review conditions help disciplines act together."
+    },
+    {
+      "Performance ID": "le-034-onet-p1",
+      "Competency ID": "le-034",
+      "Matrix row": "R32",
+      "Competency title": "Lead adoption of changes in practice",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Operational follow-up shows whether people adopt and sustain the change."
+    },
+    {
+      "Performance ID": "le-034-onet-p1",
+      "Competency ID": "le-034",
+      "Matrix row": "R32",
+      "Competency title": "Lead adoption of changes in practice",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Context for the competency placement": "The support plan identifies who needs help to adopt and sustain a change in practice."
     },
     {
       "Performance ID": "le-035-onet-p1",
@@ -2503,26 +2475,6 @@
       "Context for the competency placement": "Stakeholder agreement on value enables a defensible investment decision."
     },
     {
-      "Performance ID": "le-034-onet-p1",
-      "Competency ID": "le-034",
-      "Matrix row": "R32",
-      "Competency title": "Lead adoption of changes in practice",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Operational follow-up shows whether people adopt and sustain the change."
-    },
-    {
-      "Performance ID": "le-034-onet-p1",
-      "Competency ID": "le-034",
-      "Matrix row": "R32",
-      "Competency title": "Lead adoption of changes in practice",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "lead",
-      "Cycle placement": "Lead the Team and the Change",
-      "Context for the competency placement": "The support plan identifies who needs help to adopt and sustain a change in practice."
-    },
-    {
       "Performance ID": "le-037-onet-p1",
       "Competency ID": "le-037",
       "Matrix row": "R33",
@@ -2541,56 +2493,6 @@
       "Step number or responsibility key": "lead",
       "Cycle placement": "Lead the Team and the Change",
       "Context for the competency placement": "Maintaining current professional practice supports credible leadership through a change."
-    },
-    {
-      "Performance ID": "le-073-onet-p1",
-      "Competency ID": "le-073",
-      "Matrix row": "R34",
-      "Competency title": "Share knowledge that others can use",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Lessons from delivery or iteration can be documented with the conditions under which they were observed."
-    },
-    {
-      "Performance ID": "le-073-onet-p1",
-      "Competency ID": "le-073",
-      "Matrix row": "R34",
-      "Competency title": "Share knowledge that others can use",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "lead",
-      "Cycle placement": "Lead the Team and the Change",
-      "Context for the competency placement": "A contextualized lesson allows other practitioners to decide where the experience applies."
-    },
-    {
-      "Performance ID": "le-041-onet-p1",
-      "Competency ID": "le-041",
-      "Matrix row": "R35",
-      "Competency title": "Model learning-system behavior",
-      "Type": "Technical step",
-      "Step number or responsibility key": "1",
-      "Cycle placement": "Frame the Problem and System",
-      "Context for the competency placement": "A model identifies people, processes, components, and relationships within the problem boundary."
-    },
-    {
-      "Performance ID": "le-041-onet-p1",
-      "Competency ID": "le-041",
-      "Matrix row": "R35",
-      "Competency title": "Model learning-system behavior",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Context for the competency placement": "Testing a modeled change can expose assumptions that distinguish system choices."
-    },
-    {
-      "Performance ID": "le-044-onet-p1",
-      "Competency ID": "le-044",
-      "Matrix row": "R36",
-      "Competency title": "Evaluate system alternatives",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Context for the competency placement": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
     },
     {
       "Performance ID": "le-085-onet-p1",
@@ -2623,6 +2525,46 @@
       "Context for the competency placement": "Traces identify which tests support acceptance of a specified requirement."
     },
     {
+      "Performance ID": "le-044-onet-p1",
+      "Competency ID": "le-044",
+      "Matrix row": "R36",
+      "Competency title": "Evaluate system alternatives",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
+    },
+    {
+      "Performance ID": "le-049-onet-p1",
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Context for the competency placement": "Risk authority and escalation conditions can be established as requirements."
+    },
+    {
+      "Performance ID": "le-049-onet-p1",
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Assigned authority determines who can respond when a risk materializes."
+    },
+    {
+      "Performance ID": "le-049-onet-p1",
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "The risk record assigns authority, escalation conditions, and responsibility for resolution."
+    },
+    {
       "Performance ID": "le-045-onet-p1",
       "Competency ID": "le-045",
       "Matrix row": "R38",
@@ -2641,6 +2583,46 @@
       "Step number or responsibility key": "4",
       "Cycle placement": "Connect and Instrument",
       "Context for the competency placement": "Interface specifications identify what crosses each boundary and which component is responsible."
+    },
+    {
+      "Performance ID": "le-041-onet-p1",
+      "Competency ID": "le-041",
+      "Matrix row": "R35",
+      "Competency title": "Model learning-system behavior",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Context for the competency placement": "A model identifies people, processes, components, and relationships within the problem boundary."
+    },
+    {
+      "Performance ID": "le-041-onet-p1",
+      "Competency ID": "le-041",
+      "Matrix row": "R35",
+      "Competency title": "Model learning-system behavior",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "Testing a modeled change can expose assumptions that distinguish system choices."
+    },
+    {
+      "Performance ID": "le-087-onet-p1",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "implementation",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "After release approval, the team puts the integrated system into use and confirms that operational owners can run and support it."
+    },
+    {
+      "Performance ID": "le-087-onet-p1",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "implementation",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Context for the competency placement": "Technical, delivery, and operational owners coordinate the rollout and acknowledge their responsibilities at handoff."
     },
     {
       "Performance ID": "le-086-onet-p1",
@@ -2693,24 +2675,34 @@
       "Context for the competency placement": "Evidence from actual operation can reveal conditions the validation judgment must revisit."
     },
     {
-      "Performance ID": "le-087-onet-p1",
-      "Competency ID": "le-087",
-      "Matrix row": "R46",
-      "Competency title": "Implement the learning system",
+      "Performance ID": "le-064-onet-p1",
+      "Competency ID": "le-064",
+      "Matrix row": "R43",
+      "Competency title": "Govern system changes and releases",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Verification or validation results can form part of a release condition."
+    },
+    {
+      "Performance ID": "le-064-onet-p1",
+      "Competency ID": "le-064",
+      "Matrix row": "R43",
+      "Competency title": "Govern system changes and releases",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "After release approval, the team puts the integrated system into use and confirms that operational owners can run and support it."
+      "Context for the competency placement": "Release and rollback conditions govern changes to the operating system."
     },
     {
-      "Performance ID": "le-087-onet-p1",
-      "Competency ID": "le-087",
-      "Matrix row": "R46",
-      "Competency title": "Implement the learning system",
+      "Performance ID": "le-064-onet-p1",
+      "Competency ID": "le-064",
+      "Matrix row": "R43",
+      "Competency title": "Govern system changes and releases",
       "Type": "Continuing responsibility",
-      "Step number or responsibility key": "lead",
-      "Cycle placement": "Lead the Team and the Change",
-      "Context for the competency placement": "Technical, delivery, and operational owners coordinate the rollout and acknowledge their responsibilities at handoff."
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "A decision record identifies who can approve a release and when to reverse it."
     },
     {
       "Performance ID": "le-048-onet-p1",
@@ -2741,66 +2733,6 @@
       "Step number or responsibility key": "lead",
       "Cycle placement": "Lead the Team and the Change",
       "Context for the competency placement": "Transitions require agreement on who takes over and what support they can provide."
-    },
-    {
-      "Performance ID": "le-049-onet-p1",
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Competency title": "Establish ownership for system risks",
-      "Type": "Technical step",
-      "Step number or responsibility key": "2",
-      "Cycle placement": "Define Capability and Requirements",
-      "Context for the competency placement": "Risk authority and escalation conditions can be established as requirements."
-    },
-    {
-      "Performance ID": "le-049-onet-p1",
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Competency title": "Establish ownership for system risks",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Assigned authority determines who can respond when a risk materializes."
-    },
-    {
-      "Performance ID": "le-049-onet-p1",
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Competency title": "Establish ownership for system risks",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "responsible",
-      "Cycle placement": "Be Responsible by Design",
-      "Context for the competency placement": "The risk record assigns authority, escalation conditions, and responsibility for resolution."
-    },
-    {
-      "Performance ID": "le-064-onet-p1",
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
-      "Competency title": "Govern system changes and releases",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Context for the competency placement": "Verification or validation results can form part of a release condition."
-    },
-    {
-      "Performance ID": "le-064-onet-p1",
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
-      "Competency title": "Govern system changes and releases",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Release and rollback conditions govern changes to the operating system."
-    },
-    {
-      "Performance ID": "le-064-onet-p1",
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
-      "Competency title": "Govern system changes and releases",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "responsible",
-      "Cycle placement": "Be Responsible by Design",
-      "Context for the competency placement": "A decision record identifies who can approve a release and when to reverse it."
     }
   ],
   "cycle": [

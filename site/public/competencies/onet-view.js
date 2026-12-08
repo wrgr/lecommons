@@ -1,6 +1,6 @@
-import data from './data.js?v=fd3e8c9ad4bc';
-import {escape} from './model.js?v=fd3e8c9ad4bc';
-import {option,linkToRow} from './matrix.js?v=fd3e8c9ad4bc';
+import data from './data.js?v=9a66bdc794c8';
+import {escape} from './model.js?v=9a66bdc794c8';
+import {option,linkToRow} from './matrix.js?v=9a66bdc794c8';
 
 const tasks = new Map(data.onetTasks.map(task => [task.id,{...task,mappings:[]}]));
 for (const row of data.competencies) {

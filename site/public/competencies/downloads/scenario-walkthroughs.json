@@ -130,10 +130,6 @@
           ],
           "uses": [
             {
-              "id": "le-067",
-              "contribution": "Use feedback from the first role-play to adjust the machine’s task and check its revised advice."
-            },
-            {
               "id": "le-014",
               "contribution": "Build learner decisions, feedback and retry opportunities into the practice sequence."
             },
@@ -226,10 +222,6 @@
             }
           ],
           "uses": [
-            {
-              "id": "le-080",
-              "contribution": "Distinguish what the assisted reply shows from evidence of a trainee’s later independent judgment."
-            },
             {
               "id": "le-017",
               "contribution": "Use the pilot results to decide how practice and feedback should change."
@@ -518,10 +510,6 @@
               "contribution": "Select separate indicators of response time and worker judgment."
             },
             {
-              "id": "le-080",
-              "contribution": "Explain what the work samples support about learning given changes in staffing and queue timing."
-            },
-            {
               "id": "le-047",
               "contribution": "Judge whether the complete arrangement works for both shifts in representative conditions."
             }
@@ -706,10 +694,6 @@
             }
           ],
           "uses": [
-            {
-              "id": "le-083",
-              "contribution": "Exercise the review, pause and fallback arrangements with representative problematic feedback."
-            },
             {
               "id": "le-019",
               "contribution": "Check with the information owner which writing and settings are exposed and what protection is in place."
@@ -953,10 +937,6 @@
             {
               "id": "le-079",
               "contribution": "Explain how practice opportunities and coaching may affect learning at the receiving campus."
-            },
-            {
-              "id": "le-075",
-              "contribution": "Select an approach and tools that preserve the intended learning and fit local conditions."
             }
           ],
           "artifact": "One evidence-to-design brief",
@@ -1040,10 +1020,6 @@
           ],
           "uses": [
             {
-              "id": "le-008",
-              "contribution": "Agree with analysts and delivery staff how learner work and follow-up observations will be recorded and checked."
-            },
-            {
               "id": "le-018",
               "contribution": "Clarify lawful and appropriate uses of learner work and the choices available to participants."
             },
@@ -1085,10 +1061,6 @@
             }
           ],
           "uses": [
-            {
-              "id": "le-080",
-              "contribution": "Distinguish evidence of transfer from differences in coaching and equipment access."
-            },
             {
               "id": "le-030",
               "contribution": "Explain mixed findings and their implications to the receiving campus in terms its staff can use."
