@@ -70,10 +70,9 @@
     "type": "Technical step",
     "id": 0,
     "label": "Frame the Problem and System",
-    "competencyCount": 2,
+    "competencyCount": 1,
     "competencyIds": [
-      "le-093",
-      "le-041"
+      "le-093"
     ]
   },
   {
@@ -235,14 +234,12 @@
     "type": "Technical step",
     "id": 2,
     "label": "Architect and Choose the Solution",
-    "competencyCount": 6,
+    "competencyCount": 4,
     "competencyIds": [
       "le-093",
       "le-085",
       "le-044",
-      "le-096",
-      "le-041",
-      "le-048"
+      "le-087"
     ]
   },
   {
@@ -406,9 +403,9 @@
       "le-085",
       "le-043",
       "le-086",
-      "le-046",
       "le-047",
-      "le-064"
+      "le-087",
+      "le-049"
     ]
   },
   {
@@ -498,13 +495,11 @@
     "type": "Technical step",
     "id": 5,
     "label": "Operate, Measure, and Iterate",
-    "competencyCount": 5,
+    "competencyCount": 3,
     "competencyIds": [
-      "le-049",
-      "le-087",
       "le-047",
-      "le-064",
-      "le-048"
+      "le-087",
+      "le-049"
     ]
   },
   {
@@ -576,10 +571,9 @@
     "type": "Continuing responsibility",
     "id": "lead",
     "label": "Lead the Team and the Change",
-    "competencyCount": 2,
+    "competencyCount": 1,
     "competencyIds": [
-      "le-087",
-      "le-048"
+      "le-087"
     ]
   },
   {
@@ -656,8 +650,8 @@
     "label": "Be Responsible by Design",
     "competencyCount": 2,
     "competencyIds": [
-      "le-049",
-      "le-064"
+      "le-087",
+      "le-049"
     ]
   }
 ]

@@ -641,6 +641,27 @@
       "Reference title": "Talent Development Capability Model"
     },
     {
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
+      "Competency title": "Apply systems thinking",
+      "Reference ID": "acm-cs2023",
+      "Reference title": "Computer Science Curricula 2023"
+    },
+    {
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
+      "Competency title": "Apply systems thinking",
+      "Reference ID": "incose-competency-2",
+      "Reference title": "Systems Engineering Competency Framework,2nd Edition"
+    },
+    {
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
+      "Competency title": "Apply systems thinking",
+      "Reference ID": "nasa-hsi-2021",
+      "Reference title": "NASA Human Systems Integration Handbook"
+    },
+    {
       "Competency ID": "le-085",
       "Matrix row": "R44",
       "Competency title": "Define the target learner capability",
@@ -669,55 +690,6 @@
       "Reference title": "Systems Engineering Competency Framework,2nd Edition"
     },
     {
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Competency title": "Establish ownership for system risks",
-      "Reference ID": "sfia9",
-      "Reference title": "SFIA 9"
-    },
-    {
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Competency title": "Establish ownership for system risks",
-      "Reference ID": "incose-competency-2",
-      "Reference title": "Systems Engineering Competency Framework,2nd Edition"
-    },
-    {
-      "Competency ID": "le-041",
-      "Matrix row": "R35",
-      "Competency title": "Model learning-system behavior",
-      "Reference ID": "acm-cs2023",
-      "Reference title": "Computer Science Curricula 2023"
-    },
-    {
-      "Competency ID": "le-041",
-      "Matrix row": "R35",
-      "Competency title": "Model learning-system behavior",
-      "Reference ID": "incose-competency-2",
-      "Reference title": "Systems Engineering Competency Framework,2nd Edition"
-    },
-    {
-      "Competency ID": "le-041",
-      "Matrix row": "R35",
-      "Competency title": "Model learning-system behavior",
-      "Reference ID": "nasa-hsi-2021",
-      "Reference title": "NASA Human Systems Integration Handbook"
-    },
-    {
-      "Competency ID": "le-087",
-      "Matrix row": "R46",
-      "Competency title": "implementation",
-      "Reference ID": "sfia9",
-      "Reference title": "SFIA 9"
-    },
-    {
-      "Competency ID": "le-087",
-      "Matrix row": "R46",
-      "Competency title": "implementation",
-      "Reference ID": "incose-competency-2",
-      "Reference title": "Systems Engineering Competency Framework,2nd Edition"
-    },
-    {
       "Competency ID": "le-086",
       "Matrix row": "R45",
       "Competency title": "Coordinate system integration",
@@ -744,67 +716,60 @@
       "Competency title": "Coordinate system integration",
       "Reference ID": "nasa-hsi-2021",
       "Reference title": "NASA Human Systems Integration Handbook"
-    },
-    {
-      "Competency ID": "le-046",
-      "Matrix row": "R39",
-      "Competency title": "Verify the integrated system against requirements",
-      "Reference ID": "acm-cs2023",
-      "Reference title": "Computer Science Curricula 2023"
-    },
-    {
-      "Competency ID": "le-046",
-      "Matrix row": "R39",
-      "Competency title": "Verify the integrated system against requirements",
-      "Reference ID": "incose-competency-2",
-      "Reference title": "Systems Engineering Competency Framework,2nd Edition"
     },
     {
       "Competency ID": "le-047",
       "Matrix row": "R40",
-      "Competency title": "Validate the system in representative use",
+      "Competency title": "Judge readiness for use",
       "Reference ID": "wai-curricula",
       "Reference title": "Curricula on Web Accessibility: A Framework to Build Your Own Courses"
     },
     {
       "Competency ID": "le-047",
       "Matrix row": "R40",
-      "Competency title": "Validate the system in representative use",
+      "Competency title": "Judge readiness for use",
       "Reference ID": "incose-competency-2",
       "Reference title": "Systems Engineering Competency Framework,2nd Edition"
     },
     {
       "Competency ID": "le-047",
       "Matrix row": "R40",
-      "Competency title": "Validate the system in representative use",
+      "Competency title": "Judge readiness for use",
       "Reference ID": "nasa-hsi-2021",
       "Reference title": "NASA Human Systems Integration Handbook"
     },
     {
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
-      "Competency title": "Govern system changes and releases",
+      "Competency ID": "le-047",
+      "Matrix row": "R40",
+      "Competency title": "Judge readiness for use",
+      "Reference ID": "acm-cs2023",
+      "Reference title": "Computer Science Curricula 2023"
+    },
+    {
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
       "Reference ID": "sfia9",
       "Reference title": "SFIA 9"
     },
     {
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
-      "Competency title": "Govern system changes and releases",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
       "Reference ID": "incose-competency-2",
       "Reference title": "Systems Engineering Competency Framework,2nd Edition"
     },
     {
-      "Competency ID": "le-048",
-      "Matrix row": "R41",
-      "Competency title": "Plan for sustainment and retirement",
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Establish ownership for system risks",
       "Reference ID": "sfia9",
       "Reference title": "SFIA 9"
     },
     {
-      "Competency ID": "le-048",
-      "Matrix row": "R41",
-      "Competency title": "Plan for sustainment and retirement",
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Establish ownership for system risks",
       "Reference ID": "incose-competency-2",
       "Reference title": "Systems Engineering Competency Framework,2nd Edition"
     }

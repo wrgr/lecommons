@@ -273,7 +273,7 @@
               "contribution": "Choose a revision and the next observation that could change the decision."
             },
             {
-              "id": "le-048",
+              "id": "le-087",
               "contribution": "Check continuing ownership, available coaching and conditions for expanding or retiring the service."
             }
           ],
@@ -324,7 +324,7 @@
               "contribution": "Test the competing training and workflow explanations against observations from both shifts."
             },
             {
-              "id": "le-041",
+              "id": "le-093",
               "contribution": "Map the queue, the timing of signals and the people who can act on them."
             },
             {
@@ -418,7 +418,7 @@
               "contribution": "Design practice for the exception decisions workers will face on a shift."
             },
             {
-              "id": "le-046",
+              "id": "le-047",
               "contribution": "Check the board and handoff against the requirements using representative failure cases."
             }
           ],
@@ -544,12 +544,8 @@
           ],
           "uses": [
             {
-              "id": "le-048",
-              "contribution": "Identify the ongoing owner, support burden and conditions for transfer or retirement."
-            },
-            {
-              "id": "le-064",
-              "contribution": "Control changes to the released routine and specify which checks a local change reopens."
+              "id": "le-087",
+              "contribution": "Identify the ongoing owner, support burden and conditions for transfer or retirement. Control changes to the released routine and specify which checks a local change reopens."
             },
             {
               "id": "le-034",
@@ -695,7 +691,7 @@
               "contribution": "Check with the information owner which writing and settings are exposed and what protection is in place."
             },
             {
-              "id": "le-064",
+              "id": "le-087",
               "contribution": "Tie test evidence and authorization to the configuration proposed for release."
             }
           ],
@@ -738,7 +734,7 @@
               "contribution": "Reassess reliance on changed feedback and use the fallback while people investigate."
             },
             {
-              "id": "le-064",
+              "id": "le-087",
               "contribution": "Identify the configuration change, affected claims and retests needed before resuming."
             },
             {
@@ -834,7 +830,7 @@
               "contribution": "Document the changed service, sources and limits of claims made from the earlier pilot."
             },
             {
-              "id": "le-048",
+              "id": "le-087",
               "contribution": "Confirm who can operate the revised service or retire it with continuity for learners."
             }
           ],
@@ -1104,7 +1100,7 @@
               "contribution": "Relate the proposed size of the rollout to learning needs, operating priorities and available support."
             },
             {
-              "id": "le-048",
+              "id": "le-087",
               "contribution": "Check that the receiving team can sustain coaching and equipment access or follow an agreed stopping plan."
             },
             {

@@ -1,9 +1,9 @@
 {
   "title": "Learning Engineering Atlas",
-  "version": "2026-12-08.matrix45.1",
-  "reviewDate": "2026-12-08",
-  "date": "2026-12-08",
-  "status": "Current competency wording from the final December 8 workbook. O*NET 30.1 task comparisons and Atlas performance criteria were reviewed for all 45 competencies.",
+  "version": "2026-12-09.matrix40",
+  "reviewDate": "2026-12-09",
+  "date": "2026-12-09",
+  "status": "Systems Engineering was consolidated into eight competencies. The framework has 40 competencies with O*NET 30.1 task comparisons and Atlas performance criteria.",
   "baseline": {
     "workbook": "downloads/core-competency-matrix.xlsx"
   },
@@ -156,28 +156,22 @@
       "description": "Continuously learning to keep every competency current as tools, evidence and regulations change, and contributing to the knowledge and standards of the profession."
     },
     {
-      "id": "s16",
-      "domain": "d009",
-      "name": "Systems Thinking",
-      "description": "Seeing a learning solution as a system of people, technology, data and pedagogy within a context, and reasoning about it analytically."
-    },
-    {
       "id": "s33",
       "domain": "d009",
-      "name": "Requirements and Architecture",
-      "description": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions."
+      "name": "System Framing and Requirements",
+      "description": "Understand the problem and system, define the learner capability, and trace needs to testable requirements."
     },
     {
       "id": "s34",
       "domain": "d009",
-      "name": "System Behavior, Integration, Verification, and Validation",
-      "description": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators."
+      "name": "System Design and Integration",
+      "description": "Compare feasible designs and coordinate connections so components and handoffs work together."
     },
     {
       "id": "s19",
       "domain": "d009",
-      "name": "Lifecycle and Operational Governance",
-      "description": "Planning and managing the learning capability from design through operation, change and retirement."
+      "name": "Readiness and Operation",
+      "description": "Judge readiness, coordinate rollout and later changes, and establish ownership of system risks throughout the lifecycle."
     }
   ],
   "stages": [
@@ -2824,47 +2818,60 @@
         2
       ],
       "responsibilities": [],
-      "primaryNote": "Consider system boundaries and the interactions that shape the problem.",
-      "placementRationale": "Consider system boundaries and the interactions that shape the problem.",
+      "primaryNote": "The system map explains how a proposed change could affect people, processes, and components.",
+      "placementRationale": "The system map explains how a proposed change could affect people, processes, and components.",
       "stagePlacements": [
         {
           "id": 0,
           "role": "primary",
-          "note": "Consider system boundaries and the interactions that shape the problem."
+          "note": "Map the system boundary, relevant people, and dependencies before choosing where to intervene."
         },
         {
           "id": 1,
           "role": "secondary",
-          "note": "Consider system boundaries and the interactions that shape the problem."
+          "note": "Use important interactions and constraints to inform what the system must do."
         },
         {
           "id": 2,
           "role": "secondary",
-          "note": "Consider system boundaries and the interactions that shape the problem."
+          "note": "Compare how candidate changes could affect other parts of the system."
         }
       ],
       "responsibilityPlacements": [],
-      "ownership": "Role boundaries are pending review for this new competency.",
-      "requiredKnowledge": [],
-      "referenceIds": [],
-      "specialistIds": [],
+      "ownership": "The learning engineer frames the system with practitioners and operators and works with modeling or systems specialists when predictions require their expertise.",
+      "requiredKnowledge": [
+        "System boundaries, actors, and interactions",
+        "Feedback and unintended consequences",
+        "Assumptions and limits of prediction"
+      ],
+      "referenceIds": [
+        "acm-cs2023",
+        "incose-competency-2",
+        "nasa-hsi-2021"
+      ],
+      "specialistIds": [
+        "systems",
+        "human-factors",
+        "practice"
+      ],
       "performanceStatements": [
         {
           "id": "le-093-onet-p1",
-          "label": "System map with a traced change effect",
-          "statement": "Use a systems perspective to explain the implications of a proposed change.",
+          "label": "System map and evidence for a predicted effect",
+          "statement": "Use a systems representation to explain the likely effects of a proposed change.",
           "criteria": [
-            "Identify relevant components, boundaries, dependencies, and feedback, then trace a consequence across more than one part of the learning system."
+            "Show the system boundary, interactions, and likely effects of a change. When a model informs the decision, compare its predictions with new observations and document its assumptions, uncertainty, and limits."
           ],
           "parent": "le-093",
           "cycleSteps": [
-            0
+            0,
+            2
           ],
           "responsibilities": [],
-          "evidence": "System map with a traced change effect",
+          "evidence": "System map and evidence for a predicted effect",
           "taskId": "7385",
           "fit": "Adapted",
-          "mappingBasis": "Examining relationships among system components provides the analogue. The Atlas includes qualitative boundaries, people, and ripple effects.",
+          "mappingBasis": "The occupational task examines relationships among system components. The Atlas adds qualitative boundaries, people, and checks of modeled predictions when modeling adds value.",
           "occupationCode": "15-2031.00",
           "occupation": "Operations Research Analysts",
           "occupationUrl": "https://www.onetonline.org/link/summary/15-2031.00"
@@ -2872,13 +2879,11 @@
       ],
       "domain": "d009",
       "domainLabel": "Systems Engineering",
-      "subdomainId": "s16",
-      "subdomain": "Systems Thinking",
-      "label": "Apply Systems Thinking",
-      "statement": "Incorporates a systems perspective, considering how parts interact, define properties and boundaries, and how changes ripple across the learning ecosystem.",
-      "sourceRow": 38,
-      "sourceSubdomainDescription": "Seeing a learning solution as a system of people, technology, data and pedagogy within a context, and reasoning about it analytically.",
-      "subdomainDescription": "Seeing a learning solution as a system of people, technology, data and pedagogy within a context, and reasoning about it analytically."
+      "subdomainId": "s33",
+      "subdomain": "System Framing and Requirements",
+      "label": "Apply systems thinking",
+      "statement": "Explain how the people, processes, and components of a learning system interact and how a change could affect them.",
+      "subdomainDescription": "Understand the problem and system, define the learner capability, and trace needs to testable requirements."
     },
     {
       "id": "le-085",
@@ -2886,8 +2891,8 @@
       "domain": "d009",
       "domainLabel": "Systems Engineering",
       "subdomainId": "s33",
-      "subdomain": "Requirements and Architecture",
-      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.",
+      "subdomain": "System Framing and Requirements",
+      "subdomainDescription": "Understand the problem and system, define the learner capability, and trace needs to testable requirements.",
       "label": "Define the target learner capability",
       "statement": "Specify what learners must be able to do, under what conditions, and to what standard.",
       "ownership": "The learning engineer makes the target observable with people who understand the work and can judge acceptable performance.",
@@ -2957,8 +2962,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 39,
-      "sourceSubdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions."
+      "sourceRow": 39
     },
     {
       "id": "le-043",
@@ -2966,10 +2970,10 @@
       "domain": "d009",
       "domainLabel": "Systems Engineering",
       "subdomainId": "s33",
-      "subdomain": "Requirements and Architecture",
-      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.",
+      "subdomain": "System Framing and Requirements",
+      "subdomainDescription": "Understand the problem and system, define the learner capability, and trace needs to testable requirements.",
       "label": "Define and trace system requirements",
-      "statement": "Translate learner capabilities and stakeholder needs into system requirements that can be traced to design decisions, tests, and acceptance criteria.",
+      "statement": "Translate learner and stakeholder needs into testable requirements linked to design decisions and acceptance evidence.",
       "ownership": "The learning engineer translates learning and stakeholder needs into traceable requirements with the affected disciplines.",
       "requiredKnowledge": [
         "Requirements elicitation",
@@ -3030,30 +3034,32 @@
           "note": "Traces identify which tests support acceptance of a specified requirement."
         }
       ],
-      "responsibilityPlacements": [],
-      "sourceRow": 40,
-      "sourceSubdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions."
+      "responsibilityPlacements": []
     },
     {
       "id": "le-044",
       "reviewId": "R36",
       "domain": "d009",
       "domainLabel": "Systems Engineering",
-      "subdomainId": "s33",
-      "subdomain": "Requirements and Architecture",
-      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.",
+      "subdomainId": "s34",
+      "subdomain": "System Design and Integration",
+      "subdomainDescription": "Compare feasible designs and coordinate connections so components and handoffs work together.",
       "label": "Evaluate system alternatives",
-      "statement": "Compare solution alternatives with an evidence-based trade study covering learning benefit, usability, cost, risk and life-cycle constraints; confirm each can deliver the required capability; and plan where technology is inserted.\n\nCompare feasible system designs with specialists to justify a choice against requirements and constraints across the system's life.",
+      "statement": "Compare feasible system designs with specialists to justify a choice against requirements and constraints.",
       "ownership": "The learning engineer interprets trade-offs with specialists who assess technical feasibility and operational cost.",
       "requiredKnowledge": [
         "Trade studies and decision criteria",
         "Feasibility, risk, and constraints",
-        "Lifecycle consequences"
+        "Lifecycle consequences",
+        "Target learner capability and delivery constraints",
+        "Tool fit, accessibility, and interoperability"
       ],
       "specialistIds": [
         "systems",
         "technology",
-        "operations"
+        "operations",
+        "delivery",
+        "accessibility"
       ],
       "referenceIds": [
         "incose-competency-2"
@@ -3063,20 +3069,20 @@
       "performanceStatements": [
         {
           "id": "le-044-onet-p1",
-          "label": "Trade study with rationale and specialist review",
+          "label": "Trade study with a separate tool selection rationale",
           "statement": "Compare feasible system designs with specialists and recommend an alternative.",
           "criteria": [
-            "Document how each alternative meets required capability and compare learning benefit, usability, cost, risk, and lifecycle constraints to justify the choice."
+            "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Record separately why each selected tool fits the target capability, learner needs, and local delivery constraints."
           ],
           "parent": "le-044",
           "cycleSteps": [
             2
           ],
           "responsibilities": [],
-          "evidence": "Trade study with rationale and specialist review",
+          "evidence": "Trade study with a separate tool selection rationale",
           "taskId": "20735",
           "fit": "Adapted",
-          "mappingBasis": "Testing alternate designs for feasibility and operating effects supports trade studies. The Atlas adds learner outcomes and the balance of lifecycle constraints.",
+          "mappingBasis": "Testing alternative designs for feasibility and operating effects informs the trade study. The Atlas adds learner outcomes, lifecycle trade-offs, and a separate justification for selected tools.",
           "occupationCode": "17-2141.00",
           "occupation": "Mechanical Engineers",
           "occupationUrl": "https://www.onetonline.org/link/summary/17-2141.00"
@@ -3103,313 +3109,7 @@
           "note": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
         }
       ],
-      "responsibilityPlacements": [],
-      "sourceRow": 41,
-      "sourceSubdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions."
-    },
-    {
-      "id": "le-096",
-      "reviewId": "R55",
-      "primary": {
-        "kind": "step",
-        "id": 2
-      },
-      "stages": [
-        2
-      ],
-      "responsibilities": [],
-      "primaryNote": "Select tools once the target capability, learner needs, and delivery constraints can inform the choice.",
-      "placementRationale": "Select tools once the target capability, learner needs, and delivery constraints can inform the choice.",
-      "stagePlacements": [
-        {
-          "id": 2,
-          "role": "primary",
-          "note": "Select tools once the target capability, learner needs, and delivery constraints can inform the choice."
-        }
-      ],
-      "responsibilityPlacements": [],
-      "ownership": "The learning engineer justifies fit to learner and delivery needs with delivery owners and draws on technical and accessibility specialists to assess suitability.",
-      "requiredKnowledge": [
-        "Target learner capability and delivery constraints",
-        "Tool fit, accessibility, and interoperability"
-      ],
-      "specialistIds": [
-        "delivery",
-        "technology",
-        "accessibility"
-      ],
-      "referenceIds": [],
-      "performanceStatements": [
-        {
-          "id": "le-096-onet-p1",
-          "label": "Tool comparison with selection rationale",
-          "statement": "Justify a tool choice against learning and delivery requirements.",
-          "criteria": [
-            "Compare credible options against the target capability, learner needs, and delivery constraints, and record why the selected tool is suitable."
-          ],
-          "parent": "le-096",
-          "cycleSteps": [
-            2
-          ],
-          "responsibilities": [],
-          "evidence": "Tool comparison with selection rationale",
-          "taskId": "14677",
-          "fit": "Close",
-          "mappingBasis": "Investigating component suitability for a specified purpose closely matches selection. The Atlas specifies learning and delivery as the selection criteria.",
-          "occupationCode": "15-1299.08",
-          "occupation": "Computer Systems Engineers/Architects",
-          "occupationUrl": "https://www.onetonline.org/link/summary/15-1299.08"
-        }
-      ],
-      "domain": "d009",
-      "domainLabel": "Systems Engineering",
-      "subdomainId": "s33",
-      "subdomain": "Requirements and Architecture",
-      "label": "Select tools",
-      "statement": "Justify the choice of tools by showing how they fit the target capability, learner needs, and delivery constraints.",
-      "sourceRow": 42,
-      "sourceSubdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.",
-      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions."
-    },
-    {
-      "id": "le-049",
-      "reviewId": "R42",
-      "domain": "d009",
-      "domainLabel": "Systems Engineering",
-      "subdomainId": "s33",
-      "subdomain": "Requirements and Architecture",
-      "subdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions.",
-      "label": "Establish ownership for system risks",
-      "statement": "Manage project risks with owned learner-outcome, delivery, privacy, accessibility and integration risks with tracked responses.",
-      "ownership": "The learning engineer makes ownership explicit with the teams authorized to accept or resolve each risk.",
-      "requiredKnowledge": [
-        "Risk ownership",
-        "Authority to accept or resolve risk",
-        "Thresholds for escalation"
-      ],
-      "specialistIds": [
-        "operations",
-        "policy",
-        "systems"
-      ],
-      "referenceIds": [
-        "sfia9",
-        "incose-competency-2"
-      ],
-      "placementRationale": "The risk record assigns authority, escalation conditions, and responsibility for resolution.",
-      "primaryNote": "The risk record assigns authority, escalation conditions, and responsibility for resolution.",
-      "performanceStatements": [
-        {
-          "id": "le-049-onet-p1",
-          "label": "Owned risk register with tracked responses",
-          "statement": "Assign and track responses to material learning-system risks.",
-          "criteria": [
-            "Maintain a record of the risk, response, owner, acceptance authority, escalation trigger, and current status."
-          ],
-          "parent": "le-049",
-          "cycleSteps": [
-            1,
-            5
-          ],
-          "responsibilities": [
-            "responsible"
-          ],
-          "evidence": "Owned risk register with tracked responses",
-          "taskId": "16151",
-          "fit": "Adapted",
-          "mappingBasis": "Risk assessments and response strategies match part of the task. The Atlas adds explicit ownership and learner, accessibility, privacy, and integration risks.",
-          "occupationCode": "15-1299.09",
-          "occupation": "Information Technology Project Managers",
-          "occupationUrl": "https://www.onetonline.org/link/summary/15-1299.09"
-        }
-      ],
-      "primary": {
-        "kind": "responsibility",
-        "id": "responsible"
-      },
-      "stages": [
-        1,
-        5
-      ],
-      "responsibilities": [
-        "responsible"
-      ],
-      "stagePlacements": [
-        {
-          "id": 1,
-          "role": "secondary",
-          "note": "Risk authority and escalation conditions can be established as requirements."
-        },
-        {
-          "id": 5,
-          "role": "secondary",
-          "note": "Assigned authority determines who can respond when a risk materializes."
-        }
-      ],
-      "responsibilityPlacements": [
-        {
-          "id": "responsible",
-          "role": "primary",
-          "note": "The risk record assigns authority, escalation conditions, and responsibility for resolution."
-        }
-      ],
-      "sourceRow": 43,
-      "sourceSubdomainDescription": "Defining the capability the organization needs, the requirements that describe the problem to be solved, and the trade-offs between possible solutions."
-    },
-    {
-      "id": "le-041",
-      "reviewId": "R35",
-      "domain": "d009",
-      "domainLabel": "Systems Engineering",
-      "subdomainId": "s34",
-      "subdomain": "System Behavior, Integration, Verification, and Validation",
-      "subdomainDescription": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators.",
-      "label": "Model learning-system behavior",
-      "statement": "Use models, including model-based systems engineering and digital twins of training systems where appropriate, to learn early and cheaply, and validate model predictions with new-observation evidence, documenting assumptions, uncertainty and failure boundaries.\n\nModel how people, processes, and components interact to explain how a learning system might respond to change.",
-      "ownership": "The learning engineer explains system behavior and works with technical specialists when modeling or simulation requires deeper expertise.",
-      "requiredKnowledge": [
-        "System boundaries, actors, and interactions",
-        "Feedback and unintended consequences",
-        "Assumptions and limits of prediction"
-      ],
-      "specialistIds": [
-        "systems",
-        "human-factors",
-        "practice"
-      ],
-      "referenceIds": [
-        "acm-cs2023",
-        "incose-competency-2",
-        "nasa-hsi-2021"
-      ],
-      "placementRationale": "A model identifies people, processes, components, and relationships within the problem boundary.",
-      "primaryNote": "A model identifies people, processes, components, and relationships within the problem boundary.",
-      "performanceStatements": [
-        {
-          "id": "le-041-onet-p1",
-          "label": "Model and prediction-to-observation record",
-          "statement": "Use evidence to assess a model of learning-system behavior.",
-          "criteria": [
-            "Show how people, processes, and components interact in the model, compare a prediction with new observations, and record assumptions and limits."
-          ],
-          "parent": "le-041",
-          "cycleSteps": [
-            0,
-            2
-          ],
-          "responsibilities": [],
-          "evidence": "Model and prediction-to-observation record",
-          "taskId": "7380",
-          "fit": "Adapted",
-          "mappingBasis": "Testing models and reformulating them as needed maps to validation. The Atlas adds learning-system interactions and explanation of uncertainty and boundaries.",
-          "occupationCode": "15-2031.00",
-          "occupation": "Operations Research Analysts",
-          "occupationUrl": "https://www.onetonline.org/link/summary/15-2031.00"
-        }
-      ],
-      "primary": {
-        "kind": "step",
-        "id": 0
-      },
-      "stages": [
-        0,
-        2
-      ],
-      "responsibilities": [],
-      "stagePlacements": [
-        {
-          "id": 0,
-          "role": "primary",
-          "note": "A model identifies people, processes, components, and relationships within the problem boundary."
-        },
-        {
-          "id": 2,
-          "role": "secondary",
-          "note": "Testing a modeled change can expose assumptions that distinguish system choices."
-        }
-      ],
-      "responsibilityPlacements": [],
-      "sourceRow": 44,
-      "sourceSubdomainDescription": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators."
-    },
-    {
-      "id": "le-087",
-      "reviewId": "R46",
-      "domain": "d009",
-      "domainLabel": "Systems Engineering",
-      "subdomainId": "s34",
-      "subdomain": "System Behavior, Integration, Verification, and Validation",
-      "subdomainDescription": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators.",
-      "label": "implementation",
-      "statement": "Plan and manage implementation, dissemination, rollout, and adoption across the solution lifecycle, from launch through sustainment.",
-      "ownership": "The learning engineer coordinates rollout and confirms the handoff for learning delivery. Technical owners deploy and configure their components, delivery owners prepare their setting, and operational owners take responsibility for running and supporting the system.",
-      "requiredKnowledge": [
-        "Rollout requirements and readiness checks",
-        "Transition and operational handoff",
-        "Learning delivery conditions and support responsibilities"
-      ],
-      "specialistIds": [
-        "technology",
-        "delivery",
-        "operations",
-        "systems"
-      ],
-      "referenceIds": [
-        "sfia9",
-        "incose-competency-2"
-      ],
-      "placementRationale": "After release approval, the team puts the integrated system into use and confirms that operational owners can run and support it.",
-      "primaryNote": "After release approval, the team puts the integrated system into use and confirms that operational owners can run and support it.",
-      "performanceStatements": [
-        {
-          "id": "le-087-onet-p1",
-          "label": "Rollout plan, readiness evidence, and ownership record",
-          "statement": "Plan and manage the system rollout with its implementation partners.",
-          "criteria": [
-            "Sequence launch, dissemination, adoption, and sustainment activities, confirm readiness with owners, and track handoffs and operating support."
-          ],
-          "parent": "le-087",
-          "cycleSteps": [
-            5
-          ],
-          "responsibilities": [
-            "lead"
-          ],
-          "evidence": "Rollout plan, readiness evidence, and ownership record",
-          "taskId": "5318",
-          "fit": "Adapted",
-          "mappingBasis": "Coordinating implementation with staff and vendors is a direct analogue for rollout. The Atlas also addresses adoption and support throughout the lifecycle.",
-          "occupationCode": "15-1212.00",
-          "occupation": "Information Security Analysts",
-          "occupationUrl": "https://www.onetonline.org/link/summary/15-1212.00"
-        }
-      ],
-      "primary": {
-        "kind": "step",
-        "id": 5
-      },
-      "stages": [
-        5
-      ],
-      "responsibilities": [
-        "lead"
-      ],
-      "stagePlacements": [
-        {
-          "id": 5,
-          "role": "primary",
-          "note": "After release approval, the team puts the integrated system into use and confirms that operational owners can run and support it."
-        }
-      ],
-      "responsibilityPlacements": [
-        {
-          "id": "lead",
-          "role": "secondary",
-          "note": "Technical, delivery, and operational owners coordinate the rollout and acknowledge their responsibilities at handoff."
-        }
-      ],
-      "sourceRow": 45,
-      "sourceSubdomainDescription": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators."
+      "responsibilityPlacements": []
     },
     {
       "id": "le-086",
@@ -3417,10 +3117,10 @@
       "domain": "d009",
       "domainLabel": "Systems Engineering",
       "subdomainId": "s34",
-      "subdomain": "System Behavior, Integration, Verification, and Validation",
-      "subdomainDescription": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators.",
+      "subdomain": "System Design and Integration",
+      "subdomainDescription": "Compare feasible designs and coordinate connections so components and handoffs work together.",
       "label": "Coordinate system integration",
-      "statement": "Coordinate connections among components with technical and delivery owners so usable information reaches the people or systems responsible for the next action.",
+      "statement": "Coordinate with component owners to make information and handoffs work across the learning system.",
       "ownership": "The learning engineer coordinates end-to-end exchanges and resolution with technical and delivery owners. Specialists implement the connections they own.",
       "requiredKnowledge": [
         "Integration sequencing",
@@ -3484,113 +3184,49 @@
           "note": "Resolved integration issues identify which exchanges are ready for verification."
         }
       ],
-      "responsibilityPlacements": [],
-      "sourceRow": 46,
-      "sourceSubdomainDescription": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators."
-    },
-    {
-      "id": "le-046",
-      "reviewId": "R39",
-      "domain": "d009",
-      "domainLabel": "Systems Engineering",
-      "subdomainId": "s34",
-      "subdomain": "System Behavior, Integration, Verification, and Validation",
-      "subdomainDescription": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators.",
-      "label": "Verify the integrated system against requirements",
-      "statement": "Judge from test evidence whether the integrated system and its interfaces meet specified requirements.",
-      "ownership": "The learning engineer judges what the test evidence establishes about the requirements. Technical specialists run tests requiring their expertise.",
-      "requiredKnowledge": [
-        "Requirement-based verification",
-        "Configuration and test evidence",
-        "Discrepancies and disposition"
-      ],
-      "specialistIds": [
-        "systems",
-        "technology",
-        "operations"
-      ],
-      "referenceIds": [
-        "acm-cs2023",
-        "incose-competency-2"
-      ],
-      "placementRationale": "The verification record links observed results and discrepancies to specified requirements.",
-      "primaryNote": "The verification record links observed results and discrepancies to specified requirements.",
-      "performanceStatements": [
-        {
-          "id": "le-046-onet-p1",
-          "label": "Verification report linked to requirements",
-          "statement": "Judge whether the integrated system meets a specified requirement.",
-          "criteria": [
-            "Link the result of a system or interface test to a requirement and its acceptance criteria, and record any discrepancy and retest plan."
-          ],
-          "parent": "le-046",
-          "cycleSteps": [
-            4
-          ],
-          "responsibilities": [],
-          "evidence": "Verification report linked to requirements",
-          "taskId": "14658",
-          "fit": "Adapted",
-          "mappingBasis": "Identifying deviations from standards supports verification. The Atlas makes evidence, interfaces, and acceptance against specific requirements explicit.",
-          "occupationCode": "15-1253.00",
-          "occupation": "Software Quality Assurance Analysts and Testers",
-          "occupationUrl": "https://www.onetonline.org/link/summary/15-1253.00"
-        }
-      ],
-      "primary": {
-        "kind": "step",
-        "id": 4
-      },
-      "stages": [
-        4
-      ],
-      "responsibilities": [],
-      "stagePlacements": [
-        {
-          "id": 4,
-          "role": "primary",
-          "note": "The verification record links observed results and discrepancies to specified requirements."
-        }
-      ],
-      "responsibilityPlacements": [],
-      "sourceRow": 47,
-      "sourceSubdomainDescription": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators."
+      "responsibilityPlacements": []
     },
     {
       "id": "le-047",
       "reviewId": "R40",
       "domain": "d009",
       "domainLabel": "Systems Engineering",
-      "subdomainId": "s34",
-      "subdomain": "System Behavior, Integration, Verification, and Validation",
-      "subdomainDescription": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators.",
-      "label": "Validate the system in representative use",
-      "statement": "Use evidence from learners and operators in representative settings to judge whether the integrated system meets their needs.",
-      "ownership": "The learning engineer judges fit for use with learners, operators, and specialists who can interpret the evidence.",
+      "subdomainId": "s19",
+      "subdomain": "Readiness and Operation",
+      "subdomainDescription": "Judge readiness, coordinate rollout and later changes, and establish ownership of system risks throughout the lifecycle.",
+      "label": "Judge readiness for use",
+      "statement": "Judge whether the integrated system meets its requirements and serves learners and operators in representative use.",
+      "ownership": "The learning engineer judges readiness with technical, measurement, and delivery specialists, using test evidence and observations from learners and operators.",
       "requiredKnowledge": [
         "Representative users and settings",
         "Validation criteria",
-        "Residual limitations and rival explanations"
+        "Residual limitations and rival explanations",
+        "Requirement-based verification",
+        "Configuration and test evidence",
+        "Discrepancies and disposition"
       ],
       "specialistIds": [
         "systems",
         "delivery",
-        "measurement"
+        "measurement",
+        "technology",
+        "operations"
       ],
       "referenceIds": [
         "wai-curricula",
         "incose-competency-2",
-        "nasa-hsi-2021"
+        "nasa-hsi-2021",
+        "acm-cs2023"
       ],
-      "placementRationale": "Evidence from learners and operators determines whether the integrated system meets needs in context.",
-      "primaryNote": "Evidence from learners and operators determines whether the integrated system meets needs in context.",
+      "placementRationale": "Readiness depends on both requirement-linked verification and evidence of fitness for representative use.",
+      "primaryNote": "Readiness depends on both requirement-linked verification and evidence of fitness for representative use.",
       "performanceStatements": [
         {
           "id": "le-047-onet-p1",
-          "label": "Representative-use validation report",
-          "statement": "Use evidence from representative settings to judge whether the system meets user needs.",
+          "label": "Verification trace and representative-use validation report",
+          "statement": "Make a readiness judgment from verification and validation evidence.",
           "criteria": [
-            "Review realistic trials with learners and operators, explaining which needs were met and what uncertainty remains."
+            "Record two judgments. For verification, trace system and interface tests to acceptance criteria and document discrepancies or retests. For validation, show what learners and operators achieved in representative settings and what uncertainty remains."
           ],
           "parent": "le-047",
           "cycleSteps": [
@@ -3598,10 +3234,10 @@
             5
           ],
           "responsibilities": [],
-          "evidence": "Representative-use validation report",
+          "evidence": "Verification trace and representative-use validation report",
           "taskId": "14660",
           "fit": "Adapted",
-          "mappingBasis": "Coordinating user testing provides a way to gather evidence. The Atlas requires a judgment about learners' and operators' needs in use.",
+          "mappingBasis": "User testing is an occupational analogue for gathering validation evidence. Requirement-linked verification and the combined readiness judgment are Atlas criteria.",
           "occupationCode": "15-1253.00",
           "occupation": "Software Quality Assurance Analysts and Testers",
           "occupationUrl": "https://www.onetonline.org/link/summary/15-1253.00"
@@ -3620,153 +3256,75 @@
         {
           "id": 4,
           "role": "primary",
-          "note": "Evidence from learners and operators determines whether the integrated system meets needs in context."
+          "note": "Judge requirements compliance and fitness for use from two distinct evidence sources."
         },
         {
           "id": 5,
           "role": "secondary",
-          "note": "Evidence from actual operation can reveal conditions the validation judgment must revisit."
+          "note": "Recheck affected requirements and conditions of use when evidence from operation warrants a system change."
         }
       ],
-      "responsibilityPlacements": [],
-      "sourceRow": 48,
-      "sourceSubdomainDescription": "Learning early through models, then showing the solution was built right and is the right solution for real learners and operators."
+      "responsibilityPlacements": []
     },
     {
-      "id": "le-064",
-      "reviewId": "R43",
+      "id": "le-087",
+      "reviewId": "R46",
       "domain": "d009",
       "domainLabel": "Systems Engineering",
       "subdomainId": "s19",
-      "subdomain": "Lifecycle and Operational Governance",
-      "subdomainDescription": "Planning and managing the learning capability from design through operation, change and retirement.",
-      "label": "Govern system changes and releases",
-      "statement": "Establish project governance with clear decision rights, interdisciplinary responsibilities, escalation paths and review points.\n\nAgree with system owners on the conditions for releasing a change or rolling it back.",
-      "ownership": "The learning engineer agrees on learning and system conditions for change with owners who authorize releases and rollbacks.",
+      "subdomain": "Readiness and Operation",
+      "subdomainDescription": "Judge readiness, coordinate rollout and later changes, and establish ownership of system risks throughout the lifecycle.",
+      "label": "Coordinate system implementation",
+      "statement": "Coordinate the rollout of the learning system and later changes with the people who operate and support it.",
+      "ownership": "The learning engineer coordinates rollout, handover, and later changes with delivery, technical, and operational owners, who authorize releases and own ongoing support.",
       "requiredKnowledge": [
+        "Rollout requirements and readiness checks",
+        "Transition and operational handoff",
+        "Learning delivery conditions and support responsibilities",
         "Configuration and change impact",
         "Release criteria",
-        "Rollback triggers, ownership, and recovery"
-      ],
-      "specialistIds": [
-        "operations",
-        "systems",
-        "technology"
-      ],
-      "referenceIds": [
-        "sfia9",
-        "incose-competency-2"
-      ],
-      "placementRationale": "Release and rollback conditions govern changes to the operating system.",
-      "primaryNote": "Release and rollback conditions govern changes to the operating system.",
-      "performanceStatements": [
-        {
-          "id": "le-064-onet-p1",
-          "label": "Governance agreement and release decision record",
-          "statement": "Agree on governance and release conditions with system owners.",
-          "criteria": [
-            "Document decision rights, escalation paths, review points, and release and rollback conditions, then apply them to a proposed change."
-          ],
-          "parent": "le-064",
-          "cycleSteps": [
-            4,
-            5
-          ],
-          "responsibilities": [
-            "responsible"
-          ],
-          "evidence": "Governance agreement and release decision record",
-          "taskId": "14649",
-          "fit": "Adapted",
-          "mappingBasis": "Release-readiness standards inform the release decision. Role assignments, escalation, and rollback are additional Atlas responsibilities.",
-          "occupationCode": "15-1253.00",
-          "occupation": "Software Quality Assurance Analysts and Testers",
-          "occupationUrl": "https://www.onetonline.org/link/summary/15-1253.00"
-        }
-      ],
-      "primary": {
-        "kind": "step",
-        "id": 5
-      },
-      "stages": [
-        4,
-        5
-      ],
-      "responsibilities": [
-        "responsible"
-      ],
-      "stagePlacements": [
-        {
-          "id": 4,
-          "role": "secondary",
-          "note": "Verification or validation results can form part of a release condition."
-        },
-        {
-          "id": 5,
-          "role": "primary",
-          "note": "Release and rollback conditions govern changes to the operating system."
-        }
-      ],
-      "responsibilityPlacements": [
-        {
-          "id": "responsible",
-          "role": "secondary",
-          "note": "A decision record identifies who can approve a release and when to reverse it."
-        }
-      ],
-      "sourceRow": 49,
-      "sourceSubdomainDescription": "Planning and managing the learning capability from design through operation, change and retirement."
-    },
-    {
-      "id": "le-048",
-      "reviewId": "R41",
-      "domain": "d009",
-      "domainLabel": "Systems Engineering",
-      "subdomainId": "s19",
-      "subdomain": "Lifecycle and Operational Governance",
-      "subdomainDescription": "Planning and managing the learning capability from design through operation, change and retirement.",
-      "label": "Plan for sustainment and retirement",
-      "statement": "Plan with operational owners how the system will be supported, handed over, and retired.\n\nChoose the life cycle deliberately and plan the capability life cycle now, with assigned transition, operation, support, record-continuity and retirement responsibilities, aligning the life cycles of different elements.\n\nDesign learning solutions for scale, sustainability and cost across their life cycle, taking supportability, training and storage into account early and coordinating parallel work. Maintain the system configuration baseline with versioned decision and change-impact records that link system changes to their effects.",
-      "ownership": "The learning engineer plans transitions with the operational owners who will carry them out.",
-      "requiredKnowledge": [
+        "Rollback triggers, ownership, and recovery",
         "Lifecycle support and sustainment",
         "Transition ownership and handover",
         "Retirement and continuity"
       ],
       "specialistIds": [
-        "operations",
+        "technology",
         "delivery",
+        "operations",
         "systems"
       ],
       "referenceIds": [
         "sfia9",
         "incose-competency-2"
       ],
-      "placementRationale": "Operational owners need support, handover, and retirement plans they can execute.",
-      "primaryNote": "Operational owners need support, handover, and retirement plans they can execute.",
+      "placementRationale": "An agreed rollout and handover put the integrated system or an approved change into use.",
+      "primaryNote": "An agreed rollout and handover put the integrated system or an approved change into use.",
       "performanceStatements": [
         {
-          "id": "le-048-onet-p1",
-          "label": "Sustainment and retirement plan with change record",
-          "statement": "Plan how the capability will be supported, handed over, and retired.",
+          "id": "le-087-onet-p1",
+          "label": "Rollout and lifecycle transition record",
+          "statement": "Coordinate implementation and later changes with delivery, technical, and operational owners.",
           "criteria": [
-            "With operational owners, record lifecycle dependencies, costs, responsibilities, versioned change records, and the transition and retirement conditions."
+            "Record release and rollback authority, readiness and handover evidence, and who will operate and support the system. Document material changes to the configuration and their effects, with continuity and retirement arrangements agreed with operational owners."
           ],
-          "parent": "le-048",
+          "parent": "le-087",
           "cycleSteps": [
             2,
+            4,
             5
           ],
           "responsibilities": [
-            "lead"
+            "lead",
+            "responsible"
           ],
-          "evidence": "Sustainment and retirement plan with change record",
-          "taskId": "8951",
+          "evidence": "Rollout and lifecycle transition record",
+          "taskId": "5318",
           "fit": "Adapted",
-          "mappingBasis": "Product-lifecycle logistics and obsolescence are useful parallels. The Atlas adds learning capability continuity, configuration records, and planned retirement.",
-          "occupationCode": "13-1081.00",
-          "occupation": "Logisticians",
-          "occupationUrl": "https://www.onetonline.org/link/summary/13-1081.00"
+          "mappingBasis": "Coordinating implementation with staff and vendors informs rollout and handover. The Atlas adds release governance, configuration records, continuity, and retirement for learning systems.",
+          "occupationCode": "15-1212.00",
+          "occupation": "Information Security Analysts",
+          "occupationUrl": "https://www.onetonline.org/link/summary/15-1212.00"
         }
       ],
       "primary": {
@@ -3775,32 +3333,132 @@
       },
       "stages": [
         2,
+        4,
         5
       ],
       "responsibilities": [
-        "lead"
+        "lead",
+        "responsible"
       ],
       "stagePlacements": [
         {
           "id": 2,
           "role": "secondary",
-          "note": "Expected support, transition, and retirement obligations can affect the feasibility of a system choice."
+          "note": "Identify support, handover, lifecycle costs, and eventual retirement needs early enough to inform the design."
+        },
+        {
+          "id": 4,
+          "role": "secondary",
+          "note": "Agree on release conditions, decision rights, and rollback triggers with system owners before deployment."
         },
         {
           "id": 5,
           "role": "primary",
-          "note": "Operational owners need support, handover, and retirement plans they can execute."
+          "note": "Coordinate rollout and later changes with delivery and technical owners and confirm that operational owners can support the configured system."
         }
       ],
       "responsibilityPlacements": [
         {
           "id": "lead",
           "role": "secondary",
-          "note": "Transitions require agreement on who takes over and what support they can provide."
+          "note": "Coordinate the transition with people responsible for deployment, handover, and ongoing support."
+        },
+        {
+          "id": "responsible",
+          "role": "secondary",
+          "note": "Agree on authorization, escalation, and rollback arrangements with the people accountable for the system."
+        }
+      ]
+    },
+    {
+      "id": "le-049",
+      "reviewId": "R42",
+      "domain": "d009",
+      "domainLabel": "Systems Engineering",
+      "subdomainId": "s19",
+      "subdomain": "Readiness and Operation",
+      "subdomainDescription": "Judge readiness, coordinate rollout and later changes, and establish ownership of system risks throughout the lifecycle.",
+      "label": "Establish ownership for system risks",
+      "statement": "Assign each material system risk to an owner with a tracked response and a clear escalation path.",
+      "ownership": "The learning engineer makes ownership explicit with the teams authorized to accept or resolve each risk.",
+      "requiredKnowledge": [
+        "Risk ownership",
+        "Authority to accept or resolve risk",
+        "Thresholds for escalation"
+      ],
+      "specialistIds": [
+        "operations",
+        "policy",
+        "systems"
+      ],
+      "referenceIds": [
+        "sfia9",
+        "incose-competency-2"
+      ],
+      "placementRationale": "The risk record identifies who owns the response, who can accept residual risk, and when escalation is needed.",
+      "primaryNote": "The risk record identifies who owns the response, who can accept residual risk, and when escalation is needed.",
+      "performanceStatements": [
+        {
+          "id": "le-049-onet-p1",
+          "label": "Owned risk register with tracked responses",
+          "statement": "Assign and track responses to material learning-system risks.",
+          "criteria": [
+            "Maintain a record of the risk, response, owner, acceptance authority, escalation trigger, and current status."
+          ],
+          "parent": "le-049",
+          "cycleSteps": [
+            1,
+            4,
+            5
+          ],
+          "responsibilities": [
+            "responsible"
+          ],
+          "evidence": "Owned risk register with tracked responses",
+          "taskId": "16151",
+          "fit": "Adapted",
+          "mappingBasis": "Risk assessments and response strategies match part of the task. The Atlas adds explicit ownership and learner, accessibility, privacy, and integration risks.",
+          "occupationCode": "15-1299.09",
+          "occupation": "Information Technology Project Managers",
+          "occupationUrl": "https://www.onetonline.org/link/summary/15-1299.09"
         }
       ],
-      "sourceRow": 50,
-      "sourceSubdomainDescription": "Planning and managing the learning capability from design through operation, change and retirement."
+      "primary": {
+        "kind": "responsibility",
+        "id": "responsible"
+      },
+      "stages": [
+        1,
+        4,
+        5
+      ],
+      "responsibilities": [
+        "responsible"
+      ],
+      "stagePlacements": [
+        {
+          "id": 1,
+          "role": "secondary",
+          "note": "Identify learner-outcome, delivery, privacy, accessibility, and integration risks with an accountable owner."
+        },
+        {
+          "id": 4,
+          "role": "secondary",
+          "note": "Check who may accept unresolved risk or escalate it before release."
+        },
+        {
+          "id": 5,
+          "role": "secondary",
+          "note": "Review tracked responses and assign a response when a change or new evidence exposes a system risk."
+        }
+      ],
+      "responsibilityPlacements": [
+        {
+          "id": "responsible",
+          "role": "primary",
+          "note": "Assign and review responsibility for material risks throughout the lifecycle."
+        }
+      ]
     }
   ],
   "relationships": [
@@ -3942,20 +3600,6 @@
       "sourceRows": [
         "R05",
         "R06"
-      ]
-    },
-    {
-      "a": "le-077",
-      "b": "le-048",
-      "relation": "support",
-      "note": "A delivery handoff can reveal support needs and practical constraints for the system's operational transition.",
-      "scopeNote": "When implementation feedback affects a lifecycle plan.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R05",
-        "R41"
       ]
     },
     {
@@ -4124,20 +3768,6 @@
       "sourceRows": [
         "R13",
         "R45"
-      ]
-    },
-    {
-      "a": "le-005",
-      "b": "le-064",
-      "relation": "support",
-      "note": "Observed reliance failures, takeovers, or escalations can trigger a change, a release review, or rollback.",
-      "scopeNote": "When the failure meets an agreed operational trigger.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R16",
-        "R43"
       ]
     },
     {
@@ -4323,20 +3953,6 @@
       ]
     },
     {
-      "a": "le-019",
-      "b": "le-046",
-      "relation": "support",
-      "note": "Exposure scenarios and agreed controls can be converted into evidence requirements for checking information safeguards.",
-      "scopeNote": "When verification includes a confidentiality or privacy requirement.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R24",
-        "R39"
-      ]
-    },
-    {
       "a": "le-006",
       "b": "le-002",
       "relation": "support",
@@ -4505,62 +4121,6 @@
       ]
     },
     {
-      "a": "le-041",
-      "b": "le-043",
-      "relation": "support",
-      "note": "A model exposes actors, dependencies, and constraints that can otherwise be missed in requirements.",
-      "scopeNote": "When important behavior depends on interactions across the system.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R35",
-        "R37"
-      ]
-    },
-    {
-      "a": "le-041",
-      "b": "le-044",
-      "relation": "support",
-      "note": "A model can identify which assumptions or system interactions distinguish candidate designs.",
-      "scopeNote": "When comparing architectures or lifecycle choices with consequential dependencies.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R35",
-        "R36"
-      ]
-    },
-    {
-      "a": "le-041",
-      "b": "le-047",
-      "relation": "support",
-      "note": "Modeled predictions identify conditions or behavior to probe with learners and operators.",
-      "scopeNote": "When actual-use evidence is needed to challenge a system assumption.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R35",
-        "R40"
-      ]
-    },
-    {
-      "a": "le-043",
-      "b": "le-046",
-      "relation": "prerequisite",
-      "note": "A requirement and its acceptance conditions are needed to judge whether test evidence demonstrates conformity.",
-      "scopeNote": "Only for verification against that named requirement in the specified configuration.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R37",
-        "R39"
-      ]
-    },
-    {
       "a": "le-043",
       "b": "le-047",
       "relation": "support",
@@ -4572,20 +4132,6 @@
       "sourceRows": [
         "R37",
         "R40"
-      ]
-    },
-    {
-      "a": "le-086",
-      "b": "le-046",
-      "relation": "support",
-      "note": "The observed end-to-end exchange, its configuration, and any unresolved mismatch identify what must be verified against requirements.",
-      "scopeNote": "When an integration or interface requirement is in the test scope.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R45",
-        "R39"
       ]
     },
     {
@@ -4603,48 +4149,6 @@
       ]
     },
     {
-      "a": "le-086",
-      "b": "le-064",
-      "relation": "support",
-      "note": "Unresolved interface issues or changed handoffs inform release conditions, retests, or rollback triggers.",
-      "scopeNote": "When a release changes an end-to-end exchange.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R45",
-        "R43"
-      ]
-    },
-    {
-      "a": "le-046",
-      "b": "le-047",
-      "relation": "support",
-      "note": "The configuration tested and remaining discrepancies provide context for representative-use findings.",
-      "scopeNote": "When verifying and validating a common system configuration.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R39",
-        "R40"
-      ]
-    },
-    {
-      "a": "le-046",
-      "b": "le-064",
-      "relation": "support",
-      "note": "Requirement-linked results and open discrepancies inform release, retest, and rollback conditions.",
-      "scopeNote": "When a change affects a verified requirement.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R39",
-        "R43"
-      ]
-    },
-    {
       "a": "le-047",
       "b": "le-017",
       "relation": "support",
@@ -4656,62 +4160,6 @@
       "sourceRows": [
         "R40",
         "R06"
-      ]
-    },
-    {
-      "a": "le-047",
-      "b": "le-048",
-      "relation": "support",
-      "note": "Use limitations and support needs found in validation inform handover, continued support, or retirement plans.",
-      "scopeNote": "When the system is being transferred or sustained in comparable conditions.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R40",
-        "R41"
-      ]
-    },
-    {
-      "a": "le-048",
-      "b": "le-064",
-      "relation": "support",
-      "note": "The transition plan identifies operational owners, continuity constraints, and restoration arrangements for a change.",
-      "scopeNote": "When release or rollback would affect the transition or supported service.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R41",
-        "R43"
-      ]
-    },
-    {
-      "a": "le-049",
-      "b": "le-064",
-      "relation": "support",
-      "note": "Risk ownership determines who can accept residual risk or call for escalation or rollback.",
-      "scopeNote": "When a proposed release or operational change crosses a risk threshold.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R42",
-        "R43"
-      ]
-    },
-    {
-      "a": "le-064",
-      "b": "le-087",
-      "relation": "prerequisite",
-      "note": "The owners establish release conditions and authority before the approved arrangement is put into use.",
-      "scopeNote": "For a rollout that requires release authorization under the agreed controls.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R43",
-        "R46"
       ]
     },
     {
@@ -4743,20 +4191,6 @@
       ]
     },
     {
-      "a": "le-048",
-      "b": "le-087",
-      "relation": "support",
-      "note": "The sustainment plan identifies the support arrangements and receiving owners that must be ready at handoff.",
-      "scopeNote": "When an ongoing operation depends on a handoff from the rollout team.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R41",
-        "R46"
-      ]
-    },
-    {
       "a": "le-077",
       "b": "le-087",
       "relation": "support",
@@ -4771,8 +4205,106 @@
       ]
     },
     {
+      "a": "le-005",
+      "b": "le-087",
+      "relation": "support",
+      "note": "Observed reliance failures, takeovers, or escalations can trigger a change, a release review, or rollback.",
+      "scopeNote": "When the failure meets an agreed operational trigger.",
+      "status": "Editorial mapping awaiting practitioner review",
+      "direction": "source-to-target",
+      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
+      "sourceRows": [
+        "R16",
+        "R46"
+      ]
+    },
+    {
+      "a": "le-019",
+      "b": "le-047",
+      "relation": "support",
+      "note": "Exposure scenarios and agreed controls can be converted into evidence requirements for checking information safeguards.",
+      "scopeNote": "When verification includes a confidentiality or privacy requirement.",
+      "status": "Editorial mapping awaiting practitioner review",
+      "direction": "source-to-target",
+      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
+      "sourceRows": [
+        "R24",
+        "R40"
+      ]
+    },
+    {
+      "a": "le-093",
+      "b": "le-043",
+      "relation": "support",
+      "note": "A model exposes actors, dependencies, and constraints that can otherwise be missed in requirements.",
+      "scopeNote": "When important behavior depends on interactions across the system.",
+      "status": "Editorial mapping awaiting practitioner review",
+      "direction": "source-to-target",
+      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
+      "sourceRows": [
+        "R52",
+        "R37"
+      ]
+    },
+    {
+      "a": "le-093",
+      "b": "le-044",
+      "relation": "support",
+      "note": "A model can identify which assumptions or system interactions distinguish candidate designs.",
+      "scopeNote": "When comparing architectures or lifecycle choices with consequential dependencies.",
+      "status": "Editorial mapping awaiting practitioner review",
+      "direction": "source-to-target",
+      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
+      "sourceRows": [
+        "R52",
+        "R36"
+      ]
+    },
+    {
+      "a": "le-093",
+      "b": "le-047",
+      "relation": "support",
+      "note": "Modeled predictions identify conditions or behavior to probe with learners and operators.",
+      "scopeNote": "When actual-use evidence is needed to challenge a system assumption.",
+      "status": "Editorial mapping awaiting practitioner review",
+      "direction": "source-to-target",
+      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
+      "sourceRows": [
+        "R52",
+        "R40"
+      ]
+    },
+    {
+      "a": "le-043",
+      "b": "le-047",
+      "relation": "prerequisite",
+      "note": "A requirement and its acceptance conditions are needed to judge whether test evidence demonstrates conformity.",
+      "scopeNote": "Only for verification against that named requirement in the specified configuration.",
+      "status": "Editorial mapping awaiting practitioner review",
+      "direction": "source-to-target",
+      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
+      "sourceRows": [
+        "R37",
+        "R40"
+      ]
+    },
+    {
+      "a": "le-049",
+      "b": "le-087",
+      "relation": "support",
+      "note": "Risk ownership determines who can accept residual risk or call for escalation or rollback.",
+      "scopeNote": "When a proposed release or operational change crosses a risk threshold.",
+      "status": "Editorial mapping awaiting practitioner review",
+      "direction": "source-to-target",
+      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
+      "sourceRows": [
+        "R42",
+        "R46"
+      ]
+    },
+    {
       "a": "le-085",
-      "b": "le-096",
+      "b": "le-044",
       "relation": "support",
       "note": "The target learner capability gives the team a concrete criterion for judging tool fit.",
       "scopeNote": "When a tool is selected to support practice, feedback, assessment, or delivery.",
@@ -4781,12 +4313,12 @@
       "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
       "sourceRows": [
         "R44",
-        "R55"
+        "R36"
       ]
     },
     {
       "a": "le-051",
-      "b": "le-096",
+      "b": "le-044",
       "relation": "support",
       "note": "Needs and context analysis identifies learner needs and delivery conditions that tool choices must address.",
       "scopeNote": "When learner needs or local delivery conditions affect tool selection.",
@@ -4795,7 +4327,7 @@
       "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
       "sourceRows": [
         "R01",
-        "R55"
+        "R36"
       ]
     }
   ],
@@ -4825,7 +4357,7 @@
         "le-072",
         "le-085",
         "le-043",
-        "le-041"
+        "le-093"
       ]
     },
     {
@@ -4852,11 +4384,10 @@
         "le-034",
         "le-035",
         "le-085",
-        "le-096",
+        "le-044",
         "le-087",
         "le-086",
-        "le-047",
-        "le-048"
+        "le-047"
       ]
     },
     {
@@ -4964,7 +4495,7 @@
       "competencyIds": [
         "le-076",
         "le-022",
-        "le-096"
+        "le-044"
       ]
     },
     {
@@ -4980,7 +4511,7 @@
         "le-002",
         "le-082",
         "le-005",
-        "le-041"
+        "le-093"
       ]
     },
     {
@@ -5001,11 +4532,9 @@
         "le-031",
         "le-037",
         "le-044",
-        "le-096",
         "le-087",
         "le-086",
-        "le-046",
-        "le-064"
+        "le-047"
       ]
     },
     {
@@ -5021,13 +4550,10 @@
         "le-043",
         "le-044",
         "le-049",
-        "le-041",
+        "le-093",
         "le-087",
         "le-086",
-        "le-046",
-        "le-047",
-        "le-064",
-        "le-048"
+        "le-047"
       ]
     },
     {
@@ -5045,9 +4571,7 @@
         "le-044",
         "le-049",
         "le-087",
-        "le-046",
-        "le-064",
-        "le-048"
+        "le-047"
       ]
     },
     {
@@ -5370,9 +4894,9 @@
       "ids": [
         "le-081",
         "le-019",
-        "le-041",
+        "le-093",
         "le-086",
-        "le-046"
+        "le-047"
       ],
       "domains": [
         "d001",
@@ -5446,9 +4970,7 @@
         "le-031",
         "le-049",
         "le-087",
-        "le-086",
-        "le-064",
-        "le-048"
+        "le-086"
       ],
       "domains": [
         "d002",
@@ -5475,13 +4997,10 @@
         "le-043",
         "le-044",
         "le-049",
-        "le-041",
+        "le-093",
         "le-087",
         "le-086",
-        "le-046",
-        "le-047",
-        "le-064",
-        "le-048"
+        "le-047"
       ],
       "domains": [
         "d006",
@@ -5506,7 +5025,7 @@
         "le-002",
         "le-082",
         "le-005",
-        "le-041",
+        "le-093",
         "le-086",
         "le-047"
       ],
@@ -5646,13 +5165,6 @@
       "url": "https://www.onetonline.org/link/summary/13-1111.00"
     },
     {
-      "id": "7380",
-      "code": "15-2031.00",
-      "occupation": "Operations Research Analysts",
-      "statement": "Perform validation and testing of models to ensure adequacy, and reformulate models, as necessary.",
-      "url": "https://www.onetonline.org/link/summary/15-2031.00"
-    },
-    {
       "id": "7385",
       "code": "15-2031.00",
       "occupation": "Operations Research Analysts",
@@ -5665,13 +5177,6 @@
       "occupation": "Industrial-Organizational Psychologists",
       "statement": "Formulate and implement training programs, applying principles of learning and individual differences.",
       "url": "https://www.onetonline.org/link/summary/19-3032.00"
-    },
-    {
-      "id": "8951",
-      "code": "13-1081.00",
-      "occupation": "Logisticians",
-      "statement": "Manage the logistical aspects of product life cycles, including coordination or provisioning of samples, and the minimization of obsolescence.",
-      "url": "https://www.onetonline.org/link/summary/13-1081.00"
     },
     {
       "id": "10869",
@@ -5695,20 +5200,6 @@
       "url": "https://www.onetonline.org/link/summary/19-4061.00"
     },
     {
-      "id": "14649",
-      "code": "15-1253.00",
-      "occupation": "Software Quality Assurance Analysts and Testers",
-      "statement": "Develop or specify standards, methods, or procedures to determine product quality or release readiness.",
-      "url": "https://www.onetonline.org/link/summary/15-1253.00"
-    },
-    {
-      "id": "14658",
-      "code": "15-1253.00",
-      "occupation": "Software Quality Assurance Analysts and Testers",
-      "statement": "Identify program deviance from standards, and suggest modifications to ensure compliance.",
-      "url": "https://www.onetonline.org/link/summary/15-1253.00"
-    },
-    {
       "id": "14660",
       "code": "15-1253.00",
       "occupation": "Software Quality Assurance Analysts and Testers",
@@ -5720,13 +5211,6 @@
       "code": "15-1299.08",
       "occupation": "Computer Systems Engineers/Architects",
       "statement": "Monitor system operation to detect potential problems.",
-      "url": "https://www.onetonline.org/link/summary/15-1299.08"
-    },
-    {
-      "id": "14677",
-      "code": "15-1299.08",
-      "occupation": "Computer Systems Engineers/Architects",
-      "statement": "Investigate system component suitability for specified purposes, and make recommendations regarding component use.",
       "url": "https://www.onetonline.org/link/summary/15-1299.08"
     },
     {
@@ -5887,7 +5371,11 @@
   "sources": [
     {
       "title": "competencies-1208.xlsx",
-      "note": "The final December 8 Summary worksheet supplies the seven domains, subdomains, titles, and 45 competency statements. Source row numbers identify the wording. The Atlas records performance criteria and occupational mappings separately. The Atlas shortened the title in Summary row 8 to “Monitor performance” after import."
+      "note": "The December 8 Summary worksheet supplied the original 45 competency rows. The Atlas shortened the title in Summary row 8 to “Monitor performance” and consolidated Systems Engineering on December 9. Source row numbers trace retained wording to the workbook."
+    },
+    {
+      "title": "December 9 Systems Engineering review",
+      "note": "The Atlas consolidated 13 Systems Engineering rows into eight across all six technical steps. Modeling, tool selection, separate verification and validation judgments, release governance, and sustainment and retirement are represented in the revised performance criteria. The other six domains retain their December 8 competency wording and flywheel placements."
     },
     {
       "title": "From Parts to Purpose: A Systems Approach to Learning Engineering",
@@ -5905,7 +5393,7 @@
     },
     {
       "title": "O*NET Database 30.1 · Task Statements and Occupation Data",
-      "note": "The U.S. Department of Labor, Employment and Training Administration publishes O*NET data under CC BY 4.0. Each of the 45 competencies has a reviewed task comparison, performance criterion, evidence example, and a rationale that distinguishes close matches from adaptations. Source task wording is reproduced with attribution.",
+      "note": "The U.S. Department of Labor, Employment and Training Administration publishes O*NET data under CC BY 4.0. Each of the 40 competencies has a reviewed task comparison, performance criterion, evidence example, and a rationale that distinguishes close matches from adaptations. Source task wording is reproduced with attribution.",
       "url": "https://www.onetcenter.org/dl_files/database/db_30_1_text.zip"
     },
     {

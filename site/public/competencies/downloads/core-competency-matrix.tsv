@@ -31,26 +31,11 @@ Professional Skills	Interdisciplinary Work	Critical Thinking, Decision-Making an
 Professional Skills	Strategy and Change	Lead adoption of changes in practice	Lead change as a deliberate practice and develops the capability of Organize the support people need to adopt and sustain a change in practice.
 Professional Skills	Strategy and Change	Align learning priorities with organizational goals	Engage with stakeholders to show how a proposed learning investment solution supports learner outcomes, ties organizational priorities and supports business case for investment.
 Professional Skills	Professional Practice and Contribution	Keep professional practice current	Update professional practice in response to changes in evidence, tools, risks, or obligations.regulations   and contributes to the knowledge and standards of the profession.
-Systems Engineering	Systems Thinking	Apply Systems Thinking	Incorporates a systems perspective, considering how parts interact, define properties and boundaries, and how changes ripple across the learning ecosystem.
-Systems Engineering	Requirements and Architecture	Define the target learner capability	Specify what learners must be able to do, under what conditions, and to what standard.
-Systems Engineering	Requirements and Architecture	Define and trace system requirements	Translate learner capabilities and stakeholder needs into system requirements that can be traced to design decisions, tests, and acceptance criteria.
-Systems Engineering	Requirements and Architecture	Evaluate system alternatives	"Compare solution alternatives with an evidence-based trade study covering learning benefit, usability, cost, risk and life-cycle constraints; confirm each can deliver the required capability; and plan where technology is inserted.
-
-Compare feasible system designs with specialists to justify a choice against requirements and constraints across the system's life."
-Systems Engineering	Requirements and Architecture	Select tools	Justify the choice of tools by showing how they fit the target capability, learner needs, and delivery constraints.
-Systems Engineering	Requirements and Architecture	Establish ownership for system risks	Manage project risks with owned learner-outcome, delivery, privacy, accessibility and integration risks with tracked responses.
-Systems Engineering	System Behavior, Integration, Verification, and Validation	Model learning-system behavior	"Use models, including model-based systems engineering and digital twins of training systems where appropriate, to learn early and cheaply, and validate model predictions with new-observation evidence, documenting assumptions, uncertainty and failure boundaries.
-
-Model how people, processes, and components interact to explain how a learning system might respond to change."
-Systems Engineering	System Behavior, Integration, Verification, and Validation	implementation	Plan and manage implementation, dissemination, rollout, and adoption across the solution lifecycle, from launch through sustainment.
-Systems Engineering	System Behavior, Integration, Verification, and Validation	Coordinate system integration	Coordinate connections among components with technical and delivery owners so usable information reaches the people or systems responsible for the next action.
-Systems Engineering	System Behavior, Integration, Verification, and Validation	Verify the integrated system against requirements	Judge from test evidence whether the integrated system and its interfaces meet specified requirements.
-Systems Engineering	System Behavior, Integration, Verification, and Validation	Validate the system in representative use	Use evidence from learners and operators in representative settings to judge whether the integrated system meets their needs.
-Systems Engineering	Lifecycle and Operational Governance	Govern system changes and releases	"Establish project governance with clear decision rights, interdisciplinary responsibilities, escalation paths and review points.
-
-Agree with system owners on the conditions for releasing a change or rolling it back."
-Systems Engineering	Lifecycle and Operational Governance	Plan for sustainment and retirement	"Plan with operational owners how the system will be supported, handed over, and retired.
-
-Choose the life cycle deliberately and plan the capability life cycle now, with assigned transition, operation, support, record-continuity and retirement responsibilities, aligning the life cycles of different elements.
-
-Design learning solutions for scale, sustainability and cost across their life cycle, taking supportability, training and storage into account early and coordinating parallel work. Maintain the system configuration baseline with versioned decision and change-impact records that link system changes to their effects."
+Systems Engineering	System Framing and Requirements	Apply systems thinking	Explain how the people, processes, and components of a learning system interact and how a change could affect them.
+Systems Engineering	System Framing and Requirements	Define the target learner capability	Specify what learners must be able to do, under what conditions, and to what standard.
+Systems Engineering	System Framing and Requirements	Define and trace system requirements	Translate learner and stakeholder needs into testable requirements linked to design decisions and acceptance evidence.
+Systems Engineering	System Design and Integration	Evaluate system alternatives	Compare feasible system designs with specialists to justify a choice against requirements and constraints.
+Systems Engineering	System Design and Integration	Coordinate system integration	Coordinate with component owners to make information and handoffs work across the learning system.
+Systems Engineering	Readiness and Operation	Judge readiness for use	Judge whether the integrated system meets its requirements and serves learners and operators in representative use.
+Systems Engineering	Readiness and Operation	Coordinate system implementation	Coordinate the rollout of the learning system and later changes with the people who operate and support it.
+Systems Engineering	Readiness and Operation	Establish ownership for system risks	Assign each material system risk to an owner with a tracked response and a clear escalation path.

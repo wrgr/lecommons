@@ -4,16 +4,16 @@
     "authors": "Jodi Lis and William Gray-Roncal",
     "section": "The Integrated Learning Engineering Cycle"
   },
-  "competencyCount": 45,
+  "competencyCount": 40,
   "coverage": [
     {
       "Type": "Technical step",
       "Step number or responsibility key": "1",
       "Cycle placement": "Frame the Problem and System",
-      "Primary": 3,
+      "Primary": 2,
       "Secondary": 3,
       "Across steps": 3,
-      "Competencies": 9
+      "Competencies": 8
     },
     {
       "Type": "Technical step",
@@ -28,10 +28,10 @@
       "Type": "Technical step",
       "Step number or responsibility key": "3",
       "Cycle placement": "Architect and Choose the Solution",
-      "Primary": 7,
-      "Secondary": 9,
+      "Primary": 6,
+      "Secondary": 8,
       "Across steps": 3,
-      "Competencies": 19
+      "Competencies": 17
     },
     {
       "Type": "Technical step",
@@ -46,8 +46,8 @@
       "Type": "Technical step",
       "Step number or responsibility key": "5",
       "Cycle placement": "Verify and Validate",
-      "Primary": 3,
-      "Secondary": 16,
+      "Primary": 2,
+      "Secondary": 17,
       "Across steps": 3,
       "Competencies": 22
     },
@@ -55,19 +55,19 @@
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
-      "Primary": 10,
+      "Primary": 8,
       "Secondary": 14,
       "Across steps": 2,
-      "Competencies": 26
+      "Competencies": 24
     },
     {
       "Type": "Continuing responsibility",
       "Step number or responsibility key": "lead",
       "Cycle placement": "Lead the Team and the Change",
       "Primary": 6,
-      "Secondary": 3,
+      "Secondary": 2,
       "Across steps": 0,
-      "Competencies": 9
+      "Competencies": 8
     },
     {
       "Type": "Continuing responsibility",
@@ -151,10 +151,9 @@
       "type": "Technical step",
       "id": 0,
       "label": "Frame the Problem and System",
-      "competencyCount": 2,
+      "competencyCount": 1,
       "competencyIds": [
-        "le-093",
-        "le-041"
+        "le-093"
       ]
     },
     {
@@ -316,14 +315,12 @@
       "type": "Technical step",
       "id": 2,
       "label": "Architect and Choose the Solution",
-      "competencyCount": 6,
+      "competencyCount": 4,
       "competencyIds": [
         "le-093",
         "le-085",
         "le-044",
-        "le-096",
-        "le-041",
-        "le-048"
+        "le-087"
       ]
     },
     {
@@ -487,9 +484,9 @@
         "le-085",
         "le-043",
         "le-086",
-        "le-046",
         "le-047",
-        "le-064"
+        "le-087",
+        "le-049"
       ]
     },
     {
@@ -579,13 +576,11 @@
       "type": "Technical step",
       "id": 5,
       "label": "Operate, Measure, and Iterate",
-      "competencyCount": 5,
+      "competencyCount": 3,
       "competencyIds": [
-        "le-049",
-        "le-087",
         "le-047",
-        "le-064",
-        "le-048"
+        "le-087",
+        "le-049"
       ]
     },
     {
@@ -657,10 +652,9 @@
       "type": "Continuing responsibility",
       "id": "lead",
       "label": "Lead the Team and the Change",
-      "competencyCount": 2,
+      "competencyCount": 1,
       "competencyIds": [
-        "le-087",
-        "le-048"
+        "le-087"
       ]
     },
     {
@@ -737,8 +731,8 @@
       "label": "Be Responsible by Design",
       "competencyCount": 2,
       "competencyIds": [
-        "le-049",
-        "le-064"
+        "le-087",
+        "le-049"
       ]
     }
   ]

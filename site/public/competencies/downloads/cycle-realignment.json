@@ -297,10 +297,10 @@
       "Competency ID": "le-093",
       "Matrix row": "R52",
       "Domain": "Systems Engineering",
-      "Competency title": "Apply Systems Thinking",
+      "Competency title": "Apply systems thinking",
       "Type": "Technical step",
       "Primary placement or across steps": "Frame the Problem and System",
-      "Rationale": "Consider system boundaries and the interactions that shape the problem."
+      "Rationale": "Map the system boundary, relevant people, and dependencies before choosing where to intervene."
     },
     {
       "Competency ID": "le-085",
@@ -330,42 +330,6 @@
       "Rationale": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
     },
     {
-      "Competency ID": "le-096",
-      "Matrix row": "R55",
-      "Domain": "Systems Engineering",
-      "Competency title": "Select tools",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Architect and Choose the Solution",
-      "Rationale": "Select tools once the target capability, learner needs, and delivery constraints can inform the choice."
-    },
-    {
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Domain": "Systems Engineering",
-      "Competency title": "Establish ownership for system risks",
-      "Type": "Continuing responsibility",
-      "Primary placement or across steps": "Be Responsible by Design",
-      "Rationale": "The risk record assigns authority, escalation conditions, and responsibility for resolution."
-    },
-    {
-      "Competency ID": "le-041",
-      "Matrix row": "R35",
-      "Domain": "Systems Engineering",
-      "Competency title": "Model learning-system behavior",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Frame the Problem and System",
-      "Rationale": "A model identifies people, processes, components, and relationships within the problem boundary."
-    },
-    {
-      "Competency ID": "le-087",
-      "Matrix row": "R46",
-      "Domain": "Systems Engineering",
-      "Competency title": "implementation",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Operate, Measure, and Iterate",
-      "Rationale": "After release approval, the team puts the integrated system into use and confirms that operational owners can run and support it."
-    },
-    {
       "Competency ID": "le-086",
       "Matrix row": "R45",
       "Domain": "Systems Engineering",
@@ -375,40 +339,31 @@
       "Rationale": "Integration evidence shows that meaningful information reaches the person or system responsible for the next action."
     },
     {
-      "Competency ID": "le-046",
-      "Matrix row": "R39",
-      "Domain": "Systems Engineering",
-      "Competency title": "Verify the integrated system against requirements",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Verify and Validate",
-      "Rationale": "The verification record links observed results and discrepancies to specified requirements."
-    },
-    {
       "Competency ID": "le-047",
       "Matrix row": "R40",
       "Domain": "Systems Engineering",
-      "Competency title": "Validate the system in representative use",
+      "Competency title": "Judge readiness for use",
       "Type": "Technical step",
       "Primary placement or across steps": "Verify and Validate",
-      "Rationale": "Evidence from learners and operators determines whether the integrated system meets needs in context."
+      "Rationale": "Judge requirements compliance and fitness for use from two distinct evidence sources."
     },
     {
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
       "Domain": "Systems Engineering",
-      "Competency title": "Govern system changes and releases",
+      "Competency title": "Coordinate system implementation",
       "Type": "Technical step",
       "Primary placement or across steps": "Operate, Measure, and Iterate",
-      "Rationale": "Release and rollback conditions govern changes to the operating system."
+      "Rationale": "Coordinate rollout and later changes with delivery and technical owners and confirm that operational owners can support the configured system."
     },
     {
-      "Competency ID": "le-048",
-      "Matrix row": "R41",
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
       "Domain": "Systems Engineering",
-      "Competency title": "Plan for sustainment and retirement",
-      "Type": "Technical step",
-      "Primary placement or across steps": "Operate, Measure, and Iterate",
-      "Rationale": "Operational owners need support, handover, and retirement plans they can execute."
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Continuing responsibility",
+      "Primary placement or across steps": "Be Responsible by Design",
+      "Rationale": "Assign and review responsibility for material risks throughout the lifecycle."
     }
   ],
   "placements": [
@@ -1373,34 +1328,34 @@
       "Competency ID": "le-093",
       "Matrix row": "R52",
       "Domain": "Systems Engineering",
-      "Competency title": "Apply Systems Thinking",
+      "Competency title": "Apply systems thinking",
       "Type": "Technical step",
       "Step number or responsibility key": "1",
       "Cycle placement": "Frame the Problem and System",
       "Relationship to the work": "Primary",
-      "Rationale": "Consider system boundaries and the interactions that shape the problem."
+      "Rationale": "Map the system boundary, relevant people, and dependencies before choosing where to intervene."
     },
     {
       "Competency ID": "le-093",
       "Matrix row": "R52",
       "Domain": "Systems Engineering",
-      "Competency title": "Apply Systems Thinking",
+      "Competency title": "Apply systems thinking",
       "Type": "Technical step",
       "Step number or responsibility key": "2",
       "Cycle placement": "Define Capability and Requirements",
       "Relationship to the work": "Secondary",
-      "Rationale": "Consider system boundaries and the interactions that shape the problem."
+      "Rationale": "Use important interactions and constraints to inform what the system must do."
     },
     {
       "Competency ID": "le-093",
       "Matrix row": "R52",
       "Domain": "Systems Engineering",
-      "Competency title": "Apply Systems Thinking",
+      "Competency title": "Apply systems thinking",
       "Type": "Technical step",
       "Step number or responsibility key": "3",
       "Cycle placement": "Architect and Choose the Solution",
       "Relationship to the work": "Secondary",
-      "Rationale": "Consider system boundaries and the interactions that shape the problem."
+      "Rationale": "Compare how candidate changes could affect other parts of the system."
     },
     {
       "Competency ID": "le-085",
@@ -1480,94 +1435,6 @@
       "Rationale": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
     },
     {
-      "Competency ID": "le-096",
-      "Matrix row": "R55",
-      "Domain": "Systems Engineering",
-      "Competency title": "Select tools",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Relationship to the work": "Primary",
-      "Rationale": "Select tools once the target capability, learner needs, and delivery constraints can inform the choice."
-    },
-    {
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Domain": "Systems Engineering",
-      "Competency title": "Establish ownership for system risks",
-      "Type": "Technical step",
-      "Step number or responsibility key": "2",
-      "Cycle placement": "Define Capability and Requirements",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Risk authority and escalation conditions can be established as requirements."
-    },
-    {
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Domain": "Systems Engineering",
-      "Competency title": "Establish ownership for system risks",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Assigned authority determines who can respond when a risk materializes."
-    },
-    {
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Domain": "Systems Engineering",
-      "Competency title": "Establish ownership for system risks",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "responsible",
-      "Cycle placement": "Be Responsible by Design",
-      "Relationship to the work": "Primary",
-      "Rationale": "The risk record assigns authority, escalation conditions, and responsibility for resolution."
-    },
-    {
-      "Competency ID": "le-041",
-      "Matrix row": "R35",
-      "Domain": "Systems Engineering",
-      "Competency title": "Model learning-system behavior",
-      "Type": "Technical step",
-      "Step number or responsibility key": "1",
-      "Cycle placement": "Frame the Problem and System",
-      "Relationship to the work": "Primary",
-      "Rationale": "A model identifies people, processes, components, and relationships within the problem boundary."
-    },
-    {
-      "Competency ID": "le-041",
-      "Matrix row": "R35",
-      "Domain": "Systems Engineering",
-      "Competency title": "Model learning-system behavior",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Testing a modeled change can expose assumptions that distinguish system choices."
-    },
-    {
-      "Competency ID": "le-087",
-      "Matrix row": "R46",
-      "Domain": "Systems Engineering",
-      "Competency title": "implementation",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Relationship to the work": "Primary",
-      "Rationale": "After release approval, the team puts the integrated system into use and confirms that operational owners can run and support it."
-    },
-    {
-      "Competency ID": "le-087",
-      "Matrix row": "R46",
-      "Domain": "Systems Engineering",
-      "Competency title": "implementation",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "lead",
-      "Cycle placement": "Lead the Team and the Change",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Technical, delivery, and operational owners coordinate the rollout and acknowledge their responsibilities at handoff."
-    },
-    {
       "Competency ID": "le-086",
       "Matrix row": "R45",
       "Domain": "Systems Engineering",
@@ -1590,103 +1457,125 @@
       "Rationale": "Resolved integration issues identify which exchanges are ready for verification."
     },
     {
-      "Competency ID": "le-046",
-      "Matrix row": "R39",
+      "Competency ID": "le-047",
+      "Matrix row": "R40",
       "Domain": "Systems Engineering",
-      "Competency title": "Verify the integrated system against requirements",
+      "Competency title": "Judge readiness for use",
       "Type": "Technical step",
       "Step number or responsibility key": "5",
       "Cycle placement": "Verify and Validate",
       "Relationship to the work": "Primary",
-      "Rationale": "The verification record links observed results and discrepancies to specified requirements."
+      "Rationale": "Judge requirements compliance and fitness for use from two distinct evidence sources."
     },
     {
       "Competency ID": "le-047",
       "Matrix row": "R40",
       "Domain": "Systems Engineering",
-      "Competency title": "Validate the system in representative use",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Relationship to the work": "Primary",
-      "Rationale": "Evidence from learners and operators determines whether the integrated system meets needs in context."
-    },
-    {
-      "Competency ID": "le-047",
-      "Matrix row": "R40",
-      "Domain": "Systems Engineering",
-      "Competency title": "Validate the system in representative use",
+      "Competency title": "Judge readiness for use",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
       "Relationship to the work": "Secondary",
-      "Rationale": "Evidence from actual operation can reveal conditions the validation judgment must revisit."
+      "Rationale": "Recheck affected requirements and conditions of use when evidence from operation warrants a system change."
     },
     {
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
       "Domain": "Systems Engineering",
-      "Competency title": "Govern system changes and releases",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Relationship to the work": "Secondary",
-      "Rationale": "Verification or validation results can form part of a release condition."
-    },
-    {
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
-      "Domain": "Systems Engineering",
-      "Competency title": "Govern system changes and releases",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Relationship to the work": "Primary",
-      "Rationale": "Release and rollback conditions govern changes to the operating system."
-    },
-    {
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
-      "Domain": "Systems Engineering",
-      "Competency title": "Govern system changes and releases",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "responsible",
-      "Cycle placement": "Be Responsible by Design",
-      "Relationship to the work": "Secondary",
-      "Rationale": "A decision record identifies who can approve a release and when to reverse it."
-    },
-    {
-      "Competency ID": "le-048",
-      "Matrix row": "R41",
-      "Domain": "Systems Engineering",
-      "Competency title": "Plan for sustainment and retirement",
+      "Competency title": "Coordinate system implementation",
       "Type": "Technical step",
       "Step number or responsibility key": "3",
       "Cycle placement": "Architect and Choose the Solution",
       "Relationship to the work": "Secondary",
-      "Rationale": "Expected support, transition, and retirement obligations can affect the feasibility of a system choice."
+      "Rationale": "Identify support, handover, lifecycle costs, and eventual retirement needs early enough to inform the design."
     },
     {
-      "Competency ID": "le-048",
-      "Matrix row": "R41",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
       "Domain": "Systems Engineering",
-      "Competency title": "Plan for sustainment and retirement",
+      "Competency title": "Coordinate system implementation",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Agree on release conditions, decision rights, and rollback triggers with system owners before deployment."
+    },
+    {
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Domain": "Systems Engineering",
+      "Competency title": "Coordinate system implementation",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
       "Relationship to the work": "Primary",
-      "Rationale": "Operational owners need support, handover, and retirement plans they can execute."
+      "Rationale": "Coordinate rollout and later changes with delivery and technical owners and confirm that operational owners can support the configured system."
     },
     {
-      "Competency ID": "le-048",
-      "Matrix row": "R41",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
       "Domain": "Systems Engineering",
-      "Competency title": "Plan for sustainment and retirement",
+      "Competency title": "Coordinate system implementation",
       "Type": "Continuing responsibility",
       "Step number or responsibility key": "lead",
       "Cycle placement": "Lead the Team and the Change",
       "Relationship to the work": "Secondary",
-      "Rationale": "Transitions require agreement on who takes over and what support they can provide."
+      "Rationale": "Coordinate the transition with people responsible for deployment, handover, and ongoing support."
+    },
+    {
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Domain": "Systems Engineering",
+      "Competency title": "Coordinate system implementation",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Agree on authorization, escalation, and rollback arrangements with the people accountable for the system."
+    },
+    {
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Domain": "Systems Engineering",
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Identify learner-outcome, delivery, privacy, accessibility, and integration risks with an accountable owner."
+    },
+    {
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Domain": "Systems Engineering",
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Check who may accept unresolved risk or escalate it before release."
+    },
+    {
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Domain": "Systems Engineering",
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Review tracked responses and assign a response when a change or new evidence exposes a system risk."
+    },
+    {
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Domain": "Systems Engineering",
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Relationship to the work": "Primary",
+      "Rationale": "Assign and review responsibility for material risks throughout the lifecycle."
     }
   ],
   "performanceCycleLinks": [
@@ -2464,11 +2353,21 @@
       "Performance ID": "le-093-onet-p1",
       "Competency ID": "le-093",
       "Matrix row": "R52",
-      "Competency title": "Apply Systems Thinking",
+      "Competency title": "Apply systems thinking",
       "Type": "Technical step",
       "Step number or responsibility key": "1",
       "Cycle placement": "Frame the Problem and System",
-      "Context for the competency placement": "Consider system boundaries and the interactions that shape the problem."
+      "Context for the competency placement": "Map the system boundary, relevant people, and dependencies before choosing where to intervene."
+    },
+    {
+      "Performance ID": "le-093-onet-p1",
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
+      "Competency title": "Apply systems thinking",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "Compare how candidate changes could affect other parts of the system."
     },
     {
       "Performance ID": "le-085-onet-p1",
@@ -2511,86 +2410,6 @@
       "Context for the competency placement": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
     },
     {
-      "Performance ID": "le-096-onet-p1",
-      "Competency ID": "le-096",
-      "Matrix row": "R55",
-      "Competency title": "Select tools",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Context for the competency placement": "Select tools once the target capability, learner needs, and delivery constraints can inform the choice."
-    },
-    {
-      "Performance ID": "le-049-onet-p1",
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Competency title": "Establish ownership for system risks",
-      "Type": "Technical step",
-      "Step number or responsibility key": "2",
-      "Cycle placement": "Define Capability and Requirements",
-      "Context for the competency placement": "Risk authority and escalation conditions can be established as requirements."
-    },
-    {
-      "Performance ID": "le-049-onet-p1",
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Competency title": "Establish ownership for system risks",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Assigned authority determines who can respond when a risk materializes."
-    },
-    {
-      "Performance ID": "le-049-onet-p1",
-      "Competency ID": "le-049",
-      "Matrix row": "R42",
-      "Competency title": "Establish ownership for system risks",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "responsible",
-      "Cycle placement": "Be Responsible by Design",
-      "Context for the competency placement": "The risk record assigns authority, escalation conditions, and responsibility for resolution."
-    },
-    {
-      "Performance ID": "le-041-onet-p1",
-      "Competency ID": "le-041",
-      "Matrix row": "R35",
-      "Competency title": "Model learning-system behavior",
-      "Type": "Technical step",
-      "Step number or responsibility key": "1",
-      "Cycle placement": "Frame the Problem and System",
-      "Context for the competency placement": "A model identifies people, processes, components, and relationships within the problem boundary."
-    },
-    {
-      "Performance ID": "le-041-onet-p1",
-      "Competency ID": "le-041",
-      "Matrix row": "R35",
-      "Competency title": "Model learning-system behavior",
-      "Type": "Technical step",
-      "Step number or responsibility key": "3",
-      "Cycle placement": "Architect and Choose the Solution",
-      "Context for the competency placement": "Testing a modeled change can expose assumptions that distinguish system choices."
-    },
-    {
-      "Performance ID": "le-087-onet-p1",
-      "Competency ID": "le-087",
-      "Matrix row": "R46",
-      "Competency title": "implementation",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "After release approval, the team puts the integrated system into use and confirms that operational owners can run and support it."
-    },
-    {
-      "Performance ID": "le-087-onet-p1",
-      "Competency ID": "le-087",
-      "Matrix row": "R46",
-      "Competency title": "implementation",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "lead",
-      "Cycle placement": "Lead the Team and the Change",
-      "Context for the competency placement": "Technical, delivery, and operational owners coordinate the rollout and acknowledge their responsibilities at handoff."
-    },
-    {
       "Performance ID": "le-086-onet-p1",
       "Competency ID": "le-086",
       "Matrix row": "R45",
@@ -2611,94 +2430,114 @@
       "Context for the competency placement": "Resolved integration issues identify which exchanges are ready for verification."
     },
     {
-      "Performance ID": "le-046-onet-p1",
-      "Competency ID": "le-046",
-      "Matrix row": "R39",
-      "Competency title": "Verify the integrated system against requirements",
+      "Performance ID": "le-047-onet-p1",
+      "Competency ID": "le-047",
+      "Matrix row": "R40",
+      "Competency title": "Judge readiness for use",
       "Type": "Technical step",
       "Step number or responsibility key": "5",
       "Cycle placement": "Verify and Validate",
-      "Context for the competency placement": "The verification record links observed results and discrepancies to specified requirements."
+      "Context for the competency placement": "Judge requirements compliance and fitness for use from two distinct evidence sources."
     },
     {
       "Performance ID": "le-047-onet-p1",
       "Competency ID": "le-047",
       "Matrix row": "R40",
-      "Competency title": "Validate the system in representative use",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Context for the competency placement": "Evidence from learners and operators determines whether the integrated system meets needs in context."
-    },
-    {
-      "Performance ID": "le-047-onet-p1",
-      "Competency ID": "le-047",
-      "Matrix row": "R40",
-      "Competency title": "Validate the system in representative use",
+      "Competency title": "Judge readiness for use",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Evidence from actual operation can reveal conditions the validation judgment must revisit."
+      "Context for the competency placement": "Recheck affected requirements and conditions of use when evidence from operation warrants a system change."
     },
     {
-      "Performance ID": "le-064-onet-p1",
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
-      "Competency title": "Govern system changes and releases",
-      "Type": "Technical step",
-      "Step number or responsibility key": "5",
-      "Cycle placement": "Verify and Validate",
-      "Context for the competency placement": "Verification or validation results can form part of a release condition."
-    },
-    {
-      "Performance ID": "le-064-onet-p1",
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
-      "Competency title": "Govern system changes and releases",
-      "Type": "Technical step",
-      "Step number or responsibility key": "6",
-      "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Release and rollback conditions govern changes to the operating system."
-    },
-    {
-      "Performance ID": "le-064-onet-p1",
-      "Competency ID": "le-064",
-      "Matrix row": "R43",
-      "Competency title": "Govern system changes and releases",
-      "Type": "Continuing responsibility",
-      "Step number or responsibility key": "responsible",
-      "Cycle placement": "Be Responsible by Design",
-      "Context for the competency placement": "A decision record identifies who can approve a release and when to reverse it."
-    },
-    {
-      "Performance ID": "le-048-onet-p1",
-      "Competency ID": "le-048",
-      "Matrix row": "R41",
-      "Competency title": "Plan for sustainment and retirement",
+      "Performance ID": "le-087-onet-p1",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
       "Type": "Technical step",
       "Step number or responsibility key": "3",
       "Cycle placement": "Architect and Choose the Solution",
-      "Context for the competency placement": "Expected support, transition, and retirement obligations can affect the feasibility of a system choice."
+      "Context for the competency placement": "Identify support, handover, lifecycle costs, and eventual retirement needs early enough to inform the design."
     },
     {
-      "Performance ID": "le-048-onet-p1",
-      "Competency ID": "le-048",
-      "Matrix row": "R41",
-      "Competency title": "Plan for sustainment and retirement",
+      "Performance ID": "le-087-onet-p1",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Agree on release conditions, decision rights, and rollback triggers with system owners before deployment."
+    },
+    {
+      "Performance ID": "le-087-onet-p1",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Operational owners need support, handover, and retirement plans they can execute."
+      "Context for the competency placement": "Coordinate rollout and later changes with delivery and technical owners and confirm that operational owners can support the configured system."
     },
     {
-      "Performance ID": "le-048-onet-p1",
-      "Competency ID": "le-048",
-      "Matrix row": "R41",
-      "Competency title": "Plan for sustainment and retirement",
+      "Performance ID": "le-087-onet-p1",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
       "Type": "Continuing responsibility",
       "Step number or responsibility key": "lead",
       "Cycle placement": "Lead the Team and the Change",
-      "Context for the competency placement": "Transitions require agreement on who takes over and what support they can provide."
+      "Context for the competency placement": "Coordinate the transition with people responsible for deployment, handover, and ongoing support."
+    },
+    {
+      "Performance ID": "le-087-onet-p1",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "Agree on authorization, escalation, and rollback arrangements with the people accountable for the system."
+    },
+    {
+      "Performance ID": "le-049-onet-p1",
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Context for the competency placement": "Identify learner-outcome, delivery, privacy, accessibility, and integration risks with an accountable owner."
+    },
+    {
+      "Performance ID": "le-049-onet-p1",
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Check who may accept unresolved risk or escalate it before release."
+    },
+    {
+      "Performance ID": "le-049-onet-p1",
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Review tracked responses and assign a response when a change or new evidence exposes a system risk."
+    },
+    {
+      "Performance ID": "le-049-onet-p1",
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Establish ownership for system risks",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "Assign and review responsibility for material risks throughout the lifecycle."
     }
   ],
   "cycle": [
