@@ -447,14 +447,14 @@
     {
       "Competency ID": "le-006",
       "Matrix row": "R25",
-      "Competency title": "Define conditions for responsible AI use",
+      "Competency title": "Define conditions for responsible technology use",
       "Reference ID": "iapp-cippus",
       "Reference title": "CIPP/US Body of Knowledge and Exam Blueprint"
     },
     {
       "Competency ID": "le-006",
       "Matrix row": "R25",
-      "Competency title": "Define conditions for responsible AI use",
+      "Competency title": "Define conditions for responsible technology use",
       "Reference ID": "unesco-ai-teachers",
       "Reference title": "AI competency framework for teachers"
     },
@@ -685,7 +685,7 @@
     {
       "Competency ID": "le-044",
       "Matrix row": "R36",
-      "Competency title": "Evaluate system alternatives",
+      "Competency title": "Evaluate alternative system designs",
       "Reference ID": "incose-competency-2",
       "Reference title": "Systems Engineering Competency Framework,2nd Edition"
     },

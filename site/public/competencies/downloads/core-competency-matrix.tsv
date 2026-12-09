@@ -19,7 +19,7 @@ Ethics	Learner Rights and Participation	Protect learner rights in data use	Defin
 Ethics	Fairness and Ethical Judgment	Address inequitable effects	Use evidence about who is excluded or disadvantaged to recommend changes to a design, measure, or decision process.
 Ethics	Fairness and Ethical Judgment	Justify consequential decisions on ethical grounds	Justify a consequential decision by weighing benefits, harms, and obligations in light of affected people's perspectives.
 Ethics	Data Protection and Accountability	Safeguard confidential information	Work with responsible specialists to protect personal and confidential information wherever it could be exposed or misused.
-Ethics	Data Protection and Accountability	Define conditions for responsible AI use	Agree with policy owners on when artificial intelligence (AI) may be used in learning work and what information users may share with it.
+Ethics	Data Protection and Accountability	Define conditions for responsible technology use	Agree with policy owners on when a technology may be used for a learning task and what information users may share through it.
 Ethics	Data Protection and Accountability	Provide a way to challenge decisions	Work with decision owners to establish how people can challenge a consequential decision that affects them and seek correction.
 Ethics	Professional Integrity	Represent sources and evidence honestly	Document the sources and limits of the evidence behind a professional claim so others can check it.
 Learning Sciences	Foundations of learning	Explain core concepts and theories of learning	Explain and compare the learning theories and explains the core concepts, theories and schools of thought about how people learn
@@ -34,7 +34,7 @@ Professional Skills	Professional Practice and Contribution	Keep professional pra
 Systems Engineering	System Framing and Requirements	Apply systems thinking	Explain how the people, processes, and components of a learning system interact and how a change could affect them.
 Systems Engineering	System Framing and Requirements	Define the target learner capability	Specify what learners must be able to do, under what conditions, and to what standard.
 Systems Engineering	System Framing and Requirements	Define and trace system requirements	Translate learner and stakeholder needs into testable requirements linked to design decisions and acceptance evidence.
-Systems Engineering	System Design and Integration	Evaluate system alternatives	Compare feasible system designs with specialists to justify a choice against requirements and constraints.
+Systems Engineering	System Design and Integration	Evaluate alternative system designs	Compare feasible system designs with specialists to justify a choice against requirements and constraints.
 Systems Engineering	System Design and Integration	Coordinate system integration	Coordinate with component owners to make information and handoffs work across the learning system.
 Systems Engineering	Readiness and Operation	Judge readiness for use	Judge whether the integrated system meets its requirements and serves learners and operators in representative use.
 Systems Engineering	Readiness and Operation	Coordinate system implementation	Coordinate the rollout of the learning system and later changes with the people who operate and support it.

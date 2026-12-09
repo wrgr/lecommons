@@ -570,7 +570,7 @@
       ],
       "le:statement": {
         "@language": "en",
-        "@value": "Agree with policy owners on when artificial intelligence (AI) may be used in learning work and what information users may share with it."
+        "@value": "Agree with policy owners on when a technology may be used for a learning task and what information users may share through it."
       },
       "le:supportedBy": {
         "@id": "le:competency/le-071"
@@ -585,7 +585,7 @@
       ],
       "rdfs:label": {
         "@language": "en",
-        "@value": "Define conditions for responsible AI use"
+        "@value": "Define conditions for responsible technology use"
       },
       "skos:broader": {
         "@id": "le:subdomain/s30"
@@ -595,7 +595,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Define conditions for responsible AI use"
+        "@value": "Define conditions for responsible technology use"
       }
     },
     {
@@ -2418,7 +2418,7 @@
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Evaluate system alternatives"
+        "@value": "Evaluate alternative system designs"
       },
       "skos:broader": {
         "@id": "le:subdomain/s34"
@@ -2428,7 +2428,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Evaluate system alternatives"
+        "@value": "Evaluate alternative system designs"
       }
     },
     {
@@ -10247,7 +10247,7 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Record separately why each selected tool fits the target capability, learner needs, and local delivery constraints. Sketch the selected design’s main components, dependencies, and handoffs so component owners can plan integration."
+        "@value": "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Justify how the selected system architecture and tools support the target learner capability, learner needs, and delivery constraints. Sketch the selected design’s main components, dependencies, and handoffs so component owners can plan integration."
       },
       "le:demonstratedAt": [
         {

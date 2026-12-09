@@ -2077,7 +2077,7 @@ le:supportsCompetency a owl:ObjectProperty ;
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-044-onet-p1> a le:PerformanceStatement ;
     rdfs:label "Trade study with tool rationale and system sketch"@en ;
-    le:criteria "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Record separately why each selected tool fits the target capability, learner needs, and local delivery constraints. Sketch the selected design’s main components, dependencies, and handoffs so component owners can plan integration."@en ;
+    le:criteria "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Justify how the selected system architecture and tools support the target learner capability, learner needs, and delivery constraints. Sketch the selected design’s main components, dependencies, and handoffs so component owners can plan integration."@en ;
     le:demonstratedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> ;
     le:exampleEvidence "Trade study with tool rationale and system sketch"@en ;
@@ -3552,11 +3552,11 @@ le:CycleStep a owl:Class ;
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-006> a skos:Concept,
         le:Competency ;
-    rdfs:label "Define conditions for responsible AI use"@en ;
+    rdfs:label "Define conditions for responsible technology use"@en ;
     dct:identifier "le-006" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s30> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Define conditions for responsible AI use"@en ;
+    skos:prefLabel "Define conditions for responsible technology use"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
@@ -3583,7 +3583,7 @@ le:CycleStep a owl:Class ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
-    le:statement "Agree with policy owners on when artificial intelligence (AI) may be used in learning work and what information users may share with it."@en ;
+    le:statement "Agree with policy owners on when a technology may be used for a learning task and what information users may share through it."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-071> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-002>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-019> .
@@ -4277,11 +4277,11 @@ le:CyclePlacement a owl:Class ;
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-044> a skos:Concept,
         le:Competency ;
-    rdfs:label "Evaluate system alternatives"@en ;
+    rdfs:label "Evaluate alternative system designs"@en ;
     dct:identifier "le-044" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s34> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Evaluate system alternatives"@en ;
+    skos:prefLabel "Evaluate alternative system designs"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> ;

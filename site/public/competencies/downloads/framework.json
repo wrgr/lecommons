@@ -1791,8 +1791,8 @@
       "subdomainId": "s30",
       "subdomain": "Data Protection and Accountability",
       "subdomainDescription": "",
-      "label": "Define conditions for responsible AI use",
-      "statement": "Agree with policy owners on when artificial intelligence (AI) may be used in learning work and what information users may share with it.",
+      "label": "Define conditions for responsible technology use",
+      "statement": "Agree with policy owners on when a technology may be used for a learning task and what information users may share through it.",
       "ownership": "The learning engineer turns learning-use scenarios into clear operating guidance with the policy owners who authorize them.",
       "requiredKnowledge": [
         "Permitted AI uses",
@@ -3044,7 +3044,7 @@
       "subdomainId": "s34",
       "subdomain": "System Design and Integration",
       "subdomainDescription": "Compare feasible designs and coordinate connections so components and handoffs work together.",
-      "label": "Evaluate system alternatives",
+      "label": "Evaluate alternative system designs",
       "statement": "Compare feasible system designs with specialists to justify a choice against requirements and constraints.",
       "ownership": "The learning engineer interprets trade-offs with specialists who assess technical feasibility and operational cost.",
       "requiredKnowledge": [
@@ -3072,7 +3072,7 @@
           "label": "Trade study with tool rationale and system sketch",
           "statement": "Compare feasible system designs with specialists and recommend an alternative.",
           "criteria": [
-            "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Record separately why each selected tool fits the target capability, learner needs, and local delivery constraints. Sketch the selected design’s main components, dependencies, and handoffs so component owners can plan integration."
+            "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Justify how the selected system architecture and tools support the target learner capability, learner needs, and delivery constraints. Sketch the selected design’s main components, dependencies, and handoffs so component owners can plan integration."
           ],
           "parent": "le-044",
           "cycleSteps": [
