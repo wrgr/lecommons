@@ -2305,6 +2305,9 @@
         },
         {
           "@id": "le:stage/2"
+        },
+        {
+          "@id": "le:stage/3"
         }
       ],
       "le:consultsReference": {
@@ -2333,6 +2336,9 @@
         },
         {
           "@id": "le:cycle-mapping/le-044-stage-2"
+        },
+        {
+          "@id": "le:cycle-mapping/le-044-stage-3"
         }
       ],
       "le:hasPerformanceStatement": {
@@ -2378,9 +2384,14 @@
         }
       ],
       "le:reviewId": "R36",
-      "le:secondaryStep": {
-        "@id": "le:stage/1"
-      },
+      "le:secondaryStep": [
+        {
+          "@id": "le:stage/1"
+        },
+        {
+          "@id": "le:stage/3"
+        }
+      ],
       "le:statement": {
         "@language": "en",
         "@value": "Compare feasible system designs with specialists to justify a choice against requirements and constraints."
@@ -2402,6 +2413,9 @@
           "@id": "le:competency/le-093"
         }
       ],
+      "le:supports": {
+        "@id": "le:competency/le-086"
+      },
       "rdfs:label": {
         "@language": "en",
         "@value": "Evaluate system alternatives"
@@ -4260,6 +4274,9 @@
           "@id": "le:competency/le-031"
         },
         {
+          "@id": "le:competency/le-044"
+        },
+        {
           "@id": "le:competency/le-082"
         }
       ],
@@ -4294,6 +4311,9 @@
       ],
       "dct:identifier": "le-087",
       "le:appliedAt": [
+        {
+          "@id": "le:stage/1"
+        },
         {
           "@id": "le:stage/2"
         },
@@ -4342,6 +4362,9 @@
           "@id": "le:cycle-mapping/le-087-responsibility-responsible"
         },
         {
+          "@id": "le:cycle-mapping/le-087-stage-1"
+        },
+        {
           "@id": "le:cycle-mapping/le-087-stage-2"
         },
         {
@@ -4366,7 +4389,7 @@
       },
       "le:placementRationale": {
         "@language": "en",
-        "@value": "An agreed rollout and handover put the integrated system or an approved change into use."
+        "@value": "Coordinate rollout and later changes with operational owners, using evidence from operation to identify which earlier decision or check to revisit."
       },
       "le:primaryPlacement": {
         "@id": "le:stage/5"
@@ -4419,6 +4442,9 @@
         }
       ],
       "le:secondaryStep": [
+        {
+          "@id": "le:stage/1"
+        },
         {
           "@id": "le:stage/2"
         },
@@ -5643,6 +5669,35 @@
       },
       "rdf:subject": {
         "@id": "le:competency/le-043"
+      }
+    },
+    {
+      "@id": "le:connection/support-le-044-le-086",
+      "@type": [
+        "le:ScopedConnection",
+        "rdf:Statement"
+      ],
+      "dct:description": {
+        "@language": "en",
+        "@value": "The selected design’s components, dependencies, and handoffs identify the connections that integration must make work."
+      },
+      "dct:provenance": {
+        "@language": "en",
+        "@value": "Interpretation of the Systems Engineering performance criteria and their flywheel placements."
+      },
+      "le:scope": {
+        "@language": "en",
+        "@value": "When the selected design needs coordinated exchanges across components or teams."
+      },
+      "le:status": "Editorial mapping awaiting practitioner review",
+      "rdf:object": {
+        "@id": "le:competency/le-086"
+      },
+      "rdf:predicate": {
+        "@id": "le:supports"
+      },
+      "rdf:subject": {
+        "@id": "le:competency/le-044"
       }
     },
     {
@@ -7303,6 +7358,18 @@
       "le:placementRole": "Primary"
     },
     {
+      "@id": "le:cycle-mapping/le-044-stage-3",
+      "@type": "le:CycleMapping",
+      "dct:description": {
+        "@language": "en",
+        "@value": "Use the selected design’s components, dependencies, and handoffs to plan the connections that integration must make work."
+      },
+      "le:mappedPlacement": {
+        "@id": "le:stage/3"
+      },
+      "le:placementRole": "Additional"
+    },
+    {
       "@id": "le:cycle-mapping/le-047-stage-4",
       "@type": "le:CycleMapping",
       "dct:description": {
@@ -7855,11 +7922,23 @@
       "le:placementRole": "Additional"
     },
     {
+      "@id": "le:cycle-mapping/le-087-stage-1",
+      "@type": "le:CycleMapping",
+      "dct:description": {
+        "@language": "en",
+        "@value": "Revisit a requirement or acceptance criterion when evidence from use shows that it misses a material need or operating condition."
+      },
+      "le:mappedPlacement": {
+        "@id": "le:stage/1"
+      },
+      "le:placementRole": "Additional"
+    },
+    {
       "@id": "le:cycle-mapping/le-087-stage-2",
       "@type": "le:CycleMapping",
       "dct:description": {
         "@language": "en",
-        "@value": "Identify support, handover, lifecycle costs, and eventual retirement needs early enough to inform the design."
+        "@value": "Identify support, handover, lifecycle costs, and retirement needs early. Revisit the design choice when evidence from use challenges it."
       },
       "le:mappedPlacement": {
         "@id": "le:stage/2"
@@ -7871,7 +7950,7 @@
       "@type": "le:CycleMapping",
       "dct:description": {
         "@language": "en",
-        "@value": "Agree on release conditions, decision rights, and rollback triggers with system owners before deployment."
+        "@value": "Agree on release conditions, decision rights, and rollback triggers before deployment. Repeat affected readiness checks before releasing a material change."
       },
       "le:mappedPlacement": {
         "@id": "le:stage/4"
@@ -7883,7 +7962,7 @@
       "@type": "le:CycleMapping",
       "dct:description": {
         "@language": "en",
-        "@value": "Coordinate rollout and later changes with delivery and technical owners and confirm that operational owners can support the configured system."
+        "@value": "Coordinate rollout and later changes with operational owners, using evidence from operation to identify which earlier decision or check to revisit."
       },
       "le:mappedPlacement": {
         "@id": "le:stage/5"
@@ -9430,7 +9509,7 @@
     {
       "@id": "le:ontology",
       "@type": "owl:Ontology",
-      "owl:versionInfo": "2026-12-09.matrix40",
+      "owl:versionInfo": "2026-12-09.matrix40.1",
       "rdfs:label": {
         "@language": "en",
         "@value": "Learning Engineering Atlas"
@@ -10168,21 +10247,26 @@
       "@type": "le:PerformanceStatement",
       "le:criteria": {
         "@language": "en",
-        "@value": "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Record separately why each selected tool fits the target capability, learner needs, and local delivery constraints."
+        "@value": "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Record separately why each selected tool fits the target capability, learner needs, and local delivery constraints. Sketch the selected design’s main components, dependencies, and handoffs so component owners can plan integration."
       },
-      "le:demonstratedAt": {
-        "@id": "le:stage/2"
-      },
+      "le:demonstratedAt": [
+        {
+          "@id": "le:stage/2"
+        },
+        {
+          "@id": "le:stage/3"
+        }
+      ],
       "le:exampleEvidence": {
         "@language": "en",
-        "@value": "Trade study with a separate tool selection rationale"
+        "@value": "Trade study with tool rationale and system sketch"
       },
       "le:informedByTask": {
         "@id": "le:onet-task/20735"
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Testing alternative designs for feasibility and operating effects informs the trade study. The Atlas adds learner outcomes, lifecycle trade-offs, and a separate justification for selected tools."
+        "@value": "Testing alternative designs for feasibility and operating effects informs the trade study. The Atlas adds learner outcomes, lifecycle trade-offs, and a separate justification for selected tools. The system sketch is Atlas evidence for the handoff to integration."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -10194,7 +10278,7 @@
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Trade study with a separate tool selection rationale"
+        "@value": "Trade study with tool rationale and system sketch"
       }
     },
     {
@@ -10847,9 +10931,12 @@
       ],
       "le:criteria": {
         "@language": "en",
-        "@value": "Record release and rollback authority, readiness and handover evidence, and who will operate and support the system. Document material changes to the configuration and their effects, with continuity and retirement arrangements agreed with operational owners."
+        "@value": "Record release and rollback authority, readiness and handover evidence, and who will operate and support the system. Document material changes to the configuration and their effects, with continuity and retirement arrangements agreed with operational owners. When evidence from use exposes a problem, record which requirement, design choice, or readiness check to revisit and why."
       },
       "le:demonstratedAt": [
+        {
+          "@id": "le:stage/1"
+        },
         {
           "@id": "le:stage/2"
         },
@@ -10869,7 +10956,7 @@
       },
       "le:mappingBasis": {
         "@language": "en",
-        "@value": "Coordinating implementation with staff and vendors informs rollout and handover. The Atlas adds release governance, configuration records, continuity, and retirement for learning systems."
+        "@value": "Coordinating implementation with staff and vendors informs rollout and handover. The Atlas adds release governance, configuration records, continuity, and retirement for learning systems. Tracing operational evidence back to an earlier decision is part of the Atlas lifecycle."
       },
       "le:mappingFit": "Adapted",
       "le:partOfCompetency": {
@@ -12336,7 +12423,7 @@
       "@id": "le:source/December%209%20Systems%20Engineering%20review",
       "dct:description": {
         "@language": "en",
-        "@value": "The Atlas consolidated 13 Systems Engineering rows into eight across all six technical steps. Modeling, tool selection, separate verification and validation judgments, release governance, and sustainment and retirement are represented in the revised performance criteria. The other six domains retain their December 8 competency wording and flywheel placements."
+        "@value": "The Atlas consolidated 13 Systems Engineering rows into eight across all six technical steps. Modeling, tool selection, separate verification and validation judgments, release governance, and sustainment and retirement are represented in the revised performance criteria. The other six domains retain their December 8 competency wording and flywheel placements. The follow-up review clarified the design handoff to integration and the decisions that operating evidence can reopen."
       },
       "dct:title": {
         "@language": "en",

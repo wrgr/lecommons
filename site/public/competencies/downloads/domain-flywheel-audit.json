@@ -147,12 +147,13 @@
     "type": "Technical step",
     "id": 1,
     "label": "Define Capability and Requirements",
-    "competencyCount": 5,
+    "competencyCount": 6,
     "competencyIds": [
       "le-093",
       "le-085",
       "le-043",
       "le-044",
+      "le-087",
       "le-049"
     ]
   },
@@ -312,8 +313,9 @@
     "type": "Technical step",
     "id": 3,
     "label": "Connect and Instrument",
-    "competencyCount": 1,
+    "competencyCount": 2,
     "competencyIds": [
+      "le-044",
       "le-086"
     ]
   },

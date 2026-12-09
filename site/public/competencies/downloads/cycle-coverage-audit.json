@@ -20,9 +20,9 @@
       "Step number or responsibility key": "2",
       "Cycle placement": "Define Capability and Requirements",
       "Primary": 3,
-      "Secondary": 9,
+      "Secondary": 10,
       "Across steps": 0,
-      "Competencies": 12
+      "Competencies": 13
     },
     {
       "Type": "Technical step",
@@ -38,9 +38,9 @@
       "Step number or responsibility key": "4",
       "Cycle placement": "Connect and Instrument",
       "Primary": 2,
-      "Secondary": 5,
+      "Secondary": 6,
       "Across steps": 0,
-      "Competencies": 7
+      "Competencies": 8
     },
     {
       "Type": "Technical step",
@@ -228,12 +228,13 @@
       "type": "Technical step",
       "id": 1,
       "label": "Define Capability and Requirements",
-      "competencyCount": 5,
+      "competencyCount": 6,
       "competencyIds": [
         "le-093",
         "le-085",
         "le-043",
         "le-044",
+        "le-087",
         "le-049"
       ]
     },
@@ -393,8 +394,9 @@
       "type": "Technical step",
       "id": 3,
       "label": "Connect and Instrument",
-      "competencyCount": 1,
+      "competencyCount": 2,
       "competencyIds": [
+        "le-044",
         "le-086"
       ]
     },

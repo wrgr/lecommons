@@ -496,13 +496,13 @@
       "Competency title": "Evaluate system alternatives",
       "Performance ID": "le-044-onet-p1",
       "Performance statement": "Compare feasible system designs with specialists and recommend an alternative.",
-      "Evidence criterion": "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Record separately why each selected tool fits the target capability, learner needs, and local delivery constraints.",
-      "Example evidence": "Trade study with a separate tool selection rationale",
+      "Evidence criterion": "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Record separately why each selected tool fits the target capability, learner needs, and local delivery constraints. Sketch the selected design’s main components, dependencies, and handoffs so component owners can plan integration.",
+      "Example evidence": "Trade study with tool rationale and system sketch",
       "O*NET Task ID": "20735",
       "O*NET-SOC code": "17-2141.00",
       "Occupation": "Mechanical Engineers",
       "Mapping fit": "Adapted",
-      "Mapping basis": "Testing alternative designs for feasibility and operating effects informs the trade study. The Atlas adds learner outcomes, lifecycle trade-offs, and a separate justification for selected tools."
+      "Mapping basis": "Testing alternative designs for feasibility and operating effects informs the trade study. The Atlas adds learner outcomes, lifecycle trade-offs, and a separate justification for selected tools. The system sketch is Atlas evidence for the handoff to integration."
     },
     {
       "Competency ID": "le-086",
@@ -538,13 +538,13 @@
       "Competency title": "Coordinate system implementation",
       "Performance ID": "le-087-onet-p1",
       "Performance statement": "Coordinate implementation and later changes with delivery, technical, and operational owners.",
-      "Evidence criterion": "Record release and rollback authority, readiness and handover evidence, and who will operate and support the system. Document material changes to the configuration and their effects, with continuity and retirement arrangements agreed with operational owners.",
+      "Evidence criterion": "Record release and rollback authority, readiness and handover evidence, and who will operate and support the system. Document material changes to the configuration and their effects, with continuity and retirement arrangements agreed with operational owners. When evidence from use exposes a problem, record which requirement, design choice, or readiness check to revisit and why.",
       "Example evidence": "Rollout and lifecycle transition record",
       "O*NET Task ID": "5318",
       "O*NET-SOC code": "15-1212.00",
       "Occupation": "Information Security Analysts",
       "Mapping fit": "Adapted",
-      "Mapping basis": "Coordinating implementation with staff and vendors informs rollout and handover. The Atlas adds release governance, configuration records, continuity, and retirement for learning systems."
+      "Mapping basis": "Coordinating implementation with staff and vendors informs rollout and handover. The Atlas adds release governance, configuration records, continuity, and retirement for learning systems. Tracing operational evidence back to an earlier decision is part of the Atlas lifecycle."
     },
     {
       "Competency ID": "le-049",
@@ -1393,6 +1393,16 @@
       "Context for the competency placement": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
     },
     {
+      "Performance ID": "le-044-onet-p1",
+      "Competency ID": "le-044",
+      "Matrix row": "R36",
+      "Competency title": "Evaluate system alternatives",
+      "Type": "Technical step",
+      "Step number or responsibility key": "4",
+      "Cycle placement": "Connect and Instrument",
+      "Context for the competency placement": "Use the selected design’s components, dependencies, and handoffs to plan the connections that integration must make work."
+    },
+    {
       "Performance ID": "le-086-onet-p1",
       "Competency ID": "le-086",
       "Matrix row": "R45",
@@ -1438,9 +1448,19 @@
       "Matrix row": "R46",
       "Competency title": "Coordinate system implementation",
       "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Context for the competency placement": "Revisit a requirement or acceptance criterion when evidence from use shows that it misses a material need or operating condition."
+    },
+    {
+      "Performance ID": "le-087-onet-p1",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
+      "Type": "Technical step",
       "Step number or responsibility key": "3",
       "Cycle placement": "Architect and Choose the Solution",
-      "Context for the competency placement": "Identify support, handover, lifecycle costs, and eventual retirement needs early enough to inform the design."
+      "Context for the competency placement": "Identify support, handover, lifecycle costs, and retirement needs early. Revisit the design choice when evidence from use challenges it."
     },
     {
       "Performance ID": "le-087-onet-p1",
@@ -1450,7 +1470,7 @@
       "Type": "Technical step",
       "Step number or responsibility key": "5",
       "Cycle placement": "Verify and Validate",
-      "Context for the competency placement": "Agree on release conditions, decision rights, and rollback triggers with system owners before deployment."
+      "Context for the competency placement": "Agree on release conditions, decision rights, and rollback triggers before deployment. Repeat affected readiness checks before releasing a material change."
     },
     {
       "Performance ID": "le-087-onet-p1",
@@ -1460,7 +1480,7 @@
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Coordinate rollout and later changes with delivery and technical owners and confirm that operational owners can support the configured system."
+      "Context for the competency placement": "Coordinate rollout and later changes with operational owners, using evidence from operation to identify which earlier decision or check to revisit."
     },
     {
       "Performance ID": "le-087-onet-p1",

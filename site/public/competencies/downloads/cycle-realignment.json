@@ -354,7 +354,7 @@
       "Competency title": "Coordinate system implementation",
       "Type": "Technical step",
       "Primary placement or across steps": "Operate, Measure, and Iterate",
-      "Rationale": "Coordinate rollout and later changes with delivery and technical owners and confirm that operational owners can support the configured system."
+      "Rationale": "Coordinate rollout and later changes with operational owners, using evidence from operation to identify which earlier decision or check to revisit."
     },
     {
       "Competency ID": "le-049",
@@ -1435,6 +1435,17 @@
       "Rationale": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
     },
     {
+      "Competency ID": "le-044",
+      "Matrix row": "R36",
+      "Domain": "Systems Engineering",
+      "Competency title": "Evaluate system alternatives",
+      "Type": "Technical step",
+      "Step number or responsibility key": "4",
+      "Cycle placement": "Connect and Instrument",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Use the selected design’s components, dependencies, and handoffs to plan the connections that integration must make work."
+    },
+    {
       "Competency ID": "le-086",
       "Matrix row": "R45",
       "Domain": "Systems Engineering",
@@ -1484,10 +1495,21 @@
       "Domain": "Systems Engineering",
       "Competency title": "Coordinate system implementation",
       "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Relationship to the work": "Secondary",
+      "Rationale": "Revisit a requirement or acceptance criterion when evidence from use shows that it misses a material need or operating condition."
+    },
+    {
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Domain": "Systems Engineering",
+      "Competency title": "Coordinate system implementation",
+      "Type": "Technical step",
       "Step number or responsibility key": "3",
       "Cycle placement": "Architect and Choose the Solution",
       "Relationship to the work": "Secondary",
-      "Rationale": "Identify support, handover, lifecycle costs, and eventual retirement needs early enough to inform the design."
+      "Rationale": "Identify support, handover, lifecycle costs, and retirement needs early. Revisit the design choice when evidence from use challenges it."
     },
     {
       "Competency ID": "le-087",
@@ -1498,7 +1520,7 @@
       "Step number or responsibility key": "5",
       "Cycle placement": "Verify and Validate",
       "Relationship to the work": "Secondary",
-      "Rationale": "Agree on release conditions, decision rights, and rollback triggers with system owners before deployment."
+      "Rationale": "Agree on release conditions, decision rights, and rollback triggers before deployment. Repeat affected readiness checks before releasing a material change."
     },
     {
       "Competency ID": "le-087",
@@ -1509,7 +1531,7 @@
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
       "Relationship to the work": "Primary",
-      "Rationale": "Coordinate rollout and later changes with delivery and technical owners and confirm that operational owners can support the configured system."
+      "Rationale": "Coordinate rollout and later changes with operational owners, using evidence from operation to identify which earlier decision or check to revisit."
     },
     {
       "Competency ID": "le-087",
@@ -2410,6 +2432,16 @@
       "Context for the competency placement": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
     },
     {
+      "Performance ID": "le-044-onet-p1",
+      "Competency ID": "le-044",
+      "Matrix row": "R36",
+      "Competency title": "Evaluate system alternatives",
+      "Type": "Technical step",
+      "Step number or responsibility key": "4",
+      "Cycle placement": "Connect and Instrument",
+      "Context for the competency placement": "Use the selected design’s components, dependencies, and handoffs to plan the connections that integration must make work."
+    },
+    {
       "Performance ID": "le-086-onet-p1",
       "Competency ID": "le-086",
       "Matrix row": "R45",
@@ -2455,9 +2487,19 @@
       "Matrix row": "R46",
       "Competency title": "Coordinate system implementation",
       "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Context for the competency placement": "Revisit a requirement or acceptance criterion when evidence from use shows that it misses a material need or operating condition."
+    },
+    {
+      "Performance ID": "le-087-onet-p1",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
+      "Type": "Technical step",
       "Step number or responsibility key": "3",
       "Cycle placement": "Architect and Choose the Solution",
-      "Context for the competency placement": "Identify support, handover, lifecycle costs, and eventual retirement needs early enough to inform the design."
+      "Context for the competency placement": "Identify support, handover, lifecycle costs, and retirement needs early. Revisit the design choice when evidence from use challenges it."
     },
     {
       "Performance ID": "le-087-onet-p1",
@@ -2467,7 +2509,7 @@
       "Type": "Technical step",
       "Step number or responsibility key": "5",
       "Cycle placement": "Verify and Validate",
-      "Context for the competency placement": "Agree on release conditions, decision rights, and rollback triggers with system owners before deployment."
+      "Context for the competency placement": "Agree on release conditions, decision rights, and rollback triggers before deployment. Repeat affected readiness checks before releasing a material change."
     },
     {
       "Performance ID": "le-087-onet-p1",
@@ -2477,7 +2519,7 @@
       "Type": "Technical step",
       "Step number or responsibility key": "6",
       "Cycle placement": "Operate, Measure, and Iterate",
-      "Context for the competency placement": "Coordinate rollout and later changes with delivery and technical owners and confirm that operational owners can support the configured system."
+      "Context for the competency placement": "Coordinate rollout and later changes with operational owners, using evidence from operation to identify which earlier decision or check to revisit."
     },
     {
       "Performance ID": "le-087-onet-p1",

@@ -6,17 +6,17 @@
     "performanceStatements": 40,
     "cycleSteps": 6,
     "continuingResponsibilities": 2,
-    "cycleMappings": 110,
-    "scopedConnections": 62,
+    "cycleMappings": 112,
+    "scopedConnections": 63,
     "specialistRoles": 17,
     "frameworkReferences": 18,
     "onetTasks": 40,
     "onetOccupations": 20,
     "specialistReferenceLinks": 32,
-    "performanceStepMappings": 76,
+    "performanceStepMappings": 78,
     "performanceResponsibilityMappings": 20
   },
-  "triples": 4102,
+  "triples": 4129,
   "shaclConforms": true,
   "isomorphicSerializations": true,
   "allLocalReferencesResolve": true,
@@ -24,7 +24,7 @@
   "connectionsByType": {
     "overlap": 1,
     "prerequisite": 1,
-    "support": 60
+    "support": 61
   },
   "validationScope": "Syntax, structure, graph parity, placement integrity and annotated relationship direction."
 }

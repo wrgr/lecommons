@@ -1,6 +1,6 @@
 {
   "title": "Learning Engineering Atlas",
-  "version": "2026-12-09.matrix40",
+  "version": "2026-12-09.matrix40.1",
   "reviewDate": "2026-12-09",
   "date": "2026-12-09",
   "status": "Systems Engineering was consolidated into eight competencies. The framework has 40 competencies with O*NET 30.1 task comparisons and Atlas performance criteria.",
@@ -3069,20 +3069,21 @@
       "performanceStatements": [
         {
           "id": "le-044-onet-p1",
-          "label": "Trade study with a separate tool selection rationale",
+          "label": "Trade study with tool rationale and system sketch",
           "statement": "Compare feasible system designs with specialists and recommend an alternative.",
           "criteria": [
-            "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Record separately why each selected tool fits the target capability, learner needs, and local delivery constraints."
+            "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Record separately why each selected tool fits the target capability, learner needs, and local delivery constraints. Sketch the selected design’s main components, dependencies, and handoffs so component owners can plan integration."
           ],
           "parent": "le-044",
           "cycleSteps": [
-            2
+            2,
+            3
           ],
           "responsibilities": [],
-          "evidence": "Trade study with a separate tool selection rationale",
+          "evidence": "Trade study with tool rationale and system sketch",
           "taskId": "20735",
           "fit": "Adapted",
-          "mappingBasis": "Testing alternative designs for feasibility and operating effects informs the trade study. The Atlas adds learner outcomes, lifecycle trade-offs, and a separate justification for selected tools.",
+          "mappingBasis": "Testing alternative designs for feasibility and operating effects informs the trade study. The Atlas adds learner outcomes, lifecycle trade-offs, and a separate justification for selected tools. The system sketch is Atlas evidence for the handoff to integration.",
           "occupationCode": "17-2141.00",
           "occupation": "Mechanical Engineers",
           "occupationUrl": "https://www.onetonline.org/link/summary/17-2141.00"
@@ -3094,7 +3095,8 @@
       },
       "stages": [
         1,
-        2
+        2,
+        3
       ],
       "responsibilities": [],
       "stagePlacements": [
@@ -3107,6 +3109,11 @@
           "id": 2,
           "role": "primary",
           "note": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
+        },
+        {
+          "id": 3,
+          "role": "secondary",
+          "note": "Use the selected design’s components, dependencies, and handoffs to plan the connections that integration must make work."
         }
       ],
       "responsibilityPlacements": []
@@ -3298,18 +3305,19 @@
         "sfia9",
         "incose-competency-2"
       ],
-      "placementRationale": "An agreed rollout and handover put the integrated system or an approved change into use.",
-      "primaryNote": "An agreed rollout and handover put the integrated system or an approved change into use.",
+      "placementRationale": "Coordinate rollout and later changes with operational owners, using evidence from operation to identify which earlier decision or check to revisit.",
+      "primaryNote": "Coordinate rollout and later changes with operational owners, using evidence from operation to identify which earlier decision or check to revisit.",
       "performanceStatements": [
         {
           "id": "le-087-onet-p1",
           "label": "Rollout and lifecycle transition record",
           "statement": "Coordinate implementation and later changes with delivery, technical, and operational owners.",
           "criteria": [
-            "Record release and rollback authority, readiness and handover evidence, and who will operate and support the system. Document material changes to the configuration and their effects, with continuity and retirement arrangements agreed with operational owners."
+            "Record release and rollback authority, readiness and handover evidence, and who will operate and support the system. Document material changes to the configuration and their effects, with continuity and retirement arrangements agreed with operational owners. When evidence from use exposes a problem, record which requirement, design choice, or readiness check to revisit and why."
           ],
           "parent": "le-087",
           "cycleSteps": [
+            1,
             2,
             4,
             5
@@ -3321,7 +3329,7 @@
           "evidence": "Rollout and lifecycle transition record",
           "taskId": "5318",
           "fit": "Adapted",
-          "mappingBasis": "Coordinating implementation with staff and vendors informs rollout and handover. The Atlas adds release governance, configuration records, continuity, and retirement for learning systems.",
+          "mappingBasis": "Coordinating implementation with staff and vendors informs rollout and handover. The Atlas adds release governance, configuration records, continuity, and retirement for learning systems. Tracing operational evidence back to an earlier decision is part of the Atlas lifecycle.",
           "occupationCode": "15-1212.00",
           "occupation": "Information Security Analysts",
           "occupationUrl": "https://www.onetonline.org/link/summary/15-1212.00"
@@ -3332,6 +3340,7 @@
         "id": 5
       },
       "stages": [
+        1,
         2,
         4,
         5
@@ -3342,19 +3351,24 @@
       ],
       "stagePlacements": [
         {
+          "id": 1,
+          "role": "secondary",
+          "note": "Revisit a requirement or acceptance criterion when evidence from use shows that it misses a material need or operating condition."
+        },
+        {
           "id": 2,
           "role": "secondary",
-          "note": "Identify support, handover, lifecycle costs, and eventual retirement needs early enough to inform the design."
+          "note": "Identify support, handover, lifecycle costs, and retirement needs early. Revisit the design choice when evidence from use challenges it."
         },
         {
           "id": 4,
           "role": "secondary",
-          "note": "Agree on release conditions, decision rights, and rollback triggers with system owners before deployment."
+          "note": "Agree on release conditions, decision rights, and rollback triggers before deployment. Repeat affected readiness checks before releasing a material change."
         },
         {
           "id": 5,
           "role": "primary",
-          "note": "Coordinate rollout and later changes with delivery and technical owners and confirm that operational owners can support the configured system."
+          "note": "Coordinate rollout and later changes with operational owners, using evidence from operation to identify which earlier decision or check to revisit."
         }
       ],
       "responsibilityPlacements": [
@@ -4328,6 +4342,20 @@
       "sourceRows": [
         "R01",
         "R36"
+      ]
+    },
+    {
+      "a": "le-044",
+      "b": "le-086",
+      "relation": "support",
+      "note": "The selected design’s components, dependencies, and handoffs identify the connections that integration must make work.",
+      "scopeNote": "When the selected design needs coordinated exchanges across components or teams.",
+      "status": "Editorial mapping awaiting practitioner review",
+      "direction": "source-to-target",
+      "evidenceBasis": "Interpretation of the Systems Engineering performance criteria and their flywheel placements.",
+      "sourceRows": [
+        "R36",
+        "R45"
       ]
     }
   ],
@@ -5375,7 +5403,7 @@
     },
     {
       "title": "December 9 Systems Engineering review",
-      "note": "The Atlas consolidated 13 Systems Engineering rows into eight across all six technical steps. Modeling, tool selection, separate verification and validation judgments, release governance, and sustainment and retirement are represented in the revised performance criteria. The other six domains retain their December 8 competency wording and flywheel placements."
+      "note": "The Atlas consolidated 13 Systems Engineering rows into eight across all six technical steps. Modeling, tool selection, separate verification and validation judgments, release governance, and sustainment and retirement are represented in the revised performance criteria. The other six domains retain their December 8 competency wording and flywheel placements. The follow-up review clarified the design handoff to integration and the decisions that operating evidence can reopen."
     },
     {
       "title": "From Parts to Purpose: A Systems Approach to Learning Engineering",

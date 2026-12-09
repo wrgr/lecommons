@@ -301,6 +301,16 @@ le:carriesResponsibility a owl:ObjectProperty ;
     le:scope "When checking that system requirements still represent learner or operator needs."@en ;
     le:status "Editorial mapping awaiting practitioner review" .
 
+<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#connection/support-le-044-le-086> a rdf:Statement,
+        le:ScopedConnection ;
+    dct:description "The selected design’s components, dependencies, and handoffs identify the connections that integration must make work."@en ;
+    dct:provenance "Interpretation of the Systems Engineering performance criteria and their flywheel placements."@en ;
+    rdf:object <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-086> ;
+    rdf:predicate le:supports ;
+    rdf:subject <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-044> ;
+    le:scope "When the selected design needs coordinated exchanges across components or teams."@en ;
+    le:status "Editorial mapping awaiting practitioner review" .
+
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#connection/support-le-047-le-017> a rdf:Statement,
         le:ScopedConnection ;
     dct:description "Representative-use evidence can reveal a mismatch between the design and actual learner or delivery needs."@en ;
@@ -1044,6 +1054,11 @@ le:OccupationalDataset a owl:Class ;
     le:mappedPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2> ;
     le:placementRole "Primary" .
 
+<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-044-stage-3> a le:CycleMapping ;
+    dct:description "Use the selected design’s components, dependencies, and handoffs to plan the connections that integration must make work."@en ;
+    le:mappedPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> ;
+    le:placementRole "Additional" .
+
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-047-stage-4> a le:CycleMapping ;
     dct:description "Judge requirements compliance and fitness for use from two distinct evidence sources."@en ;
     le:mappedPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
@@ -1274,18 +1289,23 @@ le:OccupationalDataset a owl:Class ;
     le:mappedPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
     le:placementRole "Additional" .
 
+<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-087-stage-1> a le:CycleMapping ;
+    dct:description "Revisit a requirement or acceptance criterion when evidence from use shows that it misses a material need or operating condition."@en ;
+    le:mappedPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1> ;
+    le:placementRole "Additional" .
+
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-087-stage-2> a le:CycleMapping ;
-    dct:description "Identify support, handover, lifecycle costs, and eventual retirement needs early enough to inform the design."@en ;
+    dct:description "Identify support, handover, lifecycle costs, and retirement needs early. Revisit the design choice when evidence from use challenges it."@en ;
     le:mappedPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2> ;
     le:placementRole "Additional" .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-087-stage-4> a le:CycleMapping ;
-    dct:description "Agree on release conditions, decision rights, and rollback triggers with system owners before deployment."@en ;
+    dct:description "Agree on release conditions, decision rights, and rollback triggers before deployment. Repeat affected readiness checks before releasing a material change."@en ;
     le:mappedPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:placementRole "Additional" .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-087-stage-5> a le:CycleMapping ;
-    dct:description "Coordinate rollout and later changes with delivery and technical owners and confirm that operational owners can support the configured system."@en ;
+    dct:description "Coordinate rollout and later changes with operational owners, using evidence from operation to identify which earlier decision or check to revisit."@en ;
     le:mappedPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:placementRole "Primary" .
 
@@ -1681,7 +1701,7 @@ le:informsPerformance a owl:ObjectProperty ;
 
 le:ontology a owl:Ontology ;
     rdfs:label "Learning Engineering Atlas"@en ;
-    owl:versionInfo "2026-12-09.matrix40" .
+    owl:versionInfo "2026-12-09.matrix40.1" .
 
 le:overlapsWith a owl:ObjectProperty,
         owl:SymmetricProperty ;
@@ -1706,7 +1726,7 @@ le:scopedPrerequisiteFor a owl:ObjectProperty ;
     rdfs:range le:Competency ;
     owl:inverseOf le:hasScopedPrerequisite .
 
-<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#source/December%209%20Systems%20Engineering%20review> dct:description "The Atlas consolidated 13 Systems Engineering rows into eight across all six technical steps. Modeling, tool selection, separate verification and validation judgments, release governance, and sustainment and retirement are represented in the revised performance criteria. The other six domains retain their December 8 competency wording and flywheel placements."@en ;
+<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#source/December%209%20Systems%20Engineering%20review> dct:description "The Atlas consolidated 13 Systems Engineering rows into eight across all six technical steps. Modeling, tool selection, separate verification and validation judgments, release governance, and sustainment and retirement are represented in the revised performance criteria. The other six domains retain their December 8 competency wording and flywheel placements. The follow-up review clarified the design handoff to integration and the decisions that operating evidence can reopen."@en ;
     dct:title "December 9 Systems Engineering review"@en .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#source/competencies-1208.xlsx> dct:description "The December 8 Summary worksheet supplied the original 45 competency rows. The Atlas shortened the title in Summary row 8 to “Monitor performance” and consolidated Systems Engineering on December 9. Source row numbers trace retained wording to the workbook."@en ;
@@ -2056,12 +2076,13 @@ le:supportsCompetency a owl:ObjectProperty ;
     le:statement "Trace a system requirement from stakeholder need to acceptance evidence."@en .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-044-onet-p1> a le:PerformanceStatement ;
-    rdfs:label "Trade study with a separate tool selection rationale"@en ;
-    le:criteria "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Record separately why each selected tool fits the target capability, learner needs, and local delivery constraints."@en ;
-    le:demonstratedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2> ;
-    le:exampleEvidence "Trade study with a separate tool selection rationale"@en ;
+    rdfs:label "Trade study with tool rationale and system sketch"@en ;
+    le:criteria "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Record separately why each selected tool fits the target capability, learner needs, and local delivery constraints. Sketch the selected design’s main components, dependencies, and handoffs so component owners can plan integration."@en ;
+    le:demonstratedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> ;
+    le:exampleEvidence "Trade study with tool rationale and system sketch"@en ;
     le:informedByTask <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#onet-task/20735> ;
-    le:mappingBasis "Testing alternative designs for feasibility and operating effects informs the trade study. The Atlas adds learner outcomes, lifecycle trade-offs, and a separate justification for selected tools."@en ;
+    le:mappingBasis "Testing alternative designs for feasibility and operating effects informs the trade study. The Atlas adds learner outcomes, lifecycle trade-offs, and a separate justification for selected tools. The system sketch is Atlas evidence for the handoff to integration."@en ;
     le:mappingFit "Adapted" ;
     le:partOfCompetency <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-044> ;
     le:statement "Compare feasible system designs with specialists and recommend an alternative."@en .
@@ -2269,13 +2290,14 @@ le:supportsCompetency a owl:ObjectProperty ;
     rdfs:label "Rollout and lifecycle transition record"@en ;
     le:carriesResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
-    le:criteria "Record release and rollback authority, readiness and handover evidence, and who will operate and support the system. Document material changes to the configuration and their effects, with continuity and retirement arrangements agreed with operational owners."@en ;
-    le:demonstratedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
+    le:criteria "Record release and rollback authority, readiness and handover evidence, and who will operate and support the system. Document material changes to the configuration and their effects, with continuity and retirement arrangements agreed with operational owners. When evidence from use exposes a problem, record which requirement, design choice, or readiness check to revisit and why."@en ;
+    le:demonstratedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:exampleEvidence "Rollout and lifecycle transition record"@en ;
     le:informedByTask <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#onet-task/5318> ;
-    le:mappingBasis "Coordinating implementation with staff and vendors informs rollout and handover. The Atlas adds release governance, configuration records, continuity, and retirement for learning systems."@en ;
+    le:mappingBasis "Coordinating implementation with staff and vendors informs rollout and handover. The Atlas adds release governance, configuration records, continuity, and retirement for learning systems. Tracing operational evidence back to an earlier decision is part of the Atlas lifecycle."@en ;
     le:mappingFit "Adapted" ;
     le:partOfCompetency <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-087> ;
     le:statement "Coordinate implementation and later changes with delivery, technical, and operational owners."@en .
@@ -4104,78 +4126,6 @@ le:CyclePlacement a owl:Class ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-034>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-086> .
 
-<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-086> a skos:Concept,
-        le:Competency ;
-    rdfs:label "Coordinate system integration"@en ;
-    dct:identifier "le-086" ;
-    skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s34> ;
-    skos:inScheme le:scheme ;
-    skos:prefLabel "Coordinate system integration"@en ;
-    le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
-    le:consultsReference <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/acm-cs2023>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/incose-competency-2>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/nasa-hsi-2021>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/sfia9> ;
-    le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/delivery>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/systems>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
-    le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-086-stage-3>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-086-stage-4> ;
-    le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-086-onet-p1> ;
-    le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d009> ;
-    le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s34> ;
-    le:ownership "The learning engineer coordinates end-to-end exchanges and resolution with technical and delivery owners. Specialists implement the connections they own."@en ;
-    le:placementRationale "Integration evidence shows that meaningful information reaches the person or system responsible for the next action."@en ;
-    le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> ;
-    le:requiredKnowledge "Handoff ownership, failure, and issue resolution"@en,
-        "Integration sequencing"@en,
-        "Interface contracts and data meaning"@en ;
-    le:reviewId "R45" ;
-    le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
-    le:statement "Coordinate with component owners to make information and handoffs work across the learning system."@en ;
-    le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-031>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-082> ;
-    le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-047>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-087> .
-
-<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-044> a skos:Concept,
-        le:Competency ;
-    rdfs:label "Evaluate system alternatives"@en ;
-    dct:identifier "le-044" ;
-    skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s34> ;
-    skos:inScheme le:scheme ;
-    skos:prefLabel "Evaluate system alternatives"@en ;
-    le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2> ;
-    le:consultsReference <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/incose-competency-2> ;
-    le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/accessibility>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/delivery>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/operations>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/systems>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
-    le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-044-stage-1>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-044-stage-2> ;
-    le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-044-onet-p1> ;
-    le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d009> ;
-    le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s34> ;
-    le:ownership "The learning engineer interprets trade-offs with specialists who assess technical feasibility and operational cost."@en ;
-    le:placementRationale "The comparison justifies a feasible system design against requirements and lifecycle constraints."@en ;
-    le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2> ;
-    le:requiredKnowledge "Feasibility, risk, and constraints"@en,
-        "Lifecycle consequences"@en,
-        "Target learner capability and delivery constraints"@en,
-        "Tool fit, accessibility, and interoperability"@en,
-        "Trade studies and decision criteria"@en ;
-    le:reviewId "R36" ;
-    le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1> ;
-    le:statement "Compare feasible system designs with specialists to justify a choice against requirements and constraints."@en ;
-    le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-035>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-051>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-072>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-085>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-093> .
-
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-087> a skos:Concept,
         le:Competency ;
     rdfs:label "Coordinate system implementation"@en ;
@@ -4183,7 +4133,8 @@ le:CyclePlacement a owl:Class ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s19> ;
     skos:inScheme le:scheme ;
     skos:prefLabel "Coordinate system implementation"@en ;
-    le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
+    le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:consultsReference <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/incose-competency-2>,
@@ -4196,6 +4147,7 @@ le:CyclePlacement a owl:Class ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-087-responsibility-lead>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-087-responsibility-responsible>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-087-stage-1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-087-stage-2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-087-stage-4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-087-stage-5> ;
@@ -4203,7 +4155,7 @@ le:CyclePlacement a owl:Class ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d009> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s19> ;
     le:ownership "The learning engineer coordinates rollout, handover, and later changes with delivery, technical, and operational owners, who authorize releases and own ongoing support."@en ;
-    le:placementRationale "An agreed rollout and handover put the integrated system or an approved change into use."@en ;
+    le:placementRationale "Coordinate rollout and later changes with operational owners, using evidence from operation to identify which earlier decision or check to revisit."@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:requiredKnowledge "Configuration and change impact"@en,
         "Learning delivery conditions and support responsibilities"@en,
@@ -4217,7 +4169,8 @@ le:CyclePlacement a owl:Class ;
     le:reviewId "R46" ;
     le:secondaryResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
-    le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
+    le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:statement "Coordinate the rollout of the learning system and later changes with the people who operate and support it."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-005>,
@@ -4285,6 +4238,83 @@ le:CyclePlacement a owl:Class ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-043>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-044>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-047> .
+
+<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-086> a skos:Concept,
+        le:Competency ;
+    rdfs:label "Coordinate system integration"@en ;
+    dct:identifier "le-086" ;
+    skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s34> ;
+    skos:inScheme le:scheme ;
+    skos:prefLabel "Coordinate system integration"@en ;
+    le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
+    le:consultsReference <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/acm-cs2023>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/incose-competency-2>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/nasa-hsi-2021>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/sfia9> ;
+    le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/delivery>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/systems>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
+    le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-086-stage-3>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-086-stage-4> ;
+    le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-086-onet-p1> ;
+    le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d009> ;
+    le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s34> ;
+    le:ownership "The learning engineer coordinates end-to-end exchanges and resolution with technical and delivery owners. Specialists implement the connections they own."@en ;
+    le:placementRationale "Integration evidence shows that meaningful information reaches the person or system responsible for the next action."@en ;
+    le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> ;
+    le:requiredKnowledge "Handoff ownership, failure, and issue resolution"@en,
+        "Integration sequencing"@en,
+        "Interface contracts and data meaning"@en ;
+    le:reviewId "R45" ;
+    le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
+    le:statement "Coordinate with component owners to make information and handoffs work across the learning system."@en ;
+    le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-031>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-044>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-082> ;
+    le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-047>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-087> .
+
+<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-044> a skos:Concept,
+        le:Competency ;
+    rdfs:label "Evaluate system alternatives"@en ;
+    dct:identifier "le-044" ;
+    skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s34> ;
+    skos:inScheme le:scheme ;
+    skos:prefLabel "Evaluate system alternatives"@en ;
+    le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> ;
+    le:consultsReference <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/incose-competency-2> ;
+    le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/accessibility>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/delivery>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/operations>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/systems>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
+    le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-044-stage-1>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-044-stage-2>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-044-stage-3> ;
+    le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-044-onet-p1> ;
+    le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d009> ;
+    le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s34> ;
+    le:ownership "The learning engineer interprets trade-offs with specialists who assess technical feasibility and operational cost."@en ;
+    le:placementRationale "The comparison justifies a feasible system design against requirements and lifecycle constraints."@en ;
+    le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2> ;
+    le:requiredKnowledge "Feasibility, risk, and constraints"@en,
+        "Lifecycle consequences"@en,
+        "Target learner capability and delivery constraints"@en,
+        "Tool fit, accessibility, and interoperability"@en,
+        "Trade studies and decision criteria"@en ;
+    le:reviewId "R36" ;
+    le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> ;
+    le:statement "Compare feasible system designs with specialists to justify a choice against requirements and constraints."@en ;
+    le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-035>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-051>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-072>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-085>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-093> ;
+    le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-086> .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d003> a skos:Concept,
         le:Domain ;
@@ -4458,13 +4488,6 @@ le:FrameworkReference a owl:Class ;
     dct:description "An agreed problem frame with a boundary, sponsor, accountable lead, and assumptions to test."@en ;
     dct:source le:cycleSource .
 
-<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> a le:CyclePlacement,
-        le:CycleStep,
-        le:FlywheelStage ;
-    rdfs:label "Connect and Instrument"@en ;
-    dct:description "Connected elements with defined responsibilities and interfaces, plus an instrumentation and data-quality plan."@en ;
-    dct:source le:cycleSource .
-
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> a le:ContinuingResponsibility,
         le:CyclePlacement ;
     rdfs:label "Lead the Team and the Change"@en ;
@@ -4476,6 +4499,13 @@ le:FrameworkReference a owl:Class ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> .
+
+<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> a le:CyclePlacement,
+        le:CycleStep,
+        le:FlywheelStage ;
+    rdfs:label "Connect and Instrument"@en ;
+    dct:description "Connected elements with defined responsibilities and interfaces, plus an instrumentation and data-quality plan."@en ;
+    dct:source le:cycleSource .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#source/onet-30.1> a le:OccupationalDataset ;
     rdfs:label "O*NET Database 30.1"@en ;
@@ -4490,13 +4520,6 @@ le:OccupationalTask a owl:Class ;
 le:PerformanceStatement a owl:Class ;
     rdfs:label "Performance statement"@en .
 
-<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1> a le:CyclePlacement,
-        le:CycleStep,
-        le:FlywheelStage ;
-    rdfs:label "Define Capability and Requirements"@en ;
-    dct:description "Prioritized requirements linked to needs, owners, acceptance criteria, planned checks, and evidence of intended capability."@en ;
-    dct:source le:cycleSource .
-
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> a le:ContinuingResponsibility,
         le:CyclePlacement ;
     rdfs:label "Be Responsible by Design"@en ;
@@ -4509,18 +4532,25 @@ le:PerformanceStatement a owl:Class ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> .
 
+<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1> a le:CyclePlacement,
+        le:CycleStep,
+        le:FlywheelStage ;
+    rdfs:label "Define Capability and Requirements"@en ;
+    dct:description "Prioritized requirements linked to needs, owners, acceptance criteria, planned checks, and evidence of intended capability."@en ;
+    dct:source le:cycleSource .
+
 le:supports a owl:ObjectProperty ;
     rdfs:label "supports"@en ;
     rdfs:domain le:Competency ;
     rdfs:range le:Competency ;
     owl:inverseOf le:supportedBy .
 
+le:Competency a owl:Class ;
+    rdfs:label "Competency"@en .
+
 le:ScopedConnection a owl:Class ;
     rdfs:label "Scoped competency connection"@en ;
     rdfs:subClassOf rdf:Statement .
-
-le:Competency a owl:Class ;
-    rdfs:label "Competency"@en .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2> a le:CyclePlacement,
         le:CycleStep,
