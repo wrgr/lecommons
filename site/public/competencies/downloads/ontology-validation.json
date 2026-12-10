@@ -1,22 +1,22 @@
 {
   "counts": {
     "domains": 7,
-    "subdomains": 20,
-    "competencies": 40,
-    "performanceStatements": 40,
+    "subdomains": 19,
+    "competencies": 42,
+    "performanceStatements": 39,
     "cycleSteps": 6,
     "continuingResponsibilities": 2,
     "cycleMappings": 112,
-    "scopedConnections": 63,
+    "scopedConnections": 57,
     "specialistRoles": 17,
     "frameworkReferences": 18,
-    "onetTasks": 40,
-    "onetOccupations": 20,
+    "onetTasks": 39,
+    "onetOccupations": 19,
     "specialistReferenceLinks": 32,
-    "performanceStepMappings": 78,
+    "performanceStepMappings": 76,
     "performanceResponsibilityMappings": 20
   },
-  "triples": 4129,
+  "triples": 4059,
   "shaclConforms": true,
   "isomorphicSerializations": true,
   "allLocalReferencesResolve": true,
@@ -24,7 +24,7 @@
   "connectionsByType": {
     "overlap": 1,
     "prerequisite": 1,
-    "support": 61
+    "support": 55
   },
   "validationScope": "Syntax, structure, graph parity, placement integrity and annotated relationship direction."
 }

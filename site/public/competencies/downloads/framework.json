@@ -1,9 +1,9 @@
 {
   "title": "Learning Engineering Atlas",
-  "version": "2026-12-09.matrix40.1",
-  "reviewDate": "2026-12-09",
-  "date": "2026-12-09",
-  "status": "Systems Engineering was consolidated into eight competencies. The framework has 40 competencies with O*NET 30.1 task comparisons and Atlas performance criteria.",
+  "version": "2026-12-10.matrix42.1",
+  "reviewDate": "2026-12-10",
+  "date": "2026-12-10",
+  "status": "42 competencies from the December 10 workbook. Proposed inputs, outputs and handoffs are available in the Flow view.",
   "baseline": {
     "workbook": "downloads/core-competency-matrix.xlsx"
   },
@@ -86,14 +86,8 @@
     {
       "id": "s21",
       "domain": "d003",
-      "name": "Design",
-      "description": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design."
-    },
-    {
-      "id": "s35",
-      "domain": "d003",
-      "name": "Development",
-      "description": "create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
+      "name": "Design & Development",
+      "description": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
     },
     {
       "id": "s22",
@@ -141,7 +135,7 @@
       "id": "s13",
       "domain": "d006",
       "name": "Interdisciplinary Work",
-      "description": "Exchanging information clearly and purposefully with diverse audiences, translating between technical and non-technical worlds, and building constructive working relationships within and across multidisciplinary teams, including resolving conflict constructively.\n\nReasoning rigorously about problems and choices, staying solutions-oriented, and adapting as situations change."
+      "description": "Exchanging information clearly and purposefully with diverse audiences, translating between technical and non-technical worlds, and building constructive working relationships within and across multidisciplinary teams, including resolving conflict constructively."
     },
     {
       "id": "s32",
@@ -164,8 +158,8 @@
     {
       "id": "s34",
       "domain": "d009",
-      "name": "System Design and Integration",
-      "description": "Compare feasible designs and coordinate connections so components and handoffs work together."
+      "name": "System Implementation",
+      "description": "Coordinate development and integration so the learning solution fits the overall system."
     },
     {
       "id": "s19",
@@ -340,7 +334,7 @@
       "subdomain": "System Capabilities and Decision Authority",
       "subdomainDescription": "Judging where, when and how much AI belongs in an educational activity or workflow, and how responsibilities are shared between people and AI.",
       "label": "Allocate work and decision authority",
-      "statement": "Specify machine agency by considering human and machine capabilities and consequences for learners.",
+      "statement": "Specify what work a system may do independently and which decisions people must retain, taking account of what each can reliably do and the consequences for learners.",
       "ownership": "The learning engineer specifies the proposed division of work with people accountable for consequential decisions.",
       "requiredKnowledge": [
         "Task decomposition",
@@ -413,8 +407,7 @@
           "note": "Consequences for learners shape which decisions a person must retain."
         }
       ],
-      "sourceRow": 6,
-      "sourceSubdomainDescription": "Judging where, when and how much AI belongs in an educational activity or workflow, and how responsibilities are shared between people and AI."
+      "sourceRow": 6
     },
     {
       "id": "le-082",
@@ -573,7 +566,7 @@
         }
       ],
       "sourceRow": 8,
-      "sourceSubdomainDescription": "Communicating clearly with AI tools and making sense of what they communicate back. It covers expressing intent and context, refining outputs through dialogue, interpreting what AI systems report about their reasoning and status, and building AI into everyday professional practice.z\n\nCritically assessing AI outputs, insights and media before they shape learning materials, research findings, analyses or decisions. It covers verifying accuracy, appraising quality and pedagogical fit, questioning how AI reached its conclusions, and judging the provenance of content."
+      "sourceSubdomainDescription": "Monitor performance"
     },
     {
       "id": "le-088",
@@ -642,11 +635,11 @@
       "domainLabel": "AI / Human Machine Teaming",
       "subdomainId": "s26",
       "subdomain": "Intervention",
-      "label": "Risk management",
+      "label": "Human machine teaming risk management",
       "statement": "Identify performance against known risks and emergent opportunities for unexpected consequences.",
       "sourceRow": 9,
-      "sourceSubdomainDescription": "Ensure that system performance is effectively balancing human and machine effort and effectively managing risk",
-      "subdomainDescription": "Ensure that system performance is effectively balancing human and machine effort and effectively managing risk"
+      "subdomainDescription": "Ensure that system performance is effectively balancing human and machine effort and effectively managing risk",
+      "sourceSubdomainDescription": "Risk management"
     },
     {
       "id": "le-089",
@@ -701,9 +694,51 @@
       "subdomain": "Intervention",
       "label": "Adaptation",
       "statement": "Adjust the roles and responsibilities within the system by recalibrating agency and coordination approach.",
+      "sourceRow": 10,
+      "subdomainDescription": "Ensure that system performance is effectively balancing human and machine effort and effectively managing risk",
+      "sourceSubdomainDescription": "Adaptation"
+    },
+    {
+      "id": "le-097",
+      "reviewId": "R56",
+      "domain": "d002",
+      "subdomainId": "s03",
+      "ownership": "The learning engineer agrees on measurable success criteria and an assessment approach with measurement specialists.",
+      "requiredKnowledge": [
+        "Validity",
+        "Assessment design"
+      ],
+      "specialistIds": [
+        "measurement",
+        "analytics"
+      ],
+      "referenceIds": [],
+      "placementRationale": "The learning engineer agrees on measurable success criteria and an assessment approach with measurement specialists.",
+      "primaryNote": "The learning engineer agrees on measurable success criteria and an assessment approach with measurement specialists.",
+      "primary": {
+        "kind": "step",
+        "id": 1
+      },
+      "stages": [
+        1
+      ],
+      "responsibilities": [],
+      "stagePlacements": [
+        {
+          "id": 1,
+          "role": "primary",
+          "note": "The learning engineer agrees on measurable success criteria and an assessment approach with measurement specialists."
+        }
+      ],
+      "responsibilityPlacements": [],
+      "performanceStatements": [],
+      "label": "Defining learning solution success evidence",
+      "statement": "Identify measurable criteria and assessment approach for the learning challenge and system.",
       "sourceRow": 11,
-      "sourceSubdomainDescription": "Ensure that system performance is effectively balancing human and machine effort and effectively managing risk",
-      "subdomainDescription": "Ensure that system performance is effectively balancing human and machine effort and effectively managing risk"
+      "sourceSubdomainDescription": "frame the question data will answer and provides information about the solution: what progress or impact looks like, what is to be measured, and which metrics matter.\n\nCovers what a learning engineering team needs to understand about how data is collected, prepared, and brought together for analysis. Learning happens across many places: multiple platforms and applications, in-person sessions, mentoring, and on-the-job activity, so data often comes from several systems and methods. Data scientists and technical specialists collect, validate, clean, and integrate the data. Team members and the learning engineer understand the process, how quality is maintained, and what they must provide or decide, and contribute as their roles require. Detailed ethics practices are covered in the Ethics sub-domain.",
+      "domainLabel": "Data and Analytics",
+      "subdomain": "Data Measurement and Collection",
+      "subdomainDescription": "frame the question data will answer and provides information about the solution: what progress or impact looks like, what is to be measured, and which metrics matter.\n\nCovers what a learning engineering team needs to understand about how data is collected, prepared, and brought together for analysis. Learning happens across many places: multiple platforms and applications, in-person sessions, mentoring, and on-the-job activity, so data often comes from several systems and methods. Data scientists and technical specialists collect, validate, clean, and integrate the data. Team members and the learning engineer understand the process, how quality is maintained, and what they must provide or decide, and contribute as their roles require. Detailed ethics practices are covered in the Ethics sub-domain."
     },
     {
       "id": "le-007",
@@ -713,8 +748,8 @@
       "subdomainId": "s03",
       "subdomain": "Data Measurement and Collection",
       "subdomainDescription": "frame the question data will answer and provides information about the solution: what progress or impact looks like, what is to be measured, and which metrics matter.\n\nCovers what a learning engineering team needs to understand about how data is collected, prepared, and brought together for analysis. Learning happens across many places: multiple platforms and applications, in-person sessions, mentoring, and on-the-job activity, so data often comes from several systems and methods. Data scientists and technical specialists collect, validate, clean, and integrate the data. Team members and the learning engineer understand the process, how quality is maintained, and what they must provide or decide, and contribute as their roles require. Detailed ethics practices are covered in the Ethics sub-domain.",
-      "label": "Frame the question and instrument data",
-      "statement": "Frame the question that data should answer, identify the data sources across learning environments, which data elements the metrics need, what already exists and where new instrumentation is required to demonstrate progress or impact of the learning solution.",
+      "label": "Identity and instrument data",
+      "statement": "Identify which data sources are available and what instrumentation is required to monitor and measure the learning solution.",
       "ownership": "The learning engineer frames the learning decision and agrees on interpretable measures with analytics specialists.",
       "requiredKnowledge": [
         "Decision questions and constructs",
@@ -780,7 +815,7 @@
       ],
       "responsibilityPlacements": [],
       "sourceRow": 12,
-      "sourceSubdomainDescription": "frame the question data will answer and provides information about the solution: what progress or impact looks like, what is to be measured, and which metrics matter. \n\nCovers what a learning engineering team needs to understand about how data is collected, prepared, and brought together for analysis. Learning happens across many places: multiple platforms and applications, in-person sessions, mentoring, and on-the-job activity, so data often comes from several systems and methods. Data scientists and technical specialists collect, validate, clean, and integrate the data. Team members and the learning engineer understand the process, how quality is maintained, and what they must provide or decide, and contribute as their roles require. Detailed ethics practices are covered in the Ethics sub-domain."
+      "sourceSubdomainDescription": "frame the question data will answer and provides information about the solution: what progress or impact looks like, what is to be measured, and which metrics matter.\n\nCovers what a learning engineering team needs to understand about how data is collected, prepared, and brought together for analysis. Learning happens across many places: multiple platforms and applications, in-person sessions, mentoring, and on-the-job activity, so data often comes from several systems and methods. Data scientists and technical specialists collect, validate, clean, and integrate the data. Team members and the learning engineer understand the process, how quality is maintained, and what they must provide or decide, and contribute as their roles require. Detailed ethics practices are covered in the Ethics sub-domain."
     },
     {
       "id": "le-068",
@@ -791,7 +826,7 @@
       "subdomain": "Data Measurement and Collection",
       "subdomainDescription": "frame the question data will answer and provides information about the solution: what progress or impact looks like, what is to be measured, and which metrics matter.\n\nCovers what a learning engineering team needs to understand about how data is collected, prepared, and brought together for analysis. Learning happens across many places: multiple platforms and applications, in-person sessions, mentoring, and on-the-job activity, so data often comes from several systems and methods. Data scientists and technical specialists collect, validate, clean, and integrate the data. Team members and the learning engineer understand the process, how quality is maintained, and what they must provide or decide, and contribute as their roles require. Detailed ethics practices are covered in the Ethics sub-domain.",
       "label": "Collect and prepare data",
-      "statement": "Explains how data from multiple platforms and settings is collected , prepared, validated, cleaned,  and combined into a consistent data set using learning technology standards",
+      "statement": "Explain data collection plan to include preparation, storage, processing, and validation, applying learning technology standards as appropriate.",
       "ownership": "Data specialists carry out joins and transformations. The learning engineer judges whether the combined records still represent the learning event of interest.",
       "requiredKnowledge": [
         "Interoperability and semantic alignment",
@@ -853,8 +888,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 13,
-      "sourceSubdomainDescription": "frame the question data will answer and provides information about the solution: what progress or impact looks like, what is to be measured, and which metrics matter. \n\nCovers what a learning engineering team needs to understand about how data is collected, prepared, and brought together for analysis. Learning happens across many places: multiple platforms and applications, in-person sessions, mentoring, and on-the-job activity, so data often comes from several systems and methods. Data scientists and technical specialists collect, validate, clean, and integrate the data. Team members and the learning engineer understand the process, how quality is maintained, and what they must provide or decide, and contribute as their roles require. Detailed ethics practices are covered in the Ethics sub-domain."
+      "sourceRow": 13
     },
     {
       "id": "le-090",
@@ -914,10 +948,10 @@
       "subdomainId": "s04",
       "subdomain": "Data Interpretation",
       "label": "Explain data analysis",
-      "statement": "Describes in general terms how learning data is analysed, approaches used, what different types of analysis can and cannot show and how they can be used to inform decisions and actions.",
+      "statement": "Validating data analysis approach and methods and how the analysis maps to requirements.",
       "sourceRow": 14,
-      "sourceSubdomainDescription": "Covers how prepared data becomes information, then knowledge, and then action, and how this repeats over time. Data scientists carry out the technical analysis. Learning engineering team members and learning engineers need to understand how analytics are done and what they can and cannot show, interpret the findings in the context of the solution, translate them into knowledge about what is working and what is not, and use that knowledge to make decisions and improve the solution. Data-informed decision-making is an iterative process: each cycle of question, data, analysis, decision, and change raises new questions and informs the next iteration.",
-      "subdomainDescription": "Covers how prepared data becomes information, then knowledge, and then action, and how this repeats over time. Data scientists carry out the technical analysis. Learning engineering team members and learning engineers need to understand how analytics are done and what they can and cannot show, interpret the findings in the context of the solution, translate them into knowledge about what is working and what is not, and use that knowledge to make decisions and improve the solution. Data-informed decision-making is an iterative process: each cycle of question, data, analysis, decision, and change raises new questions and informs the next iteration."
+      "subdomainDescription": "Covers how prepared data becomes information, then knowledge, and then action, and how this repeats over time. Data scientists carry out the technical analysis. Learning engineering team members and learning engineers need to understand how analytics are done and what they can and cannot show, interpret the findings in the context of the solution, translate them into knowledge about what is working and what is not, and use that knowledge to make decisions and improve the solution. Data-informed decision-making is an iterative process: each cycle of question, data, analysis, decision, and change raises new questions and informs the next iteration.",
+      "sourceSubdomainDescription": "Covers how prepared data becomes information, then knowledge, and then action, and how this repeats over time. Data scientists carry out the technical analysis. Learning engineering team members and learning engineers need to understand how analytics are done and what they can and cannot show, interpret the findings in the context of the solution, translate them into knowledge about what is working and what is not, and use that knowledge to make decisions and improve the solution. Data-informed decision-making is an iterative process: each cycle of question, data, analysis, decision, and change raises new questions and informs the next iteration."
     },
     {
       "id": "le-069",
@@ -928,7 +962,7 @@
       "subdomain": "Data Interpretation",
       "subdomainDescription": "Covers how prepared data becomes information, then knowledge, and then action, and how this repeats over time. Data scientists carry out the technical analysis. Learning engineering team members and learning engineers need to understand how analytics are done and what they can and cannot show, interpret the findings in the context of the solution, translate them into knowledge about what is working and what is not, and use that knowledge to make decisions and improve the solution. Data-informed decision-making is an iterative process: each cycle of question, data, analysis, decision, and change raises new questions and informs the next iteration.",
       "label": "Intepret data findings",
-      "statement": "Interprets data findings, including data visualisations, in context to guide  the iterative process of testing, evaluating, and refining the solution.",
+      "statement": "Interpret and contextualize data findings context to guide the iterative process.",
       "ownership": "The learning engineer explains the decision implications with analysts who can account for analytic assumptions and uncertainty.",
       "requiredKnowledge": [
         "Interpretation in context",
@@ -992,8 +1026,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 15,
-      "sourceSubdomainDescription": "Covers how prepared data becomes information, then knowledge, and then action, and how this repeats over time. Data scientists carry out the technical analysis. Learning engineering team members and learning engineers need to understand how analytics are done and what they can and cannot show, interpret the findings in the context of the solution, translate them into knowledge about what is working and what is not, and use that knowledge to make decisions and improve the solution. Data-informed decision-making is an iterative process: each cycle of question, data, analysis, decision, and change raises new questions and informs the next iteration."
+      "sourceRow": 15
     },
     {
       "id": "le-051",
@@ -1001,10 +1034,10 @@
       "domain": "d003",
       "domainLabel": "Design",
       "subdomainId": "s21",
-      "subdomain": "Design",
-      "subdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design.",
+      "subdomain": "Design & Development",
+      "subdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them.",
       "label": "Analyze learner and context",
-      "statement": "Conduct needs, cause and task analysis to analyse target learners and the performance context and environment and define the performance or learning problem or challenge that will shape the design.",
+      "statement": "Conduct needs analysis to understand the learning opportunity and challenges that need to be addressed.",
       "ownership": "The learning engineer interprets the gap with the people who know the work and its setting.",
       "requiredKnowledge": [
         "Performance-gap analysis",
@@ -1065,7 +1098,47 @@
       ],
       "responsibilityPlacements": [],
       "sourceRow": 16,
-      "sourceSubdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design."
+      "sourceSubdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
+    },
+    {
+      "id": "le-098",
+      "reviewId": "R57",
+      "domain": "d003",
+      "subdomainId": "s21",
+      "ownership": "The learning engineer and stakeholders define the intervention and agree on the scope.",
+      "requiredKnowledge": [
+        "Problem framing",
+        "Intervention scoping"
+      ],
+      "specialistIds": [
+        "practice"
+      ],
+      "referenceIds": [],
+      "placementRationale": "The learning engineer and stakeholders define the intervention and agree on the scope.",
+      "primaryNote": "The learning engineer and stakeholders define the intervention and agree on the scope.",
+      "primary": {
+        "kind": "step",
+        "id": 0
+      },
+      "stages": [
+        0
+      ],
+      "responsibilities": [],
+      "stagePlacements": [
+        {
+          "id": 0,
+          "role": "primary",
+          "note": "The learning engineer and stakeholders define the intervention and agree on the scope."
+        }
+      ],
+      "responsibilityPlacements": [],
+      "performanceStatements": [],
+      "label": "Scope the problem",
+      "statement": "Translate the learning challenge into concrete intervention.",
+      "sourceRow": 17,
+      "domainLabel": "Design",
+      "subdomain": "Design & Development",
+      "subdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
     },
     {
       "id": "le-014",
@@ -1073,10 +1146,10 @@
       "domain": "d003",
       "domainLabel": "Design",
       "subdomainId": "s21",
-      "subdomain": "Design",
-      "subdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design.",
-      "label": "Design learning",
-      "statement": "Apply an evidence-based design process grounded in learning sciencess and use learning design principles, including but not limited to human-centered design, inclusive design and human factors, to design learning experiience",
+      "subdomain": "Design & Development",
+      "subdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them.",
+      "label": "Design learning solution",
+      "statement": "Apply design principles and process to design the learning experience, considering requirements and constraints.",
       "ownership": "The learning engineer owns the design and consults learning-science, assessment, or subject specialists when the rationale or assessment requires their depth.",
       "requiredKnowledge": [
         "Learning principles and transfer",
@@ -1141,19 +1214,18 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 17,
-      "sourceSubdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design."
+      "sourceRow": 18
     },
     {
       "id": "le-076",
       "reviewId": "R04",
       "domain": "d003",
       "domainLabel": "Design",
-      "subdomainId": "s35",
-      "subdomain": "Development",
-      "subdomainDescription": "create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them.",
+      "subdomainId": "s21",
+      "subdomain": "Design & Development",
+      "subdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them.",
       "label": "Develop learning solution",
-      "statement": "Develop learning materials and content, applying multimedia, accessible and quality principles, based on design specifications.",
+      "statement": "Develop learning solution and content, applying design principles based on solution requirements.",
       "ownership": "The learning engineer is accountable for the usable build and brings in production and accessibility specialists where needed.",
       "requiredKnowledge": [
         "Design-to-production specifications",
@@ -1216,19 +1288,18 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 18,
-      "sourceSubdomainDescription": "create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
+      "sourceRow": 19
     },
     {
       "id": "le-077",
       "reviewId": "R05",
       "domain": "d003",
       "domainLabel": "Design",
-      "subdomainId": "s35",
-      "subdomain": "Development",
-      "subdomainDescription": "create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them.",
-      "label": "Deliver learning",
-      "statement": "Support implementation of the design",
+      "subdomainId": "s21",
+      "subdomain": "Design & Development",
+      "subdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them.",
+      "label": "Support learners during adoption",
+      "statement": "Support learner community and solution deployment.",
       "ownership": "Delivery owners run implementation. The learning engineer adapts the materials and guidance with them.",
       "requiredKnowledge": [
         "Implementation context",
@@ -1299,8 +1370,7 @@
           "note": "Explicit handoffs and support make it possible for delivery owners to act."
         }
       ],
-      "sourceRow": 19,
-      "sourceSubdomainDescription": "create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
+      "sourceRow": 20
     },
     {
       "id": "le-017",
@@ -1311,7 +1381,7 @@
       "subdomain": "Evaluate and revise",
       "subdomainDescription": "Getting the finished solution delivered and adopted — delivery modality, enabling facilitators, supporting transfer and managing rollout — then judging whether it worked and improving it: planning evaluation up front, measuring outcomes and impact, iterating the design on evidence, and communicating value.",
       "label": "Evaluate and translate findings",
-      "statement": "Evaluate learning outcomes and performance using defined metrics and evidence from delivery and learner performance to translate findings  into informed decisions, recommendations, and actions whether to retain, revise, or discontinue a design.",
+      "statement": "Synthesize evidence about the learning solution to understand quality and performance.",
       "ownership": "The learning engineer owns the design recommendation and follow-up, with appropriate analytic or evaluation expertise.",
       "requiredKnowledge": [
         "Outcome evidence and implementation conditions",
@@ -1374,7 +1444,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 20,
+      "sourceRow": 21,
       "sourceSubdomainDescription": "Getting the finished solution delivered and adopted — delivery modality, enabling facilitators, supporting transfer and managing rollout — then judging whether it worked and improving it: planning evaluation up front, measuring outcomes and impact, iterating the design on evidence, and communicating value."
     },
     {
@@ -1429,9 +1499,8 @@
       "subdomainId": "s22",
       "subdomain": "Evaluate and revise",
       "label": "Iterate & revise",
-      "statement": "Revise and iterate the design based on findings",
-      "sourceRow": 21,
-      "sourceSubdomainDescription": "Getting the finished solution delivered and adopted — delivery modality, enabling facilitators, supporting transfer and managing rollout — then judging whether it worked and improving it: planning evaluation up front, measuring outcomes and impact, iterating the design on evidence, and communicating value.",
+      "statement": "Revise and iterate the design based on design evaluation and problem context.",
+      "sourceRow": 22,
       "subdomainDescription": "Getting the finished solution delivered and adopted — delivery modality, enabling facilitators, supporting transfer and managing rollout — then judging whether it worked and improving it: planning evaluation up front, measuring outcomes and impact, iterating the design on evidence, and communicating value."
     },
     {
@@ -1443,7 +1512,7 @@
       "subdomain": "Learner Rights and Participation",
       "subdomainDescription": "",
       "label": "Protect learner rights in data use",
-      "statement": "Define the purposes and limits of learner data collection and reuse with the people responsible for consent, privacy, and stewardship.",
+      "statement": "Define the purposes and limits of data collection.",
       "ownership": "The learning engineer specifies learning-use needs with consent, privacy, and stewardship owners who determine applicable permissions.",
       "requiredKnowledge": [
         "Learner rights and participation",
@@ -1516,7 +1585,7 @@
           "note": "A data-use record identifies permitted purposes, limits, and who is accountable."
         }
       ],
-      "sourceRow": 22
+      "sourceRow": 23
     },
     {
       "id": "le-022",
@@ -1526,8 +1595,8 @@
       "subdomainId": "s29",
       "subdomain": "Fairness and Ethical Judgment",
       "subdomainDescription": "",
-      "label": "Address inequitable effects",
-      "statement": "Use evidence about who is excluded or disadvantaged to recommend changes to a design, measure, or decision process.",
+      "label": "Address equity and representation in learning solution.",
+      "statement": "Consider diverse user community in system design and to recommend changes to a design, measure, or decision process.",
       "ownership": "The learning engineer recommends a change on the basis of evidence from affected people and relevant specialists.",
       "requiredKnowledge": [
         "Exclusion and representation",
@@ -1607,7 +1676,7 @@
           "note": "The review identifies who is disadvantaged and what should change."
         }
       ],
-      "sourceRow": 23
+      "sourceRow": 24
     },
     {
       "id": "le-071",
@@ -1618,7 +1687,7 @@
       "subdomain": "Fairness and Ethical Judgment",
       "subdomainDescription": "",
       "label": "Justify consequential decisions on ethical grounds",
-      "statement": "Justify a consequential decision by weighing benefits, harms, and obligations in light of affected people's perspectives.",
+      "statement": "Justify decisions by weighing benefits, harms, and obligations to affected learners and users.",
       "ownership": "The learning engineer explains the judgment. Authorized decision owners retain their institutional authority.",
       "requiredKnowledge": [
         "Ethical frameworks",
@@ -1689,7 +1758,7 @@
           "note": "The decision rationale weighs benefits, harms, and obligations in light of affected people's perspectives."
         }
       ],
-      "sourceRow": 24
+      "sourceRow": 25
     },
     {
       "id": "le-019",
@@ -1700,7 +1769,7 @@
       "subdomain": "Data Protection and Accountability",
       "subdomainDescription": "",
       "label": "Safeguard confidential information",
-      "statement": "Work with responsible specialists to protect personal and confidential information wherever it could be exposed or misused.",
+      "statement": "Protect personal and confidential information wherever it could be exposed or misused.",
       "ownership": "The learning engineer identifies uses and exposures. Privacy and security specialists select, implement, and authorize specialist controls with the responsible owners.",
       "requiredKnowledge": [
         "Confidentiality and disclosure",
@@ -1781,7 +1850,7 @@
           "note": "Safeguards protect personal or confidential information at points of exposure."
         }
       ],
-      "sourceRow": 25
+      "sourceRow": 26
     },
     {
       "id": "le-006",
@@ -1791,8 +1860,8 @@
       "subdomainId": "s30",
       "subdomain": "Data Protection and Accountability",
       "subdomainDescription": "",
-      "label": "Define conditions for responsible technology use",
-      "statement": "Agree with policy owners on when a technology may be used for a learning task and what information users may share through it.",
+      "label": "Define conditions for responsible AI and other assistant use",
+      "statement": "Agree with policy owners on when machine or human asssistance may be used to develop a solution and information sharing policies.",
       "ownership": "The learning engineer turns learning-use scenarios into clear operating guidance with the policy owners who authorize them.",
       "requiredKnowledge": [
         "Permitted AI uses",
@@ -1871,7 +1940,7 @@
           "note": "The named policy owner and permitted uses establish accountability for AI use."
         }
       ],
-      "sourceRow": 26
+      "sourceRow": 27
     },
     {
       "id": "le-084",
@@ -1881,8 +1950,8 @@
       "subdomainId": "s30",
       "subdomain": "Data Protection and Accountability",
       "subdomainDescription": "",
-      "label": "Provide a way to challenge decisions",
-      "statement": "Work with decision owners to establish how people can challenge a consequential decision that affects them and seek correction.",
+      "label": "Provide a method to challenge decisions.",
+      "statement": "Work with stakeholders to establish how people can challenge a consequential decision.",
       "ownership": "The learning engineer establishes and checks the route with the owners who can review or correct the decision.",
       "requiredKnowledge": [
         "Decision review and correction",
@@ -1952,7 +2021,7 @@
           "note": "The affected person can find and use the route to reconsideration or correction."
         }
       ],
-      "sourceRow": 27
+      "sourceRow": 28
     },
     {
       "id": "le-025",
@@ -1962,8 +2031,8 @@
       "subdomainId": "s31",
       "subdomain": "Professional Integrity",
       "subdomainDescription": "",
-      "label": "Represent sources and evidence honestly",
-      "statement": "Document the sources and limits of the evidence behind a professional claim so others can check it.",
+      "label": "Communicate sources and evidence honestly",
+      "statement": "Document the sources and limits of the evidence behind a claim so others can check it.",
       "ownership": "The learning engineer owns the accuracy of their claim and seeks subject or evidence expertise when checking disputed sources.",
       "requiredKnowledge": [
         "Attribution and source provenance",
@@ -2036,7 +2105,7 @@
           "note": "Documenting evidence and its limits lets others check a professional claim."
         }
       ],
-      "sourceRow": 28
+      "sourceRow": 29
     },
     {
       "id": "le-078",
@@ -2047,7 +2116,7 @@
       "subdomain": "Foundations of learning",
       "subdomainDescription": "Core concepts, theories, and disciplines of the learning sciences that covers how people learn",
       "label": "Explain core concepts and theories of learning",
-      "statement": "Explain and compare the learning theories and explains the core concepts, theories and schools of thought about how people learn",
+      "statement": "Explain core concepts, theories and schools of thought about how people learn",
       "ownership": "The learning engineer can explain the concepts in use and consults a learning scientist for contested or unfamiliar theories.",
       "requiredKnowledge": [
         "Core learning-science concepts",
@@ -2115,7 +2184,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 29,
+      "sourceRow": 30,
       "sourceSubdomainDescription": "Core concepts, theories, and disciplines of the learning sciences that covers how people learn"
     },
     {
@@ -2127,7 +2196,7 @@
       "subdomain": "Foundations of learning",
       "subdomainDescription": "Core concepts, theories, and disciplines of the learning sciences that covers how people learn",
       "label": "Explain learning processes in context",
-      "statement": "Explain how ilearning processes interact with social, cultural, and environmental conditions to shape learning in a particular setting.",
+      "statement": "Explain how learning processes interact with social, cultural, and environmental conditions to shape learning in a particular setting.",
       "ownership": "The learning engineer explains plausible interactions in context and draws on researchers and people familiar with the setting.",
       "requiredKnowledge": [
         "Cognition, development, and motivation",
@@ -2203,8 +2272,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 30,
-      "sourceSubdomainDescription": "Core concepts, theories, and disciplines of the learning sciences that covers how people learn"
+      "sourceRow": 31
     },
     {
       "id": "le-038",
@@ -2214,8 +2282,8 @@
       "subdomainId": "s12",
       "subdomain": "Evidence to Practice",
       "subdomainDescription": "Moving from evidence to practice: evaluating and synthesizing learning sciences concepts and findings to interpret what the evidence means, then linking theory to practice and making context-appropriate recommendations that apply and adapt the science to learning solution",
-      "label": "Appraise and synthesize existing research",
-      "statement": "Weigh the quality and relevance of theories, research and studies to  adapt into design of  learning solution",
+      "label": "Adapt Research to Practice",
+      "statement": "Apply theories, research and studies to the design of the learning solution.",
       "ownership": "The learning engineer appraises and synthesizes existing findings. Researchers own the design and conduct of original studies.",
       "requiredKnowledge": [
         "Research search and relevance",
@@ -2292,7 +2360,7 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 31,
+      "sourceRow": 32,
       "sourceSubdomainDescription": "Moving from evidence to practice: evaluating and synthesizing learning sciences concepts and findings to interpret what the evidence means, then linking theory to practice and making context-appropriate recommendations that apply and adapt the science to learning solution"
     },
     {
@@ -2302,9 +2370,9 @@
       "domainLabel": "Professional Skills",
       "subdomainId": "s13",
       "subdomain": "Interdisciplinary Work",
-      "subdomainDescription": "Exchanging information clearly and purposefully with diverse audiences, translating between technical and non-technical worlds, and building constructive working relationships within and across multidisciplinary teams, including resolving conflict constructively.\n\nReasoning rigorously about problems and choices, staying solutions-oriented, and adapting as situations change.",
+      "subdomainDescription": "Exchanging information clearly and purposefully with diverse audiences, translating between technical and non-technical worlds, and building constructive working relationships within and across multidisciplinary teams, including resolving conflict constructively.",
       "label": "Communicate across disciplines and audiences",
-      "statement": "Explain technical ideas, findings, and decisions in language and formats the intended audience can use for its task.",
+      "statement": "Explain technical ideas, findings, and decisions in language and formats the intended audience.",
       "ownership": "The learning engineer adapts the explanation to its intended audience and checks whether it can be used for the task.",
       "requiredKnowledge": [
         "Audience and task analysis",
@@ -2376,7 +2444,7 @@
           "note": "A usable explanation helps people across disciplines act on the shared work."
         }
       ],
-      "sourceRow": 32,
+      "sourceRow": 33,
       "sourceSubdomainDescription": "Exchanging information clearly and purposefully with diverse audiences, translating between technical and non-technical worlds, and building constructive working relationships within and across multidisciplinary teams, including resolving conflict constructively."
     },
     {
@@ -2386,9 +2454,9 @@
       "domainLabel": "Professional Skills",
       "subdomainId": "s13",
       "subdomain": "Interdisciplinary Work",
-      "subdomainDescription": "Exchanging information clearly and purposefully with diverse audiences, translating between technical and non-technical worlds, and building constructive working relationships within and across multidisciplinary teams, including resolving conflict constructively.\n\nReasoning rigorously about problems and choices, staying solutions-oriented, and adapting as situations change.",
+      "subdomainDescription": "Exchanging information clearly and purposefully with diverse audiences, translating between technical and non-technical worlds, and building constructive working relationships within and across multidisciplinary teams, including resolving conflict constructively.",
       "label": "Coordination and Collaboration",
-      "statement": "Build constructive working relationships and works effectively with multidisciplinary teams toward common goals, respect for specialist expertise, coordinating hand-offs, reaching shared decisions and addressing  revisiting when conditiions change.",
+      "statement": "Develop and maintain constructive working relationships within multidisciplinary teams.",
       "ownership": "The learning engineer coordinates contributions. Each specialist owns the technical or professional judgment assigned to them.",
       "requiredKnowledge": [
         "Interdisciplinary roles",
@@ -2465,8 +2533,7 @@
           "note": "The shared goal and documented dependencies let specialists coordinate their contributions."
         }
       ],
-      "sourceRow": 33,
-      "sourceSubdomainDescription": "Exchanging information clearly and purposefully with diverse audiences, translating between technical and non-technical worlds, and building constructive working relationships within and across multidisciplinary teams, including resolving conflict constructively."
+      "sourceRow": 34
     },
     {
       "id": "le-072",
@@ -2475,9 +2542,9 @@
       "domainLabel": "Professional Skills",
       "subdomainId": "s13",
       "subdomain": "Interdisciplinary Work",
-      "subdomainDescription": "Exchanging information clearly and purposefully with diverse audiences, translating between technical and non-technical worlds, and building constructive working relationships within and across multidisciplinary teams, including resolving conflict constructively.\n\nReasoning rigorously about problems and choices, staying solutions-oriented, and adapting as situations change.",
-      "label": "Critical Thinking, Decision-Making and Problem-Solving",
-      "statement": "Take an adaptive, collaborative and rigorous approach to decisions, using evidence and sound judgment, and approaches problems constructively, defining the real problem and focusing on solutions rather than blame.",
+      "subdomainDescription": "Exchanging information clearly and purposefully with diverse audiences, translating between technical and non-technical worlds, and building constructive working relationships within and across multidisciplinary teams, including resolving conflict constructively.",
+      "label": "Critical Thinking",
+      "statement": "Take an adaptive, collaborative and rigorous approach to decision-making and problem solving.",
       "ownership": "The learning engineer facilitates informed collective decisions and records when to reconsider them.",
       "requiredKnowledge": [
         "Decision alternatives and criteria",
@@ -2555,7 +2622,7 @@
           "note": "Shared decisions and review conditions help disciplines act together."
         }
       ],
-      "sourceRow": 34,
+      "sourceRow": 35,
       "sourceSubdomainDescription": "Reasoning rigorously about problems and choices, staying solutions-oriented, and adapting as situations change."
     },
     {
@@ -2567,7 +2634,7 @@
       "subdomain": "Strategy and Change",
       "subdomainDescription": "Guiding, influencing and empowering people and work toward shared goals with integrity whether or not one holds formal authority; engaging stakeholders and managing expectations and buy-in; leading change; and connecting learning work to organizational strategy and value.",
       "label": "Lead adoption of changes in practice",
-      "statement": "Lead change as a deliberate practice and develops the capability of Organize the support people need to adopt and sustain a change in practice.",
+      "statement": "Lead change as a deliberate practice and develops the capability of people to adopt and sustain a change in practice.",
       "ownership": "The learning engineer organizes adoption support with people who own delivery and the change in practice.",
       "requiredKnowledge": [
         "Change adoption",
@@ -2639,7 +2706,7 @@
           "note": "The support plan identifies who needs help to adopt and sustain a change in practice."
         }
       ],
-      "sourceRow": 35,
+      "sourceRow": 36,
       "sourceSubdomainDescription": "Guiding, influencing and empowering people and work toward shared goals with integrity whether or not one holds formal authority; engaging stakeholders and managing expectations and buy-in; leading change; and connecting learning work to organizational strategy and value."
     },
     {
@@ -2650,8 +2717,8 @@
       "subdomainId": "s32",
       "subdomain": "Strategy and Change",
       "subdomainDescription": "Guiding, influencing and empowering people and work toward shared goals with integrity whether or not one holds formal authority; engaging stakeholders and managing expectations and buy-in; leading change; and connecting learning work to organizational strategy and value.",
-      "label": "Align learning priorities with organizational goals",
-      "statement": "Engage with stakeholders to show how a proposed learning investment solution supports learner outcomes, ties organizational priorities and supports business case for investment.",
+      "label": "Align learning priorities with stakeholder goals",
+      "statement": "Engage with stakeholders to show how a proposed learning solution ties to organizational priorities.",
       "ownership": "The learning engineer explains the investment rationale. Sponsors authorize funding and resource commitments.",
       "requiredKnowledge": [
         "Stakeholder priorities",
@@ -2723,8 +2790,7 @@
           "note": "Stakeholder agreement on value enables a defensible investment decision."
         }
       ],
-      "sourceRow": 36,
-      "sourceSubdomainDescription": "Guiding, influencing and empowering people and work toward shared goals with integrity whether or not one holds formal authority; engaging stakeholders and managing expectations and buy-in; leading change; and connecting learning work to organizational strategy and value."
+      "sourceRow": 37
     },
     {
       "id": "le-037",
@@ -2735,7 +2801,7 @@
       "subdomain": "Professional Practice and Contribution",
       "subdomainDescription": "Continuously learning to keep every competency current as tools, evidence and regulations change, and contributing to the knowledge and standards of the profession.",
       "label": "Keep professional practice current",
-      "statement": "Update professional practice in response to changes in evidence, tools, risks, or obligations.regulations   and contributes to the knowledge and standards of the profession.",
+      "statement": "Participate in the professional learning engineering community to remain current and to share best practices and to give back.",
       "ownership": "The learning engineer owns their own practice update and consults the expertise relevant to the change.",
       "requiredKnowledge": [
         "Reflective practice",
@@ -2802,7 +2868,7 @@
           "note": "Maintaining current professional practice supports credible leadership through a change."
         }
       ],
-      "sourceRow": 37,
+      "sourceRow": 38,
       "sourceSubdomainDescription": "Continuously learning to keep every competency current as tools, evidence and regulations change, and contributing to the knowledge and standards of the profession."
     },
     {
@@ -2883,7 +2949,9 @@
       "subdomain": "System Framing and Requirements",
       "label": "Apply systems thinking",
       "statement": "Explain how the people, processes, and components of a learning system interact and how a change could affect them.",
-      "subdomainDescription": "Understand the problem and system, define the learner capability, and trace needs to testable requirements."
+      "subdomainDescription": "Understand the problem and system, define the learner capability, and trace needs to testable requirements.",
+      "sourceRow": 39,
+      "sourceSubdomainDescription": "Apply systems thinking"
     },
     {
       "id": "le-085",
@@ -2962,7 +3030,8 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 39
+      "sourceRow": 40,
+      "sourceSubdomainDescription": "Define the target learner capability"
     },
     {
       "id": "le-043",
@@ -2973,7 +3042,7 @@
       "subdomain": "System Framing and Requirements",
       "subdomainDescription": "Understand the problem and system, define the learner capability, and trace needs to testable requirements.",
       "label": "Define and trace system requirements",
-      "statement": "Translate learner and stakeholder needs into testable requirements linked to design decisions and acceptance evidence.",
+      "statement": "Translate learner and stakeholder needs into testable requirements linked to design decisions and acceptance criteria.",
       "ownership": "The learning engineer translates learning and stakeholder needs into traceable requirements with the affected disciplines.",
       "requiredKnowledge": [
         "Requirements elicitation",
@@ -3034,89 +3103,52 @@
           "note": "Traces identify which tests support acceptance of a specified requirement."
         }
       ],
-      "responsibilityPlacements": []
+      "responsibilityPlacements": [],
+      "sourceRow": 41,
+      "sourceSubdomainDescription": "Define and trace system requirements"
     },
     {
-      "id": "le-044",
-      "reviewId": "R36",
+      "id": "le-099",
+      "reviewId": "R58",
       "domain": "d009",
-      "domainLabel": "Systems Engineering",
       "subdomainId": "s34",
-      "subdomain": "System Design and Integration",
-      "subdomainDescription": "Compare feasible designs and coordinate connections so components and handoffs work together.",
-      "label": "Evaluate alternative system designs",
-      "statement": "Compare feasible system designs with specialists to justify a choice against requirements and constraints.",
-      "ownership": "The learning engineer interprets trade-offs with specialists who assess technical feasibility and operational cost.",
+      "ownership": "The learning engineer coordinates design and development activities and tracks dependencies and decisions.",
       "requiredKnowledge": [
-        "Trade studies and decision criteria",
-        "Feasibility, risk, and constraints",
-        "Lifecycle consequences",
-        "Target learner capability and delivery constraints",
-        "Tool fit, accessibility, and interoperability"
+        "Development planning",
+        "Requirements traceability",
+        "Team coordination"
       ],
       "specialistIds": [
         "systems",
         "technology",
-        "operations",
-        "delivery",
-        "accessibility"
+        "delivery"
       ],
-      "referenceIds": [
-        "incose-competency-2"
-      ],
-      "placementRationale": "The comparison justifies a feasible system design against requirements and lifecycle constraints.",
-      "primaryNote": "The comparison justifies a feasible system design against requirements and lifecycle constraints.",
-      "performanceStatements": [
-        {
-          "id": "le-044-onet-p1",
-          "label": "Trade study with tool rationale and system sketch",
-          "statement": "Compare feasible system designs with specialists and recommend an alternative.",
-          "criteria": [
-            "Compare viable designs against the target capability, learner needs, usability, cost, risk, and lifecycle constraints. Justify how the selected system architecture and tools support the target learner capability, learner needs, and delivery constraints. Sketch the selected design’s main components, dependencies, and handoffs so component owners can plan integration."
-          ],
-          "parent": "le-044",
-          "cycleSteps": [
-            2,
-            3
-          ],
-          "responsibilities": [],
-          "evidence": "Trade study with tool rationale and system sketch",
-          "taskId": "20735",
-          "fit": "Adapted",
-          "mappingBasis": "Testing alternative designs for feasibility and operating effects informs the trade study. The Atlas adds learner outcomes, lifecycle trade-offs, and a separate justification for selected tools. The system sketch is Atlas evidence for the handoff to integration.",
-          "occupationCode": "17-2141.00",
-          "occupation": "Mechanical Engineers",
-          "occupationUrl": "https://www.onetonline.org/link/summary/17-2141.00"
-        }
-      ],
+      "referenceIds": [],
+      "placementRationale": "The learning engineer coordinates design and development activities and tracks dependencies and decisions.",
+      "primaryNote": "The learning engineer coordinates design and development activities and tracks dependencies and decisions.",
       "primary": {
         "kind": "step",
         "id": 2
       },
       "stages": [
-        1,
-        2,
-        3
+        2
       ],
       "responsibilities": [],
       "stagePlacements": [
         {
-          "id": 1,
-          "role": "secondary",
-          "note": "System alternatives can reveal conflicting or missing requirements."
-        },
-        {
           "id": 2,
           "role": "primary",
-          "note": "The comparison justifies a feasible system design against requirements and lifecycle constraints."
-        },
-        {
-          "id": 3,
-          "role": "secondary",
-          "note": "Use the selected design’s components, dependencies, and handoffs to plan the connections that integration must make work."
+          "note": "The learning engineer coordinates design and development activities and tracks dependencies and decisions."
         }
       ],
-      "responsibilityPlacements": []
+      "responsibilityPlacements": [],
+      "performanceStatements": [],
+      "label": "Coordinate system development",
+      "statement": "Coordinate with design and development team to create the learning solution.",
+      "sourceRow": 42,
+      "domainLabel": "Systems Engineering",
+      "subdomain": "System Implementation",
+      "subdomainDescription": "Coordinate development and integration so the learning solution fits the overall system."
     },
     {
       "id": "le-086",
@@ -3124,10 +3156,10 @@
       "domain": "d009",
       "domainLabel": "Systems Engineering",
       "subdomainId": "s34",
-      "subdomain": "System Design and Integration",
-      "subdomainDescription": "Compare feasible designs and coordinate connections so components and handoffs work together.",
+      "subdomain": "System Implementation",
+      "subdomainDescription": "Coordinate development and integration so the learning solution fits the overall system.",
       "label": "Coordinate system integration",
-      "statement": "Coordinate with component owners to make information and handoffs work across the learning system.",
+      "statement": "Integrate learning solution with overall system architecture.",
       "ownership": "The learning engineer coordinates end-to-end exchanges and resolution with technical and delivery owners. Specialists implement the connections they own.",
       "requiredKnowledge": [
         "Integration sequencing",
@@ -3191,7 +3223,9 @@
           "note": "Resolved integration issues identify which exchanges are ready for verification."
         }
       ],
-      "responsibilityPlacements": []
+      "responsibilityPlacements": [],
+      "sourceRow": 43,
+      "sourceSubdomainDescription": "Coordinate system integration"
     },
     {
       "id": "le-047",
@@ -3202,7 +3236,7 @@
       "subdomain": "Readiness and Operation",
       "subdomainDescription": "Judge readiness, coordinate rollout and later changes, and establish ownership of system risks throughout the lifecycle.",
       "label": "Judge readiness for use",
-      "statement": "Judge whether the integrated system meets its requirements and serves learners and operators in representative use.",
+      "statement": "Verify and validate requirements through testing and analysis.",
       "ownership": "The learning engineer judges readiness with technical, measurement, and delivery specialists, using test evidence and observations from learners and operators.",
       "requiredKnowledge": [
         "Representative users and settings",
@@ -3271,7 +3305,9 @@
           "note": "Recheck affected requirements and conditions of use when evidence from operation warrants a system change."
         }
       ],
-      "responsibilityPlacements": []
+      "responsibilityPlacements": [],
+      "sourceRow": 44,
+      "sourceSubdomainDescription": "Judge readiness for use"
     },
     {
       "id": "le-087",
@@ -3282,7 +3318,7 @@
       "subdomain": "Readiness and Operation",
       "subdomainDescription": "Judge readiness, coordinate rollout and later changes, and establish ownership of system risks throughout the lifecycle.",
       "label": "Coordinate system implementation",
-      "statement": "Coordinate the rollout of the learning system and later changes with the people who operate and support it.",
+      "statement": "Coordinate the initial use of the learning system and manage iterative improvement.",
       "ownership": "The learning engineer coordinates rollout, handover, and later changes with delivery, technical, and operational owners, who authorize releases and own ongoing support.",
       "requiredKnowledge": [
         "Rollout requirements and readiness checks",
@@ -3382,7 +3418,9 @@
           "role": "secondary",
           "note": "Agree on authorization, escalation, and rollback arrangements with the people accountable for the system."
         }
-      ]
+      ],
+      "sourceRow": 45,
+      "sourceSubdomainDescription": "Coordinate system implementation"
     },
     {
       "id": "le-049",
@@ -3392,8 +3430,8 @@
       "subdomainId": "s19",
       "subdomain": "Readiness and Operation",
       "subdomainDescription": "Judge readiness, coordinate rollout and later changes, and establish ownership of system risks throughout the lifecycle.",
-      "label": "Establish ownership for system risks",
-      "statement": "Assign each material system risk to an owner with a tracked response and a clear escalation path.",
+      "label": "Risk management",
+      "statement": "Assess and track risks throughout the development and implementation process.",
       "ownership": "The learning engineer makes ownership explicit with the teams authorized to accept or resolve each risk.",
       "requiredKnowledge": [
         "Risk ownership",
@@ -3472,7 +3510,9 @@
           "role": "primary",
           "note": "Assign and review responsibility for material risks throughout the lifecycle."
         }
-      ]
+      ],
+      "sourceRow": 46,
+      "sourceSubdomainDescription": "Establish ownership for system risks"
     }
   ],
   "relationships": [
@@ -4079,20 +4119,6 @@
       ]
     },
     {
-      "a": "le-072",
-      "b": "le-044",
-      "relation": "support",
-      "note": "Shared comparison criteria and conditions for revisiting a choice help specialists resolve a system trade-off.",
-      "scopeNote": "When the system choice is made across disciplines.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R30",
-        "R36"
-      ]
-    },
-    {
       "a": "le-035",
       "b": "le-034",
       "relation": "support",
@@ -4104,20 +4130,6 @@
       "sourceRows": [
         "R31",
         "R32"
-      ]
-    },
-    {
-      "a": "le-035",
-      "b": "le-044",
-      "relation": "support",
-      "note": "Learner outcomes and organizational priorities give a system comparison decision criteria that matter to sponsors.",
-      "scopeNote": "When alternatives differ in strategic fit or expected learning value.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R31",
-        "R36"
       ]
     },
     {
@@ -4262,20 +4274,6 @@
     },
     {
       "a": "le-093",
-      "b": "le-044",
-      "relation": "support",
-      "note": "A model can identify which assumptions or system interactions distinguish candidate designs.",
-      "scopeNote": "When comparing architectures or lifecycle choices with consequential dependencies.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R52",
-        "R36"
-      ]
-    },
-    {
-      "a": "le-093",
       "b": "le-047",
       "relation": "support",
       "note": "Modeled predictions identify conditions or behavior to probe with learners and operators.",
@@ -4315,48 +4313,6 @@
         "R42",
         "R46"
       ]
-    },
-    {
-      "a": "le-085",
-      "b": "le-044",
-      "relation": "support",
-      "note": "The target learner capability gives the team a concrete criterion for judging tool fit.",
-      "scopeNote": "When a tool is selected to support practice, feedback, assessment, or delivery.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R44",
-        "R36"
-      ]
-    },
-    {
-      "a": "le-051",
-      "b": "le-044",
-      "relation": "support",
-      "note": "Needs and context analysis identifies learner needs and delivery conditions that tool choices must address.",
-      "scopeNote": "When learner needs or local delivery conditions affect tool selection.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the two current matrix statements, performance criteria, and evidence examples.",
-      "sourceRows": [
-        "R01",
-        "R36"
-      ]
-    },
-    {
-      "a": "le-044",
-      "b": "le-086",
-      "relation": "support",
-      "note": "The selected design’s components, dependencies, and handoffs identify the connections that integration must make work.",
-      "scopeNote": "When the selected design needs coordinated exchanges across components or teams.",
-      "status": "Editorial mapping awaiting practitioner review",
-      "direction": "source-to-target",
-      "evidenceBasis": "Interpretation of the Systems Engineering performance criteria and their flywheel placements.",
-      "sourceRows": [
-        "R36",
-        "R45"
-      ]
     }
   ],
   "specialists": [
@@ -4374,6 +4330,7 @@
         "le-007",
         "le-069",
         "le-051",
+        "le-098",
         "le-014",
         "le-076",
         "le-077",
@@ -4383,9 +4340,9 @@
         "le-079",
         "le-030",
         "le-072",
+        "le-093",
         "le-085",
-        "le-043",
-        "le-093"
+        "le-043"
       ]
     },
     {
@@ -4412,10 +4369,10 @@
         "le-034",
         "le-035",
         "le-085",
-        "le-044",
-        "le-087",
+        "le-099",
         "le-086",
-        "le-047"
+        "le-047",
+        "le-087"
       ]
     },
     {
@@ -4444,6 +4401,7 @@
         "testing-standards"
       ],
       "competencyIds": [
+        "le-097",
         "le-007",
         "le-069",
         "le-014",
@@ -4478,6 +4436,7 @@
         "acm-data-science-2021"
       ],
       "competencyIds": [
+        "le-097",
         "le-007",
         "le-068",
         "le-069",
@@ -4522,8 +4481,7 @@
       ],
       "competencyIds": [
         "le-076",
-        "le-022",
-        "le-044"
+        "le-022"
       ]
     },
     {
@@ -4559,10 +4517,10 @@
         "le-006",
         "le-031",
         "le-037",
-        "le-044",
-        "le-087",
+        "le-099",
         "le-086",
-        "le-047"
+        "le-047",
+        "le-087"
       ]
     },
     {
@@ -4575,13 +4533,13 @@
         "nasa-hsi-2021"
       ],
       "competencyIds": [
-        "le-043",
-        "le-044",
-        "le-049",
         "le-093",
-        "le-087",
+        "le-043",
+        "le-099",
         "le-086",
-        "le-047"
+        "le-047",
+        "le-087",
+        "le-049"
       ]
     },
     {
@@ -4596,10 +4554,9 @@
       "competencyIds": [
         "le-031",
         "le-034",
-        "le-044",
-        "le-049",
+        "le-047",
         "le-087",
-        "le-047"
+        "le-049"
       ]
     },
     {
@@ -4996,9 +4953,9 @@
       "ids": [
         "le-068",
         "le-031",
-        "le-049",
+        "le-086",
         "le-087",
-        "le-086"
+        "le-049"
       ],
       "domains": [
         "d002",
@@ -5021,14 +4978,13 @@
       "accessed": "2026-11-30",
       "ids": [
         "le-031",
+        "le-093",
         "le-085",
         "le-043",
-        "le-044",
-        "le-049",
-        "le-093",
-        "le-087",
         "le-086",
-        "le-047"
+        "le-047",
+        "le-087",
+        "le-049"
       ],
       "domains": [
         "d006",
@@ -5298,13 +5254,6 @@
       "url": "https://www.onetonline.org/link/summary/13-1151.00"
     },
     {
-      "id": "20735",
-      "code": "17-2141.00",
-      "occupation": "Mechanical Engineers",
-      "statement": "Develop or test models of alternate designs or processing methods to assess feasibility, sustainability, operating condition effects, potential new applications, or necessity of modification.",
-      "url": "https://www.onetonline.org/link/summary/17-2141.00"
-    },
-    {
       "id": "21142",
       "code": "19-5011.00",
       "occupation": "Occupational Health and Safety Specialists",
@@ -5398,12 +5347,8 @@
   ],
   "sources": [
     {
-      "title": "competencies-1208.xlsx",
-      "note": "The December 8 Summary worksheet supplied the original 45 competency rows. The Atlas shortened the title in Summary row 8 to “Monitor performance” and consolidated Systems Engineering on December 9. Source row numbers trace retained wording to the workbook."
-    },
-    {
-      "title": "December 9 Systems Engineering review",
-      "note": "The Atlas consolidated 13 Systems Engineering rows into eight across all six technical steps. Modeling, tool selection, separate verification and validation judgments, release governance, and sustainment and retirement are represented in the revised performance criteria. The other six domains retain their December 8 competency wording and flywheel placements. The follow-up review clarified the design handoff to integration and the decisions that operating evidence can reopen."
+      "title": "10_Dec for review Draft LE competency framework (2).xlsx",
+      "note": "The Dec 10 worksheet supplies the competency titles and statements. Source row numbers locate each entry in the workbook."
     },
     {
       "title": "From Parts to Purpose: A Systems Approach to Learning Engineering",
@@ -5411,7 +5356,7 @@
     },
     {
       "title": "IEEE 1484.20.2-2022 · Recommended Practice for Defining Competencies",
-      "note": "Clauses 3.2 and 3.4 informed earlier reviews of the action, object, and expected outcome. The December 8 matrix preserves the supplied workbook wording, including alternatives and compound statements awaiting editorial review.",
+      "note": "Clauses 3.2 and 3.4 informed reviews of the action, object, and expected outcome.",
       "url": "https://standards.ieee.org/ieee/1484.20.2/10743/"
     },
     {
@@ -5421,7 +5366,7 @@
     },
     {
       "title": "O*NET Database 30.1 · Task Statements and Occupation Data",
-      "note": "The U.S. Department of Labor, Employment and Training Administration publishes O*NET data under CC BY 4.0. Each of the 40 competencies has a reviewed task comparison, performance criterion, evidence example, and a rationale that distinguishes close matches from adaptations. Source task wording is reproduced with attribution.",
+      "note": "The U.S. Department of Labor, Employment and Training Administration publishes O*NET data under CC BY 4.0. Reviewed comparisons indicate the fit between source tasks and Atlas performance criteria. Source task wording is reproduced with attribution.",
       "url": "https://www.onetcenter.org/dl_files/database/db_30_1_text.zip"
     },
     {
@@ -5431,8 +5376,9 @@
     }
   ],
   "competencySource": {
-    "file": "competencies-1208.xlsx",
-    "sheet": "Summary",
-    "sha256": "e2ea1b6306bea8857ff69da6d56a5845f93deeb5ad4106e5ecb0270682d5fddb"
-  }
+    "file": "10_Dec for review Draft LE competency framework (2).xlsx",
+    "sheet": "Dec 10",
+    "sha256": "043a2ab2c99d5897afbc1a8afe32738fffc14a1d936b1bdaf64d306cf7f2066f"
+  },
+  "lastUpdated": "2026-12-10T17:59:00-05:00"
 }

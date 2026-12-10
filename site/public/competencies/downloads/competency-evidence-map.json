@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "purpose": "Descriptive mapping of retained catalog passages. Review statuses and scope limitations are preserved.",
   "competencies": [
     {
@@ -334,7 +334,7 @@
       "competency_id": "le-002",
       "domain": "AI / Human Machine Teaming",
       "title": "Allocate work and decision authority",
-      "statement": "Specify machine agency by considering human and machine capabilities and consequences for learners.",
+      "statement": "Specify what work a system may do independently and which decisions people must retain, taking account of what each can reliably do and the consequences for learners.",
       "sources": [
         {
           "resource": "Artificial Intelligence and the Future of Teaching and Learning: Insights and Recommendations",
@@ -676,7 +676,7 @@
     {
       "competency_id": "le-088",
       "domain": "AI / Human Machine Teaming",
-      "title": "Risk management",
+      "title": "Human machine teaming risk management",
       "statement": "Identify performance against known risks and emergent opportunities for unexpected consequences.",
       "sources": [
         {
@@ -798,10 +798,17 @@
       ]
     },
     {
+      "competency_id": "le-097",
+      "domain": "Data and Analytics",
+      "title": "Defining learning solution success evidence",
+      "statement": "Identify measurable criteria and assessment approach for the learning challenge and system.",
+      "sources": []
+    },
+    {
       "competency_id": "le-007",
       "domain": "Data and Analytics",
-      "title": "Frame the question and instrument data",
-      "statement": "Frame the question that data should answer, identify the data sources across learning environments, which data elements the metrics need, what already exists and where new instrumentation is required to demonstrate progress or impact of the learning solution.",
+      "title": "Identity and instrument data",
+      "statement": "Identify which data sources are available and what instrumentation is required to monitor and measure the learning solution.",
       "sources": [
         {
           "resource": "Automated Run-on Sentence Detection and Correction for Educational Writing",
@@ -813,7 +820,8 @@
             "The team instrumented a sample of student writing to identify which clause-boundary events and labels should inform the project's correction and validation workflow. Model accuracy was not established."
           ],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -827,7 +835,8 @@
             "The team treats writing process logs as an additional evidence stream for answering a writing-performance question and evaluates their use in a research competition."
           ],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -841,7 +850,8 @@
             "The team identified the platform data and requested records to establish whether alerts were actually issued."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -855,7 +865,8 @@
             "Maps evidence needs to specific multi-perspective data sources and capture tools in a proposed training readiness test."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -869,7 +880,8 @@
             "Starts with the question and works with educators to determine what to track; the companion MOOC example maps constructs in a rubric to measurable log-file behaviors."
           ],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -883,7 +895,8 @@
             "Directs practitioners to define the question progress evidence must answer, locate the sources, and specify the instrumentation and collection methods."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -897,7 +910,8 @@
             "The accompanying checklist connects the question, analytic method, metric and data elements, with existing sources and profiling addressed on p. 156."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -911,7 +925,8 @@
             "Connects evidence questions and missing instrumentation to solution design before rollout."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -925,7 +940,8 @@
             "Starts instrumentation with evaluation questions, identifies relevant measures, and explains why to avoid collecting unused data."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -939,7 +955,8 @@
             "The team captured student data from variants of instructional content directly within the courseware."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -953,7 +970,8 @@
             "The team provided data suited to instructors' course-specific questions, including how engagement and activity sequences relate to performance."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -967,7 +985,8 @@
             "The competition team identified writing samples and annotations needed to support development and evaluation of automated feedback tools."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -982,7 +1001,8 @@
             "The team translated data-use cases into design decisions about which capture and access mechanisms the system needed."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -996,7 +1016,8 @@
             "The team instrumented an LMS workflow to link experimental assignments to outcomes under consent and privacy controls."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -1010,7 +1031,8 @@
             "The case documents the team's work designing and deploying a measure for its question about generational differences in online information evaluation."
           ],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -1024,7 +1046,8 @@
             "The researchers connected a defined question about struggle to existing data and operationalized candidate signals from submission histories."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -1035,7 +1058,8 @@
           "descriptions": [],
           "statuses": [
             "New candidate",
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1046,7 +1070,8 @@
           "descriptions": [],
           "statuses": [
             "Partial / transferable",
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1056,7 +1081,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1066,7 +1092,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1076,7 +1103,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1086,7 +1114,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1096,7 +1125,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1106,7 +1136,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1116,7 +1147,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1126,7 +1158,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1136,7 +1169,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1146,7 +1180,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1156,7 +1191,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1166,7 +1202,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1176,7 +1213,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1186,7 +1224,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1196,7 +1235,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1206,7 +1246,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1216,7 +1257,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1226,7 +1268,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1236,7 +1279,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1246,7 +1290,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1256,7 +1301,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1266,7 +1312,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1276,7 +1323,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1286,7 +1334,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -1296,7 +1345,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 10 wording"
           ],
           "private": true
         }
@@ -1306,7 +1356,7 @@
       "competency_id": "le-068",
       "domain": "Data and Analytics",
       "title": "Collect and prepare data",
-      "statement": "Explains how data from multiple platforms and settings is collected , prepared, validated, cleaned,  and combined into a consistent data set using learning technology standards",
+      "statement": "Explain data collection plan to include preparation, storage, processing, and validation, applying learning technology standards as appropriate.",
       "sources": [
         {
           "resource": "Intelligent Tutoring Authoring Tools to Assess Training Effectiveness",
@@ -1405,7 +1455,7 @@
       "competency_id": "le-090",
       "domain": "Data and Analytics",
       "title": "Explain data analysis",
-      "statement": "Describes in general terms how learning data is analysed, approaches used, what different types of analysis can and cannot show and how they can be used to inform decisions and actions.",
+      "statement": "Validating data analysis approach and methods and how the analysis maps to requirements.",
       "sources": [
         {
           "resource": "From Immersion to Behavioral Intentions: Virtual Reality and Advanced Water Purification",
@@ -1575,7 +1625,7 @@
       "competency_id": "le-069",
       "domain": "Data and Analytics",
       "title": "Intepret data findings",
-      "statement": "Interprets data findings, including data visualisations, in context to guide  the iterative process of testing, evaluating, and refining the solution.",
+      "statement": "Interpret and contextualize data findings context to guide the iterative process.",
       "sources": [
         {
           "resource": "Andon Operations Lab",
@@ -1895,7 +1945,7 @@
       "competency_id": "le-051",
       "domain": "Design",
       "title": "Analyze learner and context",
-      "statement": "Conduct needs, cause and task analysis to analyse target learners and the performance context and environment and define the performance or learning problem or challenge that will shape the design.",
+      "statement": "Conduct needs analysis to understand the learning opportunity and challenges that need to be addressed.",
       "sources": [
         {
           "resource": "Co-Designing a Study Platform for ASU Graduate Students to Enhance Learning Productivity and Performance Through Connection",
@@ -2329,10 +2379,17 @@
       ]
     },
     {
+      "competency_id": "le-098",
+      "domain": "Design",
+      "title": "Scope the problem",
+      "statement": "Translate the learning challenge into concrete intervention.",
+      "sources": []
+    },
+    {
       "competency_id": "le-014",
       "domain": "Design",
-      "title": "Design learning",
-      "statement": "Apply an evidence-based design process grounded in learning sciencess and use learning design principles, including but not limited to human-centered design, inclusive design and human factors, to design learning experiience",
+      "title": "Design learning solution",
+      "statement": "Apply design principles and process to design the learning experience, considering requirements and constraints.",
       "sources": [
         {
           "resource": "An Interview With David Handel - The Learning Agency",
@@ -2749,7 +2806,7 @@
       "competency_id": "le-076",
       "domain": "Design",
       "title": "Develop learning solution",
-      "statement": "Develop learning materials and content, applying multimedia, accessible and quality principles, based on design specifications.",
+      "statement": "Develop learning solution and content, applying design principles based on solution requirements.",
       "sources": [
         {
           "resource": "Educating Medical Professionals on Ventilator Use - The Learning Agency",
@@ -2834,8 +2891,8 @@
     {
       "competency_id": "le-077",
       "domain": "Design",
-      "title": "Deliver learning",
-      "statement": "Support implementation of the design",
+      "title": "Support learners during adoption",
+      "statement": "Support learner community and solution deployment.",
       "sources": [
         {
           "resource": "Educating Medical Professionals on Ventilator Use - The Learning Agency",
@@ -2975,7 +3032,7 @@
       "competency_id": "le-017",
       "domain": "Design",
       "title": "Evaluate and translate findings",
-      "statement": "Evaluate learning outcomes and performance using defined metrics and evidence from delivery and learner performance to translate findings  into informed decisions, recommendations, and actions whether to retain, revise, or discontinue a design.",
+      "statement": "Synthesize evidence about the learning solution to understand quality and performance.",
       "sources": [
         {
           "resource": "Coaching, Not Autocomplete: Early Evidence from ConnectInk’s AI‑Supported Personal Narrative Pilot",
@@ -3319,7 +3376,7 @@
       "competency_id": "le-092",
       "domain": "Design",
       "title": "Iterate & revise",
-      "statement": "Revise and iterate the design based on findings",
+      "statement": "Revise and iterate the design based on design evaluation and problem context.",
       "sources": [
         {
           "resource": "A Behaviorally Anchored Assessment Tool to Measure Tactical Thinking Proficiency",
@@ -3846,7 +3903,7 @@
       "competency_id": "le-018",
       "domain": "Ethics",
       "title": "Protect learner rights in data use",
-      "statement": "Define the purposes and limits of learner data collection and reuse with the people responsible for consent, privacy, and stewardship.",
+      "statement": "Define the purposes and limits of data collection.",
       "sources": [
         {
           "resource": "Ethical issues in learning analytics: a review of the field",
@@ -3927,8 +3984,8 @@
     {
       "competency_id": "le-022",
       "domain": "Ethics",
-      "title": "Address inequitable effects",
-      "statement": "Use evidence about who is excluded or disadvantaged to recommend changes to a design, measure, or decision process.",
+      "title": "Address equity and representation in learning solution.",
+      "statement": "Consider diverse user community in system design and to recommend changes to a design, measure, or decision process.",
       "sources": [
         {
           "resource": "Education Equity Requires Hard Truths About Race and Assessments - The Learning Agency",
@@ -4018,7 +4075,7 @@
       "competency_id": "le-071",
       "domain": "Ethics",
       "title": "Justify consequential decisions on ethical grounds",
-      "statement": "Justify a consequential decision by weighing benefits, harms, and obligations in light of affected people's perspectives.",
+      "statement": "Justify decisions by weighing benefits, harms, and obligations to affected learners and users.",
       "sources": [
         {
           "resource": "Learning Engineering Toolkit — Learning Engineering is Ethical",
@@ -4054,7 +4111,7 @@
       "competency_id": "le-019",
       "domain": "Ethics",
       "title": "Safeguard confidential information",
-      "statement": "Work with responsible specialists to protect personal and confidential information wherever it could be exposed or misused.",
+      "statement": "Protect personal and confidential information wherever it could be exposed or misused.",
       "sources": [
         {
           "resource": "Five Things to Know About Working with IES Data - The Learning Agency",
@@ -4129,8 +4186,8 @@
     {
       "competency_id": "le-006",
       "domain": "Ethics",
-      "title": "Define conditions for responsible technology use",
-      "statement": "Agree with policy owners on when a technology may be used for a learning task and what information users may share through it.",
+      "title": "Define conditions for responsible AI and other assistant use",
+      "statement": "Agree with policy owners on when machine or human asssistance may be used to develop a solution and information sharing policies.",
       "sources": [
         {
           "resource": "A District AI Use Framework That Protects Learning",
@@ -4144,7 +4201,8 @@
           ],
           "statuses": [
             "Verified web evidence",
-            "Working rule-based prototype and design brief"
+            "Working rule-based prototype and design brief",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -4162,7 +4220,8 @@
           ],
           "statuses": [
             "Illustrative education policy",
-            "Verified web evidence"
+            "Verified web evidence",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -4178,7 +4237,8 @@
           ],
           "statuses": [
             "Primary institutional directive",
-            "Verified web evidence"
+            "Verified web evidence",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -4188,7 +4248,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -4198,7 +4259,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 10 wording"
           ],
           "private": true
         }
@@ -4207,8 +4269,8 @@
     {
       "competency_id": "le-084",
       "domain": "Ethics",
-      "title": "Provide a way to challenge decisions",
-      "statement": "Work with decision owners to establish how people can challenge a consequential decision that affects them and seek correction.",
+      "title": "Provide a method to challenge decisions.",
+      "statement": "Work with stakeholders to establish how people can challenge a consequential decision.",
       "sources": [
         {
           "resource": "Artificial Intelligence and the Future of Teaching and Learning: Insights and Recommendations",
@@ -4331,8 +4393,8 @@
     {
       "competency_id": "le-025",
       "domain": "Ethics",
-      "title": "Represent sources and evidence honestly",
-      "statement": "Document the sources and limits of the evidence behind a professional claim so others can check it.",
+      "title": "Communicate sources and evidence honestly",
+      "statement": "Document the sources and limits of the evidence behind a claim so others can check it.",
       "sources": [
         {
           "resource": "AI-TA: Towards an Intelligent Question-Answer Teaching Assistant using Open-Source LLMs",
@@ -4492,7 +4554,7 @@
       "competency_id": "le-078",
       "domain": "Learning Sciences",
       "title": "Explain core concepts and theories of learning",
-      "statement": "Explain and compare the learning theories and explains the core concepts, theories and schools of thought about how people learn",
+      "statement": "Explain core concepts, theories and schools of thought about how people learn",
       "sources": [
         {
           "resource": "Education Theorists: 15 Thinkers Every Teacher Should Know",
@@ -4594,7 +4656,7 @@
       "competency_id": "le-079",
       "domain": "Learning Sciences",
       "title": "Explain learning processes in context",
-      "statement": "Explain how ilearning processes interact with social, cultural, and environmental conditions to shape learning in a particular setting.",
+      "statement": "Explain how learning processes interact with social, cultural, and environmental conditions to shape learning in a particular setting.",
       "sources": [
         {
           "resource": "Carnegie Mellon University — LearnLab Certificate Courses",
@@ -4711,8 +4773,8 @@
     {
       "competency_id": "le-038",
       "domain": "Learning Sciences",
-      "title": "Appraise and synthesize existing research",
-      "statement": "Weigh the quality and relevance of theories, research and studies to  adapt into design of  learning solution",
+      "title": "Adapt Research to Practice",
+      "statement": "Apply theories, research and studies to the design of the learning solution.",
       "sources": [
         {
           "resource": "A Learning Strategy Analysis for Guiding the Creation of a Team Training Immersive Reality Environment",
@@ -4724,7 +4786,8 @@
             "A targeted review and analysis of the existing environment identified design heuristics for this training format."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -4738,7 +4801,8 @@
             "The author compares outcomes across program types and studies, qualifying their implications for instruction by the bilingual model and time allowed."
           ],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -4752,7 +4816,8 @@
             "Reports a specialist-guided review that synthesizes findings across disciplines into models teachers can use to choose learning strategies."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -4766,7 +4831,8 @@
             "Adapts cognitive load research to the specific reasoning task, in place of default video instruction; the following study compares the alternatives and documents their fit."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -4780,7 +4846,8 @@
             "Asks teams to judge transferability of existing findings and generate targeted evidence when the research does not generalize to the challenge."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -4794,7 +4861,8 @@
             "The author examines the manipulated instructional conditions and transfer test to qualify what generative assistance adds to practice."
           ],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -4808,7 +4876,8 @@
             "The author weighs conflicting studies on typed versus handwritten notes and uses the study conditions to qualify classroom advice."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": false
         },
@@ -4818,7 +4887,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -4828,7 +4898,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -4838,7 +4909,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         },
@@ -4848,7 +4920,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 10 wording"
           ],
           "private": true
         }
@@ -4858,7 +4931,7 @@
       "competency_id": "le-030",
       "domain": "Professional Skills",
       "title": "Communicate across disciplines and audiences",
-      "statement": "Explain technical ideas, findings, and decisions in language and formats the intended audience can use for its task.",
+      "statement": "Explain technical ideas, findings, and decisions in language and formats the intended audience.",
       "sources": [
         {
           "resource": "Invitation to Learning Engineering — Discover the World of Learning Engineering in Post-Secondary Contexts — CPA Western School of Business",
@@ -4988,7 +5061,7 @@
       "competency_id": "le-031",
       "domain": "Professional Skills",
       "title": "Coordination and Collaboration",
-      "statement": "Build constructive working relationships and works effectively with multidisciplinary teams toward common goals, respect for specialist expertise, coordinating hand-offs, reaching shared decisions and addressing  revisiting when conditiions change.",
+      "statement": "Develop and maintain constructive working relationships within multidisciplinary teams.",
       "sources": [
         {
           "resource": "A Learning Engineering Approach to Transforming Teacher Practice Through Co-Designing Science Curricular for Multilingual Learners",
@@ -5233,8 +5306,8 @@
     {
       "competency_id": "le-072",
       "domain": "Professional Skills",
-      "title": "Critical Thinking, Decision-Making and Problem-Solving",
-      "statement": "Take an adaptive, collaborative and rigorous approach to decisions, using evidence and sound judgment, and approaches problems constructively, defining the real problem and focusing on solutions rather than blame.",
+      "title": "Critical Thinking",
+      "statement": "Take an adaptive, collaborative and rigorous approach to decision-making and problem solving.",
       "sources": [
         {
           "resource": "Learning Engineering Toolkit — Learning Engineering Uses Data (Part 2): Analytics",
@@ -5266,7 +5339,7 @@
       "competency_id": "le-034",
       "domain": "Professional Skills",
       "title": "Lead adoption of changes in practice",
-      "statement": "Lead change as a deliberate practice and develops the capability of Organize the support people need to adopt and sustain a change in practice.",
+      "statement": "Lead change as a deliberate practice and develops the capability of people to adopt and sustain a change in practice.",
       "sources": [
         {
           "resource": "Creating Policy Change Expanding Access to Data Science Education - The Learning Agency",
@@ -5465,8 +5538,8 @@
     {
       "competency_id": "le-035",
       "domain": "Professional Skills",
-      "title": "Align learning priorities with organizational goals",
-      "statement": "Engage with stakeholders to show how a proposed learning investment solution supports learner outcomes, ties organizational priorities and supports business case for investment.",
+      "title": "Align learning priorities with stakeholder goals",
+      "statement": "Engage with stakeholders to show how a proposed learning solution ties to organizational priorities.",
       "sources": [
         {
           "resource": "Competency Framework",
@@ -5530,7 +5603,7 @@
       "competency_id": "le-037",
       "domain": "Professional Skills",
       "title": "Keep professional practice current",
-      "statement": "Update professional practice in response to changes in evidence, tools, risks, or obligations.regulations   and contributes to the knowledge and standards of the profession.",
+      "statement": "Participate in the professional learning engineering community to remain current and to share best practices and to give back.",
       "sources": [
         {
           "resource": "Learning Engineering Body of Knowledge",
@@ -5796,7 +5869,7 @@
       "competency_id": "le-043",
       "domain": "Systems Engineering",
       "title": "Define and trace system requirements",
-      "statement": "Translate learner and stakeholder needs into testable requirements linked to design decisions and acceptance evidence.",
+      "statement": "Translate learner and stakeholder needs into testable requirements linked to design decisions and acceptance criteria.",
       "sources": [
         {
           "resource": "Coaching, Not Autocomplete: Early Evidence from ConnectInk’s AI‑Supported Personal Narrative Pilot",
@@ -5843,132 +5916,17 @@
       ]
     },
     {
-      "competency_id": "le-044",
+      "competency_id": "le-099",
       "domain": "Systems Engineering",
-      "title": "Evaluate alternative system designs",
-      "statement": "Compare feasible system designs with specialists to justify a choice against requirements and constraints.",
-      "sources": [
-        {
-          "resource": "Approach",
-          "url": "https://capabilitymatters.org/approach/",
-          "locators": [
-            "What each step asks of us → Design → Decision cue"
-          ],
-          "descriptions": [
-            "Decision procedure for comparing options under constraints. Specialist participation and a real design selection would need case evidence.",
-            "Practice framework"
-          ],
-          "statuses": [
-            "Practice framework",
-            "Verified web evidence"
-          ],
-          "private": false
-        },
-        {
-          "resource": "Invitation to Learning Engineering — Unlock the Learning Engineer in You — Carnegie Learning and CAST",
-          "url": "https://www.youtube.com/watch?v=jXbvdqtARw0",
-          "locators": [
-            "Carnegie Learning and CAST, comparative choice of reading supports"
-          ],
-          "descriptions": [
-            "The specialists weighed feasibility and learner impact to select which candidate supports deserved student testing, and the presenters name the options advanced."
-          ],
-          "statuses": [
-            "Named reference passage"
-          ],
-          "private": false
-        },
-        {
-          "resource": "Learning Engineering Toolkit — Learning Engineering is Engineering",
-          "url": "https://doi.org/10.4324/9781003276579-8",
-          "locators": [
-            "Engineering Always Involves Constraints, p. 144",
-            "Open edX platform case, p. 129"
-          ],
-          "descriptions": [
-            "Compares candidate platform techniques with teaching assistants and consultants under development-cost and pedagogical constraints, then lists the platform techniques the team selected.",
-            "The edX team chose a feasible instructional sequence after comparing the original feedback design to an alternative under instructor-time and development constraints; the implementation decision appears in the same paragraph and continuation."
-          ],
-          "statuses": [
-            "Named reference passage"
-          ],
-          "private": false
-        },
-        {
-          "resource": "LEBoK — 12.6.2 Operational Feasibility and Administrative Friction",
-          "url": "https://lebok.wiki/en/knowledge-area-12-the-learning-engineering-enterprise/12-6-addressing-the-customer-experience-cx-and-operational-feasibility/12-6-2-operational-feasibility-and-administrative-friction",
-          "locators": [
-            "12.6.2 Operational Feasibility and Administrative Friction, Application Example"
-          ],
-          "descriptions": [
-            "Shows how learning system options can be screened for compatibility, implementer training, and administrative effort."
-          ],
-          "statuses": [
-            "Named reference passage"
-          ],
-          "private": false
-        },
-        {
-          "resource": "LEBoK — 2.5.4 A/B Testing of Alternatives",
-          "url": "https://lebok.wiki/en/knowledge-area-2-human-centered-design-foundations/2-5-user-testing/2-5-4-ab-testing-of-alternatives",
-          "locators": [
-            "2.5.4 A/B Testing of Alternatives"
-          ],
-          "descriptions": [
-            "Specifies comparative testing of feasible variants against user-response criteria."
-          ],
-          "statuses": [
-            "Named reference passage"
-          ],
-          "private": false
-        },
-        {
-          "resource": "NASA Human Systems Integration Handbook",
-          "url": "https://ntrs.nasa.gov/citations/20210010952",
-          "locators": [
-            "Table 5.2-3, Function Allocation Process, p. 46"
-          ],
-          "descriptions": [
-            "NASA/SP-20210010952 (2021). This NASA handbook is listed in the live LECommons specialist-references download under nasa-hsi-2021. It differs from the 2003 Wiley handbook with a similar title. This is an aerospace systems analogue, not an education implementation. Pairs alternative functional approaches with requirements and practitioners’ assessment of human and machine constraints.",
-            "Specialist handbook, design method"
-          ],
-          "statuses": [
-            "Specialist handbook, design method",
-            "Verified web evidence"
-          ],
-          "private": false
-        },
-        {
-          "resource": "New way of organizing F16 maintenance training: blended learning solution",
-          "url": "https://iitsec.xcdacademy.com/index.cfm/item/35199",
-          "locators": [
-            "Abstract and Method"
-          ],
-          "descriptions": [
-            "The case documents comparison of training configurations in workshops with instructors, specialists, managers and policy makers. The group chose a modular blended design template against task requirements, reusable content, instructor availability and cost."
-          ],
-          "statuses": [
-            "New candidate"
-          ],
-          "private": false
-        },
-        {
-          "resource": "Private communication / internal source",
-          "url": "",
-          "locators": [],
-          "descriptions": [],
-          "statuses": [
-            "Partial / transferable"
-          ],
-          "private": true
-        }
-      ]
+      "title": "Coordinate system development",
+      "statement": "Coordinate with design and development team to create the learning solution.",
+      "sources": []
     },
     {
       "competency_id": "le-086",
       "domain": "Systems Engineering",
       "title": "Coordinate system integration",
-      "statement": "Coordinate with component owners to make information and handoffs work across the learning system.",
+      "statement": "Integrate learning solution with overall system architecture.",
       "sources": [
         {
           "resource": "I-PASS Handoff Bundle",
@@ -6040,7 +5998,7 @@
       "competency_id": "le-047",
       "domain": "Systems Engineering",
       "title": "Judge readiness for use",
-      "statement": "Judge whether the integrated system meets its requirements and serves learners and operators in representative use.",
+      "statement": "Verify and validate requirements through testing and analysis.",
       "sources": [
         {
           "resource": "AssessMate: Revolutionizing Assessment Design with AI",
@@ -6176,7 +6134,7 @@
       "competency_id": "le-087",
       "domain": "Systems Engineering",
       "title": "Coordinate system implementation",
-      "statement": "Coordinate the rollout of the learning system and later changes with the people who operate and support it.",
+      "statement": "Coordinate the initial use of the learning system and manage iterative improvement.",
       "sources": [
         {
           "resource": "Invitation to Learning Engineering — Applying Learning Engineering in a Global Context — Project Alianza",
@@ -6221,8 +6179,8 @@
     {
       "competency_id": "le-049",
       "domain": "Systems Engineering",
-      "title": "Establish ownership for system risks",
-      "statement": "Assign each material system risk to an owner with a tracked response and a clear escalation path.",
+      "title": "Risk management",
+      "statement": "Assess and track risks throughout the development and implementation process.",
       "sources": [
         {
           "resource": "Boston University Cyber Risk Management Standard",
@@ -6278,5 +6236,6 @@
         }
       ]
     }
-  ]
+  ],
+  "lastUpdated": "2026-12-10T17:59:00-05:00"
 }

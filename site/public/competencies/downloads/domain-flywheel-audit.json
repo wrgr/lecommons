@@ -23,9 +23,10 @@
     "type": "Technical step",
     "id": 0,
     "label": "Frame the Problem and System",
-    "competencyCount": 1,
+    "competencyCount": 2,
     "competencyIds": [
-      "le-051"
+      "le-051",
+      "le-098"
     ]
   },
   {
@@ -92,8 +93,9 @@
     "type": "Technical step",
     "id": 1,
     "label": "Define Capability and Requirements",
-    "competencyCount": 1,
+    "competencyCount": 2,
     "competencyIds": [
+      "le-097",
       "le-007"
     ]
   },
@@ -147,12 +149,11 @@
     "type": "Technical step",
     "id": 1,
     "label": "Define Capability and Requirements",
-    "competencyCount": 6,
+    "competencyCount": 5,
     "competencyIds": [
       "le-093",
       "le-085",
       "le-043",
-      "le-044",
       "le-087",
       "le-049"
     ]
@@ -239,7 +240,7 @@
     "competencyIds": [
       "le-093",
       "le-085",
-      "le-044",
+      "le-099",
       "le-087"
     ]
   },
@@ -313,9 +314,8 @@
     "type": "Technical step",
     "id": 3,
     "label": "Connect and Instrument",
-    "competencyCount": 2,
+    "competencyCount": 1,
     "competencyIds": [
-      "le-044",
       "le-086"
     ]
   },

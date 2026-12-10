@@ -223,28 +223,28 @@
     {
       "Competency ID": "le-007",
       "Matrix row": "R17",
-      "Competency title": "Frame the question and instrument data",
+      "Competency title": "Identity and instrument data",
       "Reference ID": "aea-evaluator",
       "Reference title": "AEA Evaluator Competencies"
     },
     {
       "Competency ID": "le-007",
       "Matrix row": "R17",
-      "Competency title": "Frame the question and instrument data",
+      "Competency title": "Identity and instrument data",
       "Reference ID": "testing-standards",
       "Reference title": "Standards for Educational and Psychological Testing"
     },
     {
       "Competency ID": "le-007",
       "Matrix row": "R17",
-      "Competency title": "Frame the question and instrument data",
+      "Competency title": "Identity and instrument data",
       "Reference ID": "acm-data-science-2021",
       "Reference title": "Computing Competencies for Undergraduate Data Science Curricula"
     },
     {
       "Competency ID": "le-007",
       "Matrix row": "R17",
-      "Competency title": "Frame the question and instrument data",
+      "Competency title": "Identity and instrument data",
       "Reference ID": "edison-cfds-release4",
       "Reference title": "EDISON Data Science Competence Framework, CF-DS"
     },
@@ -300,35 +300,35 @@
     {
       "Competency ID": "le-014",
       "Matrix row": "R03",
-      "Competency title": "Design learning",
+      "Competency title": "Design learning solution",
       "Reference ID": "ibstpi-id",
       "Reference title": "Instructional Design Competencies"
     },
     {
       "Competency ID": "le-014",
       "Matrix row": "R03",
-      "Competency title": "Design learning",
+      "Competency title": "Design learning solution",
       "Reference ID": "testing-standards",
       "Reference title": "Standards for Educational and Psychological Testing"
     },
     {
       "Competency ID": "le-014",
       "Matrix row": "R03",
-      "Competency title": "Design learning",
+      "Competency title": "Design learning solution",
       "Reference ID": "apa-top20",
       "Reference title": "Top 20 Principles from Psychology for PreK–12 Teaching and Learning"
     },
     {
       "Competency ID": "le-014",
       "Matrix row": "R03",
-      "Competency title": "Design learning",
+      "Competency title": "Design learning solution",
       "Reference ID": "nas-hpl2",
       "Reference title": "How People Learn II: Learners, Contexts, and Cultures"
     },
     {
       "Competency ID": "le-014",
       "Matrix row": "R03",
-      "Competency title": "Design learning",
+      "Competency title": "Design learning solution",
       "Reference ID": "wai-curricula",
       "Reference title": "Curricula on Web Accessibility: A Framework to Build Your Own Courses"
     },
@@ -349,14 +349,14 @@
     {
       "Competency ID": "le-077",
       "Matrix row": "R05",
-      "Competency title": "Deliver learning",
+      "Competency title": "Support learners during adoption",
       "Reference ID": "ibstpi-id",
       "Reference title": "Instructional Design Competencies"
     },
     {
       "Competency ID": "le-077",
       "Matrix row": "R05",
-      "Competency title": "Deliver learning",
+      "Competency title": "Support learners during adoption",
       "Reference ID": "atd-capability-model",
       "Reference title": "Talent Development Capability Model"
     },
@@ -391,21 +391,21 @@
     {
       "Competency ID": "le-022",
       "Matrix row": "R22",
-      "Competency title": "Address inequitable effects",
+      "Competency title": "Address equity and representation in learning solution.",
       "Reference ID": "aea-evaluator",
       "Reference title": "AEA Evaluator Competencies"
     },
     {
       "Competency ID": "le-022",
       "Matrix row": "R22",
-      "Competency title": "Address inequitable effects",
+      "Competency title": "Address equity and representation in learning solution.",
       "Reference ID": "testing-standards",
       "Reference title": "Standards for Educational and Psychological Testing"
     },
     {
       "Competency ID": "le-022",
       "Matrix row": "R22",
-      "Competency title": "Address inequitable effects",
+      "Competency title": "Address equity and representation in learning solution.",
       "Reference ID": "wai-curricula",
       "Reference title": "Curricula on Web Accessibility: A Framework to Build Your Own Courses"
     },
@@ -447,35 +447,35 @@
     {
       "Competency ID": "le-006",
       "Matrix row": "R25",
-      "Competency title": "Define conditions for responsible technology use",
+      "Competency title": "Define conditions for responsible AI and other assistant use",
       "Reference ID": "iapp-cippus",
       "Reference title": "CIPP/US Body of Knowledge and Exam Blueprint"
     },
     {
       "Competency ID": "le-006",
       "Matrix row": "R25",
-      "Competency title": "Define conditions for responsible technology use",
+      "Competency title": "Define conditions for responsible AI and other assistant use",
       "Reference ID": "unesco-ai-teachers",
       "Reference title": "AI competency framework for teachers"
     },
     {
       "Competency ID": "le-025",
       "Matrix row": "R27",
-      "Competency title": "Represent sources and evidence honestly",
+      "Competency title": "Communicate sources and evidence honestly",
       "Reference ID": "aea-evaluator",
       "Reference title": "AEA Evaluator Competencies"
     },
     {
       "Competency ID": "le-025",
       "Matrix row": "R27",
-      "Competency title": "Represent sources and evidence honestly",
+      "Competency title": "Communicate sources and evidence honestly",
       "Reference ID": "vitae-rdf",
       "Reference title": "Researcher Development Framework (RDF)"
     },
     {
       "Competency ID": "le-025",
       "Matrix row": "R27",
-      "Competency title": "Represent sources and evidence honestly",
+      "Competency title": "Communicate sources and evidence honestly",
       "Reference ID": "bera-ethics",
       "Reference title": "Ethical Guidelines for Educational Research"
     },
@@ -510,21 +510,21 @@
     {
       "Competency ID": "le-038",
       "Matrix row": "R10",
-      "Competency title": "Appraise and synthesize existing research",
+      "Competency title": "Adapt Research to Practice",
       "Reference ID": "aea-evaluator",
       "Reference title": "AEA Evaluator Competencies"
     },
     {
       "Competency ID": "le-038",
       "Matrix row": "R10",
-      "Competency title": "Appraise and synthesize existing research",
+      "Competency title": "Adapt Research to Practice",
       "Reference ID": "vitae-rdf",
       "Reference title": "Researcher Development Framework (RDF)"
     },
     {
       "Competency ID": "le-038",
       "Matrix row": "R10",
-      "Competency title": "Appraise and synthesize existing research",
+      "Competency title": "Adapt Research to Practice",
       "Reference ID": "nas-hpl2",
       "Reference title": "How People Learn II: Learners, Contexts, and Cultures"
     },
@@ -587,7 +587,7 @@
     {
       "Competency ID": "le-072",
       "Matrix row": "R30",
-      "Competency title": "Critical Thinking, Decision-Making and Problem-Solving",
+      "Competency title": "Critical Thinking",
       "Reference ID": "pmi-talent-triangle",
       "Reference title": "PMI Talent Triangle"
     },
@@ -608,14 +608,14 @@
     {
       "Competency ID": "le-035",
       "Matrix row": "R31",
-      "Competency title": "Align learning priorities with organizational goals",
+      "Competency title": "Align learning priorities with stakeholder goals",
       "Reference ID": "atd-capability-model",
       "Reference title": "Talent Development Capability Model"
     },
     {
       "Competency ID": "le-035",
       "Matrix row": "R31",
-      "Competency title": "Align learning priorities with organizational goals",
+      "Competency title": "Align learning priorities with stakeholder goals",
       "Reference ID": "pmi-talent-triangle",
       "Reference title": "PMI Talent Triangle"
     },
@@ -683,13 +683,6 @@
       "Reference title": "Systems Engineering Competency Framework,2nd Edition"
     },
     {
-      "Competency ID": "le-044",
-      "Matrix row": "R36",
-      "Competency title": "Evaluate alternative system designs",
-      "Reference ID": "incose-competency-2",
-      "Reference title": "Systems Engineering Competency Framework,2nd Edition"
-    },
-    {
       "Competency ID": "le-086",
       "Matrix row": "R45",
       "Competency title": "Coordinate system integration",
@@ -762,14 +755,14 @@
     {
       "Competency ID": "le-049",
       "Matrix row": "R42",
-      "Competency title": "Establish ownership for system risks",
+      "Competency title": "Risk management",
       "Reference ID": "sfia9",
       "Reference title": "SFIA 9"
     },
     {
       "Competency ID": "le-049",
       "Matrix row": "R42",
-      "Competency title": "Establish ownership for system risks",
+      "Competency title": "Risk management",
       "Reference ID": "incose-competency-2",
       "Reference title": "Systems Engineering Competency Framework,2nd Edition"
     }

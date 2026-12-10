@@ -66,7 +66,12 @@ const parserImport = "import {parseCompetencyTable} from './table-import.mjs';";
 assert.ok(walkthrough.startsWith(parserImport));
 const inlineScript = importer + walkthrough.slice(parserImport.length);
 assert.ok(!/<\/script/i.test(inlineScript));
-const html = template.replace('/* WALKTHROUGH_STYLES */', () => styles)
+const updated = atlas.lastUpdated;
+const lastUpdated = updated ? `<span>Last updated <time datetime="${updated}">${new Intl.DateTimeFormat('en-US', {
+  dateStyle: 'long', timeStyle: 'short', timeZone: 'America/New_York',
+}).format(new Date(updated))} ET</time></span>` : '';
+const html = template.replace('<!-- LAST_UPDATED -->', () => lastUpdated)
+  .replace('/* WALKTHROUGH_STYLES */', () => styles)
   .replace('WALKTHROUGH_DATA', () => JSON.stringify(data).replace(/</g, '\\u003c'))
   .replace('/* WALKTHROUGH_SCRIPT */', () => inlineScript);
 await mkdir(target, {recursive:true});
