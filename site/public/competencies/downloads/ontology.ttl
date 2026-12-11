@@ -612,10 +612,26 @@ le:criteria a owl:DatatypeProperty ;
     rdfs:label "evidence criterion"@en ;
     rdfs:range rdf:langString .
 
+le:criterionSource a owl:DatatypeProperty ;
+    rdfs:label "source of draft criterion"@en ;
+    rdfs:range rdf:langString .
+
 le:demonstratedAt a owl:ObjectProperty ;
     rdfs:label "can be demonstrated at cycle step"@en ;
     rdfs:domain le:PerformanceStatement ;
     rdfs:range le:CycleStep .
+
+le:discussedCriterion a owl:DatatypeProperty ;
+    rdfs:label "team-discussed criterion"@en ;
+    rdfs:range rdf:langString .
+
+le:draftCriterion a owl:DatatypeProperty ;
+    rdfs:label "draft performance criterion"@en ;
+    rdfs:range rdf:langString .
+
+le:draftRoleNote a owl:DatatypeProperty ;
+    rdfs:label "draft role note"@en ;
+    rdfs:range rdf:langString .
 
 le:exampleEvidence a owl:DatatypeProperty ;
     rdfs:label "example evidence"@en ;
@@ -723,6 +739,9 @@ le:status a owl:DatatypeProperty ;
     rdfs:label "review status"@en ;
     rdfs:range xsd:string .
 
+<https://lecommons.org/competencies/downloads/learning-engineering-competencies-dec-2026.xlsx> dct:description "The December 11 worksheet provides the titles, statements, criteria and role notes. The original workbook preserves their review status."@en ;
+    dct:title "Draft LE competency framework (December 2026) - sourced performance criteria.xlsx"@en .
+
 <https://standards.ieee.org/ieee/1484.20.2/10743/> dct:description "Clauses 3.2 and 3.4 informed reviews of the action, object, and expected outcome."@en ;
     dct:title "IEEE 1484.20.2-2022 · Recommended Practice for Defining Competencies"@en .
 
@@ -738,6 +757,25 @@ le:AcrossCyclePlacement a owl:Class ;
 
 le:OccupationalDataset a owl:Class ;
     rdfs:label "Occupational dataset"@en .
+
+<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-100> a skos:Concept,
+        le:Competency ;
+    rdfs:label "Manage delivery of learning engineering work"@en ;
+    dct:identifier "le-100" ;
+    skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s32> ;
+    skos:inScheme le:scheme ;
+    skos:prefLabel "Manage delivery of learning engineering work"@en ;
+    le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:criterionSource "11:30 team review, Management in Professional Skills."@en ;
+    le:draftCriterion "Show the agreed deliverables, owners, milestones and available capacity. Use actual progress to identify a threatened commitment. Explain the trade-off, make or escalate the decision within delegated authority, and update the plan with those affected."@en ;
+    le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-100-responsibility-lead> ;
+    le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d006> ;
+    le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s32> ;
+    le:ownership "Manage the learning engineering work to deliver the agreed scope."@en ;
+    le:placementRationale "Delivery management contributes to leading the team and the change. This cycle placement is editorial."@en ;
+    le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:reviewId "R59" ;
+    le:statement "Manage the learning engineering work to deliver the agreed scope."@en .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-002-responsibility-responsible> a le:CycleMapping ;
     dct:description "Consequences for learners shape which decisions a person must retain."@en ;
@@ -1299,6 +1337,11 @@ le:OccupationalDataset a owl:Class ;
     le:mappedPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2> ;
     le:placementRole "Primary" .
 
+<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-100-responsibility-lead> a le:CycleMapping ;
+    dct:description "Delivery management contributes to leading the team and the change. This cycle placement is editorial."@en ;
+    le:mappedPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:placementRole "Primary" .
+
 le:describesSpecialistRole a owl:ObjectProperty ;
     rdfs:label "provides a reference for specialist role"@en ;
     rdfs:domain le:FrameworkReference ;
@@ -1629,7 +1672,7 @@ le:informsPerformance a owl:ObjectProperty ;
 
 le:ontology a owl:Ontology ;
     rdfs:label "Learning Engineering Atlas"@en ;
-    owl:versionInfo "2026-12-10.matrix42.1" .
+    owl:versionInfo "2026-12-11.matrix43.1" .
 
 le:overlapsWith a owl:ObjectProperty,
         owl:SymmetricProperty ;
@@ -1654,9 +1697,6 @@ le:scopedPrerequisiteFor a owl:ObjectProperty ;
     rdfs:range le:Competency ;
     owl:inverseOf le:hasScopedPrerequisite .
 
-<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#source/10_Dec%20for%20review%20Draft%20LE%20competency%20framework%20%282%29.xlsx> dct:description "The Dec 10 worksheet supplies the competency titles and statements. Source row numbers locate each entry in the workbook."@en ;
-    dct:title "10_Dec for review Draft LE competency framework (2).xlsx"@en .
-
 le:supportedBy a owl:ObjectProperty ;
     rdfs:label "is supported by"@en ;
     rdfs:domain le:Competency ;
@@ -1672,14 +1712,15 @@ le:supportsCompetency a owl:ObjectProperty ;
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-088> a skos:Concept,
         le:Competency ;
-    rdfs:label "Human machine teaming risk management"@en ;
+    rdfs:label "Assess risks and unexpected effects in human–machine teaming"@en ;
     dct:identifier "le-088" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s26> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Human machine teaming risk management"@en ;
+    skos:prefLabel "Assess risks and unexpected effects in human–machine teaming"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:draftRoleNote "The learning engineer investigates teaming risks and unexpected effects with operators. The named risk owner accepts residual risk and acts on escalations."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-088-responsibility-responsible>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-088-stage-4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-088-stage-5> ;
@@ -1692,16 +1733,17 @@ le:supportsCompetency a owl:ObjectProperty ;
     le:reviewId "R47" ;
     le:secondaryResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
-    le:statement "Identify performance against known risks and emergent opportunities for unexpected consequences."@en .
+    le:statement "Assess observed human–machine performance for known risks and emerging benefits or harms."@en .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-089> a skos:Concept,
         le:Competency ;
-    rdfs:label "Adaptation"@en ;
+    rdfs:label "Adapt human–machine roles and coordination"@en ;
     dct:identifier "le-089" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s26> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Adaptation"@en ;
+    skos:prefLabel "Adapt human–machine roles and coordination"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
+    le:draftRoleNote "The learning engineer tests changes within delegated authority. The designated decision owner authorizes material changes to who may act or decide."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-089-stage-5> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-089-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d001> ;
@@ -1710,17 +1752,18 @@ le:supportsCompetency a owl:ObjectProperty ;
     le:placementRationale "Adjust system agency and coordination when evidence from use warrants a change."@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:reviewId "R48" ;
-    le:statement "Adjust the roles and responsibilities within the system by recalibrating agency and coordination approach."@en .
+    le:statement "Adjust human and machine roles, decision authority and coordination in response to evidence from use."@en .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-090> a skos:Concept,
         le:Competency ;
-    rdfs:label "Explain data analysis"@en ;
+    rdfs:label "Explain the choice of analysis methods"@en ;
     dct:identifier "le-090" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s04> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Explain data analysis"@en ;
+    skos:prefLabel "Explain the choice of analysis methods"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
+    le:draftRoleNote "The learning engineer judges the fit and limits of an analysis with the analyst. The designated analyst carries out and checks the technical analysis."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-090-stage-4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-090-stage-5> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-090-onet-p1> ;
@@ -1731,7 +1774,7 @@ le:supportsCompetency a owl:ObjectProperty ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:reviewId "R49" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
-    le:statement "Validating data analysis approach and methods and how the analysis maps to requirements."@en .
+    le:statement "Justify the analysis approach for the evaluation question in light of the requirements and the limits of the evidence."@en .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-092> a skos:Concept,
         le:Competency ;
@@ -1741,6 +1784,7 @@ le:supportsCompetency a owl:ObjectProperty ;
     skos:inScheme le:scheme ;
     skos:prefLabel "Iterate & revise"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
+    le:draftRoleNote "The learning engineer coordinates the design revision and comparison with the prior version. Operating and release owners authorize deployment changes."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-092-stage-5> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-092-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d003> ;
@@ -1749,7 +1793,7 @@ le:supportsCompetency a owl:ObjectProperty ;
     le:placementRationale "Use evaluation findings to revise the design and check the effect of the revision."@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:reviewId "R51" ;
-    le:statement "Revise and iterate the design based on design evaluation and problem context."@en .
+    le:statement "Revise the design in response to evaluation findings and the problem context."@en .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-098> a skos:Concept,
         le:Competency ;
@@ -1760,6 +1804,8 @@ le:supportsCompetency a owl:ObjectProperty ;
     skos:prefLabel "Scope the problem"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/0> ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice> ;
+    le:criterionSource "11:30 team review, Performance evidence and roles."@en ;
+    le:draftCriterion "State the learning challenge, intended learners, scope boundary and constraint. Identify a barrier that requires another response or explain why the proposed scope is warranted."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-098-stage-0> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d003> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s21> ;
@@ -1769,7 +1815,7 @@ le:supportsCompetency a owl:ObjectProperty ;
     le:requiredKnowledge "Intervention scoping"@en,
         "Problem framing"@en ;
     le:reviewId "R57" ;
-    le:statement "Translate the learning challenge into concrete intervention."@en .
+    le:statement "Define the problem and the scope of any warranted intervention with stakeholders using evidence about learners and their context."@en .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#occupation/13-1041.03> a le:Occupation ;
     rdfs:label "Equal Opportunity Representatives and Officers"@en ;
@@ -2294,14 +2340,16 @@ le:supportsCompetency a owl:ObjectProperty ;
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-097> a skos:Concept,
         le:Competency ;
-    rdfs:label "Defining learning solution success evidence"@en ;
+    rdfs:label "Define success criteria and an assessment approach"@en ;
     dct:identifier "le-097" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s03> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Defining learning solution success evidence"@en ;
+    skos:prefLabel "Define success criteria and an assessment approach"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1> ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/analytics>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/measurement> ;
+    le:criterionSource "11:30 team review, Performance evidence and roles."@en ;
+    le:draftCriterion "Link a representative learner task and a system requirement to a measure and a collection method. Explain why each measure can support the intended judgment."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-097-stage-1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d002> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s03> ;
@@ -2311,7 +2359,7 @@ le:supportsCompetency a owl:ObjectProperty ;
     le:requiredKnowledge "Assessment design"@en,
         "Validity"@en ;
     le:reviewId "R56" ;
-    le:statement "Identify measurable criteria and assessment approach for the learning challenge and system."@en .
+    le:statement "Define measurable success criteria and an assessment approach for learner and system performance."@en .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#occupation/17-2112.01> a le:Occupation ;
     rdfs:label "Human Factors Engineers and Ergonomists"@en ;
@@ -2386,6 +2434,8 @@ le:supportsCompetency a owl:ObjectProperty ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/delivery>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/systems>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
+    le:criterionSource "11:30 team review, Performance evidence and roles."@en ;
+    le:draftCriterion "Trace an interface to a requirement, identify the responsible component owners and show how the integration team can test the exchange."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-099-stage-2> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d009> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s34> ;
@@ -2396,7 +2446,7 @@ le:supportsCompetency a owl:ObjectProperty ;
         "Requirements traceability"@en,
         "Team coordination"@en ;
     le:reviewId "R58" ;
-    le:statement "Coordinate with design and development team to create the learning solution."@en .
+    le:statement "Coordinate with development teams to define the learning solution’s architecture and interfaces."@en .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#occupation/13-1151.00> a le:Occupation ;
     rdfs:label "Training and Development Specialists"@en ;
@@ -2565,7 +2615,7 @@ le:supportsCompetency a owl:ObjectProperty ;
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s24> a skos:Concept,
         le:Subdomain ;
     rdfs:label "Coordination and Work Direction"@en ;
-    dct:description """Communicating clearly with AI tools and making sense of what they communicate back. It covers expressing intent and context, refining outputs through dialogue, interpreting what AI systems report about their reasoning and status, and building AI into everyday professional practice.z
+    dct:description """Communicating clearly with AI tools and making sense of what they communicate back. It covers expressing intent and context, refining outputs through dialogue, interpreting what AI systems report about their reasoning and status, and building AI into everyday professional practice.
 
 Critically assessing AI outputs, insights and media before they shape learning materials, research findings, analyses or decisions. It covers verifying accuracy, appraising quality and pedagogical fit, questioning how AI reached its conclusions, and judging the provenance of content."""@en ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d001> ;
@@ -2595,17 +2645,6 @@ Critically assessing AI outputs, insights and media before they shape learning m
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-071> ;
     skos:prefLabel "Fairness and Ethical Judgment"@en ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d004> .
-
-<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s32> a skos:Concept,
-        le:Subdomain ;
-    rdfs:label "Strategy and Change"@en ;
-    dct:description "Guiding, influencing and empowering people and work toward shared goals with integrity whether or not one holds formal authority; engaging stakeholders and managing expectations and buy-in; leading change; and connecting learning work to organizational strategy and value."@en ;
-    skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d006> ;
-    skos:inScheme le:scheme ;
-    skos:narrower <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-034>,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-035> ;
-    skos:prefLabel "Strategy and Change"@en ;
-    le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d006> .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s34> a skos:Concept,
         le:Subdomain ;
@@ -2727,11 +2766,11 @@ le:FlywheelStage a owl:Class ;
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-072> a skos:Concept,
         le:Competency ;
-    rdfs:label "Critical Thinking"@en ;
+    rdfs:label "Apply critical thinking"@en ;
     dct:identifier "le-072" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s13> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Critical Thinking"@en ;
+    skos:prefLabel "Apply critical thinking"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
@@ -2757,7 +2796,7 @@ le:FlywheelStage a owl:Class ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
-    le:statement "Take an adaptive, collaborative and rigorous approach to decision-making and problem solving."@en .
+    le:statement "Justify a shared response to a problem by comparing feasible alternatives and their supporting evidence."@en .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/acm-cs2023> a le:FrameworkReference ;
     rdfs:label "Computer Science Curricula 2023"@en ;
@@ -2812,7 +2851,7 @@ le:FlywheelStage a owl:Class ;
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s03> a skos:Concept,
         le:Subdomain ;
     rdfs:label "Data Measurement and Collection"@en ;
-    dct:description """frame the question data will answer and provides information about the solution: what progress or impact looks like, what is to be measured, and which metrics matter.
+    dct:description """Frame the question the data will answer and specify how progress or impact will be measured.
 
 Covers what a learning engineering team needs to understand about how data is collected, prepared, and brought together for analysis. Learning happens across many places: multiple platforms and applications, in-person sessions, mentoring, and on-the-job activity, so data often comes from several systems and methods. Data scientists and technical specialists collect, validate, clean, and integrate the data. Team members and the learning engineer understand the process, how quality is maintained, and what they must provide or decide, and contribute as their roles require. Detailed ethics practices are covered in the Ethics sub-domain."""@en ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d002> ;
@@ -2858,6 +2897,18 @@ Covers what a learning engineering team needs to understand about how data is co
     skos:prefLabel "Data Protection and Accountability"@en ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d004> .
 
+<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s32> a skos:Concept,
+        le:Subdomain ;
+    rdfs:label "Strategy and Change"@en ;
+    dct:description "Guiding, influencing and empowering people and work toward shared goals with integrity whether or not one holds formal authority; engaging stakeholders and managing expectations and buy-in; leading change; and connecting learning work to organizational strategy and value."@en ;
+    skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d006> ;
+    skos:inScheme le:scheme ;
+    skos:narrower <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-034>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-035>,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-100> ;
+    skos:prefLabel "Strategy and Change"@en ;
+    le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d006> .
+
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s33> a skos:Concept,
         le:Subdomain ;
     rdfs:label "System Framing and Requirements"@en ;
@@ -2899,7 +2950,7 @@ Covers what a learning engineering team needs to understand about how data is co
     le:reviewId "R31" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1> ;
-    le:statement "Engage with stakeholders to show how a proposed learning solution ties to organizational priorities."@en ;
+    le:statement "Work with stakeholders to explain how a proposed learning solution supports learner outcomes and organizational priorities."@en ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-034> .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/aea-evaluator> a le:FrameworkReference ;
@@ -3163,11 +3214,11 @@ le:CycleStep a owl:Class ;
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-005> a skos:Concept,
         le:Competency ;
-    rdfs:label "Monitor performance"@en ;
+    rdfs:label "Monitor human–machine performance"@en ;
     dct:identifier "le-005" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s24> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Monitor performance"@en ;
+    skos:prefLabel "Monitor human–machine performance"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:consultsReference <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/nasa-hsi-2021>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/unesco-ai-teachers> ;
@@ -3188,7 +3239,7 @@ le:CycleStep a owl:Class ;
         "Takeover, fallback, and escalation"@en ;
     le:reviewId "R16" ;
     le:secondaryResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
-    le:statement "Observe human and machine actions and outputs in the context of overall system operation."@en ;
+    le:statement "Monitor human and machine actions and outputs against agreed indicators to identify deviations during use."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-002> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-087> .
 
@@ -3222,7 +3273,7 @@ le:CycleStep a owl:Class ;
     le:reviewId "R21" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> ;
-    le:statement "Define the purposes and limits of data collection."@en ;
+    le:statement "Define the purposes and limits of collecting and using learner data to protect learner rights."@en ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-019>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-084> .
 
@@ -3262,11 +3313,11 @@ le:CycleStep a owl:Class ;
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-049> a skos:Concept,
         le:Competency ;
-    rdfs:label "Risk management"@en ;
+    rdfs:label "Manage learning-system risks"@en ;
     dct:identifier "le-049" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s19> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Risk management"@en ;
+    skos:prefLabel "Manage learning-system risks"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
@@ -3293,17 +3344,17 @@ le:CycleStep a owl:Class ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
-    le:statement "Assess and track risks throughout the development and implementation process."@en ;
+    le:statement "Assess and track learning-system risks and their responses with the accountable owners throughout development and implementation."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-084> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-087> .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-068> a skos:Concept,
         le:Competency ;
-    rdfs:label "Collect and prepare data"@en ;
+    rdfs:label "Explain data collection and preparation"@en ;
     dct:identifier "le-068" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s03> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Collect and prepare data"@en ;
+    skos:prefLabel "Explain data collection and preparation"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:consultsReference <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/acm-data-science-2021>,
@@ -3324,7 +3375,7 @@ le:CycleStep a owl:Class ;
         "Interoperability and semantic alignment"@en ;
     le:reviewId "R19" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
-    le:statement "Explain data collection plan to include preparation, storage, processing, and validation, applying learning technology standards as appropriate."@en ;
+    le:statement "Explain how the team collects, stores, prepares and validates learning data for analysis, using applicable standards."@en ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-022>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-069> .
 
@@ -3388,7 +3439,7 @@ le:CycleStep a owl:Class ;
         "Prototype fidelity and tryouts"@en ;
     le:reviewId "R04" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
-    le:statement "Develop learning solution and content, applying design principles based on solution requirements."@en ;
+    le:statement "Develop the learning solution and its content, applying design principles based on solution requirements."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-014> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-077> .
 
@@ -3418,7 +3469,7 @@ le:CycleStep a owl:Class ;
         "Core learning-science concepts"@en,
         "Theories of cognition, learning through participation, and development"@en ;
     le:reviewId "R07" ;
-    le:statement "Explain core concepts, theories and schools of thought about how people learn"@en ;
+    le:statement "Explain core concepts, theories and schools of thought about how people learn."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-038> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-014>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-079> .
@@ -3466,7 +3517,7 @@ le:CycleStep a owl:Class ;
     le:reviewId "R28" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
-    le:statement "Explain technical ideas, findings, and decisions in language and formats the intended audience."@en ;
+    le:statement "Explain technical ideas, findings, and decisions using language and formats suited to the intended audience."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-025>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-069> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-031> .
@@ -3583,18 +3634,18 @@ le:CycleStep a owl:Class ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
-    le:statement "Agree with policy owners on when machine or human asssistance may be used to develop a solution and information sharing policies."@en ;
+    le:statement "Agree with policy owners on permitted machine or human assistance and on what information may be shared when developing a learning solution."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-071> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-002>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-019> .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-034> a skos:Concept,
         le:Competency ;
-    rdfs:label "Lead adoption of changes in practice"@en ;
+    rdfs:label "Lead adoption of changes"@en ;
     dct:identifier "le-034" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s32> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Lead adoption of changes in practice"@en ;
+    skos:prefLabel "Lead adoption of changes"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:consultsReference <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/atd-capability-model>,
@@ -3618,7 +3669,7 @@ le:CycleStep a owl:Class ;
     le:reviewId "R32" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
-    le:statement "Lead change as a deliberate practice and develops the capability of people to adopt and sustain a change in practice."@en ;
+    le:statement "Lead change as a deliberate practice and develop the capability of people to adopt and sustain a change in practice."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-031>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-035> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-077> .
@@ -3648,7 +3699,7 @@ le:CycleStep a owl:Class ;
         "Task and context evidence"@en ;
     le:reviewId "R01" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1> ;
-    le:statement "Conduct needs analysis to understand the learning opportunity and challenges that need to be addressed."@en ;
+    le:statement "Conduct a needs analysis to understand the learning opportunity and challenges that need to be addressed."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-079> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-014>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-043>,
@@ -3656,11 +3707,11 @@ le:CycleStep a owl:Class ;
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-084> a skos:Concept,
         le:Competency ;
-    rdfs:label "Provide a method to challenge decisions."@en ;
+    rdfs:label "Provide a method to challenge decisions"@en ;
     dct:identifier "le-084" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s30> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Provide a method to challenge decisions."@en ;
+    skos:prefLabel "Provide a method to challenge decisions"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/delivery>,
@@ -3682,7 +3733,7 @@ le:CycleStep a owl:Class ;
     le:reviewId "R26" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
-    le:statement "Work with stakeholders to establish how people can challenge a consequential decision."@en ;
+    le:statement "Work with stakeholders to establish how affected people can challenge consequential decisions."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-018>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-022>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-071> ;
@@ -3710,11 +3761,11 @@ le:CyclePlacement a owl:Class ;
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-022> a skos:Concept,
         le:Competency ;
-    rdfs:label "Address equity and representation in learning solution."@en ;
+    rdfs:label "Address equity and representation in the learning solution"@en ;
     dct:identifier "le-022" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s29> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Address equity and representation in learning solution."@en ;
+    skos:prefLabel "Address equity and representation in the learning solution"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
@@ -3742,7 +3793,7 @@ le:CyclePlacement a owl:Class ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
-    le:statement "Consider diverse user community in system design and to recommend changes to a design, measure, or decision process."@en ;
+    le:statement "Recommend changes to a design, measure or decision process when evidence shows barriers, underrepresentation or unequal effects across learner groups."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-068> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-014>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-084> .
@@ -3776,7 +3827,7 @@ le:CyclePlacement a owl:Class ;
     le:reviewId "R05" ;
     le:secondaryResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
-    le:statement "Support learner community and solution deployment."@en ;
+    le:statement "Support learners and delivery teams as they put the learning solution into use."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-034>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-076> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-017>,
@@ -3820,11 +3871,11 @@ le:CyclePlacement a owl:Class ;
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-007> a skos:Concept,
         le:Competency ;
-    rdfs:label "Identity and instrument data"@en ;
+    rdfs:label "Identify data sources and plan instrumentation"@en ;
     dct:identifier "le-007" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s03> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Identity and instrument data"@en ;
+    skos:prefLabel "Identify data sources and plan instrumentation"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> ;
     le:consultsReference <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/acm-data-science-2021>,
@@ -3847,7 +3898,7 @@ le:CyclePlacement a owl:Class ;
         "Validity and collection burden"@en ;
     le:reviewId "R17" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> ;
-    le:statement "Identify which data sources are available and what instrumentation is required to monitor and measure the learning solution."@en ;
+    le:statement "Specify the available data sources and instrumentation needed to measure learning solution performance."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-085> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-017>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-069> .
@@ -3894,11 +3945,11 @@ le:CyclePlacement a owl:Class ;
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-038> a skos:Concept,
         le:Competency ;
-    rdfs:label "Adapt Research to Practice"@en ;
+    rdfs:label "Adapt research to practice"@en ;
     dct:identifier "le-038" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s12> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Adapt Research to Practice"@en ;
+    skos:prefLabel "Adapt research to practice"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
@@ -3922,7 +3973,7 @@ le:CyclePlacement a owl:Class ;
         "Study design, bias, and limitations"@en,
         "Synthesis of converging and conflicting findings"@en ;
     le:reviewId "R10" ;
-    le:statement "Apply theories, research and studies to the design of the learning solution."@en ;
+    le:statement "Use appraised learning theory and research to choose or adapt a design for the intended learners and setting."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-025> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-014>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-037>,
@@ -3973,11 +4024,11 @@ le:CyclePlacement a owl:Class ;
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-069> a skos:Concept,
         le:Competency ;
-    rdfs:label "Intepret data findings"@en ;
+    rdfs:label "Interpret data findings"@en ;
     dct:identifier "le-069" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s04> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Intepret data findings"@en ;
+    skos:prefLabel "Interpret data findings"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:consultsReference <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/acm-data-science-2021>,
@@ -3999,7 +4050,7 @@ le:CyclePlacement a owl:Class ;
         "Sources of uncertainty and bias"@en ;
     le:reviewId "R20" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
-    le:statement "Interpret and contextualize data findings context to guide the iterative process."@en ;
+    le:statement "Interpret data findings in context to guide the next iteration."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-007>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-068> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-017>,
@@ -4043,7 +4094,7 @@ le:CyclePlacement a owl:Class ;
         "Outcome evidence and implementation conditions"@en ;
     le:reviewId "R06" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
-    le:statement "Synthesize evidence about the learning solution to understand quality and performance."@en ;
+    le:statement "Recommend whether to retain, revise or discontinue the design based on delivery and learner performance against agreed criteria."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-007>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-047>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-069>,
@@ -4052,11 +4103,11 @@ le:CyclePlacement a owl:Class ;
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-031> a skos:Concept,
         le:Competency ;
-    rdfs:label "Coordination and Collaboration"@en ;
+    rdfs:label "Coordinate and collaborate across disciplines"@en ;
     dct:identifier "le-031" ;
     skos:broader <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s13> ;
     skos:inScheme le:scheme ;
-    skos:prefLabel "Coordination and Collaboration"@en ;
+    skos:prefLabel "Coordinate and collaborate across disciplines"@en ;
     le:appliedAt <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:consultsReference <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/atd-capability-model>,
@@ -4084,7 +4135,7 @@ le:CyclePlacement a owl:Class ;
     le:reviewId "R29" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
-    le:statement "Develop and maintain constructive working relationships within multidisciplinary teams."@en ;
+    le:statement "Build and sustain the working relationships needed to coordinate contributions across disciplines."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-030> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-034>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-086> .
@@ -4155,7 +4206,7 @@ le:CyclePlacement a owl:Class ;
         "Interface contracts and data meaning"@en ;
     le:reviewId "R45" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
-    le:statement "Integrate learning solution with overall system architecture."@en ;
+    le:statement "Coordinate integration of the learning solution with the wider system so the intended exchanges work end to end."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-031>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-082> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-047>,
@@ -4291,6 +4342,9 @@ le:SpecialistRole a owl:Class ;
     skos:prefLabel "Systems Engineering"@en ;
     skos:topConceptOf le:scheme .
 
+le:FrameworkReference a owl:Class ;
+    rdfs:label "External framework or reference"@en .
+
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d006> a skos:Concept,
         le:Domain ;
     rdfs:label "Professional Skills"@en ;
@@ -4301,9 +4355,6 @@ le:SpecialistRole a owl:Class ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s32> ;
     skos:prefLabel "Professional Skills"@en ;
     skos:topConceptOf le:scheme .
-
-le:FrameworkReference a owl:Class ;
-    rdfs:label "External framework or reference"@en .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d004> a skos:Concept,
         le:Domain ;
@@ -4334,6 +4385,7 @@ le:FrameworkReference a owl:Class ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/learning-science>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/measurement>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice> ;
+    le:discussedCriterion "Compare a feasible alternative against the learner capability, requirements and delivery constraints, and explain the choice of design."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-014-stage-2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-014-stage-4> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-014-onet-p1> ;
@@ -4347,7 +4399,7 @@ le:FrameworkReference a owl:Class ;
         "Learning principles and transfer"@en ;
     le:reviewId "R03" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
-    le:statement "Apply design principles and process to design the learning experience, considering requirements and constraints."@en ;
+    le:statement "Design a learning experience that develops and assesses the intended learner capability within the requirements and constraints."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-017>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-022>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-038>,
@@ -4392,7 +4444,7 @@ le:FrameworkReference a owl:Class ;
         "Validation criteria"@en ;
     le:reviewId "R40" ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
-    le:statement "Verify and validate requirements through testing and analysis."@en ;
+    le:statement "Judge readiness for use from verification of the integrated system against its requirements and validation of the learning intervention against the target learner capability."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-019>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-043>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-085>,
@@ -4408,6 +4460,13 @@ le:FrameworkReference a owl:Class ;
     dct:description "Connected elements with defined responsibilities and interfaces, plus an instrumentation and data-quality plan."@en ;
     dct:source le:cycleSource .
 
+<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/0> a le:CyclePlacement,
+        le:CycleStep,
+        le:FlywheelStage ;
+    rdfs:label "Frame the Problem and System"@en ;
+    dct:description "An agreed problem frame with a boundary, sponsor, accountable lead, and assumptions to test."@en ;
+    dct:source le:cycleSource .
+
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> a le:ContinuingResponsibility,
         le:CyclePlacement ;
     rdfs:label "Lead the Team and the Change"@en ;
@@ -4419,13 +4478,6 @@ le:FrameworkReference a owl:Class ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> .
-
-<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/0> a le:CyclePlacement,
-        le:CycleStep,
-        le:FlywheelStage ;
-    rdfs:label "Frame the Problem and System"@en ;
-    dct:description "An agreed problem frame with a boundary, sponsor, accountable lead, and assumptions to test."@en ;
-    dct:source le:cycleSource .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#source/onet-30.1> a le:OccupationalDataset ;
     rdfs:label "O*NET Database 30.1"@en ;
@@ -4481,12 +4533,12 @@ le:Competency a owl:Class ;
 
 le:scheme a skos:ConceptScheme ;
     dct:isPartOf le:ontology ;
-    dct:references <https://standards.ieee.org/ieee/1484.20.2/10743/>,
+    dct:references <https://lecommons.org/competencies/downloads/learning-engineering-competencies-dec-2026.xlsx>,
+        <https://standards.ieee.org/ieee/1484.20.2/10743/>,
         <https://standards.ieee.org/ieee/1484.20.3/10749/>,
         <https://www.onetcenter.org/dl_files/database/db_30_1_text.zip>,
         <https://www.onetcenter.org/license_db.html>,
-        le:cycleSource,
-        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#source/10_Dec%20for%20review%20Draft%20LE%20competency%20framework%20%282%29.xlsx> ;
+        le:cycleSource ;
     dct:title "Learning Engineering Atlas"@en ;
     skos:hasTopConcept <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d001>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d002>,

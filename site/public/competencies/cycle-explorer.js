@@ -1,5 +1,5 @@
-import data from './data.js?v=9ecc2b9eafcb';
-import {cycleContext, cycleSVG, renderCycleWork} from './cycle-view.js?v=9ecc2b9eafcb';
+import data from './data.js?v=877cedd4d746';
+import {cycleContext, cycleSVG, renderCycleWork} from './cycle-view.js?v=877cedd4d746';
 
 export function updatePublicCycleSelectors(root, selection, domain) {
   for (const node of root.querySelectorAll('.atlas-cycle-explorer [data-flower-stage], .atlas-cycle-explorer [data-cycle-responsibility]')) {

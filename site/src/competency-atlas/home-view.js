@@ -1,4 +1,5 @@
-export function renderHome() {
+export function renderHome(data, escape) {
+  const workbook = data.competencySource?.download;
   return `<main class="atlas-home atlas-entry">
     <section aria-labelledby="atlas-title" class="atlas-entry-intro">
       <h1 id="atlas-title">Learning Engineering Atlas</h1>
@@ -10,6 +11,7 @@ export function renderHome() {
       <a href="#cycle/0"><strong>Learning cycle wheel</strong><span>Explore where competencies come into play across the cycle.</span></a>
     </nav>
     <nav class="atlas-entry-tools" aria-label="Other Atlas tools">
+      ${workbook ? `<a href="${escape(workbook)}" download>Download the competency workbook (.xlsx)</a>` : ''}
       <a href="#onet">O*NET crosswalk</a>
       <a href="flow.html">Flow view</a>
       <a href="system-flow.html">System flow</a>

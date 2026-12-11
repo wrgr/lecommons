@@ -10,6 +10,17 @@
   },
   "@graph": [
     {
+      "@id": "https://lecommons.org/competencies/downloads/learning-engineering-competencies-dec-2026.xlsx",
+      "dct:description": {
+        "@language": "en",
+        "@value": "The December 11 worksheet provides the titles, statements, criteria and role notes. The original workbook preserves their review status."
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "Draft LE competency framework (December 2026) - sourced performance criteria.xlsx"
+      }
+    },
+    {
       "@id": "https://standards.ieee.org/ieee/1484.20.2/10743/",
       "dct:description": {
         "@language": "en",
@@ -445,7 +456,7 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Observe human and machine actions and outputs in the context of overall system operation."
+        "@value": "Monitor human and machine actions and outputs against agreed indicators to identify deviations during use."
       },
       "le:supportedBy": {
         "@id": "le:competency/le-002"
@@ -455,7 +466,7 @@
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Monitor performance"
+        "@value": "Monitor human–machine performance"
       },
       "skos:broader": {
         "@id": "le:subdomain/s24"
@@ -465,7 +476,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Monitor performance"
+        "@value": "Monitor human–machine performance"
       }
     },
     {
@@ -570,7 +581,7 @@
       ],
       "le:statement": {
         "@language": "en",
-        "@value": "Agree with policy owners on when machine or human asssistance may be used to develop a solution and information sharing policies."
+        "@value": "Agree with policy owners on permitted machine or human assistance and on what information may be shared when developing a learning solution."
       },
       "le:supportedBy": {
         "@id": "le:competency/le-071"
@@ -686,7 +697,7 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Identify which data sources are available and what instrumentation is required to monitor and measure the learning solution."
+        "@value": "Specify the available data sources and instrumentation needed to measure learning solution performance."
       },
       "le:supportedBy": {
         "@id": "le:competency/le-085"
@@ -701,7 +712,7 @@
       ],
       "rdfs:label": {
         "@language": "en",
-        "@value": "Identity and instrument data"
+        "@value": "Identify data sources and plan instrumentation"
       },
       "skos:broader": {
         "@id": "le:subdomain/s03"
@@ -711,7 +722,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Identity and instrument data"
+        "@value": "Identify data sources and plan instrumentation"
       }
     },
     {
@@ -757,6 +768,10 @@
           "@id": "le:specialist/practice"
         }
       ],
+      "le:discussedCriterion": {
+        "@language": "en",
+        "@value": "Compare a feasible alternative against the learner capability, requirements and delivery constraints, and explain the choice of design."
+      },
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-014-stage-2"
@@ -805,7 +820,7 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Apply design principles and process to design the learning experience, considering requirements and constraints."
+        "@value": "Design a learning experience that develops and assesses the intended learner capability within the requirements and constraints."
       },
       "le:supportedBy": [
         {
@@ -930,7 +945,7 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Synthesize evidence about the learning solution to understand quality and performance."
+        "@value": "Recommend whether to retain, revise or discontinue the design based on delivery and learner performance against agreed criteria."
       },
       "le:supportedBy": [
         {
@@ -1057,7 +1072,7 @@
       ],
       "le:statement": {
         "@language": "en",
-        "@value": "Define the purposes and limits of data collection."
+        "@value": "Define the purposes and limits of collecting and using learner data to protect learner rights."
       },
       "le:supports": [
         {
@@ -1323,7 +1338,7 @@
       ],
       "le:statement": {
         "@language": "en",
-        "@value": "Consider diverse user community in system design and to recommend changes to a design, measure, or decision process."
+        "@value": "Recommend changes to a design, measure or decision process when evidence shows barriers, underrepresentation or unequal effects across learner groups."
       },
       "le:supportedBy": {
         "@id": "le:competency/le-068"
@@ -1338,7 +1353,7 @@
       ],
       "rdfs:label": {
         "@language": "en",
-        "@value": "Address equity and representation in learning solution."
+        "@value": "Address equity and representation in the learning solution"
       },
       "skos:broader": {
         "@id": "le:subdomain/s29"
@@ -1348,7 +1363,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Address equity and representation in learning solution."
+        "@value": "Address equity and representation in the learning solution"
       }
     },
     {
@@ -1559,7 +1574,7 @@
       ],
       "le:statement": {
         "@language": "en",
-        "@value": "Explain technical ideas, findings, and decisions in language and formats the intended audience."
+        "@value": "Explain technical ideas, findings, and decisions using language and formats suited to the intended audience."
       },
       "le:supportedBy": [
         {
@@ -1692,7 +1707,7 @@
       ],
       "le:statement": {
         "@language": "en",
-        "@value": "Develop and maintain constructive working relationships within multidisciplinary teams."
+        "@value": "Build and sustain the working relationships needed to coordinate contributions across disciplines."
       },
       "le:supportedBy": {
         "@id": "le:competency/le-030"
@@ -1707,7 +1722,7 @@
       ],
       "rdfs:label": {
         "@language": "en",
-        "@value": "Coordination and Collaboration"
+        "@value": "Coordinate and collaborate across disciplines"
       },
       "skos:broader": {
         "@id": "le:subdomain/s13"
@@ -1717,7 +1732,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Coordination and Collaboration"
+        "@value": "Coordinate and collaborate across disciplines"
       }
     },
     {
@@ -1813,7 +1828,7 @@
       ],
       "le:statement": {
         "@language": "en",
-        "@value": "Lead change as a deliberate practice and develops the capability of people to adopt and sustain a change in practice."
+        "@value": "Lead change as a deliberate practice and develop the capability of people to adopt and sustain a change in practice."
       },
       "le:supportedBy": [
         {
@@ -1828,7 +1843,7 @@
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Lead adoption of changes in practice"
+        "@value": "Lead adoption of changes"
       },
       "skos:broader": {
         "@id": "le:subdomain/s32"
@@ -1838,7 +1853,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Lead adoption of changes in practice"
+        "@value": "Lead adoption of changes"
       }
     },
     {
@@ -1931,7 +1946,7 @@
       ],
       "le:statement": {
         "@language": "en",
-        "@value": "Engage with stakeholders to show how a proposed learning solution ties to organizational priorities."
+        "@value": "Work with stakeholders to explain how a proposed learning solution supports learner outcomes and organizational priorities."
       },
       "le:supports": {
         "@id": "le:competency/le-034"
@@ -2145,7 +2160,7 @@
       "le:reviewId": "R10",
       "le:statement": {
         "@language": "en",
-        "@value": "Apply theories, research and studies to the design of the learning solution."
+        "@value": "Use appraised learning theory and research to choose or adapt a design for the intended learners and setting."
       },
       "le:supportedBy": {
         "@id": "le:competency/le-025"
@@ -2163,7 +2178,7 @@
       ],
       "rdfs:label": {
         "@language": "en",
-        "@value": "Adapt Research to Practice"
+        "@value": "Adapt research to practice"
       },
       "skos:broader": {
         "@id": "le:subdomain/s12"
@@ -2173,7 +2188,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Adapt Research to Practice"
+        "@value": "Adapt research to practice"
       }
     },
     {
@@ -2396,7 +2411,7 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Verify and validate requirements through testing and analysis."
+        "@value": "Judge readiness for use from verification of the integrated system against its requirements and validation of the learning intervention against the target learner capability."
       },
       "le:supportedBy": [
         {
@@ -2540,7 +2555,7 @@
       ],
       "le:statement": {
         "@language": "en",
-        "@value": "Assess and track risks throughout the development and implementation process."
+        "@value": "Assess and track learning-system risks and their responses with the accountable owners throughout development and implementation."
       },
       "le:supportedBy": {
         "@id": "le:competency/le-084"
@@ -2550,7 +2565,7 @@
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Risk management"
+        "@value": "Manage learning-system risks"
       },
       "skos:broader": {
         "@id": "le:subdomain/s19"
@@ -2560,7 +2575,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Risk management"
+        "@value": "Manage learning-system risks"
       }
     },
     {
@@ -2637,7 +2652,7 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Conduct needs analysis to understand the learning opportunity and challenges that need to be addressed."
+        "@value": "Conduct a needs analysis to understand the learning opportunity and challenges that need to be addressed."
       },
       "le:supportedBy": {
         "@id": "le:competency/le-079"
@@ -2750,7 +2765,7 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Explain data collection plan to include preparation, storage, processing, and validation, applying learning technology standards as appropriate."
+        "@value": "Explain how the team collects, stores, prepares and validates learning data for analysis, using applicable standards."
       },
       "le:supports": [
         {
@@ -2762,7 +2777,7 @@
       ],
       "rdfs:label": {
         "@language": "en",
-        "@value": "Collect and prepare data"
+        "@value": "Explain data collection and preparation"
       },
       "skos:broader": {
         "@id": "le:subdomain/s03"
@@ -2772,7 +2787,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Collect and prepare data"
+        "@value": "Explain data collection and preparation"
       }
     },
     {
@@ -2860,7 +2875,7 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Interpret and contextualize data findings context to guide the iterative process."
+        "@value": "Interpret data findings in context to guide the next iteration."
       },
       "le:supportedBy": [
         {
@@ -2880,7 +2895,7 @@
       ],
       "rdfs:label": {
         "@language": "en",
-        "@value": "Intepret data findings"
+        "@value": "Interpret data findings"
       },
       "skos:broader": {
         "@id": "le:subdomain/s04"
@@ -2890,7 +2905,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Intepret data findings"
+        "@value": "Interpret data findings"
       }
     },
     {
@@ -3103,11 +3118,11 @@
       ],
       "le:statement": {
         "@language": "en",
-        "@value": "Take an adaptive, collaborative and rigorous approach to decision-making and problem solving."
+        "@value": "Justify a shared response to a problem by comparing feasible alternatives and their supporting evidence."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Critical Thinking"
+        "@value": "Apply critical thinking"
       },
       "skos:broader": {
         "@id": "le:subdomain/s13"
@@ -3117,7 +3132,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Critical Thinking"
+        "@value": "Apply critical thinking"
       }
     },
     {
@@ -3202,7 +3217,7 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Develop learning solution and content, applying design principles based on solution requirements."
+        "@value": "Develop the learning solution and its content, applying design principles based on solution requirements."
       },
       "le:supportedBy": {
         "@id": "le:competency/le-014"
@@ -3313,7 +3328,7 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Support learner community and solution deployment."
+        "@value": "Support learners and delivery teams as they put the learning solution into use."
       },
       "le:supportedBy": [
         {
@@ -3423,7 +3438,7 @@
       "le:reviewId": "R07",
       "le:statement": {
         "@language": "en",
-        "@value": "Explain core concepts, theories and schools of thought about how people learn"
+        "@value": "Explain core concepts, theories and schools of thought about how people learn."
       },
       "le:supportedBy": {
         "@id": "le:competency/le-038"
@@ -3868,7 +3883,7 @@
       ],
       "le:statement": {
         "@language": "en",
-        "@value": "Work with stakeholders to establish how people can challenge a consequential decision."
+        "@value": "Work with stakeholders to establish how affected people can challenge consequential decisions."
       },
       "le:supportedBy": [
         {
@@ -3886,7 +3901,7 @@
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Provide a method to challenge decisions."
+        "@value": "Provide a method to challenge decisions"
       },
       "skos:broader": {
         "@id": "le:subdomain/s30"
@@ -3896,7 +3911,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Provide a method to challenge decisions."
+        "@value": "Provide a method to challenge decisions"
       }
     },
     {
@@ -4114,7 +4129,7 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Integrate learning solution with overall system architecture."
+        "@value": "Coordinate integration of the learning solution with the wider system so the intended exchanges work end to end."
       },
       "le:supportedBy": [
         {
@@ -4350,6 +4365,10 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/responsible"
       },
+      "le:draftRoleNote": {
+        "@language": "en",
+        "@value": "The learning engineer investigates teaming risks and unexpected effects with operators. The named risk owner accepts residual risk and acts on escalations."
+      },
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-088-responsibility-responsible"
@@ -4390,11 +4409,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Identify performance against known risks and emergent opportunities for unexpected consequences."
+        "@value": "Assess observed human–machine performance for known risks and emerging benefits or harms."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Human machine teaming risk management"
+        "@value": "Assess risks and unexpected effects in human–machine teaming"
       },
       "skos:broader": {
         "@id": "le:subdomain/s26"
@@ -4404,7 +4423,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Human machine teaming risk management"
+        "@value": "Assess risks and unexpected effects in human–machine teaming"
       }
     },
     {
@@ -4416,6 +4435,10 @@
       "dct:identifier": "le-089",
       "le:appliedAt": {
         "@id": "le:stage/5"
+      },
+      "le:draftRoleNote": {
+        "@language": "en",
+        "@value": "The learning engineer tests changes within delegated authority. The designated decision owner authorizes material changes to who may act or decide."
       },
       "le:hasCycleMapping": {
         "@id": "le:cycle-mapping/le-089-stage-5"
@@ -4443,11 +4466,11 @@
       "le:reviewId": "R48",
       "le:statement": {
         "@language": "en",
-        "@value": "Adjust the roles and responsibilities within the system by recalibrating agency and coordination approach."
+        "@value": "Adjust human and machine roles, decision authority and coordination in response to evidence from use."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Adaptation"
+        "@value": "Adapt human–machine roles and coordination"
       },
       "skos:broader": {
         "@id": "le:subdomain/s26"
@@ -4457,7 +4480,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Adaptation"
+        "@value": "Adapt human–machine roles and coordination"
       }
     },
     {
@@ -4475,6 +4498,10 @@
           "@id": "le:stage/5"
         }
       ],
+      "le:draftRoleNote": {
+        "@language": "en",
+        "@value": "The learning engineer judges the fit and limits of an analysis with the analyst. The designated analyst carries out and checks the technical analysis."
+      },
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-090-stage-4"
@@ -4509,11 +4536,11 @@
       },
       "le:statement": {
         "@language": "en",
-        "@value": "Validating data analysis approach and methods and how the analysis maps to requirements."
+        "@value": "Justify the analysis approach for the evaluation question in light of the requirements and the limits of the evidence."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Explain data analysis"
+        "@value": "Explain the choice of analysis methods"
       },
       "skos:broader": {
         "@id": "le:subdomain/s04"
@@ -4523,7 +4550,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Explain data analysis"
+        "@value": "Explain the choice of analysis methods"
       }
     },
     {
@@ -4535,6 +4562,10 @@
       "dct:identifier": "le-092",
       "le:appliedAt": {
         "@id": "le:stage/5"
+      },
+      "le:draftRoleNote": {
+        "@language": "en",
+        "@value": "The learning engineer coordinates the design revision and comparison with the prior version. Operating and release owners authorize deployment changes."
       },
       "le:hasCycleMapping": {
         "@id": "le:cycle-mapping/le-092-stage-5"
@@ -4562,7 +4593,7 @@
       "le:reviewId": "R51",
       "le:statement": {
         "@language": "en",
-        "@value": "Revise and iterate the design based on design evaluation and problem context."
+        "@value": "Revise the design in response to evaluation findings and the problem context."
       },
       "rdfs:label": {
         "@language": "en",
@@ -4718,6 +4749,14 @@
           "@id": "le:specialist/measurement"
         }
       ],
+      "le:criterionSource": {
+        "@language": "en",
+        "@value": "11:30 team review, Performance evidence and roles."
+      },
+      "le:draftCriterion": {
+        "@language": "en",
+        "@value": "Link a representative learner task and a system requirement to a measure and a collection method. Explain why each measure can support the intended judgment."
+      },
       "le:hasCycleMapping": {
         "@id": "le:cycle-mapping/le-097-stage-1"
       },
@@ -4751,11 +4790,11 @@
       "le:reviewId": "R56",
       "le:statement": {
         "@language": "en",
-        "@value": "Identify measurable criteria and assessment approach for the learning challenge and system."
+        "@value": "Define measurable success criteria and an assessment approach for learner and system performance."
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "Defining learning solution success evidence"
+        "@value": "Define success criteria and an assessment approach"
       },
       "skos:broader": {
         "@id": "le:subdomain/s03"
@@ -4765,7 +4804,7 @@
       },
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Defining learning solution success evidence"
+        "@value": "Define success criteria and an assessment approach"
       }
     },
     {
@@ -4780,6 +4819,14 @@
       },
       "le:consultsSpecialist": {
         "@id": "le:specialist/practice"
+      },
+      "le:criterionSource": {
+        "@language": "en",
+        "@value": "11:30 team review, Performance evidence and roles."
+      },
+      "le:draftCriterion": {
+        "@language": "en",
+        "@value": "State the learning challenge, intended learners, scope boundary and constraint. Identify a barrier that requires another response or explain why the proposed scope is warranted."
       },
       "le:hasCycleMapping": {
         "@id": "le:cycle-mapping/le-098-stage-0"
@@ -4814,7 +4861,7 @@
       "le:reviewId": "R57",
       "le:statement": {
         "@language": "en",
-        "@value": "Translate the learning challenge into concrete intervention."
+        "@value": "Define the problem and the scope of any warranted intervention with stakeholders using evidence about learners and their context."
       },
       "rdfs:label": {
         "@language": "en",
@@ -4852,6 +4899,14 @@
           "@id": "le:specialist/technology"
         }
       ],
+      "le:criterionSource": {
+        "@language": "en",
+        "@value": "11:30 team review, Performance evidence and roles."
+      },
+      "le:draftCriterion": {
+        "@language": "en",
+        "@value": "Trace an interface to a requirement, identify the responsible component owners and show how the integration team can test the exchange."
+      },
       "le:hasCycleMapping": {
         "@id": "le:cycle-mapping/le-099-stage-2"
       },
@@ -4889,7 +4944,7 @@
       "le:reviewId": "R58",
       "le:statement": {
         "@language": "en",
-        "@value": "Coordinate with design and development team to create the learning solution."
+        "@value": "Coordinate with development teams to define the learning solution’s architecture and interfaces."
       },
       "rdfs:label": {
         "@language": "en",
@@ -4904,6 +4959,64 @@
       "skos:prefLabel": {
         "@language": "en",
         "@value": "Coordinate system development"
+      }
+    },
+    {
+      "@id": "le:competency/le-100",
+      "@type": [
+        "le:Competency",
+        "skos:Concept"
+      ],
+      "dct:identifier": "le-100",
+      "le:contributesToResponsibility": {
+        "@id": "le:responsibility/lead"
+      },
+      "le:criterionSource": {
+        "@language": "en",
+        "@value": "11:30 team review, Management in Professional Skills."
+      },
+      "le:draftCriterion": {
+        "@language": "en",
+        "@value": "Show the agreed deliverables, owners, milestones and available capacity. Use actual progress to identify a threatened commitment. Explain the trade-off, make or escalate the decision within delegated authority, and update the plan with those affected."
+      },
+      "le:hasCycleMapping": {
+        "@id": "le:cycle-mapping/le-100-responsibility-lead"
+      },
+      "le:inDomain": {
+        "@id": "le:domain/d006"
+      },
+      "le:inSubdomain": {
+        "@id": "le:subdomain/s32"
+      },
+      "le:ownership": {
+        "@language": "en",
+        "@value": "Manage the learning engineering work to deliver the agreed scope."
+      },
+      "le:placementRationale": {
+        "@language": "en",
+        "@value": "Delivery management contributes to leading the team and the change. This cycle placement is editorial."
+      },
+      "le:primaryPlacement": {
+        "@id": "le:responsibility/lead"
+      },
+      "le:reviewId": "R59",
+      "le:statement": {
+        "@language": "en",
+        "@value": "Manage the learning engineering work to deliver the agreed scope."
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Manage delivery of learning engineering work"
+      },
+      "skos:broader": {
+        "@id": "le:subdomain/s32"
+      },
+      "skos:inScheme": {
+        "@id": "le:scheme"
+      },
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Manage delivery of learning engineering work"
       }
     },
     {
@@ -6619,6 +6732,17 @@
       }
     },
     {
+      "@id": "le:criterionSource",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "source of draft criterion"
+      },
+      "rdfs:range": {
+        "@id": "rdf:langString"
+      }
+    },
+    {
       "@id": "le:cycle-mapping/le-002-responsibility-responsible",
       "@type": "le:CycleMapping",
       "dct:description": {
@@ -7963,6 +8087,18 @@
       "le:placementRole": "Primary"
     },
     {
+      "@id": "le:cycle-mapping/le-100-responsibility-lead",
+      "@type": "le:CycleMapping",
+      "dct:description": {
+        "@language": "en",
+        "@value": "Delivery management contributes to leading the team and the change. This cycle placement is editorial."
+      },
+      "le:mappedPlacement": {
+        "@id": "le:responsibility/lead"
+      },
+      "le:placementRole": "Primary"
+    },
+    {
       "@id": "le:cycleSource",
       "dct:creator": "Jodi Lis and William Gray-Roncal",
       "dct:description": [
@@ -8006,6 +8142,17 @@
       },
       "rdfs:range": {
         "@id": "le:SpecialistRole"
+      }
+    },
+    {
+      "@id": "le:discussedCriterion",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "team-discussed criterion"
+      },
+      "rdfs:range": {
+        "@id": "rdf:langString"
       }
     },
     {
@@ -8252,6 +8399,28 @@
       },
       "skos:topConceptOf": {
         "@id": "le:scheme"
+      }
+    },
+    {
+      "@id": "le:draftCriterion",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "draft performance criterion"
+      },
+      "rdfs:range": {
+        "@id": "rdf:langString"
+      }
+    },
+    {
+      "@id": "le:draftRoleNote",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "draft role note"
+      },
+      "rdfs:range": {
+        "@id": "rdf:langString"
       }
     },
     {
@@ -9349,7 +9518,7 @@
     {
       "@id": "le:ontology",
       "@type": "owl:Ontology",
-      "owl:versionInfo": "2026-12-10.matrix42.1",
+      "owl:versionInfo": "2026-12-11.matrix43.1",
       "rdfs:label": {
         "@language": "en",
         "@value": "Learning Engineering Atlas"
@@ -12108,6 +12277,9 @@
       },
       "dct:references": [
         {
+          "@id": "https://lecommons.org/competencies/downloads/learning-engineering-competencies-dec-2026.xlsx"
+        },
+        {
           "@id": "https://standards.ieee.org/ieee/1484.20.2/10743/"
         },
         {
@@ -12121,9 +12293,6 @@
         },
         {
           "@id": "le:cycleSource"
-        },
-        {
-          "@id": "le:source/10_Dec%20for%20review%20Draft%20LE%20competency%20framework%20%282%29.xlsx"
         }
       ],
       "dct:title": {
@@ -12212,17 +12381,6 @@
       },
       "rdfs:range": {
         "@id": "le:CycleStep"
-      }
-    },
-    {
-      "@id": "le:source/10_Dec%20for%20review%20Draft%20LE%20competency%20framework%20%282%29.xlsx",
-      "dct:description": {
-        "@language": "en",
-        "@value": "The Dec 10 worksheet supplies the competency titles and statements. Source row numbers locate each entry in the workbook."
-      },
-      "dct:title": {
-        "@language": "en",
-        "@value": "10_Dec for review Draft LE competency framework (2).xlsx"
       }
     },
     {
@@ -13075,7 +13233,7 @@
       ],
       "dct:description": {
         "@language": "en",
-        "@value": "frame the question data will answer and provides information about the solution: what progress or impact looks like, what is to be measured, and which metrics matter.\n\nCovers what a learning engineering team needs to understand about how data is collected, prepared, and brought together for analysis. Learning happens across many places: multiple platforms and applications, in-person sessions, mentoring, and on-the-job activity, so data often comes from several systems and methods. Data scientists and technical specialists collect, validate, clean, and integrate the data. Team members and the learning engineer understand the process, how quality is maintained, and what they must provide or decide, and contribute as their roles require. Detailed ethics practices are covered in the Ethics sub-domain."
+        "@value": "Frame the question the data will answer and specify how progress or impact will be measured.\n\nCovers what a learning engineering team needs to understand about how data is collected, prepared, and brought together for analysis. Learning happens across many places: multiple platforms and applications, in-person sessions, mentoring, and on-the-job activity, so data often comes from several systems and methods. Data scientists and technical specialists collect, validate, clean, and integrate the data. Team members and the learning engineer understand the process, how quality is maintained, and what they must provide or decide, and contribute as their roles require. Detailed ethics practices are covered in the Ethics sub-domain."
       },
       "le:inDomain": {
         "@id": "le:domain/d002"
@@ -13443,7 +13601,7 @@
       ],
       "dct:description": {
         "@language": "en",
-        "@value": "Communicating clearly with AI tools and making sense of what they communicate back. It covers expressing intent and context, refining outputs through dialogue, interpreting what AI systems report about their reasoning and status, and building AI into everyday professional practice.z\n\nCritically assessing AI outputs, insights and media before they shape learning materials, research findings, analyses or decisions. It covers verifying accuracy, appraising quality and pedagogical fit, questioning how AI reached its conclusions, and judging the provenance of content."
+        "@value": "Communicating clearly with AI tools and making sense of what they communicate back. It covers expressing intent and context, refining outputs through dialogue, interpreting what AI systems report about their reasoning and status, and building AI into everyday professional practice.\n\nCritically assessing AI outputs, insights and media before they shape learning materials, research findings, analyses or decisions. It covers verifying accuracy, appraising quality and pedagogical fit, questioning how AI reached its conclusions, and judging the provenance of content."
       },
       "le:inDomain": {
         "@id": "le:domain/d001"
@@ -13657,6 +13815,9 @@
         },
         {
           "@id": "le:competency/le-035"
+        },
+        {
+          "@id": "le:competency/le-100"
         }
       ],
       "skos:prefLabel": {

@@ -1,6 +1,6 @@
-import data from './data.js?v=9ecc2b9eafcb';
-import {byId, relatedTo, relationLabel, placementLabel, escape} from './model.js?v=9ecc2b9eafcb';
-import {linkToRow, option} from './matrix.js?v=9ecc2b9eafcb';
+import data from './data.js?v=877cedd4d746';
+import {byId, relatedTo, relationLabel, placementLabel, escape} from './model.js?v=877cedd4d746';
+import {linkToRow, option} from './matrix.js?v=877cedd4d746';
 
 const performances = data.competencies.flatMap(c => c.performanceStatements);
 const classes = [
@@ -27,6 +27,6 @@ export function renderOntology(id, type='Competency') {
     <label class="ontology-example-control">Example competency<select id="ontology-example">${data.domains.map(d=>`<optgroup label="${escape(d.label)}">${data.competencies.filter(c=>c.domain===d.id).map(c=>option(c.id,c.label,row.id)).join('')}</optgroup>`).join('')}</select></label>
     <div class="ontology-class-grid">${classes.map(([id,label,count])=>`<a href="#ontology/${row.id}/${id}" class="ontology-class" ${id===active[0]?'aria-current="true"':''}><small>${count} ${count===1?'instance':'instances'}</small><strong>${escape(label)}</strong></a>`).join('')}</div>
     <article class="ontology-definition"><h2>${escape(active[1])}</h2><p>${escape(active[3])}</p><h3>${linkToRow(row)}</h3>${example.length?`<ul>${example.map(s=>`<li>${escape(s)}</li>`).join('')}</ul>`:'<p>This competency has no placement of this type.</p>'}</article>
-    <details><summary>How to interpret the graph</summary><p>A competency belongs to a subdomain and has an observable performance statement. Its primary cycle placement is ${escape(placementLabel(row.primary))}. Additional placements describe other uses. The six steps and two continuing responsibilities are separate kinds of resources.</p><p>Each competency-to-competency link records its reason and the conditions under which it applies. A chain of links does not establish a further prerequisite. O*NET supplies occupational task evidence for the performance statements. The competency definitions and connection judgments are authored in the Atlas.</p></details>
+    <details><summary>How to interpret the graph</summary><p>A competency belongs to a subdomain. Published performance statements link to occupational tasks, and the matrix labels draft criteria separately. Its primary cycle placement is ${escape(placementLabel(row.primary))}. Additional placements describe other uses. The six steps and two continuing responsibilities are separate kinds of resources.</p><p>Each competency-to-competency link records its reason and the conditions under which it applies. A chain of links does not establish a further prerequisite. O*NET supplies occupational task evidence for the performance statements. The competency definitions and connection judgments are authored in the Atlas.</p></details>
     <details class="current-visual-guide"><summary>Visual guide to the ontology</summary><p>Follow “Define the target learner capability” from its subdomain to a performance statement, source task, and scoped competency connection.</p><a href="downloads/ontology-visual-guide.pdf" download>Download the visual guide · PDF</a><img src="downloads/ontology-visual-guide.png" alt="Worked ontology example for Define the target learner capability" loading="lazy"></details><p><a href="downloads/ontology-validation.json">Structural validation results</a></p></section></main>`;
 }

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "purpose": "Descriptive mapping of retained catalog passages. Review statuses and scope limitations are preserved.",
   "competencies": [
     {
@@ -626,8 +626,8 @@
     {
       "competency_id": "le-005",
       "domain": "AI / Human Machine Teaming",
-      "title": "Monitor performance",
-      "statement": "Observe human and machine actions and outputs in the context of overall system operation.",
+      "title": "Monitor human–machine performance",
+      "statement": "Monitor human and machine actions and outputs against agreed indicators to identify deviations during use.",
       "sources": [
         {
           "resource": "Epistemic Cognition and Uncertainty Navigation with a Domain-Specific AI Chatbot in STEM Education",
@@ -639,7 +639,8 @@
             "The team examined learners' accounts of how they verified chatbot feedback and decided whether to revise their work."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -653,7 +654,8 @@
             "In the worked monitoring scenario, implementation and software staff check teacher workflows and scoring errors in the operational system."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -667,7 +669,8 @@
             "The team monitored learner and assistant interactions in a shared digital learning environment."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         }
@@ -676,8 +679,8 @@
     {
       "competency_id": "le-088",
       "domain": "AI / Human Machine Teaming",
-      "title": "Human machine teaming risk management",
-      "statement": "Identify performance against known risks and emergent opportunities for unexpected consequences.",
+      "title": "Assess risks and unexpected effects in human–machine teaming",
+      "statement": "Assess observed human–machine performance for known risks and emerging benefits or harms.",
       "sources": [
         {
           "resource": "Learning Engineering Toolkit — Learning Engineering Uses Data (Part 2): Analytics",
@@ -689,7 +692,8 @@
             "Identifies unexpected incentives created by the tutor’s feedback animation during a school implementation."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -703,7 +707,8 @@
             "Shows how faculty assess and rank foreseeable placement failures; the scores in the displayed table are illustrative."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -717,7 +722,8 @@
             "The team checked real learner interactions for behaviors that its starting risk frameworks did not cover."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -727,7 +733,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -737,7 +744,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -746,8 +754,8 @@
     {
       "competency_id": "le-089",
       "domain": "AI / Human Machine Teaming",
-      "title": "Adaptation",
-      "statement": "Adjust the roles and responsibilities within the system by recalibrating agency and coordination approach.",
+      "title": "Adapt human–machine roles and coordination",
+      "statement": "Adjust human and machine roles, decision authority and coordination in response to evidence from use.",
       "sources": [
         {
           "resource": "Invitation to Learning Engineering — Applied Learning Engineering: Choosing Tools for Data-Driven Learning — Pedagogical Agent Builder",
@@ -759,7 +767,8 @@
             "Observed cursory testing in the earlier workflow prompted a redesigned allocation: the tool generates test cases, and teachers must review them before publication."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -775,7 +784,8 @@
           ],
           "statuses": [
             "Schematic role framework and agent simulation pilot",
-            "Verified web evidence"
+            "Verified web evidence",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -791,7 +801,8 @@
           ],
           "statuses": [
             "Peer-reviewed publication, abstract only",
-            "Verified web evidence"
+            "Verified web evidence",
+            "Review against December 11 wording"
           ],
           "private": false
         }
@@ -800,15 +811,15 @@
     {
       "competency_id": "le-097",
       "domain": "Data and Analytics",
-      "title": "Defining learning solution success evidence",
-      "statement": "Identify measurable criteria and assessment approach for the learning challenge and system.",
+      "title": "Define success criteria and an assessment approach",
+      "statement": "Define measurable success criteria and an assessment approach for learner and system performance.",
       "sources": []
     },
     {
       "competency_id": "le-007",
       "domain": "Data and Analytics",
-      "title": "Identity and instrument data",
-      "statement": "Identify which data sources are available and what instrumentation is required to monitor and measure the learning solution.",
+      "title": "Identify data sources and plan instrumentation",
+      "statement": "Specify the available data sources and instrumentation needed to measure learning solution performance.",
       "sources": [
         {
           "resource": "Automated Run-on Sentence Detection and Correction for Educational Writing",
@@ -821,7 +832,8 @@
           ],
           "statuses": [
             "Partial / transferable",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -836,7 +848,8 @@
           ],
           "statuses": [
             "Partial / transferable",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -851,7 +864,8 @@
           ],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -866,7 +880,8 @@
           ],
           "statuses": [
             "Named reference passage",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -881,7 +896,8 @@
           ],
           "statuses": [
             "New candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -896,7 +912,8 @@
           ],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -911,7 +928,8 @@
           ],
           "statuses": [
             "Named reference passage",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -926,7 +944,8 @@
           ],
           "statuses": [
             "Named reference passage",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -941,7 +960,8 @@
           ],
           "statuses": [
             "Named reference passage",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -956,7 +976,8 @@
           ],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -971,7 +992,8 @@
           ],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -986,7 +1008,8 @@
           ],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1002,7 +1025,8 @@
           ],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1017,7 +1041,8 @@
           ],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1032,7 +1057,8 @@
           ],
           "statuses": [
             "Partial / transferable",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1047,7 +1073,8 @@
           ],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1059,7 +1086,8 @@
           "statuses": [
             "New candidate",
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1071,7 +1099,8 @@
           "statuses": [
             "Partial / transferable",
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1082,7 +1111,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1093,7 +1123,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1104,7 +1135,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1115,7 +1147,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1126,7 +1159,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1137,7 +1171,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1148,7 +1183,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1159,7 +1195,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1170,7 +1207,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1181,7 +1219,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1192,7 +1231,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1203,7 +1243,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1214,7 +1255,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1225,7 +1267,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1236,7 +1279,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1247,7 +1291,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1258,7 +1303,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1269,7 +1315,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1280,7 +1327,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1291,7 +1339,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1302,7 +1351,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1313,7 +1363,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1324,7 +1375,8 @@
           "descriptions": [],
           "statuses": [
             "Partial / transferable",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1335,7 +1387,8 @@
           "descriptions": [],
           "statuses": [
             "Partial / transferable",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1346,7 +1399,8 @@
           "descriptions": [],
           "statuses": [
             "Partial / transferable",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -1355,8 +1409,8 @@
     {
       "competency_id": "le-068",
       "domain": "Data and Analytics",
-      "title": "Collect and prepare data",
-      "statement": "Explain data collection plan to include preparation, storage, processing, and validation, applying learning technology standards as appropriate.",
+      "title": "Explain data collection and preparation",
+      "statement": "Explain how the team collects, stores, prepares and validates learning data for analysis, using applicable standards.",
       "sources": [
         {
           "resource": "Intelligent Tutoring Authoring Tools to Assess Training Effectiveness",
@@ -1369,7 +1423,8 @@
             "The team integrated tutoring-platform records with standardized event data in a proof of concept tested on simulated records."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1383,7 +1438,8 @@
             "Explains using common xAPI statements and profiles to consolidate activity data across platforms. The same chapter shows validation and data-dictionary practices on pp. 167–168."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1397,7 +1453,8 @@
             "Specifies xAPI for collecting heterogeneous learning experience data into a common record store and distinguishes LTI integration."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1411,7 +1468,8 @@
             "Explains how multi-stage learning event pipelines transform raw learner records into validated, consistent inputs for analysis."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1425,7 +1483,8 @@
             "Supports the collection and transformation portion of the statement."
           ],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1435,7 +1494,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1445,7 +1505,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -1454,8 +1515,8 @@
     {
       "competency_id": "le-090",
       "domain": "Data and Analytics",
-      "title": "Explain data analysis",
-      "statement": "Validating data analysis approach and methods and how the analysis maps to requirements.",
+      "title": "Explain the choice of analysis methods",
+      "statement": "Justify the analysis approach for the evaluation question in light of the requirements and the limits of the evidence.",
       "sources": [
         {
           "resource": "From Immersion to Behavioral Intentions: Virtual Reality and Advanced Water Purification",
@@ -1467,7 +1528,8 @@
             "The analysts explain how the exploratory sample limits inference and describe which statistics are useful for comparing self-reported intentions."
           ],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1481,7 +1543,8 @@
             "Explains what turn counts, time and discontinuation show and complements them with thematic coding and teacher feedback."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1497,7 +1560,8 @@
             "The surrounding case contrasts transaction and outcome analyses with interviews and surveys, explaining why effects on proficiency do not establish learner or teacher acceptance."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1511,7 +1575,8 @@
             "Contrasts what summative evidence can show about mastery with formative evidence used for adjusting support."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1525,7 +1590,8 @@
             "Illustrates how learning data mining yields associations that can inform decisions about instruction."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1539,7 +1605,8 @@
             "The workshop organizers explain why a single treatment effect can obscure a meaningful difference by prior knowledge and why classroom grouping matters in education trials."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1555,7 +1622,8 @@
           ],
           "statuses": [
             "Documented case synthesis with mixed findings",
-            "Verified web evidence"
+            "Verified web evidence",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1565,7 +1633,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1575,7 +1644,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1585,7 +1655,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1595,7 +1666,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1605,7 +1677,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1615,7 +1688,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -1624,8 +1698,8 @@
     {
       "competency_id": "le-069",
       "domain": "Data and Analytics",
-      "title": "Intepret data findings",
-      "statement": "Interpret and contextualize data findings context to guide the iterative process.",
+      "title": "Interpret data findings",
+      "statement": "Interpret data findings in context to guide the next iteration.",
       "sources": [
         {
           "resource": "Andon Operations Lab",
@@ -1639,7 +1713,8 @@
           ],
           "statuses": [
             "Interactive teaching experiment guide",
-            "Verified web evidence"
+            "Verified web evidence",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1653,7 +1728,8 @@
             "The authors used learning theory to interpret competing effects of design choices on learner emotions and experience."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1667,7 +1743,8 @@
             "The evaluation converts requirements gaps into specific redesign recommendations tied to training objectives."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1681,7 +1758,8 @@
             "The authors interpreted actual interactions to identify concrete changes to default responses and follow-up affordances."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1695,7 +1773,8 @@
             "Instructors compared visualized usage patterns with the intended pathways and identified divergence."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1709,7 +1788,8 @@
             "Interprets activation and repeat-use data, distinguishes downloads from engagement, and plans a partner-led pilot."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1723,7 +1803,8 @@
             "Combines use data and facilitated learner discussions to decide whether to refine locally, test again or scale."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1737,7 +1818,8 @@
             "Interprets subjective preferences against outcome data and investigates why an intervention had uneven reception and effects."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1751,7 +1833,8 @@
             "The instructor related performance measures to semester timing and used the finding to identify a next intervention to investigate."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1765,7 +1848,8 @@
             "The team links outcome measures, behavioral data and feedback to the ongoing process of course revision."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1775,7 +1859,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1785,7 +1870,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1795,7 +1881,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1805,7 +1892,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1815,7 +1903,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1825,7 +1914,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1835,7 +1925,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1845,7 +1936,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1855,7 +1947,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1865,7 +1958,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1875,7 +1969,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1885,7 +1980,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1895,7 +1991,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1905,7 +2002,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1915,7 +2013,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1925,7 +2024,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -1935,7 +2035,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -1945,7 +2046,7 @@
       "competency_id": "le-051",
       "domain": "Design",
       "title": "Analyze learner and context",
-      "statement": "Conduct needs analysis to understand the learning opportunity and challenges that need to be addressed.",
+      "statement": "Conduct a needs analysis to understand the learning opportunity and challenges that need to be addressed.",
       "sources": [
         {
           "resource": "Co-Designing a Study Platform for ASU Graduate Students to Enhance Learning Productivity and Performance Through Connection",
@@ -1957,7 +2058,8 @@
             "The team elicited current study behaviors and friction points directly from the intended learner group."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1971,7 +2073,8 @@
             "Faculty interviews and student focus groups documented how people used the deployed system in their setting."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1985,7 +2088,8 @@
             "The designer investigated workplace challenges and learner experience so the training would address the actual needs of library staff."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -1999,7 +2103,8 @@
             "Uses interviews and observation of adult distance learners studying in their own settings to identify distractions, constraints, and strategies that can shape instructional design."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2013,7 +2118,8 @@
             "The team investigated what learners, practitioners and instructors need from professional water education in its delivery context."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2027,7 +2133,8 @@
             "The team built on evidence about early alerts to diagnose educator practices and gaps in advising."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2041,7 +2148,8 @@
             "Analyzes the existing work, resources and high-impact failure points to define what the performance support must address."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2055,7 +2163,8 @@
             "Identifies rural multigrade classrooms, shared devices and intermittent connectivity as constraints shaping the literacy solution."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2069,7 +2178,8 @@
             "The authors surveyed target learners to uncover barriers, current practices and expectations for French learning."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2083,7 +2193,8 @@
             "Uses failure ranking and Five Whys to distinguish contextual problems from genuine student preparation needs before making design changes."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2097,7 +2208,8 @@
             "Uses learner interviews, simulated tutoring, and educator input to identify needs and set early priorities for the AI tutor."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2111,7 +2223,8 @@
             "Frames a learning challenge by considering its social, environmental, organizational, and motivational causes and feasible constraints."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2125,7 +2238,8 @@
             "Specifies inputs teams can use to identify gaps and barriers before designing a solution."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2139,7 +2253,8 @@
             "The workshop gives practitioners concrete interviewing actions for eliciting and recording evidence of learner experience."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2153,7 +2268,8 @@
             "The researchers elicit and analyze perspectives on how to prepare teachers for the performance demands of digital transformation."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2167,7 +2283,8 @@
             "The authors triangulate assessment and platform data to locate gaps that can guide instructional design."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2181,7 +2298,8 @@
             "Instructors were interviewed to diagnose course constraints and their effects on pacing, workload and engagement."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2191,7 +2309,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2201,7 +2320,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2211,7 +2331,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2221,7 +2342,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2231,7 +2353,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2242,7 +2365,8 @@
           "descriptions": [],
           "statuses": [
             "New candidate",
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2252,7 +2376,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2262,7 +2387,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2272,7 +2398,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2282,7 +2409,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2292,7 +2420,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2302,7 +2431,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2312,7 +2442,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2322,7 +2453,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2332,7 +2464,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2342,7 +2475,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2352,7 +2486,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2362,7 +2497,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2372,7 +2508,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -2382,14 +2519,14 @@
       "competency_id": "le-098",
       "domain": "Design",
       "title": "Scope the problem",
-      "statement": "Translate the learning challenge into concrete intervention.",
+      "statement": "Define the problem and the scope of any warranted intervention with stakeholders using evidence about learners and their context.",
       "sources": []
     },
     {
       "competency_id": "le-014",
       "domain": "Design",
       "title": "Design learning solution",
-      "statement": "Apply design principles and process to design the learning experience, considering requirements and constraints.",
+      "statement": "Design a learning experience that develops and assesses the intended learner capability within the requirements and constraints.",
       "sources": [
         {
           "resource": "An Interview With David Handel - The Learning Agency",
@@ -2401,7 +2538,8 @@
             "The developer operationalizes spaced retrieval and corrective review in a learner workflow that links practice to the source material."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2415,7 +2553,8 @@
             "Directly ties an instructional design choice to specific learning processes."
           ],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2429,7 +2568,8 @@
             "Names the design practice, theory base and method in a required course."
           ],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2443,7 +2583,8 @@
             "Applies emerging learning research and co-design with families and teachers to develop and test integrated STEM activities for preschoolers."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2457,7 +2598,8 @@
             "Builds culturally relevant, level-based literacy journeys and uses learner, teacher and parent input to shape the app."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2471,7 +2613,8 @@
             "Applies CAST's Universal Design for Learning and design-based research to produce concrete reading-support variants."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2485,7 +2628,8 @@
             "Describes applying spacing research to schedule vocabulary practice and using learner data to implement the timing algorithm."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2502,7 +2646,8 @@
           ],
           "statuses": [
             "Named reference passage",
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2516,7 +2661,8 @@
             "Identifies application of human-centered methods to learning design as an empirical cluster of advertised responsibilities."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2530,7 +2676,8 @@
             "Links learning-science theory and empathy research to design for the needs and conditions of actual learner populations."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2544,7 +2691,8 @@
             "Shows how the team traced Lightboard course design choices to learning-science principles while accounting for platform and user context."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2558,7 +2706,8 @@
             "The assessed design process uses learning science to generate and test potential solutions."
           ],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2572,7 +2721,8 @@
             "The authors apply stakeholder findings and research to the redesign of teacher preparation and propose courses with human-centered design and evidence-based practice."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2586,7 +2736,8 @@
             "Describes applying the learning-science evidence on spacing and memory decay to schedule individualized retrieval practice in a language-learning app."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2596,7 +2747,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2606,7 +2758,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2616,7 +2769,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2626,7 +2780,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2636,7 +2791,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2646,7 +2802,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2656,7 +2813,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2666,7 +2824,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2676,7 +2835,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2686,7 +2846,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2696,7 +2857,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2706,7 +2868,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2716,7 +2879,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2726,7 +2890,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2736,7 +2901,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2746,7 +2912,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2756,7 +2923,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2766,7 +2934,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2776,7 +2945,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2786,7 +2956,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2796,7 +2967,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -2806,7 +2978,7 @@
       "competency_id": "le-076",
       "domain": "Design",
       "title": "Develop learning solution",
-      "statement": "Develop learning solution and content, applying design principles based on solution requirements.",
+      "statement": "Develop the learning solution and its content, applying design principles based on solution requirements.",
       "sources": [
         {
           "resource": "Educating Medical Professionals on Ventilator Use - The Learning Agency",
@@ -2818,7 +2990,8 @@
             "The partner team developed multimedia course materials aligned to the targeted training need for clinicians outside intensive care."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2832,7 +3005,8 @@
             "Revises graphic and interactive assets to convey placement and narrative requirements to preschool learners."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2842,7 +3016,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2852,7 +3027,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2862,7 +3038,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2872,7 +3049,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2882,7 +3060,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -2892,7 +3071,7 @@
       "competency_id": "le-077",
       "domain": "Design",
       "title": "Support learners during adoption",
-      "statement": "Support learner community and solution deployment.",
+      "statement": "Support learners and delivery teams as they put the learning solution into use.",
       "sources": [
         {
           "resource": "Educating Medical Professionals on Ventilator Use - The Learning Agency",
@@ -2904,7 +3083,8 @@
             "The delivery collaborators launched the course on an accessible platform at scale and provided course completion credit tied to an exit quiz."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2918,7 +3098,8 @@
             "Shows implementation support through practical technology training and continued on-site mentoring."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2932,7 +3113,8 @@
             "Identifies training and logistical preparation to support implementation of a designed learning solution."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -2942,7 +3124,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2952,7 +3135,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2962,7 +3146,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2972,7 +3157,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2982,7 +3168,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -2992,7 +3179,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3002,7 +3190,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3012,7 +3201,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3022,7 +3212,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -3032,7 +3223,7 @@
       "competency_id": "le-017",
       "domain": "Design",
       "title": "Evaluate and translate findings",
-      "statement": "Synthesize evidence about the learning solution to understand quality and performance.",
+      "statement": "Recommend whether to retain, revise or discontinue the design based on delivery and learner performance against agreed criteria.",
       "sources": [
         {
           "resource": "Coaching, Not Autocomplete: Early Evidence from ConnectInk’s AI‑Supported Personal Narrative Pilot",
@@ -3044,7 +3235,8 @@
             "The team used qualitative evidence and expert review of paired work to evaluate changes in writing during the pilot."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3058,7 +3250,8 @@
             "The pilot evaluated knowledge change, output quality and learner engagement across a baseline chatbot and gamified variants."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3072,7 +3265,8 @@
             "The case reports a classroom evaluation of text-format variants with measured changes in reading fluency."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3086,7 +3280,8 @@
             "The researchers assessed applied learning in their professional development study by inspecting participants' work alongside interviews and reflective data. Outcomes are exploratory."
           ],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3100,7 +3295,8 @@
             "Compares time and errors across control and variant workspaces and identifies follow-up tests to isolate which changes drove results."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3114,7 +3310,8 @@
             "Uses mentoring checklists, observed skills, platform use and facility performance to decide where to adjust the solution."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3128,7 +3325,8 @@
             "Identifies evaluation and acting on feedback as linked job responsibilities for learning experience designers."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3142,7 +3340,8 @@
             "The pilot measured observable differences in the explanations and exchanges after alternative versions of instruction."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3156,7 +3355,8 @@
             "Connects rollout evidence to evaluation against objectives. The next paragraph describes using the findings to refine content, difficulty, and interactions."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3170,7 +3370,8 @@
             "The team compared learner performance across rollout groups and used the result with user feedback to decide whether to deploy the feature."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3184,7 +3385,8 @@
             "The team reported course performance and retention relative to the prior format to assess the redesign."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3198,7 +3400,8 @@
             "The researchers used a delayed outcome measure and randomized classrooms to judge whether the instructional approach improved durable learning."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3212,7 +3415,8 @@
             "The team used subsequent exam performance to assess an instructional approach in a preregistered live classroom experiment."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3226,7 +3430,8 @@
             "Gives teachers a before/after review of student lab reports to judge whether a new AI feedback practice improves the intended outcomes and should be revised."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3236,7 +3441,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3246,7 +3452,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3256,7 +3463,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3266,7 +3474,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3276,7 +3485,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3286,7 +3496,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3296,7 +3507,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3306,7 +3518,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3316,7 +3529,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3326,7 +3540,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3336,7 +3551,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3346,7 +3562,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3356,7 +3573,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3366,7 +3584,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -3376,7 +3595,7 @@
       "competency_id": "le-092",
       "domain": "Design",
       "title": "Iterate & revise",
-      "statement": "Revise and iterate the design based on design evaluation and problem context.",
+      "statement": "Revise the design in response to evaluation findings and the problem context.",
       "sources": [
         {
           "resource": "A Behaviorally Anchored Assessment Tool to Measure Tactical Thinking Proficiency",
@@ -3389,7 +3608,8 @@
             "The team used practitioner responses to revise a performance-rating instrument and iteratively check rater agreement."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3403,7 +3623,8 @@
             "The team revised the interface after the first usability round and checked the revised design for remaining issues."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3417,7 +3638,8 @@
             "The authors used input from multiple academic units to revise a framework for supporting AI-experience creators."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3431,7 +3653,8 @@
             "The team used feedback from practitioners in an ongoing pilot to revise the civic-learning platform."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3445,7 +3668,8 @@
             "The team revised age labels and categories after caregivers tested the beta."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3459,7 +3683,8 @@
             "The designer revised later modules to provide immediate explanations when the pilot indicated participants needed them."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3473,7 +3698,8 @@
             "After reviewing interview and usage evidence, the team revised how learners encounter the tutor in the courseware."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3487,7 +3713,8 @@
             "The project team revised annotator training and scoring procedures using findings from audits of annotated student work."
           ],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3501,7 +3728,8 @@
             "Uses evidence that teachers rarely specified pedagogical strategies to add reusable templates and testing support to the builder."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3515,7 +3743,8 @@
             "Uses findings to choose between immediate change and extended refinement through another cycle."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3529,7 +3758,8 @@
             "Makes analysis of implementation evidence a basis for revising the learning design and delivery."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3543,7 +3773,8 @@
             "Shows how participatory feedback on early illustrations informed changes to characters and game visuals."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3557,7 +3788,8 @@
             "The entry describes changing a design in response to evidence collected in use."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3571,7 +3803,8 @@
             "Makes prototype feedback from learners and implementers an explicit input to repeated design revisions."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3585,7 +3818,8 @@
             "The team used repeated feedback from prospective users to narrow and refine interface alternatives."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3599,7 +3833,8 @@
             "The team translated pilot evidence into concrete revisions to instructional supports and routines."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3613,7 +3848,8 @@
             "Shows a concrete course revision made in response to feedback that people using the Lightboard studio needed a portable checklist."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3627,7 +3863,8 @@
             "The authors revised rubric categories and scales after human scoring trials and checked agreement."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3641,7 +3878,8 @@
             "The team used participant feedback and survey evidence to refine the role-play system through successive iterations."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3655,7 +3893,8 @@
             "Uses the results of educational data analysis to make instructional revisions."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3669,7 +3908,8 @@
             "The team recorded and revisited choices across an event-resource redesign, using educator and researcher feedback to inform iteration."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3683,7 +3923,8 @@
             "Describes testing instructional changes, observing outcomes, and making further adjustments."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3693,7 +3934,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3703,7 +3945,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3713,7 +3956,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3723,7 +3967,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3733,7 +3978,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3743,7 +3989,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3753,7 +4000,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3763,7 +4011,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3773,7 +4022,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3783,7 +4033,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3793,7 +4044,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3803,7 +4055,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3813,7 +4066,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3823,7 +4077,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3833,7 +4088,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3843,7 +4099,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3853,7 +4110,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3863,7 +4121,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3873,7 +4132,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3883,7 +4143,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3893,7 +4154,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -3903,7 +4165,7 @@
       "competency_id": "le-018",
       "domain": "Ethics",
       "title": "Protect learner rights in data use",
-      "statement": "Define the purposes and limits of data collection.",
+      "statement": "Define the purposes and limits of collecting and using learner data to protect learner rights.",
       "sources": [
         {
           "resource": "Ethical issues in learning analytics: a review of the field",
@@ -3915,7 +4177,8 @@
             "Requires accountable learning analytics owners to specify purposes and limits alongside informed consent and restrictions on onward use."
           ],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3931,7 +4194,8 @@
             "The practitioner worked with medical educators on consent and review where course enrollment could pressure learners to participate."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3945,7 +4209,8 @@
             "Specifies collection, purpose, and access disclosures as part of learner consent."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -3955,7 +4220,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3965,7 +4231,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -3975,7 +4242,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -3984,8 +4252,8 @@
     {
       "competency_id": "le-022",
       "domain": "Ethics",
-      "title": "Address equity and representation in learning solution.",
-      "statement": "Consider diverse user community in system design and to recommend changes to a design, measure, or decision process.",
+      "title": "Address equity and representation in the learning solution",
+      "statement": "Recommend changes to a design, measure or decision process when evidence shows barriers, underrepresentation or unequal effects across learner groups.",
       "sources": [
         {
           "resource": "Education Equity Requires Hard Truths About Race and Assessments - The Learning Agency",
@@ -3997,7 +4265,8 @@
             "The author uses a concrete test-item example to surface disadvantage from a culturally loaded context and calls for changes to test design and algorithmic metrics."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4011,7 +4280,8 @@
             "Uses learner and teacher input to identify an accessibility barrier and acts on it through vocabulary, syntax and organization changes."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4025,7 +4295,8 @@
             "The participatory session revealed the original palette and character illustrations did not reflect the target group; designers changed them based on that feedback."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4035,7 +4306,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -4045,7 +4317,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -4055,7 +4328,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -4065,7 +4339,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -4187,7 +4462,7 @@
       "competency_id": "le-006",
       "domain": "Ethics",
       "title": "Define conditions for responsible AI and other assistant use",
-      "statement": "Agree with policy owners on when machine or human asssistance may be used to develop a solution and information sharing policies.",
+      "statement": "Agree with policy owners on permitted machine or human assistance and on what information may be shared when developing a learning solution.",
       "sources": [
         {
           "resource": "A District AI Use Framework That Protects Learning",
@@ -4202,7 +4477,8 @@
           "statuses": [
             "Verified web evidence",
             "Working rule-based prototype and design brief",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4221,7 +4497,8 @@
           "statuses": [
             "Illustrative education policy",
             "Verified web evidence",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4238,7 +4515,8 @@
           "statuses": [
             "Primary institutional directive",
             "Verified web evidence",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4249,7 +4527,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -4260,7 +4539,8 @@
           "descriptions": [],
           "statuses": [
             "Partial / transferable",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -4269,8 +4549,8 @@
     {
       "competency_id": "le-084",
       "domain": "Ethics",
-      "title": "Provide a method to challenge decisions.",
-      "statement": "Work with stakeholders to establish how people can challenge a consequential decision.",
+      "title": "Provide a method to challenge decisions",
+      "statement": "Work with stakeholders to establish how affected people can challenge consequential decisions.",
       "sources": [
         {
           "resource": "Artificial Intelligence and the Future of Teaching and Learning: Insights and Recommendations",
@@ -4284,7 +4564,8 @@
           ],
           "statuses": [
             "Policy report, recommended recourse",
-            "Verified web evidence"
+            "Verified web evidence",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4300,7 +4581,8 @@
           ],
           "statuses": [
             "Government guidance, redress procedure",
-            "Verified web evidence"
+            "Verified web evidence",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4316,7 +4598,8 @@
           ],
           "statuses": [
             "Empirical study, proposed feature",
-            "Verified web evidence"
+            "Verified web evidence",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4332,7 +4615,8 @@
           ],
           "statuses": [
             "Primary federal regulation",
-            "Verified web evidence"
+            "Verified web evidence",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4348,7 +4632,8 @@
           ],
           "statuses": [
             "Primary regulatory conditions",
-            "Verified web evidence"
+            "Verified web evidence",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4364,7 +4649,8 @@
           ],
           "statuses": [
             "Documented failure with proposed response",
-            "Verified web evidence"
+            "Verified web evidence",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4374,7 +4660,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -4384,7 +4671,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -4554,7 +4842,7 @@
       "competency_id": "le-078",
       "domain": "Learning Sciences",
       "title": "Explain core concepts and theories of learning",
-      "statement": "Explain core concepts, theories and schools of thought about how people learn",
+      "statement": "Explain core concepts, theories and schools of thought about how people learn.",
       "sources": [
         {
           "resource": "Education Theorists: 15 Thinkers Every Teacher Should Know",
@@ -4566,7 +4854,8 @@
             "Compares operant conditioning with observational learning and self-efficacy, then explains how those ideas inform classroom decisions."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4580,7 +4869,8 @@
             "The article explains dual coding, compares it with matching instruction to purported learning styles, and illustrates the distinction with a classroom example."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4594,7 +4884,8 @@
             "Supplies an explanation of cognitive load theory and distinguishes types of load in the following paragraph. Read alongside social constructivism to compare explanations of learning."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4608,7 +4899,8 @@
             "Provides a social account of how knowledge is constructed and explains the zone of proximal development. The cognitive load entry provides a complementary account for comparison."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4622,7 +4914,8 @@
             "The cognitive scientist contrasts interleaved practice with blocked practice and explains why selecting a strategy matters to learning."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4636,7 +4929,8 @@
             "Distinguishes constructivist accounts of concept revision that emphasize building on prior ideas from accounts that also use cognitive conflict, and connects them to science instruction."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4646,7 +4940,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -4773,8 +5068,8 @@
     {
       "competency_id": "le-038",
       "domain": "Learning Sciences",
-      "title": "Adapt Research to Practice",
-      "statement": "Apply theories, research and studies to the design of the learning solution.",
+      "title": "Adapt research to practice",
+      "statement": "Use appraised learning theory and research to choose or adapt a design for the intended learners and setting.",
       "sources": [
         {
           "resource": "A Learning Strategy Analysis for Guiding the Creation of a Team Training Immersive Reality Environment",
@@ -4787,7 +5082,8 @@
           ],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4802,7 +5098,8 @@
           ],
           "statuses": [
             "Partial / transferable",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4817,7 +5114,8 @@
           ],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4832,7 +5130,8 @@
           ],
           "statuses": [
             "Named reference passage",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4847,7 +5146,8 @@
           ],
           "statuses": [
             "Named reference passage",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4862,7 +5162,8 @@
           ],
           "statuses": [
             "Partial / transferable",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4877,7 +5178,8 @@
           ],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4888,7 +5190,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -4899,7 +5202,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -4910,7 +5214,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -4921,7 +5226,8 @@
           "descriptions": [],
           "statuses": [
             "Prior candidate",
-            "Review against December 10 wording"
+            "Review against December 10 wording",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -4931,7 +5237,7 @@
       "competency_id": "le-030",
       "domain": "Professional Skills",
       "title": "Communicate across disciplines and audiences",
-      "statement": "Explain technical ideas, findings, and decisions in language and formats the intended audience.",
+      "statement": "Explain technical ideas, findings, and decisions using language and formats suited to the intended audience.",
       "sources": [
         {
           "resource": "Invitation to Learning Engineering — Discover the World of Learning Engineering in Post-Secondary Contexts — CPA Western School of Business",
@@ -4943,7 +5249,8 @@
             "Tailors the detail of the same evidence for school leadership, community decisions and practitioners refining individual interventions."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4957,7 +5264,8 @@
             "Adapts a technical explanation to readers without neuroscience background by using a familiar comparison; the rationale follows in the same sentence."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4971,7 +5279,8 @@
             "The authors explain how they translate cognitive science into exercises teachers can experience and transfer into classrooms."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -4981,7 +5290,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -4991,7 +5301,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5001,7 +5312,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5011,7 +5323,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5021,7 +5334,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5031,7 +5345,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5041,7 +5356,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5051,7 +5367,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -5060,8 +5377,8 @@
     {
       "competency_id": "le-031",
       "domain": "Professional Skills",
-      "title": "Coordination and Collaboration",
-      "statement": "Develop and maintain constructive working relationships within multidisciplinary teams.",
+      "title": "Coordinate and collaborate across disciplines",
+      "statement": "Build and sustain the working relationships needed to coordinate contributions across disciplines.",
       "sources": [
         {
           "resource": "A Learning Engineering Approach to Transforming Teacher Practice Through Co-Designing Science Curricular for Multilingual Learners",
@@ -5073,7 +5390,8 @@
             "Researchers worked with teachers and specialists to co-create the science unit through a joint summer institute."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5087,7 +5405,8 @@
             "Documents industry specialists and faculty participating in a shared review and approval process for the curriculum baseline."
           ],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5101,7 +5420,8 @@
             "Shows a joint design and test process among teachers, families, designers, and researchers, with each group contributing to shared choices."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5115,7 +5435,8 @@
             "Coordinates development, content and design specialists in a shared prioritization exercise supported by external researchers."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5129,7 +5450,8 @@
             "Shows handoffs and shared work across designers, subject specialists and the separate development team."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5145,7 +5467,8 @@
           ],
           "statuses": [
             "Named reference passage",
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5159,7 +5482,8 @@
             "Specifies ownership of team work and communication across iterations with different contributors."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5173,7 +5497,8 @@
             "Shows how cross-disciplinary teams use recurring meetings and end-user input to coordinate and reprioritize work."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5187,7 +5512,8 @@
             "Competition staff coordinate technical and content experts through the proposal evaluation and final judging handoff."
           ],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5201,7 +5527,8 @@
             "The team iterated on design decisions with subject matter and instructional design specialists."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5215,7 +5542,8 @@
             "The team coordinates participant and specialist hubs through regular cross-team forums and shared resources."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5229,7 +5557,8 @@
             "The Open Learning Initiative assembled specialists across multiple functions to develop effective learning environments together."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5243,7 +5572,8 @@
             "The development team worked with teachers as design partners to make early decisions grounded in classroom practice."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5257,7 +5587,8 @@
             "The workshop team formed an interdisciplinary group to coordinate knowledge sharing around educational technology design."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5267,7 +5598,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5277,7 +5609,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5287,7 +5620,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5297,7 +5631,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -5306,8 +5641,8 @@
     {
       "competency_id": "le-072",
       "domain": "Professional Skills",
-      "title": "Critical Thinking",
-      "statement": "Take an adaptive, collaborative and rigorous approach to decision-making and problem solving.",
+      "title": "Apply critical thinking",
+      "statement": "Justify a shared response to a problem by comparing feasible alternatives and their supporting evidence.",
       "sources": [
         {
           "resource": "Learning Engineering Toolkit — Learning Engineering Uses Data (Part 2): Analytics",
@@ -5319,7 +5654,8 @@
             "Shows how designers, psychometricians and implementation staff collectively probe alternative explanations of a low pass rate before recommending a fix."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5329,7 +5665,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -5338,8 +5675,8 @@
     {
       "competency_id": "le-034",
       "domain": "Professional Skills",
-      "title": "Lead adoption of changes in practice",
-      "statement": "Lead change as a deliberate practice and develops the capability of people to adopt and sustain a change in practice.",
+      "title": "Lead adoption of changes",
+      "statement": "Lead change as a deliberate practice and develop the capability of people to adopt and sustain a change in practice.",
       "sources": [
         {
           "resource": "Creating Policy Change Expanding Access to Data Science Education - The Learning Agency",
@@ -5351,7 +5688,8 @@
             "The coalition supports adoption across state settings by cultivating local champions and creating implementation resources for them."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5365,7 +5703,8 @@
             "Proposes staffing and sequencing specialist support so research teams can adopt and sustain transition planning, with a small pilot to refine the support before rollout."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5379,7 +5718,8 @@
             "The coalition structured cross-sector commitments and follow-up support to expand data science education."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5393,7 +5733,8 @@
             "The team organized an adoption program that equipped teacher ambassadors to support sustained classroom use."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5407,7 +5748,8 @@
             "The university provided structured training to help instructors adopt the digital learning platform."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5421,7 +5763,8 @@
             "Builds the capacity of local mentors to support adoption by health workers as rollout expands."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5435,7 +5778,8 @@
             "Defines an organizational support mechanism, backed by shared resources and maturity benchmarking, to help teams sustain practice adoption."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5449,7 +5793,8 @@
             "Describes how a professional learning provider uses structured peer support, follow-up reflection, and next-step planning to help educators apply changes in practice."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5459,7 +5804,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5469,7 +5815,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5479,7 +5826,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5489,7 +5837,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5499,7 +5848,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5509,7 +5859,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5519,7 +5870,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5529,17 +5881,25 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         }
       ]
     },
     {
+      "competency_id": "le-100",
+      "domain": "Professional Skills",
+      "title": "Manage delivery of learning engineering work",
+      "statement": "Manage the learning engineering work to deliver the agreed scope.",
+      "sources": []
+    },
+    {
       "competency_id": "le-035",
       "domain": "Professional Skills",
       "title": "Align learning priorities with stakeholder goals",
-      "statement": "Engage with stakeholders to show how a proposed learning solution ties to organizational priorities.",
+      "statement": "Work with stakeholders to explain how a proposed learning solution supports learner outcomes and organizational priorities.",
       "sources": [
         {
           "resource": "Competency Framework",
@@ -5551,7 +5911,8 @@
             "Explains the effects of learning on people and on specific business measures for executive stakeholders considering learning investments."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5565,7 +5926,8 @@
             "Works with the CFO to relate the intervention to labor and operating targets and distinguishes the contribution from other corporate changes."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5579,7 +5941,8 @@
             "Links investment, policy, health-worker competence and organizational capability in an initiative coordinated with Ministry leadership; the budget and sustained funding discussion follows."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5593,7 +5956,8 @@
             "Makes the operational cost and ongoing needs of a learning solution visible to investment stakeholders. The example connects cost and return to institutional capacity and productivity."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         }
@@ -5919,14 +6283,14 @@
       "competency_id": "le-099",
       "domain": "Systems Engineering",
       "title": "Coordinate system development",
-      "statement": "Coordinate with design and development team to create the learning solution.",
+      "statement": "Coordinate with development teams to define the learning solution’s architecture and interfaces.",
       "sources": []
     },
     {
       "competency_id": "le-086",
       "domain": "Systems Engineering",
       "title": "Coordinate system integration",
-      "statement": "Integrate learning solution with overall system architecture.",
+      "statement": "Coordinate integration of the learning solution with the wider system so the intended exchanges work end to end.",
       "sources": [
         {
           "resource": "I-PASS Handoff Bundle",
@@ -5940,7 +6304,8 @@
           ],
           "statuses": [
             "Documented case synthesis",
-            "Verified web evidence"
+            "Verified web evidence",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5954,7 +6319,8 @@
             "Coordinates a real handoff from learning delivery to enterprise analytics for a pilot program."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5968,7 +6334,8 @@
             "Shows how the program coordinated operators and specialized delivery teams and handed over ongoing ownership of the learning platform to its institutional operator."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -5978,7 +6345,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -5988,7 +6356,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -5998,7 +6367,7 @@
       "competency_id": "le-047",
       "domain": "Systems Engineering",
       "title": "Judge readiness for use",
-      "statement": "Verify and validate requirements through testing and analysis.",
+      "statement": "Judge readiness for use from verification of the integrated system against its requirements and validation of the learning intervention against the target learner capability.",
       "sources": [
         {
           "resource": "AssessMate: Revolutionizing Assessment Design with AI",
@@ -6010,7 +6379,8 @@
             "Representative operators used the integrated tool for its intended assessment-authoring task and reported how well it served their needs."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -6024,7 +6394,8 @@
             "The approach compares the simulator's support for task-relevant cues and interactions against requirements identified by task analysis."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -6038,7 +6409,8 @@
             "The team tested whether outputs from the integrated assessment align with intended constructs using evidence from a real-use pilot."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -6052,7 +6424,8 @@
             "The team assessed whether the integrated simulator adequately supported representative experiences and then combined assessed fidelity with user judgments of impact to prioritize deficiencies."
           ],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -6066,7 +6439,8 @@
             "Describes how a readiness assessment and independent verification could judge learning technology against desired performance."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -6080,7 +6454,8 @@
             "Observed intended users working with the revised game mechanics, including completion and moderator prompting, to check usability and readiness for release into the larger product."
           ],
           "statuses": [
-            "Named reference passage"
+            "Named reference passage",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -6094,7 +6469,8 @@
             "The team assessed whether the scenario-based assessment served its intended users by collecting usability ratings during a real college-course pilot."
           ],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -6104,7 +6480,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -6114,7 +6491,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Prior candidate"
+            "Prior candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -6124,7 +6502,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "New candidate"
+            "New candidate",
+            "Review against December 11 wording"
           ],
           "private": true
         }
@@ -6179,8 +6558,8 @@
     {
       "competency_id": "le-049",
       "domain": "Systems Engineering",
-      "title": "Risk management",
-      "statement": "Assess and track risks throughout the development and implementation process.",
+      "title": "Manage learning-system risks",
+      "statement": "Assess and track learning-system risks and their responses with the accountable owners throughout development and implementation.",
       "sources": [
         {
           "resource": "Boston University Cyber Risk Management Standard",
@@ -6194,7 +6573,8 @@
           ],
           "statuses": [
             "Primary institutional standard; transferable to learning systems",
-            "Verified web evidence"
+            "Verified web evidence",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -6210,7 +6590,8 @@
           ],
           "statuses": [
             "Specialist handbook, project template",
-            "Verified web evidence"
+            "Verified web evidence",
+            "Review against December 11 wording"
           ],
           "private": false
         },
@@ -6220,7 +6601,8 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": true
         },
@@ -6230,12 +6612,13 @@
           "locators": [],
           "descriptions": [],
           "statuses": [
-            "Partial / transferable"
+            "Partial / transferable",
+            "Review against December 11 wording"
           ],
           "private": true
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-10T17:59:00-05:00"
+  "lastUpdated": "2026-12-11T13:05-05:00"
 }

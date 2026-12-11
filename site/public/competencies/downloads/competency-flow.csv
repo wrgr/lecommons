@@ -4,103 +4,104 @@ system test evidence
 stakes",Context-specific capability assessment,6
 le-002,6,AI / Human Machine Teaming,System Capabilities and Decision Authority,Allocate work and decision authority,"Specify what work a system may do independently and which decisions people must retain, taking account of what each can reliably do and the consequences for learners.","Context-specific capability assessment
 decision inventory
-Proposed authority change",Work and decision authority matrix,"7, 10"
+Proposed authority change",Work and decision authority matrix,"7,10"
 le-082,7,AI / Human Machine Teaming,Coordination and Work Direction,Design coordination,"Design how people and machines exchange information and transfer control so people can review, correct, or take over the work.","Work and decision authority matrix
 workflow scenarios","Handoff, review and takeover protocol",8
-le-005,8,AI / Human Machine Teaming,Coordination and Work Direction,Monitor performance,Observe human and machine actions and outputs in the context of overall system operation.,"Handoff, review and takeover protocol
-operating logs",Human–machine performance record,"9, 21, 24"
-le-088,9,AI / Human Machine Teaming,Intervention,Human machine teaming risk management,Identify performance against known risks and emergent opportunities for unexpected consequences.,"Human–machine performance record
+le-005,8,AI / Human Machine Teaming,Coordination and Work Direction,Monitor human–machine performance,Monitor human and machine actions and outputs against agreed indicators to identify deviations during use.,"Handoff, review and takeover protocol
+operating logs",Human–machine performance record,"9,21,24"
+le-088,9,AI / Human Machine Teaming,Intervention,Assess risks and unexpected effects in human–machine teaming,Assess observed human–machine performance for known risks and emerging benefits or harms.,"Human–machine performance record
 risk thresholds",Human–machine risk and opportunity findings,10
-le-089,10,AI / Human Machine Teaming,Intervention,Adaptation,Adjust the roles and responsibilities within the system by recalibrating agency and coordination approach.,"Human–machine risk and opportunity findings
-work and decision authority matrix",Revised authority matrix and handoff protocol,"7, 6"
-le-097,11,Data and Analytics,Data Measurement and Collection,Defining learning solution success evidence,Identify measurable criteria and assessment approach for the learning challenge and system.,"Problem scope
-target learner capability",Success criteria and assessment plan,"12, 14"
-le-007,12,Data and Analytics,Data Measurement and Collection,Identity and instrument data,Identify which data sources are available and what instrumentation is required to monitor and measure the learning solution.,"Success criteria and assessment plan
+le-089,10,AI / Human Machine Teaming,Intervention,Adapt human–machine roles and coordination,"Adjust human and machine roles, decision authority and coordination in response to evidence from use.","Human–machine risk and opportunity findings
+work and decision authority matrix",Revised authority matrix and handoff protocol,"7,6"
+le-097,11,Data and Analytics,Data Measurement and Collection,Define success criteria and an assessment approach,Define measurable success criteria and an assessment approach for learner and system performance.,"Problem scope
+target learner capability",Success criteria and assessment plan,"12,14"
+le-007,12,Data and Analytics,Data Measurement and Collection,Identify data sources and plan instrumentation,Specify the available data sources and instrumentation needed to measure learning solution performance.,"Success criteria and assessment plan
 system data inventory
 Permitted purposes and collection limits",Data source and instrumentation plan,13
-le-068,13,Data and Analytics,Data Measurement and Collection,Collect and prepare data,"Explain data collection plan to include preparation, storage, processing, and validation, applying learning technology standards as appropriate.","Data source and instrumentation plan
+le-068,13,Data and Analytics,Data Measurement and Collection,Explain data collection and preparation,"Explain how the team collects, stores, prepares and validates learning data for analysis, using applicable standards.","Data source and instrumentation plan
 data-use limits",Validated analysis dataset and handling plan,14
-le-090,14,Data and Analytics,Data Interpretation,Explain data analysis,Validating data analysis approach and methods and how the analysis maps to requirements.,"Validated analysis dataset
+le-090,14,Data and Analytics,Data Interpretation,Explain the choice of analysis methods,Justify the analysis approach for the evaluation question in light of the requirements and the limits of the evidence.,"Validated analysis dataset
 success criteria and assessment plan",Analysis method rationale and limits,15
-le-069,15,Data and Analytics,Data Interpretation,Intepret data findings,Interpret and contextualize data findings context to guide the iterative process.,"Analysis method rationale and limits
+le-069,15,Data and Analytics,Data Interpretation,Interpret data findings,Interpret data findings in context to guide the next iteration.,"Analysis method rationale and limits
 Analyst-produced results
 Context evidence",Interpreted findings and implications,21
-le-051,16,Design,Design & Development,Analyze learner and context,Conduct needs analysis to understand the learning opportunity and challenges that need to be addressed.,"Learner and stakeholder evidence
-setting constraints",Learner and context needs analysis,"17, 24, 31, 40"
-le-098,17,Design,Design & Development,Scope the problem,Translate the learning challenge into concrete intervention.,"Learner and context needs analysis
-stakeholder priorities",Problem scope and intervention brief,"11, 18, 22, 35"
-le-014,18,Design,Design & Development,Design learning solution,"Apply design principles and process to design the learning experience, considering requirements and constraints.","Problem scope and intervention brief
+le-051,16,Design,Design & Development,Analyze learner and context,Conduct a needs analysis to understand the learning opportunity and challenges that need to be addressed.,"Learner and stakeholder evidence
+setting constraints",Learner and context needs analysis,"17,24,31,41"
+le-098,17,Design,Design & Development,Scope the problem,Define the problem and the scope of any warranted intervention with stakeholders using evidence about learners and their context.,"Learner and context needs analysis
+stakeholder priorities",Problem scope and intervention brief,"11,18,22,35"
+le-014,18,Design,Design & Development,Design learning solution,Design a learning experience that develops and assesses the intended learner capability within the requirements and constraints.,"Problem scope and intervention brief
 research-informed design choices
-testable requirements",Learning solution design specification,"19, 42"
-le-076,19,Design,Design & Development,Develop learning solution,"Develop learning solution and content, applying design principles based on solution requirements.","Learning solution design specification
-testable requirements",Developed learning solution and content,"20, 43"
-le-077,20,Design,Design & Development,Support learners during adoption,Support learner community and solution deployment.,"Developed learning solution and content
-implementation plan",Learner support materials and adoption observations,"21, 24"
-le-017,21,Design,Evaluate and revise,Evaluate and translate findings,Synthesize evidence about the learning solution to understand quality and performance.,"Adoption observations
+testable requirements",Learning solution design specification,"19,43"
+le-076,19,Design,Design & Development,Develop learning solution,"Develop the learning solution and its content, applying design principles based on solution requirements.","Learning solution design specification
+testable requirements",Developed learning solution and content,"20,44"
+le-077,20,Design,Design & Development,Support learners during adoption,Support learners and delivery teams as they put the learning solution into use.,"Developed learning solution and content
+implementation plan",Learner support materials and adoption observations,"21,24"
+le-017,21,Design,Evaluate and revise,Evaluate and translate findings,"Recommend whether to retain, revise or discontinue the design based on delivery and learner performance against agreed criteria.","Adoption observations
 Interpreted performance findings
 Human–machine performance observations
 Sources and limits of evaluation claims
 Success criteria and assessment plan
 Observed learner task results from assessors or delivery teams
 Verification and validation results",Evaluation findings and improvement priorities,22
-le-092,22,Design,Evaluate and revise,Iterate & revise,Revise and iterate the design based on design evaluation and problem context.,"Evaluation findings and improvement priorities
+le-092,22,Design,Evaluate and revise,Iterate & revise,Revise the design in response to evaluation findings and the problem context.,"Evaluation findings and improvement priorities
 problem scope",Revised design and iteration backlog,18
-le-018,23,Ethics,Learner Rights and Participation,Protect learner rights in data use,Define the purposes and limits of data collection.,"Data inventory
+le-018,23,Ethics,Learner Rights and Participation,Protect learner rights in data use,Define the purposes and limits of collecting and using learner data to protect learner rights.,"Data inventory
 intended uses
-learner rights obligations",Data-use limits and purpose record,"13, 12"
-le-022,24,Ethics,Fairness and Ethical Judgment,Address equity and representation in learning solution.,"Consider diverse user community in system design and to recommend changes to a design, measure, or decision process.","Learner and context needs analysis
+learner rights obligations",Data-use limits and purpose record,"13,12"
+le-022,24,Ethics,Fairness and Ethical Judgment,Address equity and representation in the learning solution,"Recommend changes to a design, measure or decision process when evidence shows barriers, underrepresentation or unequal effects across learner groups.","Learner and context needs analysis
 design or measure
 representation evidence
 Reviewed challenges
-Observed unequal effects",Equity findings and recommended changes,44
+Observed unequal effects",Equity findings and recommended changes,45
 le-071,25,Ethics,Fairness and Ethical Judgment,Justify consequential decisions on ethical grounds,"Justify decisions by weighing benefits, harms, and obligations to affected learners and users.","Consequential decision options
 evidence of benefits and harms",Ethical decision rationale,
 le-019,26,Ethics,Data Protection and Accountability,Safeguard confidential information,Protect personal and confidential information wherever it could be exposed or misused.,"Information inventory
-access and exposure risks",Confidentiality controls and handling procedures,44
-le-006,27,Ethics,Data Protection and Accountability,Define conditions for responsible AI and other assistant use,Agree with policy owners on when machine or human asssistance may be used to develop a solution and information sharing policies.,"Proposed AI or human assistance uses
+access and exposure risks",Confidentiality controls and handling procedures,45
+le-006,27,Ethics,Data Protection and Accountability,Define conditions for responsible AI and other assistant use,Agree with policy owners on permitted machine or human assistance and on what information may be shared when developing a learning solution.,"Proposed AI or human assistance uses
 policy owner requirements",Approved assistance and information-sharing conditions,
-le-084,28,Ethics,Data Protection and Accountability,Provide a method to challenge decisions.,Work with stakeholders to establish how people can challenge a consequential decision.,"Consequential decision workflow
+le-084,28,Ethics,Data Protection and Accountability,Provide a method to challenge decisions,Work with stakeholders to establish how affected people can challenge consequential decisions.,"Consequential decision workflow
 affected stakeholder needs",Challenge and review procedure,
 le-025,29,Ethics,Professional Integrity,Communicate sources and evidence honestly,Document the sources and limits of the evidence behind a claim so others can check it.,"Claims
 underlying sources and methods",Evidence and limitations record,21
-le-078,30,Learning Sciences,Foundations of learning,Explain core concepts and theories of learning,"Explain core concepts, theories and schools of thought about how people learn","Learning science literature
+le-078,30,Learning Sciences,Foundations of learning,Explain core concepts and theories of learning,"Explain core concepts, theories and schools of thought about how people learn.","Learning science literature
 learning question",Learning theory explanation,31
 le-079,31,Learning Sciences,Foundations of learning,Explain learning processes in context,"Explain how learning processes interact with social, cultural, and environmental conditions to shape learning in a particular setting.","Learning theory explanation
 learner and context needs analysis",Contextual explanation of learning processes,32
-le-038,32,Learning Sciences,Evidence to Practice,Adapt Research to Practice,"Apply theories, research and studies to the design of the learning solution.","Research findings
+le-038,32,Learning Sciences,Evidence to Practice,Adapt research to practice,Use appraised learning theory and research to choose or adapt a design for the intended learners and setting.,"Research findings
 contextual explanation of learning processes",Research-informed design choices,18
-le-030,33,Professional Skills,Interdisciplinary Work,Communicate across disciplines and audiences,"Explain technical ideas, findings, and decisions in language and formats the intended audience.","Technical findings or decisions
+le-030,33,Professional Skills,Interdisciplinary Work,Communicate across disciplines and audiences,"Explain technical ideas, findings, and decisions using language and formats suited to the intended audience.","Technical findings or decisions
 audience needs",Audience-specific explanation and decision record,
-le-031,34,Professional Skills,Interdisciplinary Work,Coordination and Collaboration,Develop and maintain constructive working relationships within multidisciplinary teams.,"Team roles
+le-031,34,Professional Skills,Interdisciplinary Work,Coordinate and collaborate across disciplines,Build and sustain the working relationships needed to coordinate contributions across disciplines.,"Team roles
 shared objectives
 work dependencies",Coordination agreement and handoff commitments,
-le-072,35,Professional Skills,Interdisciplinary Work,Critical Thinking,"Take an adaptive, collaborative and rigorous approach to decision-making and problem solving.","Problem scope
+le-072,35,Professional Skills,Interdisciplinary Work,Apply critical thinking,Justify a shared response to a problem by comparing feasible alternatives and their supporting evidence.,"Problem scope
 options
 evidence and assumptions",Reasoned decision and rationale,
-le-034,36,Professional Skills,Strategy and Change,Lead adoption of changes in practice,Lead change as a deliberate practice and develops the capability of people to adopt and sustain a change in practice.,"Proposed practice change
+le-034,36,Professional Skills,Strategy and Change,Lead adoption of changes,Lead change as a deliberate practice and develop the capability of people to adopt and sustain a change in practice.,"Proposed practice change
 adoption barriers
 team capability",Change adoption and capability-building plan,
-le-035,37,Professional Skills,Strategy and Change,Align learning priorities with stakeholder goals,Engage with stakeholders to show how a proposed learning solution ties to organizational priorities.,"Organizational goals
-proposed learning priorities",Stakeholder priorities and alignment rationale,"17, 40"
-le-037,38,Professional Skills,Professional Practice and Contribution,Keep professional practice current,Participate in the professional learning engineering community to remain current and to share best practices and to give back.,"Professional community contributions
+le-100,37,Professional Skills,Strategy and Change,Manage delivery of learning engineering work,Manage the learning engineering work to deliver the agreed scope.,,,
+le-035,38,Professional Skills,Strategy and Change,Align learning priorities with stakeholder goals,Work with stakeholders to explain how a proposed learning solution supports learner outcomes and organizational priorities.,"Organizational goals
+proposed learning priorities",Stakeholder priorities and alignment rationale,"17,41"
+le-037,39,Professional Skills,Professional Practice and Contribution,Keep professional practice current,Participate in the professional learning engineering community to remain current and to share best practices and to give back.,"Professional community contributions
 developments in practice",Practice updates and shared learning,
-le-093,39,Systems Engineering,System Framing and Requirements,Apply systems thinking,"Explain how the people, processes, and components of a learning system interact and how a change could affect them.","System boundary
-component and stakeholder information",System interaction map and change impacts,"41, 46"
-le-085,40,Systems Engineering,System Framing and Requirements,Define the target learner capability,"Specify what learners must be able to do, under what conditions, and to what standard.","Learner and context needs analysis
-stakeholder priorities",Target learner capability and performance standard,"11, 41, 44"
-le-043,41,Systems Engineering,System Framing and Requirements,Define and trace system requirements,Translate learner and stakeholder needs into testable requirements linked to design decisions and acceptance criteria.,"Target learner capability and performance standard
-system interaction map and change impacts",Testable requirements and traceability matrix,"18, 42, 44"
-le-099,42,Systems Engineering,System Implementation,Coordinate system development,Coordinate with design and development team to create the learning solution.,"Testable requirements and traceability matrix
-learning solution design specification",System development plan and delivery record · System integration map (system architecture and interfaces),"43, 44"
-le-086,43,Systems Engineering,System Implementation,Coordinate system integration,Integrate learning solution with overall system architecture.,"Developed learning solution and content
-System integration map (system architecture and interfaces)",Integrated learning system and integration test results,44
-le-047,44,Systems Engineering,Readiness and Operation,Judge readiness for use,Verify and validate requirements through testing and analysis.,"Integrated learning system and integration test results
+le-093,40,Systems Engineering,System Framing and Requirements,Apply systems thinking,"Explain how the people, processes, and components of a learning system interact and how a change could affect them.","System boundary
+component and stakeholder information",System interaction map and change impacts,"42,47"
+le-085,41,Systems Engineering,System Framing and Requirements,Define the target learner capability,"Specify what learners must be able to do, under what conditions, and to what standard.","Learner and context needs analysis
+stakeholder priorities",Target learner capability and performance standard,"11,42,45"
+le-043,42,Systems Engineering,System Framing and Requirements,Define and trace system requirements,Translate learner and stakeholder needs into testable requirements linked to design decisions and acceptance criteria.,"Target learner capability and performance standard
+system interaction map and change impacts",Testable requirements and traceability matrix,"18,43,45"
+le-099,43,Systems Engineering,System Implementation,Coordinate system development,Coordinate with development teams to define the learning solution’s architecture and interfaces.,"Testable requirements and traceability matrix
+learning solution design specification",System development plan and delivery record · System integration map (system architecture and interfaces),"44,45"
+le-086,44,Systems Engineering,System Implementation,Coordinate system integration,Coordinate integration of the learning solution with the wider system so the intended exchanges work end to end.,"Developed learning solution and content
+System integration map (system architecture and interfaces)",Integrated learning system and integration test results,45
+le-047,45,Systems Engineering,Readiness and Operation,Judge readiness for use,Judge readiness for use from verification of the integrated system against its requirements and validation of the learning intervention against the target learner capability.,"Integrated learning system and integration test results
 acceptance criteria
 Target learner capability
 Safeguard test evidence
 Equity findings and unresolved barriers
-Representative learner and operator trial evidence",Readiness decision and verification record · Verification and validation results,"45, 21"
-le-087,45,Systems Engineering,Readiness and Operation,Coordinate system implementation,Coordinate the initial use of the learning system and manage iterative improvement.,"Readiness decision and verification record
+Representative learner and operator trial evidence",Readiness decision and verification record · Verification and validation results,"46,21"
+le-087,46,Systems Engineering,Readiness and Operation,Coordinate system implementation,Coordinate the initial use of the learning system and manage iterative improvement.,"Readiness decision and verification record
 rollout constraints",Implementation plan and operational feedback,20
-le-049,46,Systems Engineering,Readiness and Operation,Risk management,Assess and track risks throughout the development and implementation process.,"System interaction map and change impacts
+le-049,47,Systems Engineering,Readiness and Operation,Manage learning-system risks,Assess and track learning-system risks and their responses with the accountable owners throughout development and implementation.,"System interaction map and change impacts
 risk observations",System risk register and mitigation actions,

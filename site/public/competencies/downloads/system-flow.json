@@ -49,176 +49,180 @@
     "height": 680,
     "positions": {
       "le-081": [
-        200.1,
-        133.0
-      ],
-      "le-002": [
-        271.0,
-        186.0
-      ],
-      "le-082": [
-        321.5,
-        252.3
-      ],
-      "le-005": [
-        448.2,
-        294.5
-      ],
-      "le-088": [
-        443.7,
-        241.7
-      ],
-      "le-089": [
-        364.3,
-        221.0
-      ],
-      "le-097": [
-        668.9,
-        438.2
-      ],
-      "le-007": [
-        713.3,
-        537.8
-      ],
-      "le-068": [
-        682.4,
-        580.9
-      ],
-      "le-090": [
-        626.0,
-        539.1
-      ],
-      "le-069": [
-        539.1,
-        500.1
-      ],
-      "le-051": [
-        718.0,
-        258.2
-      ],
-      "le-098": [
-        741.8,
-        313.7
-      ],
-      "le-014": [
-        666.1,
-        244.2
-      ],
-      "le-076": [
-        582.6,
-        307.8
-      ],
-      "le-077": [
-        486.8,
-        352.6
-      ],
-      "le-017": [
-        537.6,
-        395.4
-      ],
-      "le-092": [
-        635.4,
-        303.6
-      ],
-      "le-018": [
-        735.7,
-        622.0
-      ],
-      "le-022": [
-        560.8,
-        259.4
-      ],
-      "le-071": [
-        582.0,
-        424.2
-      ],
-      "le-019": [
-        651.1,
-        488.1
-      ],
-      "le-006": [
-        237.2,
-        226.9
-      ],
-      "le-084": [
-        371.3,
-        315.6
-      ],
-      "le-025": [
-        487.8,
-        486.4
-      ],
-      "le-078": [
-        819.9,
-        257.0
-      ],
-      "le-079": [
-        791.8,
-        195.1
-      ],
-      "le-038": [
-        751.2,
-        141.3
-      ],
-      "le-030": [
-        498.2,
-        434.5
-      ],
-      "le-031": [
-        528.5,
-        217.4
-      ],
-      "le-072": [
-        711.5,
-        406.6
-      ],
-      "le-034": [
-        444.2,
-        384.1
-      ],
-      "le-035": [
-        801.6,
-        350.9
-      ],
-      "le-037": [
-        796.3,
+        316.0,
         58.0
       ],
+      "le-002": [
+        316.8,
+        122.7
+      ],
+      "le-082": [
+        281.4,
+        166.9
+      ],
+      "le-005": [
+        290.9,
+        239.3
+      ],
+      "le-088": [
+        361.3,
+        233.5
+      ],
+      "le-089": [
+        327.8,
+        192.5
+      ],
+      "le-097": [
+        280.4,
+        461.6
+      ],
+      "le-007": [
+        403.0,
+        503.4
+      ],
+      "le-068": [
+        357.1,
+        539.3
+      ],
+      "le-090": [
+        231.9,
+        439.3
+      ],
+      "le-069": [
+        185.5,
+        390.1
+      ],
+      "le-051": [
+        304.6,
+        508.7
+      ],
+      "le-098": [
+        234.6,
+        492.2
+      ],
+      "le-014": [
+        327.9,
+        438.1
+      ],
+      "le-076": [
+        330.2,
+        329.5
+      ],
+      "le-077": [
+        280.7,
+        296.9
+      ],
+      "le-017": [
+        228.7,
+        359.4
+      ],
+      "le-092": [
+        269.1,
+        401.5
+      ],
+      "le-018": [
+        407.5,
+        556.1
+      ],
+      "le-022": [
+        319.6,
+        385.8
+      ],
+      "le-071": [
+        280.8,
+        349.8
+      ],
+      "le-019": [
+        445.3,
+        455.1
+      ],
+      "le-006": [
+        264.8,
+        112.9
+      ],
+      "le-084": [
+        248.0,
+        208.1
+      ],
+      "le-025": [
+        174.1,
+        338.3
+      ],
+      "le-078": [
+        201.0,
+        533.2
+      ],
+      "le-079": [
+        230.4,
+        581.8
+      ],
+      "le-038": [
+        310.0,
+        563.7
+      ],
+      "le-030": [
+        217.4,
+        307.7
+      ],
+      "le-031": [
+        429.9,
+        292.6
+      ],
+      "le-072": [
+        179.0,
+        442.7
+      ],
+      "le-034": [
+        242.0,
+        260.7
+      ],
+      "le-100": [
+        824.5,
+        236.4
+      ],
+      "le-035": [
+        260.7,
+        538.4
+      ],
+      "le-037": [
+        306.3,
+        622.0
+      ],
       "le-093": [
-        654.1,
-        353.2
+        441.1,
+        344.4
       ],
       "le-085": [
-        707.1,
-        353.8
+        352.7,
+        486.5
       ],
       "le-043": [
-        688.4,
-        302.1
+        392.5,
+        451.5
       ],
       "le-099": [
-        614.0,
-        255.0
+        378.6,
+        351.5
       ],
       "le-086": [
-        629.2,
-        400.0
+        421.5,
+        393.6
       ],
       "le-047": [
-        595.4,
-        359.2
+        369.5,
+        403.7
       ],
       "le-087": [
-        501.0,
-        300.4
+        329.3,
+        275.8
       ],
       "le-049": [
-        538.7,
-        337.6
+        377.2,
+        298.6
       ]
     }
   },
-  "lastUpdated": "2026-12-11T11:23-05:00",
+  "lastUpdated": "2026-12-11T13:05-05:00",
   "domains": [
     {
       "id": "d001",
@@ -377,8 +381,8 @@
     {
       "id": "le-005",
       "row": 8,
-      "title": "Monitor performance",
-      "statement": "Observe human and machine actions and outputs in the context of overall system operation.",
+      "title": "Monitor human–machine performance",
+      "statement": "Monitor human and machine actions and outputs against agreed indicators to identify deviations during use.",
       "domain": "d001",
       "primary": {
         "kind": "step",
@@ -393,8 +397,8 @@
     {
       "id": "le-088",
       "row": 9,
-      "title": "Human machine teaming risk management",
-      "statement": "Identify performance against known risks and emergent opportunities for unexpected consequences.",
+      "title": "Assess risks and unexpected effects in human–machine teaming",
+      "statement": "Assess observed human–machine performance for known risks and emerging benefits or harms.",
       "domain": "d001",
       "primary": {
         "kind": "step",
@@ -409,8 +413,8 @@
     {
       "id": "le-089",
       "row": 10,
-      "title": "Adaptation",
-      "statement": "Adjust the roles and responsibilities within the system by recalibrating agency and coordination approach.",
+      "title": "Adapt human–machine roles and coordination",
+      "statement": "Adjust human and machine roles, decision authority and coordination in response to evidence from use.",
       "domain": "d001",
       "primary": {
         "kind": "step",
@@ -425,8 +429,8 @@
     {
       "id": "le-097",
       "row": 11,
-      "title": "Defining learning solution success evidence",
-      "statement": "Identify measurable criteria and assessment approach for the learning challenge and system.",
+      "title": "Define success criteria and an assessment approach",
+      "statement": "Define measurable success criteria and an assessment approach for learner and system performance.",
       "domain": "d002",
       "primary": {
         "kind": "step",
@@ -441,8 +445,8 @@
     {
       "id": "le-007",
       "row": 12,
-      "title": "Identity and instrument data",
-      "statement": "Identify which data sources are available and what instrumentation is required to monitor and measure the learning solution.",
+      "title": "Identify data sources and plan instrumentation",
+      "statement": "Specify the available data sources and instrumentation needed to measure learning solution performance.",
       "domain": "d002",
       "primary": {
         "kind": "step",
@@ -458,8 +462,8 @@
     {
       "id": "le-068",
       "row": 13,
-      "title": "Collect and prepare data",
-      "statement": "Explain data collection plan to include preparation, storage, processing, and validation, applying learning technology standards as appropriate.",
+      "title": "Explain data collection and preparation",
+      "statement": "Explain how the team collects, stores, prepares and validates learning data for analysis, using applicable standards.",
       "domain": "d002",
       "primary": {
         "kind": "step",
@@ -474,8 +478,8 @@
     {
       "id": "le-090",
       "row": 14,
-      "title": "Explain data analysis",
-      "statement": "Validating data analysis approach and methods and how the analysis maps to requirements.",
+      "title": "Explain the choice of analysis methods",
+      "statement": "Justify the analysis approach for the evaluation question in light of the requirements and the limits of the evidence.",
       "domain": "d002",
       "primary": {
         "kind": "step",
@@ -490,8 +494,8 @@
     {
       "id": "le-069",
       "row": 15,
-      "title": "Intepret data findings",
-      "statement": "Interpret and contextualize data findings context to guide the iterative process.",
+      "title": "Interpret data findings",
+      "statement": "Interpret data findings in context to guide the next iteration.",
       "domain": "d002",
       "primary": {
         "kind": "step",
@@ -508,7 +512,7 @@
       "id": "le-051",
       "row": 16,
       "title": "Analyze learner and context",
-      "statement": "Conduct needs analysis to understand the learning opportunity and challenges that need to be addressed.",
+      "statement": "Conduct a needs analysis to understand the learning opportunity and challenges that need to be addressed.",
       "domain": "d003",
       "primary": {
         "kind": "step",
@@ -524,7 +528,7 @@
       "id": "le-098",
       "row": 17,
       "title": "Scope the problem",
-      "statement": "Translate the learning challenge into concrete intervention.",
+      "statement": "Define the problem and the scope of any warranted intervention with stakeholders using evidence about learners and their context.",
       "domain": "d003",
       "primary": {
         "kind": "step",
@@ -540,7 +544,7 @@
       "id": "le-014",
       "row": 18,
       "title": "Design learning solution",
-      "statement": "Apply design principles and process to design the learning experience, considering requirements and constraints.",
+      "statement": "Design a learning experience that develops and assesses the intended learner capability within the requirements and constraints.",
       "domain": "d003",
       "primary": {
         "kind": "step",
@@ -557,7 +561,7 @@
       "id": "le-076",
       "row": 19,
       "title": "Develop learning solution",
-      "statement": "Develop learning solution and content, applying design principles based on solution requirements.",
+      "statement": "Develop the learning solution and its content, applying design principles based on solution requirements.",
       "domain": "d003",
       "primary": {
         "kind": "step",
@@ -573,7 +577,7 @@
       "id": "le-077",
       "row": 20,
       "title": "Support learners during adoption",
-      "statement": "Support learner community and solution deployment.",
+      "statement": "Support learners and delivery teams as they put the learning solution into use.",
       "domain": "d003",
       "primary": {
         "kind": "step",
@@ -589,7 +593,7 @@
       "id": "le-017",
       "row": 21,
       "title": "Evaluate and translate findings",
-      "statement": "Synthesize evidence about the learning solution to understand quality and performance.",
+      "statement": "Recommend whether to retain, revise or discontinue the design based on delivery and learner performance against agreed criteria.",
       "domain": "d003",
       "primary": {
         "kind": "step",
@@ -610,7 +614,7 @@
       "id": "le-092",
       "row": 22,
       "title": "Iterate & revise",
-      "statement": "Revise and iterate the design based on design evaluation and problem context.",
+      "statement": "Revise the design in response to evaluation findings and the problem context.",
       "domain": "d003",
       "primary": {
         "kind": "step",
@@ -626,7 +630,7 @@
       "id": "le-018",
       "row": 23,
       "title": "Protect learner rights in data use",
-      "statement": "Define the purposes and limits of data collection.",
+      "statement": "Define the purposes and limits of collecting and using learner data to protect learner rights.",
       "domain": "d004",
       "primary": {
         "kind": "responsibility",
@@ -642,8 +646,8 @@
     {
       "id": "le-022",
       "row": 24,
-      "title": "Address equity and representation in learning solution.",
-      "statement": "Consider diverse user community in system design and to recommend changes to a design, measure, or decision process.",
+      "title": "Address equity and representation in the learning solution",
+      "statement": "Recommend changes to a design, measure or decision process when evidence shows barriers, underrepresentation or unequal effects across learner groups.",
       "domain": "d004",
       "primary": {
         "kind": "responsibility",
@@ -694,7 +698,7 @@
       "id": "le-006",
       "row": 27,
       "title": "Define conditions for responsible AI and other assistant use",
-      "statement": "Agree with policy owners on when machine or human asssistance may be used to develop a solution and information sharing policies.",
+      "statement": "Agree with policy owners on permitted machine or human assistance and on what information may be shared when developing a learning solution.",
       "domain": "d004",
       "primary": {
         "kind": "responsibility",
@@ -709,8 +713,8 @@
     {
       "id": "le-084",
       "row": 28,
-      "title": "Provide a method to challenge decisions.",
-      "statement": "Work with stakeholders to establish how people can challenge a consequential decision.",
+      "title": "Provide a method to challenge decisions",
+      "statement": "Work with stakeholders to establish how affected people can challenge consequential decisions.",
       "domain": "d004",
       "primary": {
         "kind": "responsibility",
@@ -742,7 +746,7 @@
       "id": "le-078",
       "row": 30,
       "title": "Explain core concepts and theories of learning",
-      "statement": "Explain core concepts, theories and schools of thought about how people learn",
+      "statement": "Explain core concepts, theories and schools of thought about how people learn.",
       "domain": "d005",
       "primary": {
         "kind": "across",
@@ -773,8 +777,8 @@
     {
       "id": "le-038",
       "row": 32,
-      "title": "Adapt Research to Practice",
-      "statement": "Apply theories, research and studies to the design of the learning solution.",
+      "title": "Adapt research to practice",
+      "statement": "Use appraised learning theory and research to choose or adapt a design for the intended learners and setting.",
       "domain": "d005",
       "primary": {
         "kind": "across",
@@ -790,7 +794,7 @@
       "id": "le-030",
       "row": 33,
       "title": "Communicate across disciplines and audiences",
-      "statement": "Explain technical ideas, findings, and decisions in language and formats the intended audience.",
+      "statement": "Explain technical ideas, findings, and decisions using language and formats suited to the intended audience.",
       "domain": "d006",
       "primary": {
         "kind": "responsibility",
@@ -805,8 +809,8 @@
     {
       "id": "le-031",
       "row": 34,
-      "title": "Coordination and Collaboration",
-      "statement": "Develop and maintain constructive working relationships within multidisciplinary teams.",
+      "title": "Coordinate and collaborate across disciplines",
+      "statement": "Build and sustain the working relationships needed to coordinate contributions across disciplines.",
       "domain": "d006",
       "primary": {
         "kind": "responsibility",
@@ -822,8 +826,8 @@
     {
       "id": "le-072",
       "row": 35,
-      "title": "Critical Thinking",
-      "statement": "Take an adaptive, collaborative and rigorous approach to decision-making and problem solving.",
+      "title": "Apply critical thinking",
+      "statement": "Justify a shared response to a problem by comparing feasible alternatives and their supporting evidence.",
       "domain": "d006",
       "primary": {
         "kind": "responsibility",
@@ -839,8 +843,8 @@
     {
       "id": "le-034",
       "row": 36,
-      "title": "Lead adoption of changes in practice",
-      "statement": "Lead change as a deliberate practice and develops the capability of people to adopt and sustain a change in practice.",
+      "title": "Lead adoption of changes",
+      "statement": "Lead change as a deliberate practice and develop the capability of people to adopt and sustain a change in practice.",
       "domain": "d006",
       "primary": {
         "kind": "responsibility",
@@ -854,10 +858,23 @@
       "output": "Change adoption and capability-building plan"
     },
     {
-      "id": "le-035",
+      "id": "le-100",
       "row": 37,
+      "title": "Manage delivery of learning engineering work",
+      "statement": "Manage the learning engineering work to deliver the agreed scope.",
+      "domain": "d006",
+      "primary": {
+        "kind": "responsibility",
+        "id": "lead"
+      },
+      "inputs": [],
+      "output": ""
+    },
+    {
+      "id": "le-035",
+      "row": 38,
       "title": "Align learning priorities with stakeholder goals",
-      "statement": "Engage with stakeholders to show how a proposed learning solution ties to organizational priorities.",
+      "statement": "Work with stakeholders to explain how a proposed learning solution supports learner outcomes and organizational priorities.",
       "domain": "d006",
       "primary": {
         "kind": "responsibility",
@@ -871,7 +888,7 @@
     },
     {
       "id": "le-037",
-      "row": 38,
+      "row": 39,
       "title": "Keep professional practice current",
       "statement": "Participate in the professional learning engineering community to remain current and to share best practices and to give back.",
       "domain": "d006",
@@ -887,7 +904,7 @@
     },
     {
       "id": "le-093",
-      "row": 39,
+      "row": 40,
       "title": "Apply systems thinking",
       "statement": "Explain how the people, processes, and components of a learning system interact and how a change could affect them.",
       "domain": "d009",
@@ -903,7 +920,7 @@
     },
     {
       "id": "le-085",
-      "row": 40,
+      "row": 41,
       "title": "Define the target learner capability",
       "statement": "Specify what learners must be able to do, under what conditions, and to what standard.",
       "domain": "d009",
@@ -919,7 +936,7 @@
     },
     {
       "id": "le-043",
-      "row": 41,
+      "row": 42,
       "title": "Define and trace system requirements",
       "statement": "Translate learner and stakeholder needs into testable requirements linked to design decisions and acceptance criteria.",
       "domain": "d009",
@@ -935,9 +952,9 @@
     },
     {
       "id": "le-099",
-      "row": 42,
+      "row": 43,
       "title": "Coordinate system development",
-      "statement": "Coordinate with design and development team to create the learning solution.",
+      "statement": "Coordinate with development teams to define the learning solution’s architecture and interfaces.",
       "domain": "d009",
       "primary": {
         "kind": "step",
@@ -951,9 +968,9 @@
     },
     {
       "id": "le-086",
-      "row": 43,
+      "row": 44,
       "title": "Coordinate system integration",
-      "statement": "Integrate learning solution with overall system architecture.",
+      "statement": "Coordinate integration of the learning solution with the wider system so the intended exchanges work end to end.",
       "domain": "d009",
       "primary": {
         "kind": "step",
@@ -967,9 +984,9 @@
     },
     {
       "id": "le-047",
-      "row": 44,
+      "row": 45,
       "title": "Judge readiness for use",
-      "statement": "Verify and validate requirements through testing and analysis.",
+      "statement": "Judge readiness for use from verification of the integrated system against its requirements and validation of the learning intervention against the target learner capability.",
       "domain": "d009",
       "primary": {
         "kind": "step",
@@ -987,7 +1004,7 @@
     },
     {
       "id": "le-087",
-      "row": 45,
+      "row": 46,
       "title": "Coordinate system implementation",
       "statement": "Coordinate the initial use of the learning system and manage iterative improvement.",
       "domain": "d009",
@@ -1003,9 +1020,9 @@
     },
     {
       "id": "le-049",
-      "row": 46,
-      "title": "Risk management",
-      "statement": "Assess and track risks throughout the development and implementation process.",
+      "row": 47,
+      "title": "Manage learning-system risks",
+      "statement": "Assess and track learning-system risks and their responses with the accountable owners throughout development and implementation.",
       "domain": "d009",
       "primary": {
         "kind": "responsibility",

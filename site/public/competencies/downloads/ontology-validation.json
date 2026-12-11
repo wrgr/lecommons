@@ -2,11 +2,11 @@
   "counts": {
     "domains": 7,
     "subdomains": 19,
-    "competencies": 42,
+    "competencies": 43,
     "performanceStatements": 39,
     "cycleSteps": 6,
     "continuingResponsibilities": 2,
-    "cycleMappings": 112,
+    "cycleMappings": 113,
     "scopedConnections": 57,
     "specialistRoles": 17,
     "frameworkReferences": 18,
@@ -16,7 +16,7 @@
     "performanceStepMappings": 76,
     "performanceResponsibilityMappings": 20
   },
-  "triples": 4059,
+  "triples": 4105,
   "shaclConforms": true,
   "isomorphicSerializations": true,
   "allLocalReferencesResolve": true,

@@ -557,12 +557,13 @@
     "type": "Continuing responsibility",
     "id": "lead",
     "label": "Lead the Team and the Change",
-    "competencyCount": 6,
+    "competencyCount": 7,
     "competencyIds": [
       "le-030",
       "le-031",
       "le-072",
       "le-034",
+      "le-100",
       "le-035",
       "le-037"
     ]

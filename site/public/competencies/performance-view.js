@@ -1,4 +1,4 @@
-import data from './data.js?v=9ecc2b9eafcb';
+import data from './data.js?v=877cedd4d746';
 export {relationLabel as relationshipLabel} from './model.js';
 
 const byCompetency = new Map(data.competencies.map(row => [row.id, row]));
@@ -19,10 +19,13 @@ export function renderPerformanceContent(item, escape) {
 }
 
 export function renderPerformanceStatements(row, escape) {
-  if (!row.performanceStatements.length) return '<p class="muted">Performance criterion and O*NET mapping are pending review.</p>';
-  return `<div class="performance-statements">${row.performanceStatements.map(item =>
+  const published = row.performanceStatements.map(item =>
     `<section data-performance-id="${escape(item.id)}" class="performance-group"><h4>Performance statement</h4>${renderPerformanceContent(item, escape)}</section>`
-  ).join('')}</div>`;
+  ).join('');
+  const draft = row.draftCriterion ? `<h4>Draft performance criterion</h4><p>${escape(row.draftCriterion)}</p><p class="muted">Source · ${escape(row.criterionSource)} No O*NET task is mapped.</p>` : '';
+  const discussed = row.discussedCriterion ? `<h4>Team-discussed criterion</h4><p>${escape(row.discussedCriterion)}</p>` : '';
+  const role = row.draftRoleNote ? `<h4>Draft role note</h4><p>${escape(row.draftRoleNote)}</p>` : '';
+  return `<div class="performance-statements">${published}${draft}${discussed}${role}</div>`;
 }
 
 function prerequisitesFor(row) {

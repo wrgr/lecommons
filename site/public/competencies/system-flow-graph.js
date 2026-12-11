@@ -33,7 +33,7 @@ export function mountGraph({nodes, edges, externalInputs, springLayout, domainLa
     document.querySelector('#graph-detail-domain').textContent = node.id.toUpperCase() + ' · ' + domainLabels.get(node.domain);
     document.querySelector('#graph-detail-title').textContent = node.title;
     document.querySelector('#graph-detail-statement').textContent = node.statement;
-    document.querySelector('#graph-detail-output').textContent = node.output;
+    document.querySelector('#graph-detail-output').textContent = node.output || 'Pending flow review.';
     document.querySelector('#graph-detail-atlas').href = './#explore/' + node.id;
     const inputs = new Map(node.inputs.map(input => [input.toLowerCase(), input]));
     for (const edge of edges.filter(edge => edge.to === node.id)) {

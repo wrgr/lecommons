@@ -2,42 +2,43 @@
 AI / Human Machine Teaming,System Capabilities and Decision Authority,Judge what a system can do in context,"Judge what a system can reliably do in its intended setting given the purpose, stakes, context and likely impact on learners."
 AI / Human Machine Teaming,System Capabilities and Decision Authority,Allocate work and decision authority,"Specify what work a system may do independently and which decisions people must retain, taking account of what each can reliably do and the consequences for learners."
 AI / Human Machine Teaming,Coordination and Work Direction,Design coordination,"Design how people and machines exchange information and transfer control so people can review, correct, or take over the work."
-AI / Human Machine Teaming,Coordination and Work Direction,Monitor performance,Observe human and machine actions and outputs in the context of overall system operation.
-AI / Human Machine Teaming,Intervention,Human machine teaming risk management,Identify performance against known risks and emergent opportunities for unexpected consequences.
-AI / Human Machine Teaming,Intervention,Adaptation,Adjust the roles and responsibilities within the system by recalibrating agency and coordination approach.
-Data and Analytics,Data Measurement and Collection,Defining learning solution success evidence,Identify measurable criteria and assessment approach for the learning challenge and system.
-Data and Analytics,Data Measurement and Collection,Identity and instrument data,Identify which data sources are available and what instrumentation is required to monitor and measure the learning solution.
-Data and Analytics,Data Measurement and Collection,Collect and prepare data,"Explain data collection plan to include preparation, storage, processing, and validation, applying learning technology standards as appropriate."
-Data and Analytics,Data Interpretation,Explain data analysis,Validating data analysis approach and methods and how the analysis maps to requirements.
-Data and Analytics,Data Interpretation,Intepret data findings,Interpret and contextualize data findings context to guide the iterative process.
-Design,Design & Development,Analyze learner and context,Conduct needs analysis to understand the learning opportunity and challenges that need to be addressed.
-Design,Design & Development,Scope the problem,Translate the learning challenge into concrete intervention.
-Design,Design & Development,Design learning solution,"Apply design principles and process to design the learning experience, considering requirements and constraints."
-Design,Design & Development,Develop learning solution,"Develop learning solution and content, applying design principles based on solution requirements."
-Design,Design & Development,Support learners during adoption,Support learner community and solution deployment.
-Design,Evaluate and revise,Evaluate and translate findings,Synthesize evidence about the learning solution to understand quality and performance.
-Design,Evaluate and revise,Iterate & revise,Revise and iterate the design based on design evaluation and problem context.
-Ethics,Learner Rights and Participation,Protect learner rights in data use,Define the purposes and limits of data collection.
-Ethics,Fairness and Ethical Judgment,Address equity and representation in learning solution.,"Consider diverse user community in system design and to recommend changes to a design, measure, or decision process."
+AI / Human Machine Teaming,Coordination and Work Direction,Monitor human–machine performance,Monitor human and machine actions and outputs against agreed indicators to identify deviations during use.
+AI / Human Machine Teaming,Intervention,Assess risks and unexpected effects in human–machine teaming,Assess observed human–machine performance for known risks and emerging benefits or harms.
+AI / Human Machine Teaming,Intervention,Adapt human–machine roles and coordination,"Adjust human and machine roles, decision authority and coordination in response to evidence from use."
+Data and Analytics,Data Measurement and Collection,Define success criteria and an assessment approach,Define measurable success criteria and an assessment approach for learner and system performance.
+Data and Analytics,Data Measurement and Collection,Identify data sources and plan instrumentation,Specify the available data sources and instrumentation needed to measure learning solution performance.
+Data and Analytics,Data Measurement and Collection,Explain data collection and preparation,"Explain how the team collects, stores, prepares and validates learning data for analysis, using applicable standards."
+Data and Analytics,Data Interpretation,Explain the choice of analysis methods,Justify the analysis approach for the evaluation question in light of the requirements and the limits of the evidence.
+Data and Analytics,Data Interpretation,Interpret data findings,Interpret data findings in context to guide the next iteration.
+Design,Design & Development,Analyze learner and context,Conduct a needs analysis to understand the learning opportunity and challenges that need to be addressed.
+Design,Design & Development,Scope the problem,Define the problem and the scope of any warranted intervention with stakeholders using evidence about learners and their context.
+Design,Design & Development,Design learning solution,Design a learning experience that develops and assesses the intended learner capability within the requirements and constraints.
+Design,Design & Development,Develop learning solution,"Develop the learning solution and its content, applying design principles based on solution requirements."
+Design,Design & Development,Support learners during adoption,Support learners and delivery teams as they put the learning solution into use.
+Design,Evaluate and revise,Evaluate and translate findings,"Recommend whether to retain, revise or discontinue the design based on delivery and learner performance against agreed criteria."
+Design,Evaluate and revise,Iterate & revise,Revise the design in response to evaluation findings and the problem context.
+Ethics,Learner Rights and Participation,Protect learner rights in data use,Define the purposes and limits of collecting and using learner data to protect learner rights.
+Ethics,Fairness and Ethical Judgment,Address equity and representation in the learning solution,"Recommend changes to a design, measure or decision process when evidence shows barriers, underrepresentation or unequal effects across learner groups."
 Ethics,Fairness and Ethical Judgment,Justify consequential decisions on ethical grounds,"Justify decisions by weighing benefits, harms, and obligations to affected learners and users."
 Ethics,Data Protection and Accountability,Safeguard confidential information,Protect personal and confidential information wherever it could be exposed or misused.
-Ethics,Data Protection and Accountability,Define conditions for responsible AI and other assistant use,Agree with policy owners on when machine or human asssistance may be used to develop a solution and information sharing policies.
-Ethics,Data Protection and Accountability,Provide a method to challenge decisions.,Work with stakeholders to establish how people can challenge a consequential decision.
+Ethics,Data Protection and Accountability,Define conditions for responsible AI and other assistant use,Agree with policy owners on permitted machine or human assistance and on what information may be shared when developing a learning solution.
+Ethics,Data Protection and Accountability,Provide a method to challenge decisions,Work with stakeholders to establish how affected people can challenge consequential decisions.
 Ethics,Professional Integrity,Communicate sources and evidence honestly,Document the sources and limits of the evidence behind a claim so others can check it.
-Learning Sciences,Foundations of learning,Explain core concepts and theories of learning,"Explain core concepts, theories and schools of thought about how people learn"
+Learning Sciences,Foundations of learning,Explain core concepts and theories of learning,"Explain core concepts, theories and schools of thought about how people learn."
 Learning Sciences,Foundations of learning,Explain learning processes in context,"Explain how learning processes interact with social, cultural, and environmental conditions to shape learning in a particular setting."
-Learning Sciences,Evidence to Practice,Adapt Research to Practice,"Apply theories, research and studies to the design of the learning solution."
-Professional Skills,Interdisciplinary Work,Communicate across disciplines and audiences,"Explain technical ideas, findings, and decisions in language and formats the intended audience."
-Professional Skills,Interdisciplinary Work,Coordination and Collaboration,Develop and maintain constructive working relationships within multidisciplinary teams.
-Professional Skills,Interdisciplinary Work,Critical Thinking,"Take an adaptive, collaborative and rigorous approach to decision-making and problem solving."
-Professional Skills,Strategy and Change,Lead adoption of changes in practice,Lead change as a deliberate practice and develops the capability of people to adopt and sustain a change in practice.
-Professional Skills,Strategy and Change,Align learning priorities with stakeholder goals,Engage with stakeholders to show how a proposed learning solution ties to organizational priorities.
+Learning Sciences,Evidence to Practice,Adapt research to practice,Use appraised learning theory and research to choose or adapt a design for the intended learners and setting.
+Professional Skills,Interdisciplinary Work,Communicate across disciplines and audiences,"Explain technical ideas, findings, and decisions using language and formats suited to the intended audience."
+Professional Skills,Interdisciplinary Work,Coordinate and collaborate across disciplines,Build and sustain the working relationships needed to coordinate contributions across disciplines.
+Professional Skills,Interdisciplinary Work,Apply critical thinking,Justify a shared response to a problem by comparing feasible alternatives and their supporting evidence.
+Professional Skills,Strategy and Change,Lead adoption of changes,Lead change as a deliberate practice and develop the capability of people to adopt and sustain a change in practice.
+Professional Skills,Strategy and Change,Manage delivery of learning engineering work,Manage the learning engineering work to deliver the agreed scope.
+Professional Skills,Strategy and Change,Align learning priorities with stakeholder goals,Work with stakeholders to explain how a proposed learning solution supports learner outcomes and organizational priorities.
 Professional Skills,Professional Practice and Contribution,Keep professional practice current,Participate in the professional learning engineering community to remain current and to share best practices and to give back.
 Systems Engineering,System Framing and Requirements,Apply systems thinking,"Explain how the people, processes, and components of a learning system interact and how a change could affect them."
 Systems Engineering,System Framing and Requirements,Define the target learner capability,"Specify what learners must be able to do, under what conditions, and to what standard."
 Systems Engineering,System Framing and Requirements,Define and trace system requirements,Translate learner and stakeholder needs into testable requirements linked to design decisions and acceptance criteria.
-Systems Engineering,System Implementation,Coordinate system development,Coordinate with design and development team to create the learning solution.
-Systems Engineering,System Implementation,Coordinate system integration,Integrate learning solution with overall system architecture.
-Systems Engineering,Readiness and Operation,Judge readiness for use,Verify and validate requirements through testing and analysis.
+Systems Engineering,System Implementation,Coordinate system development,Coordinate with development teams to define the learning solution’s architecture and interfaces.
+Systems Engineering,System Implementation,Coordinate system integration,Coordinate integration of the learning solution with the wider system so the intended exchanges work end to end.
+Systems Engineering,Readiness and Operation,Judge readiness for use,Judge readiness for use from verification of the integrated system against its requirements and validation of the learning intervention against the target learner capability.
 Systems Engineering,Readiness and Operation,Coordinate system implementation,Coordinate the initial use of the learning system and manage iterative improvement.
-Systems Engineering,Readiness and Operation,Risk management,Assess and track risks throughout the development and implementation process.
+Systems Engineering,Readiness and Operation,Manage learning-system risks,Assess and track learning-system risks and their responses with the accountable owners throughout development and implementation.

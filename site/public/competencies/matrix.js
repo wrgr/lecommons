@@ -1,6 +1,6 @@
-import data from './data.js?v=9ecc2b9eafcb';
-import {escape, byId, relationLabel, relatedTo, placementLabel} from './model.js?v=9ecc2b9eafcb';
-import {renderPerformanceStatements,renderCompetencyRequirements} from './performance-view.js?v=9ecc2b9eafcb';
+import data from './data.js?v=877cedd4d746';
+import {escape, byId, relationLabel, relatedTo, placementLabel} from './model.js?v=877cedd4d746';
+import {renderPerformanceStatements,renderCompetencyRequirements} from './performance-view.js?v=877cedd4d746';
 
 const headings = ['Domain','Subdomain','Competency title','Competency statement'];
 export const coreRows = rows => [headings, ...rows.map(row => [row.domainLabel, row.subdomain, row.label, row.statement])];
@@ -11,7 +11,7 @@ export const linkToRow = row => `<a href="#explore/${row.id}">${escape(row.label
 
 export function renderMatrix(rows, detail = false) {
   return `<main class="explorer-main current-matrix"><div class="section-intro"><h1>Competency matrix</h1></div>
-    <section class="flat-matrix"><div class="sheet-caption"><span>${rows.length} of ${data.competencies.length} competencies</span><a href="downloads/core-competency-matrix.xlsx" download>Excel</a><button class="text-button" id="copy-matrix">Copy visible rows</button><button class="text-button" id="csv-matrix">Download visible CSV</button></div>
+    <section class="flat-matrix"><div class="sheet-caption"><span>${rows.length} of ${data.competencies.length} competencies</span><a href="downloads/learning-engineering-competencies-dec-2026.xlsx" download>Full December workbook</a><a href="downloads/core-competency-matrix.xlsx" download>Excel</a><button class="text-button" id="copy-matrix">Copy visible rows</button><button class="text-button" id="csv-matrix">Download visible CSV</button></div>
     <label class="matrix-detail-toggle"><input id="matrix-detail" type="checkbox" ${detail?'checked':''}> Show performance statements and criteria</label>
     <div class="flat-sheet-scroll hierarchy-matrix-scroll" tabindex="0" role="region" aria-label="Competency matrix"><table class="flat-sheet competency-sheet current-sheet"><thead><tr>${headings.map(h=>`<th scope="col">${h}</th>`).join('')}${detail?'<th scope="col">Performance statement and criterion</th>':''}</tr></thead>
     <tbody>${rows.map(r=>`<tr><td>${escape(r.domainLabel)}</td><td>${escape(r.subdomain)}</td><th scope="row">${linkToRow(r)}</th><td>${escape(r.statement)}</td>${detail?`<td>${renderPerformanceStatements(r,escape)}</td>`:''}</tr>`).join('')}</tbody></table></div>

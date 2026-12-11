@@ -209,84 +209,84 @@
     {
       "Competency ID": "le-005",
       "Matrix row": "R16",
-      "Competency title": "Monitor performance",
+      "Competency title": "Monitor human–machine performance",
       "Reference ID": "unesco-ai-teachers",
       "Reference title": "AI competency framework for teachers"
     },
     {
       "Competency ID": "le-005",
       "Matrix row": "R16",
-      "Competency title": "Monitor performance",
+      "Competency title": "Monitor human–machine performance",
       "Reference ID": "nasa-hsi-2021",
       "Reference title": "NASA Human Systems Integration Handbook"
     },
     {
       "Competency ID": "le-007",
       "Matrix row": "R17",
-      "Competency title": "Identity and instrument data",
+      "Competency title": "Identify data sources and plan instrumentation",
       "Reference ID": "aea-evaluator",
       "Reference title": "AEA Evaluator Competencies"
     },
     {
       "Competency ID": "le-007",
       "Matrix row": "R17",
-      "Competency title": "Identity and instrument data",
+      "Competency title": "Identify data sources and plan instrumentation",
       "Reference ID": "testing-standards",
       "Reference title": "Standards for Educational and Psychological Testing"
     },
     {
       "Competency ID": "le-007",
       "Matrix row": "R17",
-      "Competency title": "Identity and instrument data",
+      "Competency title": "Identify data sources and plan instrumentation",
       "Reference ID": "acm-data-science-2021",
       "Reference title": "Computing Competencies for Undergraduate Data Science Curricula"
     },
     {
       "Competency ID": "le-007",
       "Matrix row": "R17",
-      "Competency title": "Identity and instrument data",
+      "Competency title": "Identify data sources and plan instrumentation",
       "Reference ID": "edison-cfds-release4",
       "Reference title": "EDISON Data Science Competence Framework, CF-DS"
     },
     {
       "Competency ID": "le-068",
       "Matrix row": "R19",
-      "Competency title": "Collect and prepare data",
+      "Competency title": "Explain data collection and preparation",
       "Reference ID": "acm-data-science-2021",
       "Reference title": "Computing Competencies for Undergraduate Data Science Curricula"
     },
     {
       "Competency ID": "le-068",
       "Matrix row": "R19",
-      "Competency title": "Collect and prepare data",
+      "Competency title": "Explain data collection and preparation",
       "Reference ID": "edison-cfds-release4",
       "Reference title": "EDISON Data Science Competence Framework, CF-DS"
     },
     {
       "Competency ID": "le-068",
       "Matrix row": "R19",
-      "Competency title": "Collect and prepare data",
+      "Competency title": "Explain data collection and preparation",
       "Reference ID": "sfia9",
       "Reference title": "SFIA 9"
     },
     {
       "Competency ID": "le-069",
       "Matrix row": "R20",
-      "Competency title": "Intepret data findings",
+      "Competency title": "Interpret data findings",
       "Reference ID": "aea-evaluator",
       "Reference title": "AEA Evaluator Competencies"
     },
     {
       "Competency ID": "le-069",
       "Matrix row": "R20",
-      "Competency title": "Intepret data findings",
+      "Competency title": "Interpret data findings",
       "Reference ID": "acm-data-science-2021",
       "Reference title": "Computing Competencies for Undergraduate Data Science Curricula"
     },
     {
       "Competency ID": "le-069",
       "Matrix row": "R20",
-      "Competency title": "Intepret data findings",
+      "Competency title": "Interpret data findings",
       "Reference ID": "edison-cfds-release4",
       "Reference title": "EDISON Data Science Competence Framework, CF-DS"
     },
@@ -391,21 +391,21 @@
     {
       "Competency ID": "le-022",
       "Matrix row": "R22",
-      "Competency title": "Address equity and representation in learning solution.",
+      "Competency title": "Address equity and representation in the learning solution",
       "Reference ID": "aea-evaluator",
       "Reference title": "AEA Evaluator Competencies"
     },
     {
       "Competency ID": "le-022",
       "Matrix row": "R22",
-      "Competency title": "Address equity and representation in learning solution.",
+      "Competency title": "Address equity and representation in the learning solution",
       "Reference ID": "testing-standards",
       "Reference title": "Standards for Educational and Psychological Testing"
     },
     {
       "Competency ID": "le-022",
       "Matrix row": "R22",
-      "Competency title": "Address equity and representation in learning solution.",
+      "Competency title": "Address equity and representation in the learning solution",
       "Reference ID": "wai-curricula",
       "Reference title": "Curricula on Web Accessibility: A Framework to Build Your Own Courses"
     },
@@ -510,21 +510,21 @@
     {
       "Competency ID": "le-038",
       "Matrix row": "R10",
-      "Competency title": "Adapt Research to Practice",
+      "Competency title": "Adapt research to practice",
       "Reference ID": "aea-evaluator",
       "Reference title": "AEA Evaluator Competencies"
     },
     {
       "Competency ID": "le-038",
       "Matrix row": "R10",
-      "Competency title": "Adapt Research to Practice",
+      "Competency title": "Adapt research to practice",
       "Reference ID": "vitae-rdf",
       "Reference title": "Researcher Development Framework (RDF)"
     },
     {
       "Competency ID": "le-038",
       "Matrix row": "R10",
-      "Competency title": "Adapt Research to Practice",
+      "Competency title": "Adapt research to practice",
       "Reference ID": "nas-hpl2",
       "Reference title": "How People Learn II: Learners, Contexts, and Cultures"
     },
@@ -545,63 +545,63 @@
     {
       "Competency ID": "le-031",
       "Matrix row": "R29",
-      "Competency title": "Coordination and Collaboration",
+      "Competency title": "Coordinate and collaborate across disciplines",
       "Reference ID": "ibstpi-id",
       "Reference title": "Instructional Design Competencies"
     },
     {
       "Competency ID": "le-031",
       "Matrix row": "R29",
-      "Competency title": "Coordination and Collaboration",
+      "Competency title": "Coordinate and collaborate across disciplines",
       "Reference ID": "edison-cfds-release4",
       "Reference title": "EDISON Data Science Competence Framework, CF-DS"
     },
     {
       "Competency ID": "le-031",
       "Matrix row": "R29",
-      "Competency title": "Coordination and Collaboration",
+      "Competency title": "Coordinate and collaborate across disciplines",
       "Reference ID": "sfia9",
       "Reference title": "SFIA 9"
     },
     {
       "Competency ID": "le-031",
       "Matrix row": "R29",
-      "Competency title": "Coordination and Collaboration",
+      "Competency title": "Coordinate and collaborate across disciplines",
       "Reference ID": "incose-competency-2",
       "Reference title": "Systems Engineering Competency Framework,2nd Edition"
     },
     {
       "Competency ID": "le-031",
       "Matrix row": "R29",
-      "Competency title": "Coordination and Collaboration",
+      "Competency title": "Coordinate and collaborate across disciplines",
       "Reference ID": "atd-capability-model",
       "Reference title": "Talent Development Capability Model"
     },
     {
       "Competency ID": "le-031",
       "Matrix row": "R29",
-      "Competency title": "Coordination and Collaboration",
+      "Competency title": "Coordinate and collaborate across disciplines",
       "Reference ID": "pmi-talent-triangle",
       "Reference title": "PMI Talent Triangle"
     },
     {
       "Competency ID": "le-072",
       "Matrix row": "R30",
-      "Competency title": "Critical Thinking",
+      "Competency title": "Apply critical thinking",
       "Reference ID": "pmi-talent-triangle",
       "Reference title": "PMI Talent Triangle"
     },
     {
       "Competency ID": "le-034",
       "Matrix row": "R32",
-      "Competency title": "Lead adoption of changes in practice",
+      "Competency title": "Lead adoption of changes",
       "Reference ID": "atd-capability-model",
       "Reference title": "Talent Development Capability Model"
     },
     {
       "Competency ID": "le-034",
       "Matrix row": "R32",
-      "Competency title": "Lead adoption of changes in practice",
+      "Competency title": "Lead adoption of changes",
       "Reference ID": "pmi-talent-triangle",
       "Reference title": "PMI Talent Triangle"
     },
@@ -755,14 +755,14 @@
     {
       "Competency ID": "le-049",
       "Matrix row": "R42",
-      "Competency title": "Risk management",
+      "Competency title": "Manage learning-system risks",
       "Reference ID": "sfia9",
       "Reference title": "SFIA 9"
     },
     {
       "Competency ID": "le-049",
       "Matrix row": "R42",
-      "Competency title": "Risk management",
+      "Competency title": "Manage learning-system risks",
       "Reference ID": "incose-competency-2",
       "Reference title": "Systems Engineering Competency Framework,2nd Edition"
     }

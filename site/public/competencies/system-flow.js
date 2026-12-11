@@ -1,4 +1,4 @@
-import {mountGraph} from './system-flow-graph.js?v=9ecc2b9eafcb';
+import {mountGraph} from './system-flow-graph.js?v=877cedd4d746';
 
 const element = (tag, text, className) => {
   const node = document.createElement(tag);
@@ -230,7 +230,7 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
     for (const input of products.values()) inputs.append(element('li', input));
     const detail = element('a', 'Open the competency’s Flow view');
     detail.href = 'flow.html#row-' + current.row;
-    center.append(inputs, element('p', 'Output · ' + current.output), detail);
+    center.append(inputs, element('p', 'Output · ' + (current.output || 'Pending flow review.')), detail);
     const inputCards = incoming.map(edge => handoff(edge, byId.get(edge.from)));
     if (externalInputs[id]) inputCards.push(externalCard(externalInputs[id]));
     trace.replaceChildren(
@@ -271,7 +271,7 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
 }
 
 try {
-  const response = await fetch('downloads/system-flow.json?v=dec11-handoffs');
+  const response = await fetch('downloads/system-flow.json?v=dec11-matrix43');
   if (!response.ok) throw new Error('System flow data unavailable');
   mount(await response.json());
 } catch {

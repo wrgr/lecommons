@@ -1,6 +1,6 @@
-import data from './data.js?v=9ecc2b9eafcb';
-import {byId, escape} from './model.js?v=9ecc2b9eafcb';
-import {linkToRow} from './matrix.js?v=9ecc2b9eafcb';
+import data from './data.js?v=877cedd4d746';
+import {byId, escape} from './model.js?v=877cedd4d746';
+import {linkToRow} from './matrix.js?v=877cedd4d746';
 
 const links = [
   ['ccc.html','CCC walkthrough','Step through the domains, cycle, and competencies with a worked example.'],
@@ -35,7 +35,7 @@ export function renderCoverage(domain, stage) {
     <details><summary>Foundations used throughout the cycle</summary><ul>${foundations.map(c=>`<li>${linkToRow(c)}</li>`).join('')}</ul></details></main>`;
 }
 export function renderSources() {
-  const files=[['core-competency-matrix.xlsx','Competency matrix · Excel'],['core-competency-matrix.tsv','Matrix · tab-separated text'],['core-competency-matrix.csv','Matrix · CSV'],['learning-engineering-framework.xlsx','Full framework · Excel'],['framework.json','Framework · JSON'],['performance-statements.csv','Performance statements and criteria · CSV'],['onet-tasks.csv','O*NET source tasks · CSV'],['cycle-realignment.xlsx','Cycle crosswalk · Excel'],['learning-engineering-ontology-kit.zip','Ontology kit · ZIP'],['ontology-visual-guide.pdf','Ontology visual guide · PDF']];
+  const files=[['learning-engineering-competencies-dec-2026.xlsx','December workbook with sourced performance criteria · Excel'],['core-competency-matrix.xlsx','Competency matrix · Excel'],['core-competency-matrix.tsv','Matrix · tab-separated text'],['core-competency-matrix.csv','Matrix · CSV'],['learning-engineering-framework.xlsx','Full framework · Excel'],['framework.json','Framework · JSON'],['performance-statements.csv','Performance statements and criteria · CSV'],['onet-tasks.csv','O*NET source tasks · CSV'],['cycle-realignment.xlsx','Cycle crosswalk · Excel'],['learning-engineering-ontology-kit.zip','Ontology kit · ZIP'],['ontology-visual-guide.pdf','Ontology visual guide · PDF']];
   return `<main class="sources-page"><div class="section-intro"><h1>Sources and downloads</h1></div><p><a href="#onet">Browse the O*NET task crosswalk</a></p><h2>Current framework</h2><ul>${files.map(([file,label])=>`<li><a href="downloads/${file}" download>${label}</a></li>`).join('')}</ul><h2>Sources</h2>${data.sources.map(s=>`<article><h3>${escape(s.title)}</h3><p>${escape(s.note)}</p>${s.url?`<a href="${escape(s.url)}">View source</a>`:''}</article>`).join('')}
   <h2>Domain documents</h2><ul>${data.domains.map(d=>`<li><a href="downloads/domain-${d.id}.html">${escape(d.label)}</a></li>`).join('')}</ul></main>`;
 }

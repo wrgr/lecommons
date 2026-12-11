@@ -4,7 +4,7 @@
     "authors": "Jodi Lis and William Gray-Roncal",
     "section": "The Integrated Learning Engineering Cycle"
   },
-  "competencyCount": 42,
+  "competencyCount": 43,
   "coverage": [
     {
       "Type": "Technical step",
@@ -64,10 +64,10 @@
       "Type": "Continuing responsibility",
       "Step number or responsibility key": "lead",
       "Cycle placement": "Lead the Team and the Change",
-      "Primary": 6,
+      "Primary": 7,
       "Secondary": 2,
       "Across steps": 0,
-      "Competencies": 8
+      "Competencies": 9
     },
     {
       "Type": "Continuing responsibility",
@@ -638,12 +638,13 @@
       "type": "Continuing responsibility",
       "id": "lead",
       "label": "Lead the Team and the Change",
-      "competencyCount": 6,
+      "competencyCount": 7,
       "competencyIds": [
         "le-030",
         "le-031",
         "le-072",
         "le-034",
+        "le-100",
         "le-035",
         "le-037"
       ]
