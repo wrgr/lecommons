@@ -45,11 +45,11 @@
   },
   "case": {
     "title": "When should a trainee escalate?",
-    "intro": "A support team wants an AI rehearsal partner for difficult calls. In this fictional pilot, unclear policy and limited practice could both explain trainees’ errors.",
+    "intro": "In this fictional pilot, support trainees practice difficult calls with an AI playing the customer. The team needs to learn whether trainees make mistakes because the policy is unclear or because they need more practice.",
     "stages": [
       {
         "id": 0,
-        "decision": "Pilot rehearsal for handling an unfamiliar conversation. Ask the policy owner to clarify the rule trainees found confusing.",
+        "decision": "Give trainees an unfamiliar call to practice. Ask the policy owner to clarify the rule they found confusing.",
         "domains": [
           "d003",
           "d009"
@@ -68,7 +68,7 @@
       },
       {
         "id": 2,
-        "decision": "Try AI as the customer. The trainee chooses each response, practices again after feedback, and can ask a coach to review the advice.",
+        "decision": "Have the AI play the customer. The trainee chooses a response, gets feedback and tries again. A coach can review disputed advice.",
         "domains": [
           "d003",
           "d001",
@@ -78,7 +78,7 @@
       },
       {
         "id": 3,
-        "decision": "Connect requests for review to the coach’s queue. Capture which decision the trainee made and which help was available.",
+        "decision": "Send review requests to the coach’s queue. Record the trainee’s decision and which aids were available.",
         "domains": [
           "d009",
           "d002",
@@ -116,7 +116,7 @@
       },
       {
         "id": "responsible",
-        "text": "Use fictional customer details, limit record access, check access to practice, and give trainees a way to challenge feedback."
+        "text": "Use fictional customer details. Limit who can see records, check who gets to practice and let trainees challenge feedback."
       }
     ],
     "discussion": "If coached replies improve but trainees still struggle on unfamiliar calls, which decision would you reopen, and what evidence would change your mind?"
@@ -126,7 +126,7 @@
       "id": "wheel",
       "title": "Learning cycle wheel",
       "question": "When does this work matter?",
-      "read": "Each wedge is a technical step. The two bands carry leadership and responsible practice through the whole cycle. Evidence can send the team back to an earlier step.",
+      "read": "Each wedge marks a technical step. The two bands show where leadership and responsible practice apply throughout the cycle.",
       "example": "Select Verify and Validate. Open “Judge readiness for use” to see why it belongs here. Then select the leadership band to find delivery management across the cycle.",
       "links": [
         [
@@ -143,7 +143,7 @@
       "id": "wedges",
       "title": "Domain rings and wedges",
       "question": "Where does a competency belong?",
-      "read": "Read outward from the cycle through domain, subdomain and competency. Color identifies a domain. Open a wedge to focus or use the list below the diagram.",
+      "read": "Read from the center outward through domain, subdomain and competency. Color identifies the domain. Open a wedge or use the list below it.",
       "example": "Start in Systems Engineering with readiness selected. Turn on relationship lines to see which other competencies connect to it.",
       "links": [
         [
@@ -156,8 +156,8 @@
       "id": "flow",
       "title": "Flow cards",
       "question": "What goes in and what comes out?",
-      "read": "A card names the inputs, the work and its output. Follow a linked competency to see a selected next use.",
-      "example": "For readiness, the team checks the system against requirements and checks what trainees can do on an unfamiliar case.",
+      "read": "Each card names the inputs, the work and its output. Follow a link below the output to see who uses it next.",
+      "example": "At readiness, the team tests the system against its requirements and observes trainees handling an unfamiliar case.",
       "links": [
         [
           "flow.html#row-{row}",
@@ -169,8 +169,8 @@
       "id": "system-flow",
       "title": "System flow",
       "question": "Who uses the result next?",
-      "read": "An arrow names what the receiving competency uses. Dashed external inputs show where work starts. Highlight inferred handoffs to inspect the proposed uses.",
-      "example": "Readiness sends {product} to evaluation (LE-017). Evaluators use the results to recommend keeping, revising or discontinuing the design.",
+      "read": "Follow an arrow to see who uses an output. Gray dashed arrows bring in outside inputs. Purple dashed arrows return to an earlier step. Highlight inferred handoffs to read the reasoning.",
+      "example": "Evaluation (LE-017) uses the readiness team’s “{product}” to recommend keeping, revising or discontinuing the design.",
       "links": [
         [
           "system-flow.html#le-047",
@@ -190,8 +190,8 @@
       "id": "ontology",
       "title": "Ontology",
       "question": "What does this relationship claim?",
-      "read": "Inspect the relationship type, direction, scope and review status. A prerequisite applies under the conditions recorded with the claim.",
-      "example": "Tracing requirements (LE-043) supports readiness (LE-047). A trace is a prerequisite specifically for verifying a named requirement in a specified configuration.",
+      "read": "Each entry names a relationship, the competencies it connects and the conditions where it applies. Check its review status before relying on it.",
+      "example": "Requirements tracing (LE-043) supports a readiness judgment (LE-047). The trace becomes a prerequisite when verifying a particular requirement in a particular system configuration.",
       "links": [
         [
           "#ontology/le-043/ScopedConnection",
@@ -203,8 +203,8 @@
       "id": "knowledge-graph",
       "title": "Knowledge graph",
       "question": "Which capabilities are related?",
-      "read": "Start with one competency. Filter by support, overlap or prerequisite, then inspect the scope of the relationship. The arrows here describe relationships between capabilities.",
-      "example": "Start with the requirements neighborhood and follow its link to readiness. Compare the two scoped claims in the ontology.",
+      "read": "Select a competency and filter its connections by support, overlap or prerequisite.",
+      "example": "Select requirements tracing, then follow its link to readiness. Open the ontology to read when each relationship applies.",
       "links": [
         [
           "#graph/le-043",
@@ -220,8 +220,8 @@
       "id": "coverage",
       "title": "Cycle coverage",
       "question": "Which domains contribute at this step?",
-      "read": "Each cell shows primary placements followed by all applicable placements. Select a cell to see the competencies and the rationale for placing them there.",
-      "example": "Inspect the Systems Engineering cell for Verify and Validate. A count describes the mapping. The competency and its rationale explain the work.",
+      "read": "The first number counts competencies whose main placement is here. The second counts all that apply here, including the first group.",
+      "example": "Select Systems Engineering at Verify and Validate to see which competencies count and why.",
       "links": [
         [
           "#coverage/{domain}/{step}",
@@ -232,9 +232,9 @@
     {
       "id": "evidence",
       "title": "Evidence map",
-      "question": "What supports this competency?",
-      "read": "Search by competency or source. Expand an entry to inspect passage locations, evidence type and review status.",
-      "example": "Look up “Judge readiness for use” and inspect what each source contributes. Its relevance and review status qualify how it can be used.",
+      "question": "What evidence supports this?",
+      "read": "Search by competency or source. Open an entry to find the cited passage, its relevance and its review status.",
+      "example": "Open the readiness entry. Which source helps you judge whether the intervention worked for learners?",
       "links": [
         [
           "evidence.html#le-047",
@@ -245,9 +245,9 @@
     {
       "id": "onet",
       "title": "O*NET task mappings",
-      "question": "Where did a performance criterion come from?",
+      "question": "What task informed this criterion?",
       "read": "Search for an occupation, task or competency. Each mapping shows the original task, how the Atlas adapted it and the resulting performance evidence.",
-      "example": "Open the occupational task mapped to readiness and compare the source task with what a learning engineer would demonstrate.",
+      "example": "Compare the source task for readiness with what the Atlas asks a learning engineer to demonstrate.",
       "links": [
         [
           "#onet/{task}",

@@ -50,14 +50,18 @@ export function bootWalkthrough(doc, win, data) {
       fullscreen.textContent = doc.fullscreenElement ? 'Exit full screen' : 'Full screen';
     });
   }
-  navigation.innerHTML = chapters.map(([key, label], i) => `<a href="#${key}"><span class="step-number" aria-hidden="true">${i + 1}</span>${label}</a>`).join('');
+  const chapterPicker = `<label class="chapter-picker">Chapter<select id="chapter-choice">${chapters.map(([key, label], i) => option(key, (i + 1) + '. ' + label, chapters[0][0])).join('')}</select></label>`;
+  navigation.innerHTML = chapterPicker + chapters.map(([key, label], i) => `<a href="#${key}"><span class="step-number" aria-hidden="true">${i + 1}</span>${label}</a>`).join('');
+
+  const chapterChoice = doc.getElementById('chapter-choice');
+  chapterChoice.addEventListener('change', () => { win.location.hash = '#' + chapterChoice.value; });
 
   function intro(title, description) {
     return `<header class="chapter-header"><h1 id="chapter-heading" tabindex="-1">${escape(title)}</h1><p>${escape(description)}</p></header>`;
   }
   function opening() {
     return `<div class="opening"><div class="hero"><h1 id="chapter-heading" tabindex="-1">Seven domains, one learning system.</h1>
-      <p>Each domain answers a question about the work. Follow one learning system from the first problem to the evidence that tells a team what to change.</p>
+      <p>Follow a support team as it helps trainees handle difficult calls. Choose a domain to see its part in the pilot, or start with the learning cycle.</p>
       <a class="start-chapter" href="#systems">Start the walkthrough</a>
       <a class="hero-review-link" href="#competencies">Review the ${data.competencies.length} competencies</a></div>
       <nav class="domain-index" aria-label="Explore a domain">${[...domains.values()].map(d => `<a href="#meaning/${d.id}" style="--accent:${d.accent}"><strong>${escape(d.label)}</strong><span>${escape(data.narrative.profiles[d.id].question)}</span></a>`).join('')}</nav></div>`;
@@ -71,17 +75,17 @@ export function bootWalkthrough(doc, win, data) {
   }
   function systems() {
     const step = data.stages[state.step];
-    return `${intro('The systems approach', 'Six technical steps connect a learning need to requirements, design, and evidence. Two responsibilities continue throughout.')}
+    return `${intro('The systems approach', 'Choose a step to see the decision the team faces and what it passes on. Leadership and responsible practice run through all six steps.')}
       ${track(step.id, 'cycle-step')}${bands(false)}
       <article class="detail step-detail" aria-label="Selected technical step" aria-live="polite">
         <div><p class="kicker">Step ${step.id + 1} of ${data.stages.length}</p><h2>${escape(step.label)}</h2><p>${escape(step.question)}</p></div>
         <div><p class="kicker">What the team carries forward</p><p>${escape(step.outcome)}</p></div></article>
-      <p class="iteration-note">Evidence can reopen an earlier decision. Revisit a step when the findings change what the team knows.</p>`;
+      <p class="iteration-note">Return to an earlier step when new evidence changes a decision.</p>`;
   }
   function meaning() {
     const d = domains.get(state.domain);
     const profile = data.narrative.profiles[d.id];
-    return `${intro('What each domain does', 'Choose a domain to see the work it contributes and where it relies on other roles.')}
+    return `${intro('What each domain does', 'Choose a domain to see what it contributes to the pilot and who shares the work.')}
       <div class="domain-layout"><div class="domain-choices" aria-label="Choose a domain">${[...domains.values()].map(item => `<button id="profile-${item.id}" class="choice" type="button" data-domain="${item.id}" style="--accent:${item.accent}" aria-pressed="${item.id === d.id}">${escape(item.label)}</button>`).join('')}</div>
       <article class="detail domain-detail" aria-live="polite" style="--accent:${d.accent}"><h2>${escape(d.label)}</h2><p>${escape(profile.contribution)}</p>
         <dl><div><dt>Example from the training pilot</dt><dd>${escape(profile.example)}</dd></div><div><dt>Where roles meet</dt><dd>${escape(profile.boundary)}</dd></div></dl></article></div>`;
@@ -92,8 +96,8 @@ export function bootWalkthrough(doc, win, data) {
     const comparisonLinks = comparisons.map(reference => `<li><a href="${escape(reference.url)}">${escape(reference.title)}</a>${reference.accessNote ? ` <small>${escape(reference.accessNote)}</small>` : ''}</li>`).join('');
     return `<details class="statement-sources"><summary aria-label="Sources for ${escape(row.label)}">Sources</summary>
       <dl><div><dt>Exact wording</dt><dd>${atlasLink('#explore/' + row.id, 'Reference matrix · ' + row.id.toUpperCase())}${workbookRow ? `<br>${escape(workbookRow)}` : ''}</dd></div>
-      <div><dt>Original comparison references</dt><dd>${comparisonLinks ? `<ul>${comparisonLinks}</ul>` : 'None recorded for this competency.'}</dd></div>
-      <div><dt>Original task behind the performance criterion</dt><dd>${task ? `<a href="${escape(task.url)}">O*NET task ${escape(task.id)} · ${escape(task.occupation)}</a>` : 'No O*NET task is mapped to this draft criterion.'}</dd></div></dl></details>`;
+      <div><dt>Comparison sources</dt><dd>${comparisonLinks ? `<ul>${comparisonLinks}</ul>` : 'None recorded for this competency.'}</dd></div>
+      <div><dt>Occupational source task</dt><dd>${task ? `<a href="${escape(task.url)}">O*NET task ${escape(task.id)} · ${escape(task.occupation)}</a>` : 'No O*NET task is mapped to this draft criterion.'}</dd></div></dl></details>`;
   }
   function supportingText(label, text) {
     if (!text) return '';
@@ -117,7 +121,7 @@ export function bootWalkthrough(doc, win, data) {
       ${row.draftRoleNote ? `<h3>Draft role note · H</h3><p>${escape(row.draftRoleNote)}</p>` : ''}
       ${source ? `<details><summary>Criterion source · I${escape(row.sourceRow)}</summary><p class="source-provenance">${escape(source)}</p>
       ${row.performance.map(item => `<a href="${escape(item.task.url)}">O*NET task ${escape(item.task.id)}</a>`).join(' · ')}</details>` : ''}
-      ${supportingText('Source provenance · J' + row.sourceRow, row.catalogProvenance)}
+      ${supportingText('Competency source · J' + row.sourceRow, row.catalogProvenance)}
       ${supportingText('Example cases and papers · K' + row.sourceRow, row.practiceExamples)}
       ${ai.length ? `<details><summary>Historical AI suggestions · G (${ai.length})</summary><ol>${ai.map(text => `<li>${escape(text)}</li>`).join('')}</ol></details>` : ''}
       </section>`;
@@ -180,9 +184,10 @@ export function bootWalkthrough(doc, win, data) {
     const position = state.rows.indexOf(row);
     const choices = rows.map((c, i) => {
       const repeated = rows.some(other => other !== c && other.label === c.label);
-      return option(i, repeated ? `${c.label} · row ${c.sourceRow ?? i + 1}` : c.label, state.competency);
+      const label = c.id ? c.id.toUpperCase() + ' · ' + c.label : c.label;
+      return option(i, repeated ? `${label} · row ${c.sourceRow ?? i + 1}` : label, state.competency);
     }).join('');
-    return `${intro('The competencies', 'A competency describes what someone can demonstrate in practice. Review the team target in F. Consult the Atlas criterion in H and its source in I when deciding what would demonstrate the competency.')}
+    return `${intro('The competencies', 'For each competency, compare the team’s target (column F) with the Atlas criterion (H) and its source (I). Record decisions in the workbook.')}
       <div class="table-status"><p class="source-line">${state.rows.length} ${state.rows.length === 1 ? 'competency' : 'competencies'} · ${state.pasted ? 'Pasted meeting table' : 'Reference matrix'}</p>
         <div class="view-options" aria-label="Competency view"><button id="show-statement" type="button" data-matrix-view="statement" aria-pressed="${!state.scan}">One statement</button><button id="show-domain" type="button" data-matrix-view="domain" aria-pressed="${state.scan}">Whole domain</button></div></div>
       <div class="matrix-controls">
@@ -190,7 +195,7 @@ export function bootWalkthrough(doc, win, data) {
         ${!state.scan ? `<label>Competency<select id="matrix-item"${rows.length ? '' : ' disabled'}>${choices || '<option>No competencies in this domain</option>'}</select></label>` : ''}
       </div>
       ${!row ? `<p class="matrix-statement empty">The meeting table has no entries for ${escape(d.label)}.</p>` : state.scan ? scanRows(d, rows) : `<article class="detail matrix-statement" style="--accent:${d.accent}" aria-live="polite"><p class="subdomain">${row.id ? escape(row.id.toUpperCase()) + ' · ' : ''}${escape(row.subdomain)}</p>
-        <h2 id="matrix-title">${escape(row.label)}</h2><div class="statement-content"><p>${escape(row.statement)}</p>${statementSources(row)}</div>${performance(row)}${handoffs(row)}${competencyMaps(row)}
+        <h2 id="matrix-title" tabindex="-1">${escape(row.label)}</h2><div class="statement-content"><p>${escape(row.statement)}</p>${statementSources(row)}</div>${performance(row)}${handoffs(row)}${competencyMaps(row)}
         <div class="matrix-pagination"><button id="previous-competency" type="button" class="secondary" data-skip="-1"${position > 0 ? '' : ' disabled'}>Previous competency</button>
           <span>${position + 1} of ${state.rows.length} · ${escape(d.label)}</span>
           <button id="next-competency" type="button" class="secondary" data-skip="1"${position < state.rows.length - 1 ? '' : ' disabled'}>Next competency</button></div></article>`}
@@ -222,11 +227,11 @@ export function bootWalkthrough(doc, win, data) {
   function maps() {
     const map = data.maps.find(item => item.id === state.map) || data.maps[0];
     const wheel = map.id === 'wheel' ? `<a class="wheel-preview" href="${escape(base + map.links[0][0])}" aria-label="Explore the learning cycle wheel"><img src="${escape(base + 'downloads/learning-engineering-cycle.svg')}" alt="" width="640" height="640"></a>` : '';
-    return `${intro('Read the maps', 'Follow the support rehearsal from its design to a rollout decision. Choose the question you want to answer.')}
+    return `${intro('Read the maps', 'Choose a question to find the map that answers it. Each example follows the same support-team pilot.')}
       <div class="map-guide">
-        <label class="map-picker" for="map-choice">Choose a view<select id="map-choice">${data.maps.map(item => option(item.id, item.title, map.id)).join('')}</select></label>
+        <label class="map-picker" for="map-choice">What do you want to know?<select id="map-choice">${data.maps.map(item => option(item.id, item.question, map.id)).join('')}</select></label>
         <section class="guide-example" aria-labelledby="guide-question">
-          <div><h2 id="guide-question">${escape(map.question)}</h2><p>${escape(map.read)}</p><p>${escape(map.example)}</p>
+          <div><h2 id="guide-question">${escape(map.title)}</h2><p>${escape(map.read)}</p><p>${escape(map.example)}</p>
           <div class="guide-links">${map.links.map(([route, label]) => atlasLink(route, label)).join('')}</div></div>${wheel}
         </section>
         ${data.flow.managementExample ? `<details class="guide-note"><summary>Managing the rollout</summary><p>${linkedCompetency('le-098', 'Agreed scope')} and ${linkedCompetency('le-031', 'owner commitments')} feed ${linkedCompetency('le-100', 'delivery management')}. The plan tells rollout owners what can be delivered and when. ${atlasLink('system-flow.html#le-100', 'Trace the management handoffs')}</p></details>` : ''}
@@ -259,10 +264,11 @@ export function bootWalkthrough(doc, win, data) {
       if (index === state.index) link.setAttribute('aria-current', 'step');
       else link.removeAttribute('aria-current');
     }
+    chapterChoice.value = chapters[state.index][0];
     previous.disabled = state.index === 0;
     const last = state.index === chapters.length - 1;
-    next.textContent = last ? 'Restart' : 'Next chapter';
-    next.setAttribute('aria-label', last ? 'Restart' : `Next chapter · ${chapters[state.index+1][1]}`);
+    next.textContent = last ? 'Back to start' : 'Next chapter';
+    next.setAttribute('aria-label', last ? 'Back to start' : `Next chapter · ${chapters[state.index+1][1]}`);
     progress.textContent = `Chapter ${state.index + 1} of ${chapters.length}`;
     if (focusId) {
       const target = doc.getElementById(focusId);
@@ -348,7 +354,10 @@ export function bootWalkthrough(doc, win, data) {
     } else if (exampleStep !== undefined && Number(exampleStep) !== state.exampleStep) {
       state.exampleStep = Number(exampleStep);
       render(button.id);
-    } else if (domain && chooseDomain(domain)) render(button.id);
+    } else if (domain && chooseDomain(domain)) {
+      win.history.replaceState(null, '', '#meaning/' + domain);
+      render(button.id);
+    }
     else if (matrixView && state.scan !== (matrixView === 'domain')) {
       state.scan = matrixView === 'domain';
       updateMatrixUrl();
@@ -356,7 +365,12 @@ export function bootWalkthrough(doc, win, data) {
     } else if (skip) {
       const current = state.rows.filter(row => row.domain === state.domain)[state.competency];
       const adjacent = state.rows[state.rows.indexOf(current) + Number(skip)];
-      if (adjacent) { selectRow(adjacent); updateMatrixUrl(); render(button.id); }
+      if (adjacent) {
+        selectRow(adjacent);
+        updateMatrixUrl();
+        render('matrix-title');
+        doc.getElementById('matrix-title').scrollIntoView({block: 'start'});
+      }
     }
     else if (button.id === 'restore-table') replaceRows(data.competencies, '');
   });
