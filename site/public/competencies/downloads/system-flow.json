@@ -1,4 +1,40 @@
 {
+  "externalInputs": {
+    "le-081": [
+      "Use case",
+      "system test evidence",
+      "stakes"
+    ],
+    "le-051": [
+      "Learner and stakeholder evidence",
+      "setting constraints"
+    ],
+    "le-006": [
+      "Proposed AI or human assistance uses",
+      "policy owner requirements"
+    ],
+    "le-084": [
+      "Consequential decision workflow",
+      "affected stakeholder needs"
+    ],
+    "le-031": [
+      "Team roles",
+      "shared objectives",
+      "work dependencies"
+    ],
+    "le-035": [
+      "Organizational goals",
+      "proposed learning priorities"
+    ],
+    "le-037": [
+      "Professional community contributions",
+      "developments in practice"
+    ],
+    "le-093": [
+      "System boundary",
+      "component and stakeholder information"
+    ]
+  },
   "lastUpdated": "2026-12-10T17:59:00-05:00",
   "domains": [
     {
@@ -832,8 +868,8 @@
     {
       "from": "le-097",
       "to": "le-017",
-      "input": "assessment evidence",
-      "direct": false,
+      "input": "Success criteria and assessment plan",
+      "direct": true,
       "revisitsEarlierStep": false
     },
     {
@@ -1189,7 +1225,7 @@
     {
       "from": "le-072",
       "to": "le-071",
-      "input": "Consequential decision options",
+      "input": "Decision rationale for ethical review",
       "direct": false,
       "revisitsEarlierStep": false
     },
@@ -1238,8 +1274,8 @@
     {
       "from": "le-093",
       "to": "le-086",
-      "input": "system architecture and interfaces",
-      "direct": false,
+      "input": "System interaction map and change impacts",
+      "direct": true,
       "revisitsEarlierStep": false
     },
     {
@@ -1329,7 +1365,7 @@
     {
       "from": "le-087",
       "to": "le-005",
-      "input": "operating logs",
+      "input": "Operational feedback from rollout",
       "direct": false,
       "revisitsEarlierStep": false
     },
@@ -1350,7 +1386,7 @@
     {
       "from": "le-049",
       "to": "le-071",
-      "input": "evidence of benefits and harms",
+      "input": "Identified risks and mitigations",
       "direct": false,
       "revisitsEarlierStep": false
     },

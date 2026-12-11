@@ -1,4 +1,4 @@
-export function mountGraph({stages, responsibilities, nodes, edges, domainLabels, onSelect}) {
+export function mountGraph({stages, responsibilities, nodes, edges, externalInputs, domainLabels, onSelect}) {
   const panel = document.querySelector('#graph-view');
   const viewport = document.querySelector('#graph-scroll');
   const layout = document.querySelector('#graph-layout');
@@ -29,7 +29,24 @@ export function mountGraph({stages, responsibilities, nodes, edges, domainLabels
       domain.textContent = domainLabels.get(node.domain);
       button.append(title, domain);
       button.addEventListener('click', () => onSelect(node.id));
-      section.append(button);
+      const inputs = externalInputs[node.id];
+      if (inputs) {
+        const group = document.createElement('div');
+        group.className = 'graph-entry';
+        const source = document.createElement('div');
+        source.className = 'external-input';
+        source.id = 'external-' + node.id;
+        const label = document.createElement('strong');
+        label.textContent = 'External inputs';
+        const description = document.createElement('span');
+        description.textContent = inputs.join(' · ');
+        source.append(label, description);
+        button.setAttribute('aria-describedby', source.id);
+        group.append(source, button);
+        section.append(group);
+      } else {
+        section.append(button);
+      }
       buttons.set(node.id, button);
     }
     document.querySelector(id).append(section);

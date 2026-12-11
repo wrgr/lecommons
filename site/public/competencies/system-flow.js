@@ -1,4 +1,4 @@
-import {mountGraph} from './system-flow-graph.js?v=892e92782eae';
+import {mountGraph} from './system-flow-graph.js?v=e35b73699748';
 
 const element = (tag, text, className) => {
   const node = document.createElement(tag);
@@ -7,7 +7,7 @@ const element = (tag, text, className) => {
   return node;
 };
 
-function mount({domains, stages, responsibilities, nodes, edges}) {
+function mount({domains, stages, responsibilities, nodes, edges, externalInputs}) {
   const byId = new Map(nodes.map(node => [node.id, node]));
   const domainLabels = new Map(domains.map(domain => [domain.id, domain.label]));
   const competency = document.querySelector('#competency');
@@ -30,7 +30,7 @@ function mount({domains, stages, responsibilities, nodes, edges}) {
     showTrace.setAttribute('aria-pressed', String(!all));
     showGraph.setAttribute('aria-pressed', String(all));
     if (all) {
-      graph ??= mountGraph({stages, responsibilities, nodes, edges, domainLabels, onSelect: select});
+      graph ??= mountGraph({stages, responsibilities, nodes, edges, externalInputs, domainLabels, onSelect: select});
       graph.show();
     }
   }
@@ -112,6 +112,58 @@ function mount({domains, stages, responsibilities, nodes, edges}) {
     return box;
   }
 
+  const degrees = nodes.map(node => {
+    const incoming = edges.filter(edge => edge.to === node.id).length;
+    const outgoing = edges.filter(edge => edge.from === node.id).length;
+    return {node, incoming, outgoing, total: incoming + outgoing};
+  });
+  const median = field => {
+    const values = degrees.map(entry => entry[field]).sort((a, b) => a - b);
+    return (values[Math.floor((values.length - 1) / 2)] + values[Math.floor(values.length / 2)]) / 2;
+  };
+  const summary = document.querySelector('#degree-summary');
+  for (const [label, value] of [
+    ['Both incoming and outgoing', `${degrees.filter(row => row.incoming && row.outgoing).length} of ${nodes.length}`],
+    ['Outgoing only', degrees.filter(row => !row.incoming && row.outgoing).length],
+    ['Incoming only', degrees.filter(row => row.incoming && !row.outgoing).length],
+    ['Isolates', degrees.filter(row => !row.total).length],
+    ['Median total degree', median('total')],
+    ['Median incoming', median('incoming')],
+    ['Median outgoing', median('outgoing')],
+  ]) {
+    const item = element('div');
+    item.append(element('dt', label), element('dd', String(value)));
+    summary.append(item);
+  }
+  const ranked = [...degrees].sort((a, b) => b.total - a.total);
+  const hubTable = document.querySelector('#degree-hubs');
+  const cutoff = ranked[Math.min(5, ranked.length - 1)].total;
+  for (const {node, incoming, outgoing, total} of ranked.filter(row => row.total >= cutoff)) {
+    const row = element('tr');
+    const heading = element('th');
+    heading.scope = 'row';
+    const link = element('a', node.title);
+    link.href = '#' + node.id;
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      switchView(false);
+      select(node.id);
+      competency.focus();
+    });
+    heading.append(link);
+    row.append(heading, ...[incoming, outgoing, total].map(value => element('td', String(value))));
+    hubTable.append(row);
+  }
+
+  function externalCard(labels) {
+    const item = element('article', '', 'external-input');
+    item.append(element('h3', 'External inputs'));
+    const list = element('ul');
+    for (const label of labels) list.append(element('li', label));
+    item.append(list);
+    return item;
+  }
+
   function select(id) {
     if (!byId.has(id)) return;
     competency.value = id;
@@ -130,8 +182,11 @@ function mount({domains, stages, responsibilities, nodes, edges}) {
     const detail = element('a', 'Open the competency’s Flow view');
     detail.href = 'flow.html#row-' + current.row;
     center.append(inputs, element('p', 'Output · ' + current.output), detail);
+    const inputCards = externalInputs[id]
+      ? [externalCard(externalInputs[id])]
+      : incoming.map(edge => handoff(edge, byId.get(edge.from)));
     trace.replaceChildren(
-      column('incoming', 'Incoming handoffs', incoming.map(edge => handoff(edge, byId.get(edge.from)))),
+      column('incoming', 'Incoming handoffs', inputCards),
       column('current', 'Selected competency', [center]),
       column('outgoing', 'Outgoing handoffs', outgoing.map(edge => handoff(edge, byId.get(edge.to)))),
     );
@@ -158,7 +213,7 @@ function mount({domains, stages, responsibilities, nodes, edges}) {
 }
 
 try {
-  const response = await fetch('downloads/system-flow.json');
+  const response = await fetch('downloads/system-flow.json?v=external-inputs');
   if (!response.ok) throw new Error('System flow data unavailable');
   mount(await response.json());
 } catch {

@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Trace how learning engineering competency outputs feed inputs across the learning engineering cycle.">
   <title>System flow · Learning Engineering Atlas</title>
-  <link rel="stylesheet" href="system-flow.css?v=graph">
-  <script type="module" src="system-flow.js?v=graph"></script>
+  <link rel="stylesheet" href="system-flow.css?v=external-inputs">
+  <script type="module" src="system-flow.js?v=external-inputs"></script>
 </head>
 <body>
 <main>
@@ -33,6 +33,19 @@
     </div>
     <ul id="legend" class="legend" aria-label="Domain colors"></ul>
 
+    <section class="flow-stats" aria-labelledby="stats-title">
+      <h2 id="stats-title">Graph statistics</h2>
+      <dl id="degree-summary"></dl>
+      <p class="note">Degree counts incoming and outgoing competency handoffs. External inputs sit outside that count.</p>
+      <details>
+        <summary>Competencies with the most handoffs</summary>
+        <table>
+          <thead><tr><th scope="col">Competency</th><th scope="col">Incoming</th><th scope="col">Outgoing</th><th scope="col">Total</th></tr></thead>
+          <tbody id="degree-hubs"></tbody>
+        </table>
+      </details>
+    </section>
+
     <div id="trace-view">
     <section class="trace" aria-labelledby="trace-title">
       <div class="section-heading">
@@ -55,7 +68,7 @@
 
     <section id="graph-view" aria-labelledby="graph-title" hidden>
       <div class="section-heading"><h2 id="graph-title">All connections</h2></div>
-      <p class="note">Arrows go from outputs to inputs. Dashed arrows revisit an earlier step. Select a competency to highlight its handoffs.</p>
+      <p class="note">Arrows go from outputs to inputs. Purple dashed arrows revisit an earlier step. Gray dashed arrows show inputs from outside the mapped graph. Select a competency to highlight its handoffs.</p>
       <div class="graph-controls">
         <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
         <button type="button" id="zoom-in" aria-label="Zoom in">+</button>

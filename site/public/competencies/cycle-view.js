@@ -1,5 +1,5 @@
-import data from './data.js?v=892e92782eae';
-import {renderPerformanceContent} from './performance-view.js?v=892e92782eae';
+import data from './data.js?v=e35b73699748';
+import {renderPerformanceContent} from './performance-view.js?v=e35b73699748';
 
 const point = (radius, angle) => [radius * Math.cos(angle * Math.PI / 180), radius * Math.sin(angle * Math.PI / 180)];
 function sector(inner, outer, start, end) {
