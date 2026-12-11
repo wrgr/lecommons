@@ -295,3 +295,6 @@ select {
 .group-link-list { display: flex; flex-wrap: wrap; gap: .25rem .75rem; }
 #role-matches summary { color: #155d55; cursor: pointer; }
 .stats-shortcut { display: inline-block; margin-inline-start: .75rem; margin-top: .7rem; }
+.inferred-label { color: #70440b; font-weight: 650; }
+#graph-detail-inferences { margin-top: .75rem; }
+#graph-detail-inferences summary { cursor: pointer; color: #70440b; }

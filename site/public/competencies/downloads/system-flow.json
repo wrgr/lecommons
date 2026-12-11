@@ -13,10 +13,6 @@
       "Proposed AI or human assistance uses",
       "policy owner requirements"
     ],
-    "le-084": [
-      "Consequential decision workflow",
-      "affected stakeholder needs"
-    ],
     "le-031": [
       "Team roles",
       "shared objectives",
@@ -34,6 +30,32 @@
       "System boundary",
       "component and stakeholder information"
     ],
+    "le-005": [
+      "Operating logs and agreed monitoring thresholds"
+    ],
+    "le-088": [
+      "Risk thresholds from the accountable owner"
+    ],
+    "le-084": [
+      "Consequential decision workflow",
+      "Affected stakeholder needs"
+    ],
+    "le-022": [
+      "Learner and stakeholder accounts of access barriers"
+    ],
+    "le-038": [
+      "Learning research and its stated limits"
+    ],
+    "le-078": [
+      "Learning science literature"
+    ],
+    "le-090": [
+      "Records prepared by the data team"
+    ],
+    "le-100": [
+      "Capacity and actual progress from work owners",
+      "Delegated authority and sponsor decisions"
+    ],
     "le-069": [
       "Analyst-produced results"
     ],
@@ -41,7 +63,8 @@
       "Observed learner task results from assessors or delivery teams"
     ],
     "le-047": [
-      "Representative learner and operator trial evidence"
+      "Representative learner and operator trial evidence",
+      "Safeguard test results from the responsible specialist"
     ]
   },
   "springLayout": {
@@ -49,180 +72,180 @@
     "height": 680,
     "positions": {
       "le-081": [
-        316.0,
-        58.0
+        58.0,
+        100.1
       ],
       "le-002": [
-        316.8,
-        122.7
+        177.6,
+        156.2
       ],
       "le-082": [
-        281.4,
-        166.9
+        290.7,
+        222.5
       ],
       "le-005": [
-        290.9,
-        239.3
+        375.1,
+        204.9
       ],
       "le-088": [
-        361.3,
-        233.5
+        286.0,
+        279.5
       ],
       "le-089": [
-        327.8,
-        192.5
+        237.0,
+        192.9
       ],
       "le-097": [
-        280.4,
-        461.6
+        590.9,
+        364.8
       ],
       "le-007": [
-        403.0,
-        503.4
+        549.2,
+        452.5
       ],
       "le-068": [
-        357.1,
-        539.3
+        579.1,
+        548.5
       ],
       "le-090": [
-        231.9,
-        439.3
+        647.7,
+        451.8
       ],
       "le-069": [
-        185.5,
-        390.1
+        645.8,
+        283.2
       ],
       "le-051": [
-        304.6,
-        508.7
+        711.3,
+        310.2
       ],
       "le-098": [
-        234.6,
-        492.2
+        693.4,
+        259.9
       ],
       "le-014": [
-        327.9,
-        438.1
+        601.9,
+        312.9
       ],
       "le-076": [
-        330.2,
-        329.5
+        441.2,
+        279.8
       ],
       "le-077": [
-        280.7,
-        296.9
+        450.1,
+        165.5
       ],
       "le-017": [
-        228.7,
-        359.4
+        551.5,
+        229.3
       ],
       "le-092": [
-        269.1,
-        401.5
+        601.8,
+        250.4
       ],
       "le-018": [
-        407.5,
-        556.1
+        524.1,
+        579.9
       ],
       "le-022": [
-        319.6,
-        385.8
+        559.1,
+        281.8
       ],
       "le-071": [
-        280.8,
-        349.8
+        530.8,
+        180.5
       ],
       "le-019": [
-        445.3,
-        455.1
+        493.5,
+        486.0
       ],
       "le-006": [
-        264.8,
-        112.9
+        243.8,
+        247.3
       ],
       "le-084": [
-        248.0,
-        208.1
+        287.9,
+        122.7
       ],
       "le-025": [
-        174.1,
-        338.3
+        636.6,
+        150.2
       ],
       "le-078": [
-        201.0,
-        533.2
+        827.9,
+        213.8
       ],
       "le-079": [
-        230.4,
-        581.8
+        791.1,
+        276.6
       ],
       "le-038": [
-        310.0,
-        563.7
+        824.3,
+        337.7
       ],
       "le-030": [
-        217.4,
-        307.7
+        569.7,
+        144.5
       ],
       "le-031": [
-        429.9,
-        292.6
+        394.9,
+        254.1
       ],
       "le-072": [
-        179.0,
-        442.7
+        666.2,
+        194.8
       ],
       "le-034": [
-        242.0,
-        260.7
+        485.3,
+        112.5
       ],
       "le-100": [
-        824.5,
-        236.4
+        498.9,
+        222.8
       ],
       "le-035": [
-        260.7,
-        538.4
+        756.7,
+        379.4
       ],
       "le-037": [
-        306.3,
-        622.0
+        962.0,
+        366.4
       ],
       "le-093": [
-        441.1,
-        344.4
+        412.2,
+        416.8
       ],
       "le-085": [
-        352.7,
-        486.5
+        642.8,
+        375.6
       ],
       "le-043": [
-        392.5,
-        451.5
+        517.0,
+        374.9
       ],
       "le-099": [
-        378.6,
-        351.5
+        472.3,
+        322.7
       ],
       "le-086": [
-        421.5,
-        393.6
+        421.9,
+        364.7
       ],
       "le-047": [
-        369.5,
-        403.7
+        525.3,
+        322.6
       ],
       "le-087": [
-        329.3,
-        275.8
+        446.0,
+        227.0
       ],
       "le-049": [
-        377.2,
-        298.6
+        401.8,
+        315.6
       ]
     }
   },
-  "lastUpdated": "2026-12-11T13:05-05:00",
+  "lastUpdated": "2026-12-11",
   "domains": [
     {
       "id": "d001",
@@ -358,7 +381,8 @@
       "inputs": [
         "Context-specific capability assessment",
         "decision inventory",
-        "Proposed authority change"
+        "Proposed authority change",
+        "Approved assistance and information-sharing conditions"
       ],
       "output": "Work and decision authority matrix"
     },
@@ -374,7 +398,10 @@
       },
       "inputs": [
         "Work and decision authority matrix",
-        "workflow scenarios"
+        "workflow scenarios",
+        "Authorized role and handoff changes",
+        "Approved assistance and information-sharing conditions",
+        "Challenge and review procedure"
       ],
       "output": "Handoff, review and takeover protocol"
     },
@@ -390,7 +417,9 @@
       },
       "inputs": [
         "Handoff, review and takeover protocol",
-        "operating logs"
+        "operating logs",
+        "Authorized role and handoff changes",
+        "Operational feedback from rollout"
       ],
       "output": "Human–machine performance record"
     },
@@ -424,7 +453,7 @@
         "Human–machine risk and opportunity findings",
         "work and decision authority matrix"
       ],
-      "output": "Revised authority matrix and handoff protocol"
+      "output": "Authorized role and handoff changes · Proposed authority change"
     },
     {
       "id": "le-097",
@@ -438,7 +467,9 @@
       },
       "inputs": [
         "Problem scope",
-        "target learner capability"
+        "Target learner capability",
+        "Testable requirements and traceability matrix",
+        "Equity findings about the measure"
       ],
       "output": "Success criteria and assessment plan"
     },
@@ -455,7 +486,8 @@
       "inputs": [
         "Success criteria and assessment plan",
         "system data inventory",
-        "Permitted purposes and collection limits"
+        "Permitted purposes and collection limits",
+        "Missing or ambiguous observations"
       ],
       "output": "Data source and instrumentation plan"
     },
@@ -471,9 +503,10 @@
       },
       "inputs": [
         "Data source and instrumentation plan",
-        "data-use limits"
+        "data-use limits",
+        "Confidentiality controls and handling procedures"
       ],
-      "output": "Validated analysis dataset and handling plan"
+      "output": "Data handling and validation trace"
     },
     {
       "id": "le-090",
@@ -486,8 +519,9 @@
         "id": 4
       },
       "inputs": [
-        "Validated analysis dataset",
-        "success criteria and assessment plan"
+        "Data handling and validation trace",
+        "Success criteria and assessment plan",
+        "Records prepared by the data team"
       ],
       "output": "Analysis method rationale and limits"
     },
@@ -504,7 +538,7 @@
       "inputs": [
         "Analysis method rationale and limits",
         "Analyst-produced results",
-        "Context evidence"
+        "Contextual explanation of learning processes"
       ],
       "output": "Interpreted findings and implications"
     },
@@ -536,7 +570,8 @@
       },
       "inputs": [
         "Learner and context needs analysis",
-        "stakeholder priorities"
+        "stakeholder priorities",
+        "Reasoned decision and rationale"
       ],
       "output": "Problem scope and intervention brief"
     },
@@ -552,8 +587,12 @@
       },
       "inputs": [
         "Problem scope and intervention brief",
-        "research-informed design choices",
-        "testable requirements"
+        "Research-informed design choices",
+        "Testable requirements",
+        "Target learner capability and performance standard",
+        "Revised design and iteration backlog",
+        "Equity findings and recommended changes",
+        "Reasoned decision and rationale"
       ],
       "output": "Learning solution design specification"
     },
@@ -569,7 +608,10 @@
       },
       "inputs": [
         "Learning solution design specification",
-        "testable requirements"
+        "Testable requirements",
+        "System integration map (system architecture and interfaces)",
+        "Delivery plan and revised commitments",
+        "Approved assistance and information-sharing conditions"
       ],
       "output": "Developed learning solution and content"
     },
@@ -585,9 +627,12 @@
       },
       "inputs": [
         "Developed learning solution and content",
-        "implementation plan"
+        "implementation plan",
+        "Challenge and review procedure",
+        "Audience-specific explanation and decision record",
+        "Change adoption and capability-building plan"
       ],
-      "output": "Learner support materials and adoption observations"
+      "output": "Learner support materials · Adoption observations"
     },
     {
       "id": "le-017",
@@ -601,14 +646,14 @@
       },
       "inputs": [
         "Adoption observations",
-        "Interpreted performance findings",
+        "Interpreted findings and implications",
         "Human–machine performance observations",
         "Sources and limits of evaluation claims",
         "Success criteria and assessment plan",
         "Observed learner task results from assessors or delivery teams",
         "Verification and validation results"
       ],
-      "output": "Evaluation findings and improvement priorities"
+      "output": "Evaluation recommendation and supporting evidence"
     },
     {
       "id": "le-092",
@@ -621,8 +666,9 @@
         "id": 5
       },
       "inputs": [
-        "Evaluation findings and improvement priorities",
-        "problem scope"
+        "Evaluation recommendation and supporting evidence",
+        "Problem scope",
+        "Equity findings and recommended changes"
       ],
       "output": "Revised design and iteration backlog"
     },
@@ -655,10 +701,11 @@
       },
       "inputs": [
         "Learner and context needs analysis",
-        "design or measure",
-        "representation evidence",
-        "Reviewed challenges",
-        "Observed unequal effects"
+        "Design or measure",
+        "Representation evidence",
+        "Reported access barriers",
+        "Observed unequal effects",
+        "Group-level outcomes and limitations"
       ],
       "output": "Equity findings and recommended changes"
     },
@@ -674,7 +721,9 @@
       },
       "inputs": [
         "Consequential decision options",
-        "evidence of benefits and harms"
+        "evidence of benefits and harms",
+        "Decision rationale for ethical review",
+        "Identified risks and mitigations"
       ],
       "output": "Ethical decision rationale"
     },
@@ -690,9 +739,10 @@
       },
       "inputs": [
         "Information inventory",
-        "access and exposure risks"
+        "access and exposure risks",
+        "Data-use limits and purpose record"
       ],
-      "output": "Confidentiality controls and handling procedures"
+      "output": "Confidentiality controls and handling procedures · Safeguard confirmation and outstanding checks"
     },
     {
       "id": "le-006",
@@ -722,7 +772,8 @@
       },
       "inputs": [
         "Consequential decision workflow",
-        "affected stakeholder needs"
+        "affected stakeholder needs",
+        "Work and decision authority matrix"
       ],
       "output": "Challenge and review procedure"
     },
@@ -786,7 +837,8 @@
       },
       "inputs": [
         "Research findings",
-        "contextual explanation of learning processes"
+        "contextual explanation of learning processes",
+        "Practice updates and shared learning"
       ],
       "output": "Research-informed design choices"
     },
@@ -802,7 +854,8 @@
       },
       "inputs": [
         "Technical findings or decisions",
-        "audience needs"
+        "audience needs",
+        "Evidence and limitations record"
       ],
       "output": "Audience-specific explanation and decision record"
     },
@@ -853,7 +906,9 @@
       "inputs": [
         "Proposed practice change",
         "adoption barriers",
-        "team capability"
+        "team capability",
+        "Audience-specific explanation and decision record",
+        "Capacity for adoption support"
       ],
       "output": "Change adoption and capability-building plan"
     },
@@ -867,8 +922,14 @@
         "kind": "responsibility",
         "id": "lead"
       },
-      "inputs": [],
-      "output": ""
+      "inputs": [
+        "Problem scope and intervention brief",
+        "Coordination agreement and handoff commitments",
+        "Progress and available capacity",
+        "Component ownership and interface dependencies",
+        "Rollout progress against commitments"
+      ],
+      "output": "Delivery plan and revised commitments"
     },
     {
       "id": "le-035",
@@ -946,7 +1007,8 @@
       },
       "inputs": [
         "Target learner capability and performance standard",
-        "system interaction map and change impacts"
+        "system interaction map and change impacts",
+        "Operational problem and affected requirement"
       ],
       "output": "Testable requirements and traceability matrix"
     },
@@ -962,9 +1024,13 @@
       },
       "inputs": [
         "Testable requirements and traceability matrix",
-        "learning solution design specification"
+        "learning solution design specification",
+        "Revised design and iteration backlog",
+        "Coordination agreement and handoff commitments",
+        "System interaction map and change impacts",
+        "System risk register and mitigation actions"
       ],
-      "output": "System development plan and delivery record · System integration map (system architecture and interfaces)"
+      "output": "System integration map (system architecture and interfaces) · Component ownership and interface dependencies"
     },
     {
       "id": "le-086",
@@ -978,7 +1044,12 @@
       },
       "inputs": [
         "Developed learning solution and content",
-        "System integration map (system architecture and interfaces)"
+        "System integration map (system architecture and interfaces)",
+        "Handoff, review and takeover protocol",
+        "Data source and instrumentation plan",
+        "Confidentiality controls and handling procedures",
+        "System interaction map and change impacts",
+        "Interface discrepancy and retest conditions"
       ],
       "output": "Integrated learning system and integration test results"
     },
@@ -994,13 +1065,17 @@
       },
       "inputs": [
         "Integrated learning system and integration test results",
-        "acceptance criteria",
-        "Target learner capability",
-        "Safeguard test evidence",
+        "Acceptance criteria",
+        "Target learner capability and performance standard",
+        "Safeguard confirmation and outstanding checks",
         "Equity findings and unresolved barriers",
-        "Representative learner and operator trial evidence"
+        "Representative learner and operator trial evidence",
+        "Success criteria and assessment plan",
+        "Ethical decision rationale",
+        "System integration map (system architecture and interfaces)",
+        "System risk register and mitigation actions"
       ],
-      "output": "Readiness decision and verification record · Verification and validation results"
+      "output": "Readiness decision and verification record · Verification and validation results · Interface discrepancy and retest conditions"
     },
     {
       "id": "le-087",
@@ -1014,9 +1089,16 @@
       },
       "inputs": [
         "Readiness decision and verification record",
-        "rollout constraints"
+        "Delivery plan and revised commitments",
+        "Rollout constraints",
+        "Deviation requiring operational review",
+        "Local adaptations affecting rollout",
+        "Evaluation recommendation and supporting evidence",
+        "Coordination agreement and handoff commitments",
+        "Change adoption and capability-building plan",
+        "Risk escalation trigger and response owner"
       ],
-      "output": "Implementation plan and operational feedback"
+      "output": "Implementation plan · Operational feedback from rollout"
     },
     {
       "id": "le-049",
@@ -1030,7 +1112,8 @@
       },
       "inputs": [
         "System interaction map and change impacts",
-        "risk observations"
+        "risk observations",
+        "Risk observations from operation"
       ],
       "output": "System risk register and mitigation actions"
     }
@@ -1058,11 +1141,29 @@
       "revisitsEarlierStep": false
     },
     {
+      "from": "le-002",
+      "to": "le-084",
+      "input": "Work and decision authority matrix",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "For a consequential human–machine decision, identify which person has authority to hear a challenge or correct the decision.",
+      "inferred": true
+    },
+    {
       "from": "le-082",
       "to": "le-005",
       "input": "Handoff, review and takeover protocol",
       "direct": true,
       "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-082",
+      "to": "le-086",
+      "input": "Handoff, review and takeover protocol",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "When an exchange crosses between people and technology, test both the normal handoff and the exception.",
+      "inferred": true
     },
     {
       "from": "le-005",
@@ -1089,6 +1190,15 @@
       "note": "Share a confidentiality-protected summary when monitoring suggests unequal effects."
     },
     {
+      "from": "le-005",
+      "to": "le-087",
+      "input": "Deviation requiring operational review",
+      "direct": false,
+      "revisitsEarlierStep": false,
+      "note": "When monitoring finds unsafe reliance, notify the operating owner to review use or initiate the agreed response.",
+      "inferred": true
+    },
+    {
       "from": "le-088",
       "to": "le-089",
       "input": "Human–machine risk and opportunity findings",
@@ -1105,24 +1215,29 @@
     {
       "from": "le-089",
       "to": "le-082",
-      "input": "Work and decision authority matrix",
-      "direct": false,
-      "revisitsEarlierStep": true
+      "input": "Authorized role and handoff changes",
+      "direct": true,
+      "revisitsEarlierStep": true,
+      "note": "Update coordination arrangements after an authorized change to who acts, reviews or takes over.",
+      "inferred": true
     },
     {
       "from": "le-089",
       "to": "le-005",
-      "input": "Handoff, review and takeover protocol",
-      "direct": false,
-      "revisitsEarlierStep": false
+      "input": "Authorized role and handoff changes",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "Monitor the revised handoff in use and check whether the change resolves the observed problem.",
+      "inferred": true
     },
     {
       "from": "le-089",
       "to": "le-002",
       "input": "Proposed authority change",
-      "direct": false,
+      "direct": true,
       "revisitsEarlierStep": true,
-      "note": "Refer material changes in decision rights to the authorized owner. Routine adjustments follow delegated authority."
+      "note": "Refer material changes in decision rights to the authorized owner. Routine adjustments follow delegated authority.",
+      "inferred": true
     },
     {
       "from": "le-097",
@@ -1146,6 +1261,15 @@
       "revisitsEarlierStep": false
     },
     {
+      "from": "le-097",
+      "to": "le-047",
+      "input": "Success criteria and assessment plan",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "Use the planned measures to judge whether representative learners reach the target capability.",
+      "inferred": true
+    },
+    {
       "from": "le-007",
       "to": "le-068",
       "input": "Data source and instrumentation plan",
@@ -1167,12 +1291,22 @@
       "revisitsEarlierStep": false
     },
     {
+      "from": "le-007",
+      "to": "le-086",
+      "input": "Data source and instrumentation plan",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "When an interface carries learning events, test that the intended event and identifiers cross it correctly.",
+      "inferred": true
+    },
+    {
       "from": "le-068",
       "to": "le-090",
-      "input": "Validated analysis dataset",
-      "direct": false,
+      "input": "Data handling and validation trace",
+      "direct": true,
       "revisitsEarlierStep": false,
-      "note": "The data team prepares the records. The learning engineer checks what they represent."
+      "note": "The learning engineer explains what the prepared records represent and their quality limits. The data team supplies the records.",
+      "inferred": true
     },
     {
       "from": "le-090",
@@ -1185,10 +1319,11 @@
     {
       "from": "le-069",
       "to": "le-017",
-      "input": "Interpreted performance findings",
-      "direct": false,
+      "input": "Interpreted findings and implications",
+      "direct": true,
       "revisitsEarlierStep": false,
-      "note": "Include observed learner task performance when available. Record any evidence gap."
+      "note": "Use the interpretation and its limits alongside the observed learner results to evaluate the design.",
+      "inferred": true
     },
     {
       "from": "le-069",
@@ -1204,6 +1339,24 @@
       "input": "Technical findings or decisions",
       "direct": false,
       "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-069",
+      "to": "le-022",
+      "input": "Group-level outcomes and limitations",
+      "direct": false,
+      "revisitsEarlierStep": false,
+      "note": "When group comparisons are appropriate and permitted, investigate unequal access or effects with affected learners.",
+      "inferred": true
+    },
+    {
+      "from": "le-069",
+      "to": "le-007",
+      "input": "Missing or ambiguous observations",
+      "direct": false,
+      "revisitsEarlierStep": true,
+      "note": "If the interpretation depends on events that were missed or coded ambiguously, revise the instrumentation plan.",
+      "inferred": true
     },
     {
       "from": "le-051",
@@ -1269,6 +1422,15 @@
       "revisitsEarlierStep": false
     },
     {
+      "from": "le-098",
+      "to": "le-100",
+      "input": "Problem scope and intervention brief",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "Use the stakeholder-agreed scope to set deliverables and milestones for the assigned work.",
+      "inferred": true
+    },
+    {
       "from": "le-014",
       "to": "le-076",
       "input": "Learning solution design specification",
@@ -1307,7 +1469,7 @@
       "from": "le-077",
       "to": "le-017",
       "input": "Adoption observations",
-      "direct": false,
+      "direct": true,
       "revisitsEarlierStep": false
     },
     {
@@ -1320,18 +1482,29 @@
     {
       "from": "le-077",
       "to": "le-022",
-      "input": "Reviewed challenges",
+      "input": "Reported access barriers",
       "direct": false,
       "revisitsEarlierStep": false,
-      "note": "Share a confidentiality-protected summary when reviewed challenges suggest unequal effects."
+      "note": "When learners or delivery teams report a barrier, share a protected summary to investigate unequal access.",
+      "inferred": true
+    },
+    {
+      "from": "le-077",
+      "to": "le-087",
+      "input": "Local adaptations affecting rollout",
+      "direct": false,
+      "revisitsEarlierStep": false,
+      "note": "When a delivery team changes practice, review whether rollout conditions or handover instructions need to change.",
+      "inferred": true
     },
     {
       "from": "le-017",
       "to": "le-092",
-      "input": "Evaluation findings and improvement priorities",
+      "input": "Evaluation recommendation and supporting evidence",
       "direct": true,
       "revisitsEarlierStep": false,
-      "note": "Use this path when evaluation recommends revision."
+      "note": "When evaluation recommends revision, tie the design change to the finding and agree how to check it.",
+      "inferred": true
     },
     {
       "from": "le-017",
@@ -1346,6 +1519,15 @@
       "input": "Technical findings or decisions",
       "direct": false,
       "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-017",
+      "to": "le-087",
+      "input": "Evaluation recommendation and supporting evidence",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "When evaluation recommends retaining, revising or discontinuing a deployed design, the operating and release owners determine the action.",
+      "inferred": true
     },
     {
       "from": "le-092",
@@ -1377,6 +1559,15 @@
       "note": "Apply when a proposed event or field involves learner data."
     },
     {
+      "from": "le-018",
+      "to": "le-019",
+      "input": "Data-use limits and purpose record",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "Use agreed purposes, access and reuse limits to select safeguards with the data steward.",
+      "inferred": true
+    },
+    {
       "from": "le-022",
       "to": "le-014",
       "input": "Equity findings and recommended changes",
@@ -1397,6 +1588,15 @@
       "direct": false,
       "revisitsEarlierStep": false,
       "note": "Apply when barriers affect readiness. Identify who can resolve or accept the outstanding issue."
+    },
+    {
+      "from": "le-022",
+      "to": "le-097",
+      "input": "Equity findings about the measure",
+      "direct": false,
+      "revisitsEarlierStep": false,
+      "note": "Reconsider the measure when evidence shows unequal access or a comparison that disadvantages a learner group.",
+      "inferred": true
     },
     {
       "from": "le-071",
@@ -1429,10 +1629,11 @@
     {
       "from": "le-019",
       "to": "le-047",
-      "input": "Safeguard test evidence",
-      "direct": false,
+      "input": "Safeguard confirmation and outstanding checks",
+      "direct": true,
       "revisitsEarlierStep": false,
-      "note": "Apply when readiness depends on a confidentiality safeguard."
+      "note": "Use the agreed controls to identify the privacy or security evidence needed for readiness. The responsible specialist supplies test results.",
+      "inferred": true
     },
     {
       "from": "le-006",
@@ -1447,6 +1648,15 @@
       "input": "Approved assistance and information-sharing conditions",
       "direct": true,
       "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-006",
+      "to": "le-076",
+      "input": "Approved assistance and information-sharing conditions",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "When development uses an assistant, check the planned tools and shared information against policy-owner agreements.",
+      "inferred": true
     },
     {
       "from": "le-084",
@@ -1492,6 +1702,15 @@
       "revisitsEarlierStep": false
     },
     {
+      "from": "le-079",
+      "to": "le-069",
+      "input": "Contextual explanation of learning processes",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "Use learner and setting conditions to examine alternative explanations for the observed pattern.",
+      "inferred": true
+    },
+    {
       "from": "le-038",
       "to": "le-014",
       "input": "research-informed design choices",
@@ -1527,6 +1746,15 @@
       "revisitsEarlierStep": false
     },
     {
+      "from": "le-031",
+      "to": "le-100",
+      "input": "Coordination agreement and handoff commitments",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "Use contributors’ agreed handoffs to identify delivery owners and dependencies.",
+      "inferred": true
+    },
+    {
       "from": "le-072",
       "to": "le-098",
       "input": "Reasoned decision and rationale",
@@ -1542,6 +1770,15 @@
       "revisitsEarlierStep": false
     },
     {
+      "from": "le-072",
+      "to": "le-014",
+      "input": "Reasoned decision and rationale",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "Use the comparison of a feasible alternative to explain the design choice against the capability and constraints.",
+      "inferred": true
+    },
+    {
       "from": "le-034",
       "to": "le-077",
       "input": "Change adoption and capability-building plan",
@@ -1554,6 +1791,33 @@
       "input": "Change adoption and capability-building plan",
       "direct": true,
       "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-100",
+      "to": "le-076",
+      "input": "Delivery plan and revised commitments",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "Give the build team the agreed sequence, owners and dates so it can schedule development.",
+      "inferred": true
+    },
+    {
+      "from": "le-100",
+      "to": "le-034",
+      "input": "Capacity for adoption support",
+      "direct": false,
+      "revisitsEarlierStep": false,
+      "note": "When staffing changes, use the revised commitments to arrange coaching and support with delivery owners.",
+      "inferred": true
+    },
+    {
+      "from": "le-100",
+      "to": "le-087",
+      "input": "Delivery plan and revised commitments",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "Use agreed owners, capacity and milestones to schedule rollout. The designated release owner authorizes release.",
+      "inferred": true
     },
     {
       "from": "le-035",
@@ -1598,6 +1862,15 @@
       "revisitsEarlierStep": false
     },
     {
+      "from": "le-093",
+      "to": "le-099",
+      "input": "System interaction map and change impacts",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "Use the system boundary and interactions when agreeing component responsibilities and interfaces.",
+      "inferred": true
+    },
+    {
       "from": "le-085",
       "to": "le-097",
       "input": "target learner capability",
@@ -1614,10 +1887,20 @@
     {
       "from": "le-085",
       "to": "le-047",
-      "input": "Target learner capability",
-      "direct": false,
+      "input": "Target learner capability and performance standard",
+      "direct": true,
       "revisitsEarlierStep": false,
-      "note": "Use the target task to interpret what representative learners achieve."
+      "note": "Use the task, conditions and standard when interpreting evidence from representative learners.",
+      "inferred": true
+    },
+    {
+      "from": "le-085",
+      "to": "le-014",
+      "input": "Target learner capability and performance standard",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "Use the task, conditions and standard to choose practice and assessment activities.",
+      "inferred": true
     },
     {
       "from": "le-043",
@@ -1648,6 +1931,15 @@
       "revisitsEarlierStep": false
     },
     {
+      "from": "le-043",
+      "to": "le-097",
+      "input": "Testable requirements and traceability matrix",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "Pair a system acceptance criterion with a learner task and decide how each will be assessed.",
+      "inferred": true
+    },
+    {
       "from": "le-099",
       "to": "le-086",
       "input": "System integration map (system architecture and interfaces)",
@@ -1658,10 +1950,29 @@
     {
       "from": "le-099",
       "to": "le-047",
-      "input": "System development plan and delivery record",
+      "input": "System integration map (system architecture and interfaces)",
       "direct": true,
       "revisitsEarlierStep": false,
-      "note": "The delivery record identifies the build being assessed."
+      "note": "Use the agreed interfaces to locate the applicable acceptance checks. Integration owners supply the test results.",
+      "inferred": true
+    },
+    {
+      "from": "le-099",
+      "to": "le-100",
+      "input": "Component ownership and interface dependencies",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "A blocked interface can put a milestone at risk. Replan with the component owners.",
+      "inferred": true
+    },
+    {
+      "from": "le-099",
+      "to": "le-076",
+      "input": "System integration map (system architecture and interfaces)",
+      "direct": true,
+      "revisitsEarlierStep": false,
+      "note": "Build the learning solution to the interface agreed with the responsible component owners.",
+      "inferred": true
     },
     {
       "from": "le-086",
@@ -1692,28 +2003,58 @@
       "revisitsEarlierStep": false
     },
     {
+      "from": "le-047",
+      "to": "le-086",
+      "input": "Interface discrepancy and retest conditions",
+      "direct": true,
+      "revisitsEarlierStep": true,
+      "note": "If verification exposes a failed exchange, integration owners resolve the mismatch and return fresh test evidence.",
+      "inferred": true
+    },
+    {
       "from": "le-087",
       "to": "le-005",
       "input": "Operational feedback from rollout",
-      "direct": false,
+      "direct": true,
       "revisitsEarlierStep": false,
-      "note": "Unsafe reliance can trigger an operational review."
+      "note": "Give monitoring teams the operating conditions and observations needed to interpret deviations.",
+      "inferred": true
     },
     {
       "from": "le-087",
       "to": "le-077",
-      "input": "implementation plan",
-      "direct": false,
+      "input": "Implementation plan",
+      "direct": true,
       "revisitsEarlierStep": false,
-      "note": "Delivery adaptations can prompt a rollout review."
+      "note": "Give learners and delivery teams the rollout sequence, handover arrangements and support contacts.",
+      "inferred": true
     },
     {
       "from": "le-087",
       "to": "le-049",
-      "input": "risk observations",
+      "input": "Risk observations from operation",
       "direct": false,
       "revisitsEarlierStep": false,
-      "note": "Crossing an agreed threshold can trigger review or rollback."
+      "note": "Record newly observed exposure or a change in impact with the accountable risk owner.",
+      "inferred": true
+    },
+    {
+      "from": "le-087",
+      "to": "le-100",
+      "input": "Rollout progress against commitments",
+      "direct": false,
+      "revisitsEarlierStep": false,
+      "note": "When rollout slips, compare actual progress with the delivery plan and resolve or escalate the trade-off.",
+      "inferred": true
+    },
+    {
+      "from": "le-087",
+      "to": "le-043",
+      "input": "Operational problem and affected requirement",
+      "direct": false,
+      "revisitsEarlierStep": true,
+      "note": "Reopen a requirement when a problem in use calls its acceptance criteria or assumptions into question.",
+      "inferred": true
     },
     {
       "from": "le-049",
@@ -1735,6 +2076,15 @@
       "input": "System risk register and mitigation actions",
       "direct": true,
       "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-049",
+      "to": "le-087",
+      "input": "Risk escalation trigger and response owner",
+      "direct": false,
+      "revisitsEarlierStep": false,
+      "note": "When an agreed threshold is crossed, send the issue to the authorized operating or release owner.",
+      "inferred": true
     }
   ]
 }

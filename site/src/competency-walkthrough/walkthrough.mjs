@@ -120,6 +120,24 @@ export function bootWalkthrough(doc, win, data) {
       ${ai.length ? `<details><summary>Historical AI suggestions · G (${ai.length})</summary><ol>${ai.map(text => `<li>${escape(text)}</li>`).join('')}</ol></details>` : ''}
       </section>`;
   }
+  function linkedCompetency(id, label) {
+    const row = data.competencies.find(item => item.id === id);
+    return `<a href="#competencies/${escape(id)}" title="${escape(row.label)}">${escape(label ?? row.label)} (${escape(id.toUpperCase())})</a>`;
+  }
+  function handoffs(row) {
+    if (!row.id) return '';
+    const incoming = data.flow.edges.filter(edge => edge.to === row.id);
+    const outgoing = data.flow.edges.filter(edge => edge.from === row.id);
+    const external = data.flow.externalInputs[row.id] ?? [];
+    const list = (edges, endpoint) => edges.map(edge => `<li>${linkedCompetency(edge[endpoint])} · ${escape(edge.input)}
+      ${edge.inferred ? '<span class="flow-kind"> · Inferred</span>' : ''}${edge.note ? `<p class="flow-use">${escape(edge.note)}</p>` : ''}</li>`).join('');
+    return `<details class="review-handoffs"><summary>System handoffs · ${incoming.length} in, ${outgoing.length} out</summary>
+      ${external.length ? `<p><strong>External inputs</strong> · ${external.map(escape).join(' · ')}</p>` : ''}
+      ${incoming.length ? `<h3>Receives from</h3><ul>${list(incoming, 'from')}</ul>` : ''}
+      ${data.flow.outputs[row.id] ? `<p><strong>Output</strong> · ${escape(data.flow.outputs[row.id])}</p>` : ''}
+      ${outgoing.length ? `<h3>Feeds into</h3><ul>${list(outgoing, 'to')}</ul>` : ''}
+      <p>${atlasLink('system-flow.html#' + row.id, 'Trace this competency in System flow')}</p></details>`;
+  }
   function reviewIndex() {
     const r = data.review;
     return `<details class="review-index"><summary>Review the workbook columns</summary>
@@ -154,7 +172,7 @@ export function bootWalkthrough(doc, win, data) {
         ${!state.scan ? `<label>Competency<select id="matrix-item"${rows.length ? '' : ' disabled'}>${choices || '<option>No competencies in this domain</option>'}</select></label>` : ''}
       </div>
       ${!row ? `<p class="matrix-statement empty">The meeting table has no entries for ${escape(d.label)}.</p>` : state.scan ? scanRows(d, rows) : `<article class="detail matrix-statement" style="--accent:${d.accent}" aria-live="polite"><p class="subdomain">${row.id ? escape(row.id.toUpperCase()) + ' · ' : ''}${escape(row.subdomain)}</p>
-        <h2 id="matrix-title">${escape(row.label)}</h2><div class="statement-content"><p>${escape(row.statement)}</p>${statementSources(row)}</div>${performance(row)}
+        <h2 id="matrix-title">${escape(row.label)}</h2><div class="statement-content"><p>${escape(row.statement)}</p>${statementSources(row)}</div>${performance(row)}${handoffs(row)}
         <div class="matrix-pagination"><button id="previous-competency" type="button" class="secondary" data-skip="-1"${position > 0 ? '' : ' disabled'}>Previous competency</button>
           <span>${position + 1} of ${state.rows.length} · ${escape(d.label)}</span>
           <button id="next-competency" type="button" class="secondary" data-skip="1"${position < state.rows.length - 1 ? '' : ' disabled'}>Next competency</button></div></article>`}
@@ -175,7 +193,8 @@ export function bootWalkthrough(doc, win, data) {
     return `${intro(example.title, example.intro)}
       ${track(step.id, 'example-step')}
       <article class="detail case-detail" aria-live="polite"><div><h2>Decision</h2><p>${escape(step.decision)}</p></div>
-        <div class="case-handoff"><h2>Handoff</h2><p>${escape(step.handoff)}</p></div>
+        <div class="case-handoff"><h2>Handoff</h2><p>${escape(step.handoff)}</p>
+          ${data.flow.managementExample && step.id === 5 ? '<a href="#maps">Trace the management handoffs</a>' : ''}</div>
         <ul class="case-domains" aria-label="Contributing domains">${step.domains.map(id => {
           const d = domains.get(id);
           return `<li style="--accent:${d.accent}">${escape(d.label)}</li>`;
@@ -189,9 +208,12 @@ export function bootWalkthrough(doc, win, data) {
       <section><h2>Flow</h2><p>The team verifies the system against its requirements and asks trainees to handle an unfamiliar case. Read the inputs and output for “Judge readiness for use.”</p>
         ${atlasLink('flow.html#row-' + readiness.sourceRow, 'Open the readiness flow card')}</section>
       <section><h2>System flow</h2><p>Follow “${escape(data.review.handoffExample)}” from readiness (LE-047) to evaluation (LE-017). Evaluators use those results to recommend keeping, revising or discontinuing the design.</p>
+        ${data.review.inferredHandoffs ? `<p>${data.review.inferredHandoffs} handoffs are marked as inferred. Open one to see how the receiving competency could use that piece of work.</p>` : ''}
         ${atlasLink('system-flow.html#le-047', 'Trace readiness in System flow')} · ${atlasLink('system-flow.html#graph', 'See all ' + data.review.handoffs + ' handoffs')} · ${atlasLink('system-flow.html#stats', 'Check graph statistics')}</section>
       <section><h2>Ontology and competency relationships</h2><p>Tracing a requirement (LE-043) supports a readiness judgment (LE-047). For verification of a named requirement in a specified configuration, the trace is also a prerequisite. The ontology records the type and scope of each claim.</p>
         ${atlasLink('#ontology/le-043/ScopedConnection', 'Inspect the scoped claims')} · ${atlasLink('#graph/le-043', 'Explore ' + data.review.relationships + ' competency relationships')}</section>
+      ${data.flow.managementExample ? `<section><h2>Managing the rollout</h2><p>${linkedCompetency('le-098', 'Agreed scope')} and ${linkedCompetency('le-031', 'owner commitments')} feed ${linkedCompetency('le-100', 'delivery management')}. The team uses its delivery plan to agree what can roll out and when with ${linkedCompetency('le-087', 'system implementation')}.</p>
+        ${atlasLink('system-flow.html#le-100', 'Trace the management handoffs')}</section>` : ''}
       </div>`;
   }
   const renderers = [opening, systems, meaning, matrix, together, maps];

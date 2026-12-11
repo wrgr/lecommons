@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Trace how learning engineering competency outputs feed inputs across the learning engineering cycle.">
   <title>System flow · Learning Engineering Atlas</title>
-  <link rel="stylesheet" href="system-flow.css?v=review-roles">
-  <script type="module" src="system-flow.js?v=review-roles"></script>
+  <link rel="stylesheet" href="system-flow.css?v=mapped-handoffs">
+  <script type="module" src="system-flow.js?v=mapped-handoffs"></script>
 </head>
 <body>
 <main>
@@ -61,13 +61,14 @@
             </table>
           </details>
           <ul id="legend" class="legend" aria-label="Domain colors"></ul>
-      <p class="note">Color shows domain. Hover or focus for a name. Select a number for details. Gray dashed arrows bring in evidence from outside the graph. Purple dashed arrows revisit an earlier step.</p>
+      <p class="note">Color shows domain. Hover or focus for a name. Select a number for details. Gray dashed arrows bring in evidence from outside the graph. Purple dashed arrows revisit an earlier step. A diamond (◇) marks an editorial inference.</p>
       <div class="graph-controls">
         <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
         <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
         <button type="button" id="fit-graph">Fit graph</button>
         <span id="zoom-level" aria-live="polite"></span>
         <button type="button" id="clear-highlight" disabled>Clear highlight</button>
+        <label id="inference-control" hidden><input type="checkbox" id="highlight-inferred"> Highlight inferred handoffs <span id="inference-count"></span></label>
       </div>
       <p id="graph-selection" role="status"></p>
       <div id="graph-tooltip" class="graph-tooltip" hidden aria-hidden="true"></div>
@@ -82,6 +83,7 @@
         <ul id="graph-detail-inputs"></ul>
         <h3>Output</h3>
         <p id="graph-detail-output"></p>
+        <details id="graph-detail-inferences" hidden><summary>Editorially inferred handoffs</summary><ul></ul></details>
         <button type="button" id="trace-graph-selection">Trace this competency</button>
         <a id="graph-detail-atlas">Open in the Competency Atlas</a>
       </dialog>

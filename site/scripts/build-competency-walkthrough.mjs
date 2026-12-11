@@ -17,8 +17,8 @@ assert.deepEqual(new Set(Object.keys(narrative.profiles)), domainIds);
 assert.deepEqual(narrative.case.stages.map(s => s.id), stages.map(s => s.id));
 assert.deepEqual(narrative.case.responsibilities.map(r => r.id), responsibilities.map(r => r.id));
 for (const step of narrative.case.stages) assert.ok(step.domains.every(id => domainIds.has(id)));
-const flow = JSON.parse(await readFile(new URL('../public/competencies/downloads/system-flow.json', import.meta.url), 'utf8'));
-const {competencies, review} = prepareReview(atlas, flow, 'https://lecommons.org/competencies/');
+const systemFlow = JSON.parse(await readFile(new URL('../public/competencies/downloads/system-flow.json', import.meta.url), 'utf8'));
+const {competencies, review, flow} = prepareReview(atlas, systemFlow, 'https://lecommons.org/competencies/');
 
 function writeSourceIndex() {
   const index = ['## Statement-by-statement sources', ''];
@@ -38,7 +38,7 @@ function writeSourceIndex() {
   return index.join('\n');
 }
 
-const data = {version, domains, stages, responsibilities, competencies, narrative, review, atlasBase: '/competencies/',
+const data = {version, domains, stages, responsibilities, competencies, narrative, review, flow, atlasBase: '/competencies/',
   storageKey: 'learning-engineering-competencies-presentation-table'};
 const parserImport = "import {parseCompetencyTable} from './table-import.mjs';";
 assert.ok(walkthrough.startsWith(parserImport));

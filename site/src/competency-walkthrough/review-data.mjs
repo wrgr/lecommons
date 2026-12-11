@@ -30,13 +30,23 @@ export function prepareReview(atlas, flow, base) {
   const sample = flow.edges.find(edge => edge.from === 'le-047' && edge.to === 'le-017');
   assert.ok(sample, 'The readiness-to-evaluation example must be present in the published handoffs.');
   assert.deepEqual(new Set(competencies.map(row => row.id)), new Set(flow.nodes.map(row => row.id)));
-  return {competencies, review: {
+  const nodeIds = new Set(flow.nodes.map(row => row.id));
+  for (const edge of flow.edges) assert.ok(nodeIds.has(edge.from) && nodeIds.has(edge.to), 'A handoff points outside the matrix.');
+  const flowEdges = flow.edges.map(({from, to, input, inferred, note}) => ({from, to, input, inferred, note}));
+  const managementPath = [['le-098', 'le-100'], ['le-031', 'le-100'], ['le-100', 'le-087']];
+  return {competencies, flow: {
+    edges: flowEdges,
+    outputs: Object.fromEntries(flow.nodes.map(node => [node.id, node.output])),
+    externalInputs: flow.externalInputs,
+    managementExample: managementPath.every(([from, to]) => flow.edges.some(edge => edge.from === from && edge.to === to)),
+  }, review: {
     mapped: competencies.filter(row => row.performance.length).length,
     drafts: competencies.filter(row => row.draftCriterion).length,
     discussed: competencies.filter(row => row.discussedCriterion).length,
     roles: competencies.filter(row => row.draftRoleNote).length,
     suggestions: competencies.reduce((total, row) => total + row.workbookSuggestions.length, 0),
-    handoffs: flow.edges.length, relationships: atlas.relationships.length, handoffExample: sample.input,
+    handoffs: flow.edges.length, inferredHandoffs: flow.edges.filter(edge => edge.inferred).length,
+    relationships: atlas.relationships.length, handoffExample: sample.input,
     workbook: atlas.competencySource.download,
   }};
 }

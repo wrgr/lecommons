@@ -34,8 +34,13 @@ export function mountGraph({nodes, edges, degrees, externalInputs, springLayout,
   const canvas = document.querySelector('#graph-edges');
   const context = canvas.getContext('2d');
   const clear = document.querySelector('#clear-highlight');
+  const inferenceFocus = document.querySelector('#highlight-inferred');
+  const inferredCount = edges.filter(edge => edge.inferred).length;
+  document.querySelector('#inference-control').hidden = !inferredCount;
+  document.querySelector('#inference-count').textContent = `(${inferredCount})`;
   const status = document.querySelector('#graph-selection');
   const buttons = new Map();
+  const byId = new Map(nodes.map(node => [node.id, node]));
   const tooltip = document.querySelector('#graph-tooltip');
   const details = document.querySelector('#graph-details');
 
@@ -82,6 +87,18 @@ export function mountGraph({nodes, edges, degrees, externalInputs, springLayout,
     document.querySelector('#graph-detail-inputs').replaceChildren(...[...inputs.values()].map(input => {
       const item = document.createElement('li');
       item.textContent = input;
+      return item;
+    }));
+    const inferred = edges.filter(edge => edge.inferred && (edge.from === node.id || edge.to === node.id));
+    const inferenceList = document.querySelector('#graph-detail-inferences');
+    inferenceList.hidden = !inferred.length;
+    inferenceList.open = false;
+    inferenceList.querySelector('summary').textContent = `Editorially inferred handoffs (${inferred.length})`;
+    inferenceList.querySelector('ul').replaceChildren(...inferred.map(edge => {
+      const other = byId.get(edge.from === node.id ? edge.to : edge.from);
+      const direction = edge.from === node.id ? 'To' : 'From';
+      const item = document.createElement('li');
+      item.textContent = `${direction} ${other.id.slice(3)} · ${other.title} — ${edge.note || edge.input}`;
       return item;
     }));
     details.showModal();
@@ -193,7 +210,7 @@ export function mountGraph({nodes, edges, degrees, externalInputs, springLayout,
     context.fill();
   }
 
-  function paintLink(start, end, {color, opacity, dashed, bend = 0, focused = false}) {
+  function paintLink(start, end, {color, opacity, dashed, bend = 0, focused = false, inferred = false}) {
     const [x1, y1] = start;
     const [x2, y2] = end;
     const angle = Math.atan2(y2 - y1, x2 - x1);
@@ -208,6 +225,24 @@ export function mountGraph({nodes, edges, degrees, externalInputs, springLayout,
     context.quadraticCurveTo(cx, cy, x2, y2);
     context.stroke();
     arrow(x2, y2, Math.atan2(y2 - cy, x2 - cx));
+    if (inferred) {
+      // Mark the midpoint of the curve without changing the feedback line pattern.
+      const x = (x1 + 2 * cx + x2) / 4;
+      const y = (y1 + 2 * cy + y2) / 4;
+      const size = focused ? 5 : 4;
+      context.beginPath();
+      context.moveTo(x, y - size);
+      context.lineTo(x + size, y);
+      context.lineTo(x, y + size);
+      context.lineTo(x - size, y);
+      context.closePath();
+      context.setLineDash([]);
+      context.fillStyle = '#fffaf0';
+      context.fill();
+      context.strokeStyle = '#734912';
+      context.lineWidth = 1.7;
+      context.stroke();
+    }
   }
 
   function draw() {
@@ -232,8 +267,9 @@ export function mountGraph({nodes, edges, degrees, externalInputs, springLayout,
       const color = edge.revisitsEarlierStep ? '#82538b' : focused
         ? (edge.to === active ? '#166b91' : '#216c51') : '#425a60';
       paintLink([x1 + dx, y1 + dy], [x2 - dx, y2 - dy], {
-        color, opacity: focused ? .95 : active || group !== 'all' ? .10 : .5, focused,
-        dashed: edge.revisitsEarlierStep,
+        color, opacity: inferenceFocus.checked && !edge.inferred ? .08
+          : focused ? .95 : active || group !== 'all' ? .10 : inferenceFocus.checked ? 1 : .5, focused,
+        dashed: edge.revisitsEarlierStep, inferred: edge.inferred,
         bend: edgeKeys.has(edge.to + '/' + edge.from) ? 17 : 0,
       });
     }
@@ -243,7 +279,7 @@ export function mountGraph({nodes, edges, degrees, externalInputs, springLayout,
       const angle = Math.atan2(y - height / 2, x - width / 2);
       const point = distance => [x + Math.cos(angle) * distance, y + Math.sin(angle) * distance];
       paintLink(point(radius + 31), point(radius + 3), {
-        color: '#596971', opacity: (active ? active === id : group === 'all' || group === degrees.get(id).role) ? .9 : .12,
+        color: '#596971', opacity: !inferenceFocus.checked && (active ? active === id : group === 'all' || group === degrees.get(id).role) ? .9 : .12,
         dashed: true, focused: active === id,
       });
     }
@@ -253,12 +289,13 @@ export function mountGraph({nodes, edges, degrees, externalInputs, springLayout,
     active = id;
     const current = nodes.find(node => node.id === id);
     for (const [key, button] of buttons) button.setAttribute('aria-pressed', String(key === id));
-    clear.disabled = !current && group === 'all';
+    clear.disabled = !current && group === 'all' && !inferenceFocus.checked;
     if (current) {
       const {incoming, outgoing, role} = degrees.get(id);
       status.textContent = `${current.title} · ${roleDefinitions[role].singular} · ${incoming} incoming · ${outgoing} outgoing`;
     } else {
-      status.textContent = group === 'all' ? 'Showing all handoffs' : 'Highlighted group · ' + roleDefinitions[group].label;
+      status.textContent = group !== 'all' ? 'Highlighted group · ' + roleDefinitions[group].label
+        : inferenceFocus.checked ? `${inferredCount} editorially inferred handoffs highlighted` : 'Showing all handoffs';
     }
     draw();
   }
@@ -276,7 +313,9 @@ export function mountGraph({nodes, edges, degrees, externalInputs, springLayout,
   document.querySelector('#zoom-out').addEventListener('click', () => setZoom(zoom - .15));
   document.querySelector('#zoom-in').addEventListener('click', () => setZoom(zoom + .15));
   document.querySelector('#fit-graph').addEventListener('click', fit);
+  inferenceFocus.addEventListener('change', () => highlight(active));
   clear.addEventListener('click', () => {
+    inferenceFocus.checked = false;
     setGroup('all');
     document.querySelector('#fit-graph').focus();
   });

@@ -1,4 +1,4 @@
-import {mountGraph, summarizeHandoffs, roleDefinitions} from './system-flow-graph.js?v=review-roles';
+import {mountGraph, summarizeHandoffs, roleDefinitions} from './system-flow-graph.js?v=mapped-handoffs';
 
 const element = (tag, text, className) => {
   const node = document.createElement(tag);
@@ -148,6 +148,7 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
     });
     item.append(link, element('p', 'Output · ' + byId.get(edge.from).output),
       element('p', (edge.direct ? 'Supplies input · ' : 'Informs input · ') + edge.input));
+    if (edge.inferred) item.append(element('p', '◇ Editorial inference', 'inferred-label'));
     if (edge.note) item.append(element('p', edge.note, 'note'));
     if (edge.revisitsEarlierStep) item.append(element('p', '↶ Revisits an earlier step', 'earlier'));
     return item;
@@ -260,7 +261,7 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
 }
 
 try {
-  const response = await fetch('downloads/system-flow.json?v=review-roles');
+  const response = await fetch('downloads/system-flow.json?v=mapped-handoffs');
   if (!response.ok) throw new Error('System flow data unavailable');
   mount(await response.json());
 } catch {

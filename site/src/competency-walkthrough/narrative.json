@@ -32,9 +32,9 @@
     },
     "d006": {
       "question": "Who needs to understand, decide, and act together?",
-      "contribution": "Explain findings in usable language, coordinate specialists, and help the people adopting a change carry it into practice.",
+      "contribution": "Explain findings, coordinate specialists, manage delivery against agreed scope, and help people adopt a change.",
       "boundary": "The team lead makes responsibilities clear. Sponsors and service owners authorize changes within their roles.",
-      "example": "The pilot lead agrees with coaches and shift supervisors on who responds when a trainee asks for help."
+      "example": "Coaches confirm when they can support trainees. The pilot lead uses those commitments to set a rollout date with shift supervisors."
     },
     "d009": {
       "question": "What must the whole system do, and how will we know?",
@@ -106,7 +106,7 @@
           "d009",
           "d006"
         ],
-        "handoff": "Designers update the coach guide. Shift leads schedule practice, and the service owner can pause the AI if policy errors recur."
+        "handoff": "Designers update the coach guide. The pilot lead gives shift leads a rollout plan with coaching coverage and dates. The service owner can pause the AI if policy errors recur."
       }
     ],
     "responsibilities": [

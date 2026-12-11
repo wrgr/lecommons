@@ -226,3 +226,9 @@ button:disabled { color: #657774; background: #e7eae4; border-color: #c5cec7; cu
 .map-guide section { padding-inline-start: 1rem; border-inline-start: 3px solid var(--teal); }
 .map-guide p { margin: .35rem 0; line-height: 1.5; }
 .source-provenance { white-space: pre-line; overflow-wrap: anywhere; }
+
+.review-handoffs { margin-block: .75rem; border-block-start: 1px solid var(--line); padding-block-start: .7rem; }
+.review-handoffs summary { font-weight: 650; cursor: pointer; }
+.review-handoffs h3, .review-handoffs p, .review-handoffs li { margin: .4rem 0 .2rem; font-size: 1rem; line-height: 1.5; }
+.review-handoffs ul { margin: .2rem 0 .65rem; padding-inline-start: 1.2rem; }
+.review-handoffs .flow-kind, .review-handoffs .flow-use { color: var(--muted); font-size: .91rem; }

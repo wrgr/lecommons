@@ -1,7 +1,7 @@
-import data from './data.js?v=d41752bcde76';
-import {byId, relatedTo, relationLabel, placementLabel, escape} from './model.js?v=d41752bcde76';
-import {linkToRow, option} from './matrix.js?v=d41752bcde76';
-import {renderPerformanceStatements} from './performance-view.js?v=d41752bcde76';
+import data from './data.js?v=9055187cacc5';
+import {byId, relatedTo, relationLabel, placementLabel, escape} from './model.js?v=9055187cacc5';
+import {linkToRow, option} from './matrix.js?v=9055187cacc5';
+import {renderPerformanceStatements} from './performance-view.js?v=9055187cacc5';
 
 const performances = data.competencies.flatMap(c => c.performanceStatements);
 const classes = [
