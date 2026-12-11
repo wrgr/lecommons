@@ -18,7 +18,7 @@ assert.deepEqual(narrative.case.stages.map(s => s.id), stages.map(s => s.id));
 assert.deepEqual(narrative.case.responsibilities.map(r => r.id), responsibilities.map(r => r.id));
 for (const step of narrative.case.stages) assert.ok(step.domains.every(id => domainIds.has(id)));
 const systemFlow = JSON.parse(await readFile(new URL('../public/competencies/downloads/system-flow.json', import.meta.url), 'utf8'));
-const {competencies, review, flow} = prepareReview(atlas, systemFlow, 'https://lecommons.org/competencies/');
+const prepared = prepareReview(atlas, systemFlow, 'https://lecommons.org/competencies/', narrative.maps);
 
 function writeSourceIndex() {
   const index = ['## Statement-by-statement sources', ''];
@@ -26,7 +26,7 @@ function writeSourceIndex() {
     index.push(`### ${domain.label}`, '',
       '| Competency | Matrix wording | Original comparison references | O*NET task for the criterion |',
       '| --- | --- | --- | --- |');
-    for (const row of competencies.filter(row => row.domain === domain.id)) {
+    for (const row of prepared.competencies.filter(row => row.domain === domain.id)) {
       const {matrix, comparisons, task, workbookRow} = row.sources;
       const links = comparisons.map(r => `[${r.title}](${r.url})${r.accessNote ? ' †' : ''}`);
       const taskLink = task ? `[${task.id} · ${task.occupation}](${task.url})` : 'Draft Atlas criterion · no mapped task';
@@ -38,7 +38,7 @@ function writeSourceIndex() {
   return index.join('\n');
 }
 
-const data = {version, domains, stages, responsibilities, competencies, narrative, review, flow, atlasBase: '/competencies/',
+const data = {version, domains, stages, responsibilities, ...prepared, narrative, atlasBase: '/competencies/',
   storageKey: 'learning-engineering-competencies-presentation-table'};
 const parserImport = "import {parseCompetencyTable} from './table-import.mjs';";
 assert.ok(walkthrough.startsWith(parserImport));

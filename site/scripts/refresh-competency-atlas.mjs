@@ -4,6 +4,7 @@ import {createHash} from 'node:crypto';
 import {mkdir, readFile, readdir, rm, writeFile} from 'node:fs/promises';
 import {dirname, join, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {isDeepStrictEqual} from 'node:util';
 
 const checkout = process.argv[2];
 assert.ok(checkout, 'Pass the path to the Learning Engineering Atlas checkout.');
@@ -21,6 +22,18 @@ const required = ['index.html', 'data.js', 'downloads/framework.json', 'download
 assert.ok(required.every(file => files.includes(`dist/${file}`)), 'Atlas build files are missing.');
 
 const framework = JSON.parse(git('show', `${revision}:dist/downloads/framework.json`));
+const canonicalWalkthrough = git('show', `${revision}:dist/ccc.html`).toString();
+const walkthroughSource = new URL('../src/competency-walkthrough/', import.meta.url);
+// Both sites use the same navigation, map definitions, and rendering code. LE Commons supplies its own page shell.
+const sharedFiles = ['walkthrough.mjs', 'walkthrough.css', 'table-import.mjs', 'review-data.mjs', 'narrative.json'];
+const sharedAssets = sharedFiles.map(name => [name, git('show', `${revision}:scripts/ccc/${name}`)]);
+const shell = new URL('walkthrough.html', walkthroughSource);
+const publicTemplate = await readFile(shell, 'utf8');
+const canonicalTemplate = git('show', `${revision}:scripts/ccc/walkthrough.html`).toString();
+const reviewLayout = /<\/header>([\s\S]*?)<footer\b/;
+const sharedLayout = canonicalTemplate.match(reviewLayout);
+assert.ok(sharedLayout && reviewLayout.test(publicTemplate), 'Cannot locate walkthrough layout between masthead and footer.');
+sharedAssets.push(['walkthrough.html', publicTemplate.replace(reviewLayout, () => sharedLayout[0])]);
 const browserModel = git('show', `${revision}:dist/data.js`).toString().match(/^export default (.+);\s*$/m);
 assert.equal(framework.title, 'Learning Engineering Atlas');
 assert.ok(browserModel, 'Atlas browser model is missing.');
@@ -39,7 +52,8 @@ function replaceRequired(content, original, replacement) {
 const target = fileURLToPath(new URL('../public/competencies/', import.meta.url));
 const origin = 'https://lecommons.org';
 const atlasUrl = `${origin}/competencies/`;
-const walkthroughUrl = `${origin}/practice/competencies/`;
+const walkthroughPath = '/practice/competencies/';
+const walkthroughUrl = origin + walkthroughPath;
 const assets = new Map(files.map(file => {
   const name = file.slice('dist/'.length);
   let content = git('show', `${revision}:${file}`);
@@ -69,7 +83,10 @@ const assets = new Map(files.map(file => {
       "  const d=node.dataset;\n  if(d.cycleDomain!==undefined){chooseCycleDomain(d.cycleDomain);return;}\n  if(d.flowerDomain");
   }
   if (name === 'ccc.html') {
-    content = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Competency walkthrough</title><meta http-equiv="refresh" content="0;url=${walkthroughUrl}"><link rel="canonical" href="${walkthroughUrl}"></head><body><a href="${walkthroughUrl}">Open the guided competency walkthrough</a></body></html>\n`;
+    content = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Competency walkthrough</title><link rel="canonical" href="${walkthroughUrl}"><script>location.replace("${walkthroughPath}" + location.search + location.hash);</script><noscript><meta http-equiv="refresh" content="0;url=${walkthroughPath}"></noscript></head><body><a href="${walkthroughPath}">Open the guided competency walkthrough</a></body></html>\n`;
+  } else if (name.endsWith('.html') || (name.endsWith('.js') && name !== 'data.js')) {
+    // Atlas links can carry a specific map or chapter. Send public visitors straight to that same view.
+    content = content.toString().replace(/(["'`])(?:\.\/)?ccc\.html(?=[#?"'`])/g, `$1${walkthroughPath}`);
   }
   return [name, name.endsWith('.js') && name !== 'data.js' ? versionModules(content.toString()) : content];
 }));
@@ -86,5 +103,26 @@ for (const item of await readdir(target, {recursive: true, withFileTypes: true})
     const path = join(item.parentPath, item.name);
     if (!assets.has(path.slice(target.length))) await rm(path);
   }
+}
+await Promise.all(sharedAssets.map(([name, contents]) => writeFile(new URL(name, walkthroughSource), contents)));
+execFileSync(process.execPath, [fileURLToPath(new URL('./build-competency-walkthrough.mjs', import.meta.url))]);
+const publicWalkthrough = await readFile(new URL('../public/practice/competencies/index.html', import.meta.url), 'utf8');
+
+// Release-specific content and navigation must agree across hosts. Only the URL, storage key and shell are local.
+function sharedWalkthroughData(html) {
+  const match = html.match(/<script type="application\/json" id="walkthrough-data">([\s\S]*?)<\/script>/);
+  assert.ok(match, 'Missing embedded walkthrough data.');
+  const {atlasUrl, atlasBase, storageKey, version, ...data} = JSON.parse(match[1]);
+  for (const row of data.competencies) {
+    if (row.sources?.matrix) row.sources.matrix = new URL(row.sources.matrix, 'https://example.org/').hash;
+  }
+  return data;
+}
+assert.ok(isDeepStrictEqual(sharedWalkthroughData(canonicalWalkthrough), sharedWalkthroughData(publicWalkthrough)),
+  'Walkthrough data differs from the selected Atlas commit. Check its prepared model and rebuild the canonical release.');
+for (const section of [/<style>([\s\S]*?)<\/style>/, /<script type="module">([\s\S]*?)<\/script>/]) {
+  const canonical = canonicalWalkthrough.match(section);
+  assert.ok(canonical && canonical[1] === publicWalkthrough.match(section)?.[1],
+    'Walkthrough navigation or styles differ from the canonical build.');
 }
 console.log(`Refreshed ${assets.size} public Atlas files from ${revision}.`);

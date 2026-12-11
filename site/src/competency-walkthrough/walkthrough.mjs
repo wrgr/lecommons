@@ -138,6 +138,22 @@ export function bootWalkthrough(doc, win, data) {
       ${outgoing.length ? `<h3>Feeds into</h3><ul>${list(outgoing, 'to')}</ul>` : ''}
       <p>${atlasLink('system-flow.html#' + row.id, 'Trace this competency in System flow')}</p></details>`;
   }
+  function competencyMaps(row) {
+    if (!row.cycleChoices) return '';
+    const wheelLinks = row.cycleChoices.map(place => atlasLink('#cycle/' + place.id, place.label));
+    const graphLinks = [
+      ['#flower/' + row.domain + '//' + row.id, 'Domain wedge'],
+      ['flow.html#row-' + row.sourceRow, 'Flow card'],
+      ['system-flow.html#' + row.id, 'System flow'],
+      ['#graph/' + row.id, 'Knowledge graph'],
+      ['#ontology/' + row.id + '/ScopedConnection', 'Ontology'],
+      ['evidence.html#' + row.id, 'Evidence map'],
+    ];
+    return `<details class="guide-note"><summary>Open this competency in the maps</summary>
+      <p><strong>Cycle wheel</strong> · ${wheelLinks.join(' · ')}</p>
+      <div class="guide-links">${graphLinks.map(([path, label]) => atlasLink(path, label)).join('')}</div>
+      <p>${row.scopedClaims ? `${row.scopedClaims} scoped ${row.scopedClaims === 1 ? 'relationship' : 'relationships'} recorded in the ontology.` : 'No scoped relationship has been recorded for this competency.'}</p></details>`;
+  }
   function reviewIndex() {
     const r = data.review;
     return `<details class="review-index"><summary>Review the workbook columns</summary>
@@ -172,7 +188,7 @@ export function bootWalkthrough(doc, win, data) {
         ${!state.scan ? `<label>Competency<select id="matrix-item"${rows.length ? '' : ' disabled'}>${choices || '<option>No competencies in this domain</option>'}</select></label>` : ''}
       </div>
       ${!row ? `<p class="matrix-statement empty">The meeting table has no entries for ${escape(d.label)}.</p>` : state.scan ? scanRows(d, rows) : `<article class="detail matrix-statement" style="--accent:${d.accent}" aria-live="polite"><p class="subdomain">${row.id ? escape(row.id.toUpperCase()) + ' · ' : ''}${escape(row.subdomain)}</p>
-        <h2 id="matrix-title">${escape(row.label)}</h2><div class="statement-content"><p>${escape(row.statement)}</p>${statementSources(row)}</div>${performance(row)}${handoffs(row)}
+        <h2 id="matrix-title">${escape(row.label)}</h2><div class="statement-content"><p>${escape(row.statement)}</p>${statementSources(row)}</div>${performance(row)}${handoffs(row)}${competencyMaps(row)}
         <div class="matrix-pagination"><button id="previous-competency" type="button" class="secondary" data-skip="-1"${position > 0 ? '' : ' disabled'}>Previous competency</button>
           <span>${position + 1} of ${state.rows.length} · ${escape(d.label)}</span>
           <button id="next-competency" type="button" class="secondary" data-skip="1"${position < state.rows.length - 1 ? '' : ' disabled'}>Next competency</button></div></article>`}
@@ -194,7 +210,7 @@ export function bootWalkthrough(doc, win, data) {
       ${track(step.id, 'example-step')}
       <article class="detail case-detail" aria-live="polite"><div><h2>Decision</h2><p>${escape(step.decision)}</p></div>
         <div class="case-handoff"><h2>Handoff</h2><p>${escape(step.handoff)}</p>
-          ${data.flow.managementExample && step.id === 5 ? '<a href="#maps">Trace the management handoffs</a>' : ''}</div>
+          ${data.flow.managementExample && step.id === 5 ? atlasLink('system-flow.html#le-100', 'Trace the management handoffs') : ''}</div>
         <ul class="case-domains" aria-label="Contributing domains">${step.domains.map(id => {
           const d = domains.get(id);
           return `<li style="--accent:${d.accent}">${escape(d.label)}</li>`;
@@ -202,18 +218,19 @@ export function bootWalkthrough(doc, win, data) {
       ${bands(true)}<p class="discussion"><strong>For discussion</strong> · ${escape(example.discussion)}</p>`;
   }
   function maps() {
-    const readiness = data.competencies.find(row => row.id === 'le-047');
-    return `${intro('Read the maps', 'Use the support rehearsal to follow a result from testing into a decision about the design.')}
+    const map = data.maps.find(item => item.id === state.map) || data.maps[0];
+    const wheel = map.id === 'wheel' ? `<a class="wheel-preview" href="${escape(base + map.links[0][0])}" aria-label="Explore the learning cycle wheel"><img src="${escape(base + 'downloads/learning-engineering-cycle.svg')}" alt="" width="640" height="640"></a>` : '';
+    return `${intro('Read the maps', 'Follow the support rehearsal from its design to a rollout decision. Choose the question you want to answer.')}
       <div class="map-guide">
-      <section><h2>Flow</h2><p>The team verifies the system against its requirements and asks trainees to handle an unfamiliar case. Read the inputs and output for “Judge readiness for use.”</p>
-        ${atlasLink('flow.html#row-' + readiness.sourceRow, 'Open the readiness flow card')}</section>
-      <section><h2>System flow</h2><p>Follow “${escape(data.review.handoffExample)}” from readiness (LE-047) to evaluation (LE-017). Evaluators use those results to recommend keeping, revising or discontinuing the design.</p>
-        ${data.review.inferredHandoffs ? `<p>${data.review.inferredHandoffs} handoffs are marked as inferred. Open one to see how the receiving competency could use that piece of work.</p>` : ''}
-        ${atlasLink('system-flow.html#le-047', 'Trace readiness in System flow')} · ${atlasLink('system-flow.html#graph', 'See all ' + data.review.handoffs + ' handoffs')} · ${atlasLink('system-flow.html#stats', 'Check graph statistics')}</section>
-      <section><h2>Ontology and competency relationships</h2><p>Tracing a requirement (LE-043) supports a readiness judgment (LE-047). For verification of a named requirement in a specified configuration, the trace is also a prerequisite. The ontology records the type and scope of each claim.</p>
-        ${atlasLink('#ontology/le-043/ScopedConnection', 'Inspect the scoped claims')} · ${atlasLink('#graph/le-043', 'Explore ' + data.review.relationships + ' competency relationships')}</section>
-      ${data.flow.managementExample ? `<section><h2>Managing the rollout</h2><p>${linkedCompetency('le-098', 'Agreed scope')} and ${linkedCompetency('le-031', 'owner commitments')} feed ${linkedCompetency('le-100', 'delivery management')}. The team uses its delivery plan to agree what can roll out and when with ${linkedCompetency('le-087', 'system implementation')}.</p>
-        ${atlasLink('system-flow.html#le-100', 'Trace the management handoffs')}</section>` : ''}
+        <label class="map-picker" for="map-choice">Choose a view<select id="map-choice">${data.maps.map(item => option(item.id, item.title, map.id)).join('')}</select></label>
+        <section class="guide-example" aria-labelledby="guide-question">
+          <div><h2 id="guide-question">${escape(map.question)}</h2><p>${escape(map.read)}</p><p>${escape(map.example)}</p>
+          <div class="guide-links">${map.links.map(([route, label]) => atlasLink(route, label)).join('')}</div></div>${wheel}
+        </section>
+        ${data.flow.managementExample ? `<details class="guide-note"><summary>Managing the rollout</summary><p>${linkedCompetency('le-098', 'Agreed scope')} and ${linkedCompetency('le-031', 'owner commitments')} feed ${linkedCompetency('le-100', 'delivery management')}. The plan tells rollout owners what can be delivered and when. ${atlasLink('system-flow.html#le-100', 'Trace the management handoffs')}</p></details>` : ''}
+        <details class="guide-note"><summary>Does the evidence travel with the design?</summary>
+        <p>Ellen Wagner describes learning engineering as the work of keeping a claim about learning valid as it moves from research through design into use at scale. <a href="https://doi.org/10.68597/a.142978">Resolving the Learning Engineering Paradox (2026), table 3</a></p>
+        <p>In the rehearsal, coaches gave feedback after each attempt. If the next shift has fewer coaches, which part of the design changes? Use ${linkedCompetency('le-038', 'research adaptation')} to name the condition, ${linkedCompetency('le-047', 'readiness')} to check learner performance, and ${linkedCompetency('le-017', 'evaluation')} to decide whether to keep or revise the design.</p></details>
       </div>`;
   }
   const renderers = [opening, systems, meaning, matrix, together, maps];
@@ -241,6 +258,7 @@ export function bootWalkthrough(doc, win, data) {
   function showRoute(focus) {
     const [page, domain] = win.location.hash.slice(1).split('/');
     state.index = Math.max(0, chapters.findIndex(([id]) => id === page));
+    if (page === 'maps') state.map = data.maps.some(map => map.id === domain) ? domain : data.maps[0].id;
     if (page === 'meaning' && domains.has(domain)) {
       state.domain = domain;
       state.competency = 0;
@@ -253,8 +271,9 @@ export function bootWalkthrough(doc, win, data) {
       const row = state.rows.find(item => item.id === domain);
       if (row) { selectRow(row); state.scan = false; }
     }
-    render(focus ? 'chapter-heading' : undefined);
-    if (focus) win.scrollTo(0, 0);
+    const pickingMap = focus && page === 'maps' && doc.activeElement?.id === 'map-choice';
+    render(pickingMap ? 'map-choice' : focus ? 'chapter-heading' : undefined);
+    if (focus && !pickingMap) win.scrollTo(0, 0);
   }
   function updateMatrixUrl() {
     const row = state.rows.filter(item => item.domain === state.domain)[state.competency];
@@ -325,6 +344,7 @@ export function bootWalkthrough(doc, win, data) {
   });
   chapter.addEventListener('change', event => {
     const {id, value} = event.target;
+    if (id === 'map-choice') win.location.hash = '#maps/' + value;
     if (id === 'matrix-domain' && chooseDomain(value)) { updateMatrixUrl(); render(id); }
     if (id === 'matrix-item') chooseCompetency(Number(value), id);
   });

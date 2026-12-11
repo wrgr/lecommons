@@ -20,3 +20,7 @@ Column F in the December workbook holds the team’s target criteria. Column H p
 Use **Competencies → Use a different table** to paste the four columns from a spreadsheet with its header row. The reader accepts tab-separated text and CSV. A pasted table is stored locally in that browser when browser storage is available. Use **Restore reference table** to return to the bundled reference.
 
 The public site builds this walkthrough and its sources from the same released Atlas data used by the matrix, wheel, and O*NET crosswalk. [Public Atlas source data](https://github.com/wrgr/lecommons/blob/main/site/public/competencies/downloads/framework.json)
+
+### Refresh the public walkthrough
+
+From the `lecommons/site` directory, run `node scripts/refresh-competency-atlas.mjs /path/to/atlas COMMIT_SHA` with the full commit ID of a built Atlas release. The refresh takes the walkthrough’s runtime, styles, layout, narrative and map data preparation from that commit. It rebuilds the public walkthrough and compares the result with the standalone Atlas. Run `npm run build` to check the complete site before publication. Edit shared walkthrough content in the Atlas repository. Maintain the public masthead, footer and provenance notes in LE Commons.

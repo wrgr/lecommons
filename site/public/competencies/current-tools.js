@@ -1,9 +1,9 @@
-import data from './data.js?v=9055187cacc5';
-import {byId, escape} from './model.js?v=9055187cacc5';
-import {linkToRow} from './matrix.js?v=9055187cacc5';
+import data from './data.js?v=8e2665435b36';
+import {byId, escape} from './model.js?v=8e2665435b36';
+import {linkToRow} from './matrix.js?v=8e2665435b36';
 
 const links = [
-  ['ccc.html','CCC walkthrough','Step through the domains, cycle, and competencies with a worked example.'],
+  ['/practice/competencies/','CCC walkthrough','Step through the domains, cycle, and competencies with a worked example.'],
   ['#cycle','Learning engineering cycle','Explore six technical steps and two continuing responsibilities.'],
   ['#coverage','Cycle coverage','Compare primary and additional placements by domain.'],
   ['#graph','Competency connections','Follow support, overlap, and scoped prerequisites.'],

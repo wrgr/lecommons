@@ -12,6 +12,7 @@ export function renderHome(data, escape) {
     </nav>
     <nav class="atlas-entry-tools" aria-label="Other Atlas tools">
       ${workbook ? `<a href="${escape(workbook)}" download>Download the competency workbook (.xlsx)</a>` : ''}
+      <a href="/practice/competencies/#maps">Guide to the Atlas maps</a>
       <a href="#performance/target">Review the team’s target criteria</a>
       <a href="#onet">O*NET crosswalk</a>
       <a href="flow.html">Flow view</a>

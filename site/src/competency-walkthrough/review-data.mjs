@@ -1,7 +1,7 @@
 // Assemble the reviewer evidence and counts from the same release as the matrix.
 import assert from 'node:assert/strict';
 
-export function prepareReview(atlas, flow, base) {
+export function prepareReview(atlas, flow, base, guide) {
   const references = new Map(atlas.references.map(item => [item.id, item]));
   const tasks = new Map(atlas.onetTasks.map(item => [item.id, item]));
   const competencies = atlas.competencies.map(row => {
@@ -21,7 +21,13 @@ export function prepareReview(atlas, flow, base) {
       return {criteria: item.criteria, fit: item.fit, task: {id: task.id, occupation: task.occupation,
         url: `https://www.onetonline.org/link/moreinfo/task/${task.id}?r=details&j=${task.code}`}};
     });
+    const cycleChoices = row.primary.kind === 'across'
+      ? atlas.stages.filter(step => row.stages.includes(step.id))
+      : [...atlas.stages, ...atlas.responsibilities].filter(place => place.id === row.primary.id);
+    assert.ok(cycleChoices.length, 'Missing cycle placement for ' + id);
     return {id, domain, subdomain, label, statement, sourceRow, performance, draftCriterion, criterionSource,
+      cycleChoices: cycleChoices.map(({id, label}) => ({id, label})),
+      scopedClaims: atlas.relationships.filter(edge => edge.a === id || edge.b === id).length,
       atlasSource: row.atlasSource, catalogProvenance: row.catalogProvenance, practiceExamples: row.practiceExamples,
       draftRoleNote, discussedCriterion, workbookSuggestions: row.workbookSuggestions ?? [],
       sources: {comparisons, task: performance[0]?.task, matrix: base + '#explore/' + id,
@@ -34,7 +40,23 @@ export function prepareReview(atlas, flow, base) {
   for (const edge of flow.edges) assert.ok(nodeIds.has(edge.from) && nodeIds.has(edge.to), 'A handoff points outside the matrix.');
   const flowEdges = flow.edges.map(({from, to, input, inferred, note}) => ({from, to, input, inferred, note}));
   const managementPath = [['le-098', 'le-100'], ['le-031', 'le-100'], ['le-100', 'le-087']];
-  return {competencies, flow: {
+  const readiness = atlas.competencies.find(row => row.id === 'le-047');
+  assert.equal(readiness.primary.kind, 'step');
+  assert.ok(atlas.stages.some(s => s.id === readiness.primary.id && s.label === 'Verify and Validate'));
+  assert.ok(atlas.competencies.find(row => row.id === 'le-100')?.responsibilities.includes('lead'));
+  const claims = atlas.relationships.filter(edge => edge.a === 'le-043' && edge.b === readiness.id);
+  for (const type of ['support', 'prerequisite']) assert.ok(claims.some(e => e.relation === type && e.scopeNote));
+  const fields = {domain: readiness.domain, step: readiness.primary.id, row: readiness.sourceRow,
+    task: readiness.performanceStatements[0]?.taskId, product: sample.input,
+    handoffs: flow.edges.length, relationships: atlas.relationships.length};
+  const resolve = text => text.replace(/\{(\w+)\}/gu, (_, key) => {
+    assert.ok(fields[key] !== undefined, 'Missing map guide field: ' + key);
+    return String(fields[key]);
+  });
+  assert.equal(new Set(guide.map(map => map.id)).size, guide.length, 'Each map needs a distinct bookmark.');
+  const maps = guide.map(map => ({...map, example: resolve(map.example),
+    links: map.links.map(([route, label]) => [resolve(route), resolve(label)])}));
+  return {competencies, maps, flow: {
     edges: flowEdges,
     outputs: Object.fromEntries(flow.nodes.map(node => [node.id, node.output])),
     externalInputs: flow.externalInputs,

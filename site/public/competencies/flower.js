@@ -1,7 +1,7 @@
-import {cycleSVG} from './cycle-view.js?v=9055187cacc5';
-import {renderPublicCycleExplorer as renderCycleExplorer} from './cycle-explorer.js?v=9055187cacc5';
-import {renderPerformanceStatements,renderCompetencyRequirements,relationshipLabel} from './performance-view.js?v=9055187cacc5';
-import data from './data.js?v=9055187cacc5';
+import {cycleSVG} from './cycle-view.js?v=8e2665435b36';
+import {renderPublicCycleExplorer as renderCycleExplorer} from './cycle-explorer.js?v=8e2665435b36';
+import {renderPerformanceStatements,renderCompetencyRequirements,relationshipLabel} from './performance-view.js?v=8e2665435b36';
+import data from './data.js?v=8e2665435b36';
 export const domainColors=['#517fa4','#438b94','#59936b','#9a719d','#bc8647','#5377ac','#a97666','#538d83'];
 const domainColor = Object.fromEntries(['d001','d002','d003','d004','d005','d006','d009'].map((id, i) => [id, domainColors[i]]));
 export const flowerLevels=['Domains','Subdomains','Competencies'];
@@ -174,7 +174,7 @@ export function renderFlower(domain,stage,escape,options={}){
  const references=domain?hierarchy.filter(d=>d.id===domain):hierarchy;
  if(options.mode==='cycle')return `<main class="flower-page cycle-page"><header class="section-intro"><h1>Learning Engineering Cycle</h1><p>Choose a step and a domain to see the competencies that apply. <a href="/practice/competencies/#systems">Open the guided walkthrough</a></p></header>${renderCycleExplorer(stage,options.responsibility,escape,options)}</main>`;
  return `<main class="flower-page">
- <div class="section-intro"><h1>Ring &amp; wedges</h1><p>Choose domains in the ring or the domain list to show their subdomains and competencies. <a href="ccc.html">Open the guided walkthrough</a></p></div>
+ <div class="section-intro"><h1>Ring &amp; wedges</h1><p>Choose domains in the ring or the domain list to show their subdomains and competencies. <a href="/practice/competencies/">Open the guided walkthrough</a></p></div>
  <div class="flower-visual">
  <section class="flower-map" aria-label="Ring overview"><div class="flower-map-toolbar"><h2>Ring overview</h2>
  <div class="flower-camera-controls" role="group" aria-label="Ring zoom">

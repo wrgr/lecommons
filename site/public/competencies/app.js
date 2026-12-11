@@ -1,18 +1,18 @@
-import data from './data.js?v=9055187cacc5';
-import bookmarkTargets from './bookmarks.js?v=9055187cacc5';
-import {inventory, byId, byReviewId, domainLabels, filterInventory, escape} from './model.js?v=9055187cacc5';
-import {renderHome} from './home-view.js?v=9055187cacc5';
-import {renderMatrix,renderInventory,renderInspector,linkToRow,coreCSV,coreTSV,option} from './matrix.js?v=9055187cacc5';
-import {renderPerformanceReview} from './performance-view.js?v=9055187cacc5';
-import {renderOntology} from './ontology-view.js?v=9055187cacc5';
-import {renderOnetView,mountOnetView} from './onet-view.js?v=9055187cacc5';
-import {renderTools,renderSources,renderNotes,renderCoverage} from './current-tools.js?v=9055187cacc5';
-import {renderFlower,flowerExportSVG,flowerExtent} from './flower.js?v=9055187cacc5';
-import {createFlowerCamera,mountFlowerCamera} from './flower-camera.js?v=9055187cacc5';
-import {cycleContext,cycleSVG,renderCycleWork} from './cycle-view.js?v=9055187cacc5';
-import {updatePublicCycleSelectors} from './cycle-explorer.js?v=9055187cacc5';
-import {renderCompetencyGraph} from './competency-graph.js?v=9055187cacc5';
-import {renderScenarios,renderPriorities,renderReferences,handlePracticeEvent,exportPracticeState} from './practice.js?v=9055187cacc5';
+import data from './data.js?v=8e2665435b36';
+import bookmarkTargets from './bookmarks.js?v=8e2665435b36';
+import {inventory, byId, byReviewId, domainLabels, filterInventory, escape} from './model.js?v=8e2665435b36';
+import {renderHome} from './home-view.js?v=8e2665435b36';
+import {renderMatrix,renderInventory,renderInspector,linkToRow,coreCSV,coreTSV,option} from './matrix.js?v=8e2665435b36';
+import {renderPerformanceReview} from './performance-view.js?v=8e2665435b36';
+import {renderOntology} from './ontology-view.js?v=8e2665435b36';
+import {renderOnetView,mountOnetView} from './onet-view.js?v=8e2665435b36';
+import {renderTools,renderSources,renderNotes,renderCoverage} from './current-tools.js?v=8e2665435b36';
+import {renderFlower,flowerExportSVG,flowerExtent} from './flower.js?v=8e2665435b36';
+import {createFlowerCamera,mountFlowerCamera} from './flower-camera.js?v=8e2665435b36';
+import {cycleContext,cycleSVG,renderCycleWork} from './cycle-view.js?v=8e2665435b36';
+import {updatePublicCycleSelectors} from './cycle-explorer.js?v=8e2665435b36';
+import {renderCompetencyGraph} from './competency-graph.js?v=8e2665435b36';
+import {renderScenarios,renderPriorities,renderReferences,handlePracticeEvent,exportPracticeState} from './practice.js?v=8e2665435b36';
 
 const app=document.querySelector('#app');
 const noteKey='le-atlas-matrix45-notes-v1';
@@ -87,9 +87,12 @@ function ringOptions(name){return {...prefs,...ring,stage:ring.step,responsibili
 function syncControls(name,detail) {
   const groups={core:'atlas',flower:'atlas',cycle:'atlas',references:'atlas',explore:'views',graph:'views',ontology:'views',onet:'views',performance:'views'};
   const group=groups[name]||(name==='home'?'home':'tools');
+  const mapGuides={flower:'wedges',cycle:'wheel',graph:'knowledge-graph',ontology:'ontology',coverage:'coverage',onet:'onet'};
+  const guide=mapGuides[name];
+  const guideLink=guide?`<a href="/practice/competencies/#maps/${guide}">Read this map</a>`:'';
   const tabs=group==='atlas'?[['core','Competencies'],['flower','Ring & wedges'],['cycle','Learning cycle'],['references','Specialist references']]:group==='views'?[['explore','Matrix'],['performance','Performance criteria'],['graph','Knowledge graph'],['ontology','Ontology'],['onet','O*NET']]:[['tools','All tools'],['coverage','Cycle coverage'],['scenarios','Scenarios'],['sources','Downloads'],['notes','Review notes']];
   document.querySelectorAll('[data-group]').forEach(el=>{if(el.dataset.group===group)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
-  document.querySelector('#context-nav').innerHTML=group==='home'?'':`<nav class="context-tabs" aria-label="Related views">${tabs.map(([url,label])=>`<a data-context-view="${url}" href="${url==='flower'?ringHash():url==='cycle'?'#cycle/'+(ring.role||ring.step||'0'):'#'+url}" ${name===url?'aria-current="page"':''}>${escape(label)}</a>`).join('')}</nav>`;
+  document.querySelector('#context-nav').innerHTML=group==='home'?'':`<nav class="context-tabs" aria-label="Related views">${tabs.map(([url,label])=>`<a data-context-view="${url}" href="${url==='flower'?ringHash():url==='cycle'?'#cycle/'+(ring.role||ring.step||'0'):'#'+url}" ${name===url?'aria-current="page"':''}>${escape(label)}</a>`).join('')}${guideLink}</nav>`;
   const strip=document.querySelector('.framework-strip');strip.hidden=['home','cycle','flower'].includes(name);
   strip.innerHTML=[[data.domains.length,'Domains'],[data.subdomains.length,'Subdomains'],[inventory.length,'Competencies']].map(([n,label])=>`<div><strong>${n}</strong><span>${label}</span></div>`).join('');
   const filters=document.querySelector('.filters');filters.hidden=!['core','explore','graph'].includes(name)||detail;

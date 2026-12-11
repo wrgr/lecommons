@@ -31,7 +31,7 @@ export function renderPublicCycleExplorer(stepId, roleId, escape, options = {}) 
       <section class="atlas-cycle-steps" aria-labelledby="atlas-steps-title">
         <h2 id="atlas-steps-title">Six technical steps</h2>
         <ol>${data.stages.map(item => `<li><button type="button" data-flower-stage="${item.id}" aria-pressed="${!role && item.id === step.id}"><span aria-hidden="true">${item.id + 1}</span>${escape(item.label)}</button></li>`).join('')}</ol>
-        <p>Evidence can take the team back to an earlier step. <a href="/practice/competencies/#maps">Trace an example through the maps</a>.</p>
+        <p>Evidence can take the team back to an earlier step.</p>
         <button type="button" class="text-button atlas-cycle-jump" id="cycle-jump">View selected work</button>
       </section>
     </div>

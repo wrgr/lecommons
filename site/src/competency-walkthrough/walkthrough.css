@@ -222,7 +222,19 @@ button:disabled { color: #657774; background: #e7eae4; border-color: #c5cec7; cu
 .review-evidence ul, .review-evidence ol { margin: .35rem 0; padding-inline-start: 1.45rem; }
 .review-evidence details, .review-index p { margin-top: .65rem; }
 .review-evidence summary, .review-index summary { cursor: pointer; font-weight: 650; }
-.map-guide { display: grid; gap: 1rem; max-width: 65ch; }
+.map-guide { display: grid; gap: 1rem; max-width: 78ch; }
+.map-picker { display: grid; gap: .3rem; max-width: 27rem; font-weight: 650; }
+.map-picker select { width: 100%; font: inherit; padding: .6rem; }
+.guide-example { display: flex; gap: 1rem; align-items: flex-start; }
+.wheel-preview { flex: 0 0 30%; }
+.wheel-preview img { width: 100%; height: auto; }
+.guide-links { display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin-block-start: .75rem; }
+.guide-note { border-top: 1px solid var(--line); padding-top: .65rem; }
+.guide-note summary { font-weight: 650; cursor: pointer; }
+@media (max-width: 590px) {
+  .guide-example { display: block; }
+  .wheel-preview { display: block; width: min(16rem, 100%); margin: .8rem auto 0; }
+}
 .map-guide section { padding-inline-start: 1rem; border-inline-start: 3px solid var(--teal); }
 .map-guide p { margin: .35rem 0; line-height: 1.5; }
 .source-provenance { white-space: pre-line; overflow-wrap: anywhere; }

@@ -7,19 +7,19 @@
       "example": "After feedback, trainees replay the conversation and try a different response."
     },
     "d005": {
-      "question": "How do people learn here, and what helps them use what they learn?",
+      "question": "What would show that someone has learned?",
       "contribution": "Use theory and existing research to explain learning in context and interpret what a learner’s performance shows.",
       "boundary": "A learning engineer weighs existing findings. Researchers contribute deeper methods expertise when the team needs a new study.",
       "example": "A later unfamiliar case reveals which judgments the trainee can make with the usual job aid."
     },
     "d001": {
-      "question": "What should people and machines each do, and who decides?",
+      "question": "What can the machine do, and who keeps decision authority?",
       "contribution": "Judge a system’s capabilities, divide work, and test whether people can spot errors and take over.",
       "boundary": "The learning engineer sets the conditions for human review with users. Technical specialists change the underlying system.",
       "example": "AI plays the customer, the trainee chooses a response, and a coach reviews disputed advice."
     },
     "d002": {
-      "question": "What should we measure, and what do the results tell us?",
+      "question": "What evidence would help us make this decision?",
       "contribution": "Agree on measures, check that records mean what the team thinks they mean, and interpret results with their limits.",
       "boundary": "The learning engineer defines the decision with analysts. Data specialists implement collection and check the analysis.",
       "example": "Distinguish a trainee’s first decision from a retry made after feedback."
@@ -120,5 +120,140 @@
       }
     ],
     "discussion": "If coached replies improve but trainees still struggle on unfamiliar calls, which decision would you reopen, and what evidence would change your mind?"
-  }
+  },
+  "maps": [
+    {
+      "id": "wheel",
+      "title": "Learning cycle wheel",
+      "question": "When does this work matter?",
+      "read": "Each wedge is a technical step. The two bands carry leadership and responsible practice through the whole cycle. Evidence can send the team back to an earlier step.",
+      "example": "Select Verify and Validate. Open “Judge readiness for use” to see why it belongs here. Then select the leadership band to find delivery management across the cycle.",
+      "links": [
+        [
+          "#cycle/{step}",
+          "Open Verify and Validate"
+        ],
+        [
+          "#cycle/lead",
+          "Find management on the leadership band"
+        ]
+      ]
+    },
+    {
+      "id": "wedges",
+      "title": "Domain rings and wedges",
+      "question": "Where does a competency belong?",
+      "read": "Read outward from the cycle through domain, subdomain and competency. Color identifies a domain. Open a wedge to focus or use the list below the diagram.",
+      "example": "Start in Systems Engineering with readiness selected. Turn on relationship lines to see which other competencies connect to it.",
+      "links": [
+        [
+          "#flower/{domain}/{step}/le-047",
+          "Find readiness in its domain"
+        ]
+      ]
+    },
+    {
+      "id": "flow",
+      "title": "Flow cards",
+      "question": "What goes in and what comes out?",
+      "read": "A card names the inputs, the work and its output. Follow a linked competency to see a selected next use.",
+      "example": "For readiness, the team checks the system against requirements and checks what trainees can do on an unfamiliar case.",
+      "links": [
+        [
+          "flow.html#row-{row}",
+          "Open the readiness flow card"
+        ]
+      ]
+    },
+    {
+      "id": "system-flow",
+      "title": "System flow",
+      "question": "Who uses the result next?",
+      "read": "An arrow names what the receiving competency uses. Dashed external inputs show where work starts. Highlight inferred handoffs to inspect the proposed uses.",
+      "example": "Readiness sends {product} to evaluation (LE-017). Evaluators use the results to recommend keeping, revising or discontinuing the design.",
+      "links": [
+        [
+          "system-flow.html#le-047",
+          "Trace readiness in System flow"
+        ],
+        [
+          "system-flow.html#graph",
+          "See all {handoffs} handoffs"
+        ],
+        [
+          "system-flow.html#stats",
+          "Check graph statistics"
+        ]
+      ]
+    },
+    {
+      "id": "ontology",
+      "title": "Ontology",
+      "question": "What does this relationship claim?",
+      "read": "Inspect the relationship type, direction, scope and review status. A prerequisite applies under the conditions recorded with the claim.",
+      "example": "Tracing requirements (LE-043) supports readiness (LE-047). A trace is a prerequisite specifically for verifying a named requirement in a specified configuration.",
+      "links": [
+        [
+          "#ontology/le-043/ScopedConnection",
+          "Inspect the scoped claims"
+        ]
+      ]
+    },
+    {
+      "id": "knowledge-graph",
+      "title": "Knowledge graph",
+      "question": "Which capabilities are related?",
+      "read": "Start with one competency. Filter by support, overlap or prerequisite, then inspect the scope of the relationship. The arrows here describe relationships between capabilities.",
+      "example": "Start with the requirements neighborhood and follow its link to readiness. Compare the two scoped claims in the ontology.",
+      "links": [
+        [
+          "#graph/le-043",
+          "Explore {relationships} competency relationships"
+        ],
+        [
+          "#ontology/le-043/ScopedConnection",
+          "Read the conditions"
+        ]
+      ]
+    },
+    {
+      "id": "coverage",
+      "title": "Cycle coverage",
+      "question": "Which domains contribute at this step?",
+      "read": "Each cell shows primary placements followed by all applicable placements. Select a cell to see the competencies and the rationale for placing them there.",
+      "example": "Inspect the Systems Engineering cell for Verify and Validate. A count describes the mapping. The competency and its rationale explain the work.",
+      "links": [
+        [
+          "#coverage/{domain}/{step}",
+          "Inspect readiness coverage"
+        ]
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence map",
+      "question": "What supports this competency?",
+      "read": "Search by competency or source. Expand an entry to inspect passage locations, evidence type and review status.",
+      "example": "Look up “Judge readiness for use” and inspect what each source contributes. Its relevance and review status qualify how it can be used.",
+      "links": [
+        [
+          "evidence.html#le-047",
+          "Open the readiness evidence entry"
+        ]
+      ]
+    },
+    {
+      "id": "onet",
+      "title": "O*NET task mappings",
+      "question": "Where did a performance criterion come from?",
+      "read": "Search for an occupation, task or competency. Each mapping shows the original task, how the Atlas adapted it and the resulting performance evidence.",
+      "example": "Open the occupational task mapped to readiness and compare the source task with what a learning engineer would demonstrate.",
+      "links": [
+        [
+          "#onet/{task}",
+          "Inspect the readiness task mapping"
+        ]
+      ]
+    }
+  ]
 }
