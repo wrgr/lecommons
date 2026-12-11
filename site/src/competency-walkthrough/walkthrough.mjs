@@ -1,12 +1,14 @@
 import {parseCompetencyTable} from './table-import.mjs';
 
+const paradoxTitle = 'Connections to LE Paradox, Wagner 2026';
 const chapters = [
   ['domains', 'The domains'],
   ['systems', 'The systems approach'],
   ['meaning', 'What each domain does'],
   ['competencies', 'The competencies'],
   ['together', 'Worked example'],
-  ['maps', 'Read the maps']
+  ['maps', 'Read the maps'],
+  ['wagner-2026', paradoxTitle]
 ];
 const defaultAccents = ['#427150','#4c6895','#4d7582','#326c76','#825f86','#896631','#497a6e'];
 const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -215,7 +217,7 @@ export function bootWalkthrough(doc, win, data) {
           const d = domains.get(id);
           return `<li style="--accent:${d.accent}">${escape(d.label)}</li>`;
         }).join('')}</ul></article>
-      ${bands(true)}<p class="discussion"><strong>For discussion</strong> · ${escape(example.discussion)}</p>`;
+      ${bands(true)}<p class="discussion"><strong>For discussion</strong> · ${escape(example.discussion)} <a href="#wagner-2026">Consider the next shift with fewer coaches</a></p>`;
   }
   function maps() {
     const map = data.maps.find(item => item.id === state.map) || data.maps[0];
@@ -228,12 +230,28 @@ export function bootWalkthrough(doc, win, data) {
           <div class="guide-links">${map.links.map(([route, label]) => atlasLink(route, label)).join('')}</div></div>${wheel}
         </section>
         ${data.flow.managementExample ? `<details class="guide-note"><summary>Managing the rollout</summary><p>${linkedCompetency('le-098', 'Agreed scope')} and ${linkedCompetency('le-031', 'owner commitments')} feed ${linkedCompetency('le-100', 'delivery management')}. The plan tells rollout owners what can be delivered and when. ${atlasLink('system-flow.html#le-100', 'Trace the management handoffs')}</p></details>` : ''}
-        <details class="guide-note"><summary>Does the evidence travel with the design?</summary>
-        <p>Ellen Wagner describes learning engineering as the work of keeping a claim about learning valid as it moves from research through design into use at scale. <a href="https://doi.org/10.68597/a.142978">Resolving the Learning Engineering Paradox (2026), table 3</a></p>
-        <p>In the rehearsal, coaches gave feedback after each attempt. If the next shift has fewer coaches, which part of the design changes? Use ${linkedCompetency('le-038', 'research adaptation')} to name the condition, ${linkedCompetency('le-047', 'readiness')} to check learner performance, and ${linkedCompetency('le-017', 'evaluation')} to decide whether to keep or revise the design.</p></details>
+        <p class="discussion"><strong>A handoff can succeed while the learning claim fails.</strong> <a href="#wagner-2026">${paradoxTitle}</a></p>
       </div>`;
   }
-  const renderers = [opening, systems, meaning, matrix, together, maps];
+  function paradox() {
+    return `<article class="paradox-chapter">
+      ${intro(paradoxTitle, 'Wagner asks whether a finding about learning still holds as it moves from research into design and then into use at scale.')}
+      <p class="source-line"><a href="https://doi.org/10.68597/a.142978">Ellen Wagner, <cite>Resolving the Learning Engineering Paradox</cite>, table 3</a></p>
+      <section class="paradox-pilot" aria-labelledby="paradox-takeaway">
+        <h2 id="paradox-takeaway">A handoff can succeed while the learning claim fails.</h2>
+        <p>A team can deliver the design as specified and still lose the conditions that made it effective.</p>
+        <p>In the walkthrough pilot, trainees improved with coaching. <strong>What evidence would justify expecting the same result on a shift with fewer coaches?</strong></p>
+      </section>
+      <dl class="paradox-questions">
+        <dt>${linkedCompetency('le-017', 'Evaluation')}</dt>
+        <dd>Can the evaluator say which learners benefited, under what conditions, and what outcome needs to be checked again after rollout?</dd>
+        <dt>${linkedCompetency('le-100', 'Management')}</dt>
+        <dd>Has someone been given the time and authority to run that check and act on the result?</dd>
+        <dt>${atlasLink('#ontology/le-038/ScopedConnection', 'Ontology (LE-038 → LE-014)')}</dt>
+        <dd>For the claim that research adaptation supports design, can reviewers name the finding, the learner group, and the condition that makes the finding applicable?</dd>
+      </dl></article>`;
+  }
+  const renderers = [opening, systems, meaning, matrix, together, maps, paradox];
 
   function render(focusId) {
     chapter.innerHTML = renderers[state.index]();

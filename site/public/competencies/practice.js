@@ -1,5 +1,5 @@
-import data from './data.js?v=8e2665435b36';
-import {renderPerformanceStatements} from './performance-view.js?v=8e2665435b36';
+import data from './data.js?v=f5ec3a5c14b3';
+import {renderPerformanceStatements} from './performance-view.js?v=f5ec3a5c14b3';
 import walkthroughs from './downloads/scenario-walkthroughs.json' with { type: 'json' };
 
 const competencies = new Map(data.competencies.map(row => [row.id, row]));
