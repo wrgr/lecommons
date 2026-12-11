@@ -1,3 +1,5 @@
+import {mountGraph} from './system-flow-graph.js?v=892e92782eae';
+
 const element = (tag, text, className) => {
   const node = document.createElement(tag);
   if (text) node.textContent = text;
@@ -14,6 +16,26 @@ function mount({domains, stages, responsibilities, nodes, edges}) {
   const trace = document.querySelector('#trace');
   const traceCount = document.querySelector('#trace-count');
   const buttons = new Map();
+  const graphView = document.querySelector('#graph-view');
+  const traceView = document.querySelector('#trace-view');
+  const showTrace = document.querySelector('#show-trace');
+  const showGraph = document.querySelector('#show-graph');
+  const domainFilter = document.querySelector('#domain-filter');
+  let graph;
+
+  function switchView(all) {
+    graphView.hidden = !all;
+    traceView.hidden = all;
+    domainFilter.hidden = all;
+    showTrace.setAttribute('aria-pressed', String(!all));
+    showGraph.setAttribute('aria-pressed', String(all));
+    if (all) {
+      graph ??= mountGraph({stages, responsibilities, nodes, edges, domainLabels, onSelect: select});
+      graph.show();
+    }
+  }
+  showTrace.addEventListener('click', () => switchView(false));
+  showGraph.addEventListener('click', () => switchView(true));
 
   for (const entry of domains) {
     domain.add(new Option(entry.label, entry.id));
@@ -93,6 +115,7 @@ function mount({domains, stages, responsibilities, nodes, edges}) {
   function select(id) {
     if (!byId.has(id)) return;
     competency.value = id;
+    if (!graphView.hidden) graph?.highlight(id);
     const current = byId.get(id);
     const incoming = edges.filter(edge => edge.to === id);
     const outgoing = edges.filter(edge => edge.from === id);

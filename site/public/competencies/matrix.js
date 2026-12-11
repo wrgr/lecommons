@@ -1,6 +1,6 @@
-import data from './data.js?v=399f6a362739';
-import {escape, byId, relationLabel, relatedTo, placementLabel} from './model.js?v=399f6a362739';
-import {renderPerformanceStatements,renderCompetencyRequirements} from './performance-view.js?v=399f6a362739';
+import data from './data.js?v=892e92782eae';
+import {escape, byId, relationLabel, relatedTo, placementLabel} from './model.js?v=892e92782eae';
+import {renderPerformanceStatements,renderCompetencyRequirements} from './performance-view.js?v=892e92782eae';
 
 const headings = ['Domain','Subdomain','Competency title','Competency statement'];
 export const coreRows = rows => [headings, ...rows.map(row => [row.domainLabel, row.subdomain, row.label, row.statement])];

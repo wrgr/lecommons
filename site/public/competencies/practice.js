@@ -1,4 +1,4 @@
-import data from './data.js?v=399f6a362739';
+import data from './data.js?v=892e92782eae';
 import walkthroughs from './downloads/scenario-walkthroughs.json' with { type: 'json' };
 
 const competencies = new Map(data.competencies.map(row => [row.id, row]));

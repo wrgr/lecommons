@@ -106,3 +106,36 @@ select {
   .trace-column[data-role="current"] { grid-row: 1; }
   .trace-column[data-role="incoming"] .card::after, .trace-column[data-role="outgoing"] .card::before { content: none; }
 }
+
+.view-toggle, .graph-controls { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; }
+.view-toggle { margin-bottom: .85rem; }
+.view-toggle button, .graph-controls button {
+  padding: .4rem .7rem;
+  border: 1px solid #91a7a3;
+  border-radius: .4rem;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.view-toggle button[aria-pressed="true"] { background: #155d55; color: white; border-color: #155d55; }
+.graph-controls { margin: .8rem 0 .4rem; }
+.graph-controls button:disabled { opacity: .55; cursor: default; }
+#zoom-level { min-width: 3rem; text-align: center; }
+#graph-selection { min-height: 1.5em; margin-bottom: .35rem; color: #425a60; }
+#graph-scroll { overflow: auto; max-height: 76vh; border: 1px solid #a9beb8; border-radius: .55rem; background: white; }
+#graph-layout { position: relative; isolation: isolate; width: 1450px; padding: 16px; }
+#graph-edges { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+#graph-stages, #graph-continuing { display: grid; gap: 26px; }
+#graph-stages { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+#graph-continuing { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 26px; }
+.graph-lane { display: grid; align-content: start; gap: 10px; min-width: 0; }
+.graph-lane h3 { min-height: 2.5em; color: #355057; font-size: .9rem; background: white; }
+.graph-lane .node {
+  background: color-mix(in srgb, var(--domain) 13%, white);
+  min-width: 0;
+  padding: .4rem .55rem;
+  font-size: .86rem;
+}
+.graph-lane .node[aria-pressed="true"] { background: color-mix(in srgb, var(--domain) 29%, white); }
+.toolbar [hidden] { display: none; }

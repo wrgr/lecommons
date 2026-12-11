@@ -1,0 +1,130 @@
+export function mountGraph({stages, responsibilities, nodes, edges, domainLabels, onSelect}) {
+  const panel = document.querySelector('#graph-view');
+  const viewport = document.querySelector('#graph-scroll');
+  const layout = document.querySelector('#graph-layout');
+  const canvas = document.querySelector('#graph-edges');
+  const context = canvas.getContext('2d');
+  const clear = document.querySelector('#clear-highlight');
+  const status = document.querySelector('#graph-selection');
+  const buttons = new Map();
+  let active;
+  let zoom = 1;
+
+  function lane(id, label, kind, placement) {
+    const section = document.createElement('section');
+    section.className = 'graph-lane';
+    const heading = document.createElement('h3');
+    heading.textContent = label;
+    section.append(heading);
+    for (const node of nodes.filter(node => node.primary.kind === kind &&
+         (kind === 'across' || node.primary.id === placement))) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'node card';
+      button.dataset.domain = node.domain;
+      button.setAttribute('aria-pressed', 'false');
+      const title = document.createElement('span');
+      title.textContent = node.title;
+      const domain = document.createElement('small');
+      domain.textContent = domainLabels.get(node.domain);
+      button.append(title, domain);
+      button.addEventListener('click', () => onSelect(node.id));
+      section.append(button);
+      buttons.set(node.id, button);
+    }
+    document.querySelector(id).append(section);
+  }
+
+  for (const stage of stages) lane('#graph-stages', stage.label, 'step', stage.id);
+  for (const duty of responsibilities) lane('#graph-continuing', duty.label, 'responsibility', duty.id);
+  lane('#graph-continuing', 'Across the cycle', 'across');
+
+  function draw() {
+    if (panel.hidden || !context) return;
+    const width = layout.offsetWidth;
+    const height = layout.offsetHeight;
+    const density = window.devicePixelRatio || 1;
+    canvas.width = width * density;
+    canvas.height = height * density;
+    canvas.style.width = width + 'px';
+    canvas.style.height = height + 'px';
+    context.scale(density, density);
+    const frame = layout.getBoundingClientRect();
+    const positions = new Map([...buttons].map(([id, button]) => {
+      const rect = button.getBoundingClientRect();
+      return [id, {left: (rect.left - frame.left) / zoom, right: (rect.right - frame.left) / zoom,
+        y: (rect.top + rect.height / 2 - frame.top) / zoom}];
+    }));
+
+    function connect(edge, highlighted) {
+      const start = positions.get(edge.from);
+      const end = positions.get(edge.to);
+      const sameColumn = Math.abs(start.left - end.left) < 4;
+      const rightward = end.left > start.left || sameColumn;
+      const x1 = rightward ? start.right : start.left;
+      const x2 = sameColumn || !rightward ? end.right + 3 : end.left - 3;
+      const offset = Math.max(12, Math.min(85, Math.abs(x2 - x1) * .32));
+      const c1 = x1 + (rightward ? offset : -offset);
+      const c2 = x2 + (sameColumn || !rightward ? offset : -offset);
+      const color = edge.revisitsEarlierStep ? '#82538b' : '#35695e';
+
+      context.globalAlpha = highlighted ? .92 : active ? .12 : .52;
+      context.strokeStyle = context.fillStyle = color;
+      context.lineWidth = highlighted ? 2.25 : 1.25;
+      context.setLineDash(edge.revisitsEarlierStep ? [4, 4] : []);
+      context.beginPath();
+      context.moveTo(x1, start.y);
+      context.bezierCurveTo(c1, start.y, c2, end.y, x2, end.y);
+      context.stroke();
+
+      const arrow = sameColumn || !rightward ? 6 : -6;
+      context.beginPath();
+      context.moveTo(x2, end.y);
+      context.lineTo(x2 + arrow, end.y - 3);
+      context.lineTo(x2 + arrow, end.y + 3);
+      context.fill();
+    }
+
+    const highlighted = edge => edge.from === active || edge.to === active;
+    for (const edge of edges) if (!highlighted(edge)) connect(edge, false);
+    for (const edge of edges) if (highlighted(edge)) connect(edge, true);
+  }
+
+  function highlight(id) {
+    active = id;
+    const current = nodes.find(node => node.id === id);
+    for (const [key, button] of buttons) button.setAttribute('aria-pressed', String(key === id));
+    clear.disabled = !current;
+    if (current) {
+      const incoming = edges.filter(edge => edge.to === id).length;
+      const outgoing = edges.filter(edge => edge.from === id).length;
+      status.textContent = `${current.title} · ${incoming} incoming · ${outgoing} outgoing`;
+    } else {
+      status.textContent = 'Showing all handoffs';
+    }
+    draw();
+  }
+
+  function setZoom(level) {
+    zoom = Math.max(.2, Math.min(1.4, level));
+    layout.style.zoom = zoom;
+    document.querySelector('#zoom-level').textContent = Math.round(zoom * 100) + '%';
+    draw();
+  }
+  function fit() {
+    setZoom(Math.min(1, viewport.clientWidth / layout.offsetWidth));
+    viewport.scrollTo(0, 0);
+  }
+  document.querySelector('#zoom-out').addEventListener('click', () => setZoom(zoom - .15));
+  document.querySelector('#zoom-in').addEventListener('click', () => setZoom(zoom + .15));
+  document.querySelector('#fit-graph').addEventListener('click', fit);
+  clear.addEventListener('click', () => {
+    highlight();
+    document.querySelector('#fit-graph').focus();
+  });
+  new ResizeObserver(draw).observe(layout);
+  return {highlight, show() {
+    if (!layout.style.zoom) fit();
+    highlight(active);
+  }};
+}

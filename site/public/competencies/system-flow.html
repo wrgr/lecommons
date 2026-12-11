@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Trace how learning engineering competency outputs feed inputs across the learning engineering cycle.">
   <title>System flow · Learning Engineering Atlas</title>
-  <link rel="stylesheet" href="system-flow.css">
-  <script type="module" src="system-flow.js"></script>
+  <link rel="stylesheet" href="system-flow.css?v=graph">
+  <script type="module" src="system-flow.js?v=graph"></script>
 </head>
 <body>
 <main>
@@ -22,13 +22,18 @@
   <p id="status" role="status">Loading system flow…</p>
   <noscript><p>Enable JavaScript to explore this view or open the <a href="downloads/system-flow.json">system flow data</a>.</p></noscript>
   <section id="explorer" hidden>
+    <div class="view-toggle" role="group" aria-label="System flow display">
+      <button type="button" id="show-trace" aria-controls="trace-view" aria-pressed="true">Trace one competency</button>
+      <button type="button" id="show-graph" aria-controls="graph-view" aria-pressed="false">All connections</button>
+    </div>
     <div class="toolbar">
       <label for="competency">Competency <select id="competency"></select></label>
-      <label for="domain">Filter cycle by domain <select id="domain"><option value="">All domains</option></select></label>
+      <label for="domain" id="domain-filter">Filter cycle by domain <select id="domain"><option value="">All domains</option></select></label>
       <a href="downloads/system-flow.json" download>Download handoffs</a>
     </div>
     <ul id="legend" class="legend" aria-label="Domain colors"></ul>
 
+    <div id="trace-view">
     <section class="trace" aria-labelledby="trace-title">
       <div class="section-heading">
         <h2 id="trace-title">Trace a handoff</h2>
@@ -45,6 +50,27 @@
       <p class="note">Competencies appear where they primarily contribute. Earlier-step handoffs show where evidence can reopen a decision.</p>
       <div id="cycle" class="cycle" tabindex="0" aria-label="Six steps of the learning engineering cycle"></div>
       <div id="continuing" class="continuing"></div>
+    </section>
+    </div>
+
+    <section id="graph-view" aria-labelledby="graph-title" hidden>
+      <div class="section-heading"><h2 id="graph-title">All connections</h2></div>
+      <p class="note">Arrows go from outputs to inputs. Dashed arrows revisit an earlier step. Select a competency to highlight its handoffs.</p>
+      <div class="graph-controls">
+        <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+        <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" id="fit-graph">Fit graph</button>
+        <span id="zoom-level" aria-live="polite"></span>
+        <button type="button" id="clear-highlight" disabled>Clear highlight</button>
+      </div>
+      <p id="graph-selection" role="status"></p>
+      <div id="graph-scroll" tabindex="0" aria-label="Scrollable graph of all competency handoffs">
+        <div id="graph-layout">
+          <canvas id="graph-edges" aria-hidden="true"></canvas>
+          <div id="graph-stages"></div>
+          <div id="graph-continuing"></div>
+        </div>
+      </div>
     </section>
   </section>
 </main>
