@@ -717,7 +717,7 @@
         "Testable requirements and traceability matrix",
         "learning solution design specification"
       ],
-      "output": "System development plan and delivery record"
+      "output": "System development plan and delivery record · System integration map (system architecture and interfaces)"
     },
     {
       "id": "le-086",
@@ -730,7 +730,7 @@
       },
       "inputs": [
         "Developed learning solution and content",
-        "system architecture and interfaces"
+        "System integration map (system architecture and interfaces)"
       ],
       "output": "Integrated learning system and integration test results"
     },
@@ -1330,7 +1330,7 @@
     {
       "from": "le-099",
       "to": "le-086",
-      "input": "System development plan and delivery record",
+      "input": "System integration map (system architecture and interfaces)",
       "direct": true,
       "revisitsEarlierStep": false
     },

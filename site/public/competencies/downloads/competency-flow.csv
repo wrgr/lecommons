@@ -82,9 +82,9 @@ stakeholder priorities",Target learner capability and performance standard,"11, 
 le-043,41,Systems Engineering,System Framing and Requirements,Define and trace system requirements,Translate learner and stakeholder needs into testable requirements linked to design decisions and acceptance criteria.,"Target learner capability and performance standard
 system interaction map and change impacts",Testable requirements and traceability matrix,"18, 42, 44"
 le-099,42,Systems Engineering,System Implementation,Coordinate system development,Coordinate with design and development team to create the learning solution.,"Testable requirements and traceability matrix
-learning solution design specification",System development plan and delivery record,
+learning solution design specification",System development plan and delivery record · System integration map (system architecture and interfaces),"43, 44"
 le-086,43,Systems Engineering,System Implementation,Coordinate system integration,Integrate learning solution with overall system architecture.,"Developed learning solution and content
-system architecture and interfaces",Integrated learning system and integration test results,44
+System integration map (system architecture and interfaces)",Integrated learning system and integration test results,44
 le-047,44,Systems Engineering,Readiness and Operation,Judge readiness for use,Verify and validate requirements through testing and analysis.,"Integrated learning system and integration test results
 acceptance criteria",Readiness decision and verification record,45
 le-087,45,Systems Engineering,Readiness and Operation,Coordinate system implementation,Coordinate the initial use of the learning system and manage iterative improvement.,"Readiness decision and verification record
