@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "domains": 7,
+    "subdomains": 19,
+    "competencies": 43,
+    "performanceStatements": 39,
+    "cycleSteps": 6,
+    "continuingResponsibilities": 2,
+    "cycleMappings": 113,
+    "scopedConnections": 57,
+    "specialistRoles": 17,
+    "frameworkReferences": 18,
+    "onetTasks": 39,
+    "onetOccupations": 19,
+    "draftCriteria": 4,
+    "teamDiscussedCriteria": 1,
+    "draftRoleNotes": 4,
+    "historicalSuggestions": 122,
+    "atlasSources": 43,
+    "competencyProvenanceRecords": 43,
+    "practiceExampleRecords": 43,
+    "specialistReferenceLinks": 32,
+    "performanceStepMappings": 76,
+    "performanceResponsibilityMappings": 20
+  },
+  "triples": 4368,
+  "shaclConforms": true,
+  "isomorphicSerializations": true,
+  "allLocalReferencesResolve": true,
+  "connectionsMatchScopedAssertions": true,
+  "connectionsByType": {
+    "overlap": 1,
+    "prerequisite": 1,
+    "support": 55
+  },
+  "validationScope": "Syntax, structure, graph parity, placement integrity and annotated relationship direction."
+}

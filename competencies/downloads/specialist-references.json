@@ -1,0 +1,770 @@
+{
+  "references": [
+    {
+      "Reference ID": "ibstpi-id",
+      "Title": "Instructional Design Competencies",
+      "Issuer": "International Board of Standards for Training, Performance, and Instruction (IBSTPI)",
+      "Type": "Competency framework",
+      "Edition": "2012 competency set; associated book 2013",
+      "Relevance": "Compare needs analysis, instructional design and development, implementation support, evaluation, and interdisciplinary work with a fuller instructional-design profile.",
+      "Reference link": "https://ibstpi.org/competency-sets-services/"
+    },
+    {
+      "Reference ID": "aea-evaluator",
+      "Title": "AEA Evaluator Competencies",
+      "Issuer": "American Evaluation Association",
+      "Type": "Competency framework",
+      "Edition": "2018",
+      "Relevance": "Consult evaluator expertise on the value and limits of evidence, interpretation, reporting, and equitable evaluation.",
+      "Reference link": "https://www.eval.org/Portals/0/Docs/AEA%20Evaluator%20Competencies.pdf"
+    },
+    {
+      "Reference ID": "vitae-rdf",
+      "Title": "Researcher Development Framework (RDF)",
+      "Issuer": "Vitae / Careers Research and Advisory Centre (CRAC)",
+      "Type": "Competency framework",
+      "Edition": "June 2025",
+      "Relevance": "Locate research expertise for appraising evidence, handling claims responsibly, and sharing or updating professional knowledge.",
+      "Reference link": "https://www.vitae.ac.uk/vitae-researcher-development-framework/"
+    },
+    {
+      "Reference ID": "testing-standards",
+      "Title": "Standards for Educational and Psychological Testing",
+      "Issuer": "AERA, APA and NCME",
+      "Type": "Standards and guidance",
+      "Edition": "2014 edition listed on official open-access page",
+      "Relevance": "Consult technical guidance on interpreting learner performance, defining a construct and standard, and examining fairness.",
+      "Reference link": "https://www.testingstandards.net/open-access-files.html"
+    },
+    {
+      "Reference ID": "bera-ethics",
+      "Title": "Ethical Guidelines for Educational Research",
+      "Issuer": "British Educational Research Association (BERA)",
+      "Type": "Standards and guidance",
+      "Edition": "Fifth edition, 17 May 2024",
+      "Relevance": "Consult context-specific research ethics guidance when evidence comes from work involving participants or their information.",
+      "Reference link": "https://www.bera.ac.uk/publication/ethical-guidelines-for-educational-research-fifth-edition-2024-online"
+    },
+    {
+      "Reference ID": "iapp-cippus",
+      "Title": "CIPP/US Body of Knowledge and Exam Blueprint",
+      "Issuer": "International Association of Privacy Professionals (IAPP)",
+      "Type": "Curriculum and body of knowledge",
+      "Edition": "Version 2.6.1; effective 1 September 2025, as linked by issuer when checked",
+      "Relevance": "Identify questions for U.S. privacy specialists about purpose, disclosure, and permissible inputs. Other jurisdictions require relevant local expertise.",
+      "Reference link": "https://iapp.org/certify/cippus"
+    },
+    {
+      "Reference ID": "apa-top20",
+      "Title": "Top 20 Principles from Psychology for PreK–12 Teaching and Learning",
+      "Issuer": "American Psychological Association, Coalition for Psychology in Schools and Education",
+      "Type": "Knowledge foundation",
+      "Edition": "2015 report; resource page updated June 2025",
+      "Relevance": "Compare school-education examples of psychological principles and explanations of learner performance within the source's PreK–12 scope.",
+      "Reference link": "https://www.apa.org/ed/schools/teaching-learning/top-twenty"
+    },
+    {
+      "Reference ID": "nas-hpl2",
+      "Title": "How People Learn II: Learners, Contexts, and Cultures",
+      "Issuer": "National Academies of Sciences, Engineering, and Medicine",
+      "Type": "Knowledge foundation",
+      "Edition": "2018 consensus study report",
+      "Relevance": "Consult the research synthesis on how individual, social, and cultural conditions shape learning and the interpretation of evidence.",
+      "Reference link": "https://www.nationalacademies.org/read/24783"
+    },
+    {
+      "Reference ID": "wai-curricula",
+      "Title": "Curricula on Web Accessibility: A Framework to Build Your Own Courses",
+      "Issuer": "W3C Web Accessibility Initiative, Education and Outreach Working Group",
+      "Type": "Curriculum and body of knowledge",
+      "Edition": "Resource page updated 31 August 2022",
+      "Relevance": "Locate accessibility expertise for web-based activities, working products, access barriers, and representative use.",
+      "Reference link": "https://www.w3.org/WAI/curricula/"
+    },
+    {
+      "Reference ID": "unesco-ai-teachers",
+      "Title": "AI competency framework for teachers",
+      "Issuer": "UNESCO",
+      "Type": "Competency framework",
+      "Edition": "2024 publication. Official landing page updated January 16, 2026.",
+      "Relevance": "Consult education-specific AI guidance when a teaching or learning workflow involves AI. Other machine types require their own evidence.",
+      "Reference link": "https://www.unesco.org/en/articles/ai-competency-framework-teachers"
+    },
+    {
+      "Reference ID": "acm-cs2023",
+      "Title": "Computer Science Curricula 2023",
+      "Issuer": "ACM, IEEE Computer Society and AAAI",
+      "Type": "Curriculum and body of knowledge",
+      "Edition": "January 2024 final report, titled CS2023",
+      "Relevance": "Locate technical expertise for understanding system behavior, data capture, security, component contracts, and integration testing.",
+      "Reference link": "https://csed.acm.org/"
+    },
+    {
+      "Reference ID": "acm-data-science-2021",
+      "Title": "Computing Competencies for Undergraduate Data Science Curricula",
+      "Issuer": "ACM Data Science Task Force",
+      "Type": "Curriculum and body of knowledge",
+      "Edition": "January 2021 final report",
+      "Relevance": "Locate specialist computing contributions to acquiring, protecting, integrating, and analyzing data.",
+      "Reference link": "https://dstf.acm.org/"
+    },
+    {
+      "Reference ID": "edison-cfds-release4",
+      "Title": "EDISON Data Science Competence Framework, CF-DS",
+      "Issuer": "EDISONcommunity",
+      "Type": "Competency framework",
+      "Edition": "EDSF Release 4. CF-DS filename identifies v11. Document publication date not verified.",
+      "Relevance": "Identify data-science specialist contributions and the division of responsibilities in a data project.",
+      "Reference link": "https://github.com/EDISONcommunity/EDSF"
+    },
+    {
+      "Reference ID": "sfia9",
+      "Title": "SFIA 9",
+      "Issuer": "SFIA Foundation",
+      "Type": "Competency framework",
+      "Edition": "October 2024. Official site identifies SFIA 9 as current.",
+      "Relevance": "Compare digital-role responsibilities for data, integration, service transitions, risk, and operational change.",
+      "Reference link": "https://sfia-online.org/en/sfia-9/sfia-9"
+    },
+    {
+      "Reference ID": "incose-competency-2",
+      "Title": "Systems Engineering Competency Framework,2nd Edition",
+      "Issuer": "INCOSE",
+      "Type": "Competency framework",
+      "Edition": "2nd edition. Official indexed store metadata reports April 2025 update.",
+      "Relevance": "Consult systems-engineering specialists about needs, capabilities, interfaces, verification, validation, and lifecycle ownership.",
+      "Reference link": "https://www.incose.org/resources-publications/publish-with-incose/competency-framework/"
+    },
+    {
+      "Reference ID": "nasa-hsi-2021",
+      "Title": "NASA Human Systems Integration Handbook",
+      "Issuer": "NASA",
+      "Type": "Standards and guidance",
+      "Edition": "NASA/SP-20210010952. NTRS publication date November 1, 2021.",
+      "Relevance": "Consult human–systems integration expertise on function allocation, handoffs, human oversight, lifecycle integration, and representative use.",
+      "Reference link": "https://ntrs.nasa.gov/citations/20210010952"
+    },
+    {
+      "Reference ID": "atd-capability-model",
+      "Title": "Talent Development Capability Model",
+      "Issuer": "Association for Talent Development",
+      "Type": "Competency framework",
+      "Edition": "Launched January 8, 2020. No later model-edition date verified.",
+      "Relevance": "Compare professional and organizational contributions to delivery support, adoption, alignment, and field learning.",
+      "Reference link": "https://www.td.org/capability-model"
+    },
+    {
+      "Reference ID": "pmi-talent-triangle",
+      "Title": "PMI Talent Triangle",
+      "Issuer": "Project Management Institute",
+      "Type": "Development model",
+      "Edition": "Current web model. No explicit edition or publication date stated on inspected page.",
+      "Relevance": "Consult a project-management perspective on coordination, decisions, organizational context, and adoption support.",
+      "Reference link": "https://www.pmi.org/certifications/certification-resources/maintain/talent-triangle"
+    }
+  ],
+  "competencyLinks": [
+    {
+      "Competency ID": "le-081",
+      "Matrix row": "R11",
+      "Competency title": "Judge what a system can do in context",
+      "Reference ID": "unesco-ai-teachers",
+      "Reference title": "AI competency framework for teachers"
+    },
+    {
+      "Competency ID": "le-081",
+      "Matrix row": "R11",
+      "Competency title": "Judge what a system can do in context",
+      "Reference ID": "acm-cs2023",
+      "Reference title": "Computer Science Curricula 2023"
+    },
+    {
+      "Competency ID": "le-081",
+      "Matrix row": "R11",
+      "Competency title": "Judge what a system can do in context",
+      "Reference ID": "nasa-hsi-2021",
+      "Reference title": "NASA Human Systems Integration Handbook"
+    },
+    {
+      "Competency ID": "le-002",
+      "Matrix row": "R12",
+      "Competency title": "Allocate work and decision authority",
+      "Reference ID": "unesco-ai-teachers",
+      "Reference title": "AI competency framework for teachers"
+    },
+    {
+      "Competency ID": "le-002",
+      "Matrix row": "R12",
+      "Competency title": "Allocate work and decision authority",
+      "Reference ID": "nasa-hsi-2021",
+      "Reference title": "NASA Human Systems Integration Handbook"
+    },
+    {
+      "Competency ID": "le-082",
+      "Matrix row": "R13",
+      "Competency title": "Design coordination",
+      "Reference ID": "nasa-hsi-2021",
+      "Reference title": "NASA Human Systems Integration Handbook"
+    },
+    {
+      "Competency ID": "le-005",
+      "Matrix row": "R16",
+      "Competency title": "Monitor human–machine performance",
+      "Reference ID": "unesco-ai-teachers",
+      "Reference title": "AI competency framework for teachers"
+    },
+    {
+      "Competency ID": "le-005",
+      "Matrix row": "R16",
+      "Competency title": "Monitor human–machine performance",
+      "Reference ID": "nasa-hsi-2021",
+      "Reference title": "NASA Human Systems Integration Handbook"
+    },
+    {
+      "Competency ID": "le-007",
+      "Matrix row": "R17",
+      "Competency title": "Identify data sources and plan instrumentation",
+      "Reference ID": "aea-evaluator",
+      "Reference title": "AEA Evaluator Competencies"
+    },
+    {
+      "Competency ID": "le-007",
+      "Matrix row": "R17",
+      "Competency title": "Identify data sources and plan instrumentation",
+      "Reference ID": "testing-standards",
+      "Reference title": "Standards for Educational and Psychological Testing"
+    },
+    {
+      "Competency ID": "le-007",
+      "Matrix row": "R17",
+      "Competency title": "Identify data sources and plan instrumentation",
+      "Reference ID": "acm-data-science-2021",
+      "Reference title": "Computing Competencies for Undergraduate Data Science Curricula"
+    },
+    {
+      "Competency ID": "le-007",
+      "Matrix row": "R17",
+      "Competency title": "Identify data sources and plan instrumentation",
+      "Reference ID": "edison-cfds-release4",
+      "Reference title": "EDISON Data Science Competence Framework, CF-DS"
+    },
+    {
+      "Competency ID": "le-068",
+      "Matrix row": "R19",
+      "Competency title": "Explain data collection and preparation",
+      "Reference ID": "acm-data-science-2021",
+      "Reference title": "Computing Competencies for Undergraduate Data Science Curricula"
+    },
+    {
+      "Competency ID": "le-068",
+      "Matrix row": "R19",
+      "Competency title": "Explain data collection and preparation",
+      "Reference ID": "edison-cfds-release4",
+      "Reference title": "EDISON Data Science Competence Framework, CF-DS"
+    },
+    {
+      "Competency ID": "le-068",
+      "Matrix row": "R19",
+      "Competency title": "Explain data collection and preparation",
+      "Reference ID": "sfia9",
+      "Reference title": "SFIA 9"
+    },
+    {
+      "Competency ID": "le-069",
+      "Matrix row": "R20",
+      "Competency title": "Interpret data findings",
+      "Reference ID": "aea-evaluator",
+      "Reference title": "AEA Evaluator Competencies"
+    },
+    {
+      "Competency ID": "le-069",
+      "Matrix row": "R20",
+      "Competency title": "Interpret data findings",
+      "Reference ID": "acm-data-science-2021",
+      "Reference title": "Computing Competencies for Undergraduate Data Science Curricula"
+    },
+    {
+      "Competency ID": "le-069",
+      "Matrix row": "R20",
+      "Competency title": "Interpret data findings",
+      "Reference ID": "edison-cfds-release4",
+      "Reference title": "EDISON Data Science Competence Framework, CF-DS"
+    },
+    {
+      "Competency ID": "le-051",
+      "Matrix row": "R01",
+      "Competency title": "Analyze learner and context",
+      "Reference ID": "ibstpi-id",
+      "Reference title": "Instructional Design Competencies"
+    },
+    {
+      "Competency ID": "le-014",
+      "Matrix row": "R03",
+      "Competency title": "Design learning solution",
+      "Reference ID": "ibstpi-id",
+      "Reference title": "Instructional Design Competencies"
+    },
+    {
+      "Competency ID": "le-014",
+      "Matrix row": "R03",
+      "Competency title": "Design learning solution",
+      "Reference ID": "testing-standards",
+      "Reference title": "Standards for Educational and Psychological Testing"
+    },
+    {
+      "Competency ID": "le-014",
+      "Matrix row": "R03",
+      "Competency title": "Design learning solution",
+      "Reference ID": "apa-top20",
+      "Reference title": "Top 20 Principles from Psychology for PreK–12 Teaching and Learning"
+    },
+    {
+      "Competency ID": "le-014",
+      "Matrix row": "R03",
+      "Competency title": "Design learning solution",
+      "Reference ID": "nas-hpl2",
+      "Reference title": "How People Learn II: Learners, Contexts, and Cultures"
+    },
+    {
+      "Competency ID": "le-014",
+      "Matrix row": "R03",
+      "Competency title": "Design learning solution",
+      "Reference ID": "wai-curricula",
+      "Reference title": "Curricula on Web Accessibility: A Framework to Build Your Own Courses"
+    },
+    {
+      "Competency ID": "le-076",
+      "Matrix row": "R04",
+      "Competency title": "Develop learning solution",
+      "Reference ID": "ibstpi-id",
+      "Reference title": "Instructional Design Competencies"
+    },
+    {
+      "Competency ID": "le-076",
+      "Matrix row": "R04",
+      "Competency title": "Develop learning solution",
+      "Reference ID": "wai-curricula",
+      "Reference title": "Curricula on Web Accessibility: A Framework to Build Your Own Courses"
+    },
+    {
+      "Competency ID": "le-077",
+      "Matrix row": "R05",
+      "Competency title": "Support learners during adoption",
+      "Reference ID": "ibstpi-id",
+      "Reference title": "Instructional Design Competencies"
+    },
+    {
+      "Competency ID": "le-077",
+      "Matrix row": "R05",
+      "Competency title": "Support learners during adoption",
+      "Reference ID": "atd-capability-model",
+      "Reference title": "Talent Development Capability Model"
+    },
+    {
+      "Competency ID": "le-017",
+      "Matrix row": "R06",
+      "Competency title": "Evaluate and translate findings",
+      "Reference ID": "ibstpi-id",
+      "Reference title": "Instructional Design Competencies"
+    },
+    {
+      "Competency ID": "le-017",
+      "Matrix row": "R06",
+      "Competency title": "Evaluate and translate findings",
+      "Reference ID": "aea-evaluator",
+      "Reference title": "AEA Evaluator Competencies"
+    },
+    {
+      "Competency ID": "le-018",
+      "Matrix row": "R21",
+      "Competency title": "Protect learner rights in data use",
+      "Reference ID": "bera-ethics",
+      "Reference title": "Ethical Guidelines for Educational Research"
+    },
+    {
+      "Competency ID": "le-018",
+      "Matrix row": "R21",
+      "Competency title": "Protect learner rights in data use",
+      "Reference ID": "iapp-cippus",
+      "Reference title": "CIPP/US Body of Knowledge and Exam Blueprint"
+    },
+    {
+      "Competency ID": "le-022",
+      "Matrix row": "R22",
+      "Competency title": "Address equity and representation in the learning solution",
+      "Reference ID": "aea-evaluator",
+      "Reference title": "AEA Evaluator Competencies"
+    },
+    {
+      "Competency ID": "le-022",
+      "Matrix row": "R22",
+      "Competency title": "Address equity and representation in the learning solution",
+      "Reference ID": "testing-standards",
+      "Reference title": "Standards for Educational and Psychological Testing"
+    },
+    {
+      "Competency ID": "le-022",
+      "Matrix row": "R22",
+      "Competency title": "Address equity and representation in the learning solution",
+      "Reference ID": "wai-curricula",
+      "Reference title": "Curricula on Web Accessibility: A Framework to Build Your Own Courses"
+    },
+    {
+      "Competency ID": "le-071",
+      "Matrix row": "R23",
+      "Competency title": "Justify consequential decisions on ethical grounds",
+      "Reference ID": "bera-ethics",
+      "Reference title": "Ethical Guidelines for Educational Research"
+    },
+    {
+      "Competency ID": "le-019",
+      "Matrix row": "R24",
+      "Competency title": "Safeguard confidential information",
+      "Reference ID": "bera-ethics",
+      "Reference title": "Ethical Guidelines for Educational Research"
+    },
+    {
+      "Competency ID": "le-019",
+      "Matrix row": "R24",
+      "Competency title": "Safeguard confidential information",
+      "Reference ID": "iapp-cippus",
+      "Reference title": "CIPP/US Body of Knowledge and Exam Blueprint"
+    },
+    {
+      "Competency ID": "le-019",
+      "Matrix row": "R24",
+      "Competency title": "Safeguard confidential information",
+      "Reference ID": "acm-cs2023",
+      "Reference title": "Computer Science Curricula 2023"
+    },
+    {
+      "Competency ID": "le-019",
+      "Matrix row": "R24",
+      "Competency title": "Safeguard confidential information",
+      "Reference ID": "acm-data-science-2021",
+      "Reference title": "Computing Competencies for Undergraduate Data Science Curricula"
+    },
+    {
+      "Competency ID": "le-006",
+      "Matrix row": "R25",
+      "Competency title": "Define conditions for responsible AI and other assistant use",
+      "Reference ID": "iapp-cippus",
+      "Reference title": "CIPP/US Body of Knowledge and Exam Blueprint"
+    },
+    {
+      "Competency ID": "le-006",
+      "Matrix row": "R25",
+      "Competency title": "Define conditions for responsible AI and other assistant use",
+      "Reference ID": "unesco-ai-teachers",
+      "Reference title": "AI competency framework for teachers"
+    },
+    {
+      "Competency ID": "le-025",
+      "Matrix row": "R27",
+      "Competency title": "Communicate sources and evidence honestly",
+      "Reference ID": "aea-evaluator",
+      "Reference title": "AEA Evaluator Competencies"
+    },
+    {
+      "Competency ID": "le-025",
+      "Matrix row": "R27",
+      "Competency title": "Communicate sources and evidence honestly",
+      "Reference ID": "vitae-rdf",
+      "Reference title": "Researcher Development Framework (RDF)"
+    },
+    {
+      "Competency ID": "le-025",
+      "Matrix row": "R27",
+      "Competency title": "Communicate sources and evidence honestly",
+      "Reference ID": "bera-ethics",
+      "Reference title": "Ethical Guidelines for Educational Research"
+    },
+    {
+      "Competency ID": "le-078",
+      "Matrix row": "R07",
+      "Competency title": "Explain core concepts and theories of learning",
+      "Reference ID": "apa-top20",
+      "Reference title": "Top 20 Principles from Psychology for PreK–12 Teaching and Learning"
+    },
+    {
+      "Competency ID": "le-078",
+      "Matrix row": "R07",
+      "Competency title": "Explain core concepts and theories of learning",
+      "Reference ID": "nas-hpl2",
+      "Reference title": "How People Learn II: Learners, Contexts, and Cultures"
+    },
+    {
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Competency title": "Explain learning processes in context",
+      "Reference ID": "apa-top20",
+      "Reference title": "Top 20 Principles from Psychology for PreK–12 Teaching and Learning"
+    },
+    {
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Competency title": "Explain learning processes in context",
+      "Reference ID": "nas-hpl2",
+      "Reference title": "How People Learn II: Learners, Contexts, and Cultures"
+    },
+    {
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Competency title": "Adapt research to practice",
+      "Reference ID": "aea-evaluator",
+      "Reference title": "AEA Evaluator Competencies"
+    },
+    {
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Competency title": "Adapt research to practice",
+      "Reference ID": "vitae-rdf",
+      "Reference title": "Researcher Development Framework (RDF)"
+    },
+    {
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Competency title": "Adapt research to practice",
+      "Reference ID": "nas-hpl2",
+      "Reference title": "How People Learn II: Learners, Contexts, and Cultures"
+    },
+    {
+      "Competency ID": "le-030",
+      "Matrix row": "R28",
+      "Competency title": "Communicate across disciplines and audiences",
+      "Reference ID": "aea-evaluator",
+      "Reference title": "AEA Evaluator Competencies"
+    },
+    {
+      "Competency ID": "le-030",
+      "Matrix row": "R28",
+      "Competency title": "Communicate across disciplines and audiences",
+      "Reference ID": "atd-capability-model",
+      "Reference title": "Talent Development Capability Model"
+    },
+    {
+      "Competency ID": "le-031",
+      "Matrix row": "R29",
+      "Competency title": "Coordinate and collaborate across disciplines",
+      "Reference ID": "ibstpi-id",
+      "Reference title": "Instructional Design Competencies"
+    },
+    {
+      "Competency ID": "le-031",
+      "Matrix row": "R29",
+      "Competency title": "Coordinate and collaborate across disciplines",
+      "Reference ID": "edison-cfds-release4",
+      "Reference title": "EDISON Data Science Competence Framework, CF-DS"
+    },
+    {
+      "Competency ID": "le-031",
+      "Matrix row": "R29",
+      "Competency title": "Coordinate and collaborate across disciplines",
+      "Reference ID": "sfia9",
+      "Reference title": "SFIA 9"
+    },
+    {
+      "Competency ID": "le-031",
+      "Matrix row": "R29",
+      "Competency title": "Coordinate and collaborate across disciplines",
+      "Reference ID": "incose-competency-2",
+      "Reference title": "Systems Engineering Competency Framework,2nd Edition"
+    },
+    {
+      "Competency ID": "le-031",
+      "Matrix row": "R29",
+      "Competency title": "Coordinate and collaborate across disciplines",
+      "Reference ID": "atd-capability-model",
+      "Reference title": "Talent Development Capability Model"
+    },
+    {
+      "Competency ID": "le-031",
+      "Matrix row": "R29",
+      "Competency title": "Coordinate and collaborate across disciplines",
+      "Reference ID": "pmi-talent-triangle",
+      "Reference title": "PMI Talent Triangle"
+    },
+    {
+      "Competency ID": "le-072",
+      "Matrix row": "R30",
+      "Competency title": "Apply critical thinking",
+      "Reference ID": "pmi-talent-triangle",
+      "Reference title": "PMI Talent Triangle"
+    },
+    {
+      "Competency ID": "le-034",
+      "Matrix row": "R32",
+      "Competency title": "Lead adoption of changes",
+      "Reference ID": "atd-capability-model",
+      "Reference title": "Talent Development Capability Model"
+    },
+    {
+      "Competency ID": "le-034",
+      "Matrix row": "R32",
+      "Competency title": "Lead adoption of changes",
+      "Reference ID": "pmi-talent-triangle",
+      "Reference title": "PMI Talent Triangle"
+    },
+    {
+      "Competency ID": "le-035",
+      "Matrix row": "R31",
+      "Competency title": "Align learning priorities with stakeholder goals",
+      "Reference ID": "atd-capability-model",
+      "Reference title": "Talent Development Capability Model"
+    },
+    {
+      "Competency ID": "le-035",
+      "Matrix row": "R31",
+      "Competency title": "Align learning priorities with stakeholder goals",
+      "Reference ID": "pmi-talent-triangle",
+      "Reference title": "PMI Talent Triangle"
+    },
+    {
+      "Competency ID": "le-037",
+      "Matrix row": "R33",
+      "Competency title": "Keep professional practice current",
+      "Reference ID": "vitae-rdf",
+      "Reference title": "Researcher Development Framework (RDF)"
+    },
+    {
+      "Competency ID": "le-037",
+      "Matrix row": "R33",
+      "Competency title": "Keep professional practice current",
+      "Reference ID": "unesco-ai-teachers",
+      "Reference title": "AI competency framework for teachers"
+    },
+    {
+      "Competency ID": "le-037",
+      "Matrix row": "R33",
+      "Competency title": "Keep professional practice current",
+      "Reference ID": "atd-capability-model",
+      "Reference title": "Talent Development Capability Model"
+    },
+    {
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
+      "Competency title": "Apply systems thinking",
+      "Reference ID": "acm-cs2023",
+      "Reference title": "Computer Science Curricula 2023"
+    },
+    {
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
+      "Competency title": "Apply systems thinking",
+      "Reference ID": "incose-competency-2",
+      "Reference title": "Systems Engineering Competency Framework,2nd Edition"
+    },
+    {
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
+      "Competency title": "Apply systems thinking",
+      "Reference ID": "nasa-hsi-2021",
+      "Reference title": "NASA Human Systems Integration Handbook"
+    },
+    {
+      "Competency ID": "le-085",
+      "Matrix row": "R44",
+      "Competency title": "Define the target learner capability",
+      "Reference ID": "testing-standards",
+      "Reference title": "Standards for Educational and Psychological Testing"
+    },
+    {
+      "Competency ID": "le-085",
+      "Matrix row": "R44",
+      "Competency title": "Define the target learner capability",
+      "Reference ID": "incose-competency-2",
+      "Reference title": "Systems Engineering Competency Framework,2nd Edition"
+    },
+    {
+      "Competency ID": "le-043",
+      "Matrix row": "R37",
+      "Competency title": "Define and trace system requirements",
+      "Reference ID": "incose-competency-2",
+      "Reference title": "Systems Engineering Competency Framework,2nd Edition"
+    },
+    {
+      "Competency ID": "le-086",
+      "Matrix row": "R45",
+      "Competency title": "Coordinate system integration",
+      "Reference ID": "acm-cs2023",
+      "Reference title": "Computer Science Curricula 2023"
+    },
+    {
+      "Competency ID": "le-086",
+      "Matrix row": "R45",
+      "Competency title": "Coordinate system integration",
+      "Reference ID": "sfia9",
+      "Reference title": "SFIA 9"
+    },
+    {
+      "Competency ID": "le-086",
+      "Matrix row": "R45",
+      "Competency title": "Coordinate system integration",
+      "Reference ID": "incose-competency-2",
+      "Reference title": "Systems Engineering Competency Framework,2nd Edition"
+    },
+    {
+      "Competency ID": "le-086",
+      "Matrix row": "R45",
+      "Competency title": "Coordinate system integration",
+      "Reference ID": "nasa-hsi-2021",
+      "Reference title": "NASA Human Systems Integration Handbook"
+    },
+    {
+      "Competency ID": "le-047",
+      "Matrix row": "R40",
+      "Competency title": "Judge readiness for use",
+      "Reference ID": "wai-curricula",
+      "Reference title": "Curricula on Web Accessibility: A Framework to Build Your Own Courses"
+    },
+    {
+      "Competency ID": "le-047",
+      "Matrix row": "R40",
+      "Competency title": "Judge readiness for use",
+      "Reference ID": "incose-competency-2",
+      "Reference title": "Systems Engineering Competency Framework,2nd Edition"
+    },
+    {
+      "Competency ID": "le-047",
+      "Matrix row": "R40",
+      "Competency title": "Judge readiness for use",
+      "Reference ID": "nasa-hsi-2021",
+      "Reference title": "NASA Human Systems Integration Handbook"
+    },
+    {
+      "Competency ID": "le-047",
+      "Matrix row": "R40",
+      "Competency title": "Judge readiness for use",
+      "Reference ID": "acm-cs2023",
+      "Reference title": "Computer Science Curricula 2023"
+    },
+    {
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
+      "Reference ID": "sfia9",
+      "Reference title": "SFIA 9"
+    },
+    {
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
+      "Reference ID": "incose-competency-2",
+      "Reference title": "Systems Engineering Competency Framework,2nd Edition"
+    },
+    {
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Manage learning-system risks",
+      "Reference ID": "sfia9",
+      "Reference title": "SFIA 9"
+    },
+    {
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Manage learning-system risks",
+      "Reference ID": "incose-competency-2",
+      "Reference title": "Systems Engineering Competency Framework,2nd Edition"
+    }
+  ]
+}
