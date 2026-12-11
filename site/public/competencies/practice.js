@@ -1,4 +1,5 @@
-import data from './data.js?v=877cedd4d746';
+import data from './data.js?v=d41752bcde76';
+import {renderPerformanceStatements} from './performance-view.js?v=d41752bcde76';
 import walkthroughs from './downloads/scenario-walkthroughs.json' with { type: 'json' };
 
 const competencies = new Map(data.competencies.map(row => [row.id, row]));
@@ -117,10 +118,8 @@ function cycleLinks(step, escape) {
 function usesCards(step, escape) {
   return step.uses.map(use => {
     const row = competencies.get(use.id);
-    const performance = row.performanceStatements[0];
     return `<article><small>${escape(row.domainLabel)}</small><h4><a href="${competencyLink(row)}">${escape(row.label)}</a></h4>
-      <p>${escape(use.contribution)}</p>${performance ? `<details><summary>Performance and evidence</summary><p>${escape(performance.statement)}</p>
-      <p><strong>Evidence</strong> ${escape(performance.evidence)}</p><p>${escape(performance.criteria[0])}</p></details>` : ''}</article>`;
+      <p>${escape(use.contribution)}</p><details><summary>Performance and evidence</summary>${renderPerformanceStatements(row,escape)}</details></article>`;
   }).join('');
 }
 

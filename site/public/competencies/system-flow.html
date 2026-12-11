@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Trace how learning engineering competency outputs feed inputs across the learning engineering cycle.">
   <title>System flow · Learning Engineering Atlas</title>
-  <link rel="stylesheet" href="system-flow.css?v=guided-tabs">
-  <script type="module" src="system-flow.js?v=dec11-matrix43"></script>
+  <link rel="stylesheet" href="system-flow.css?v=review-roles">
+  <script type="module" src="system-flow.js?v=review-roles"></script>
 </head>
 <body>
 <main>
@@ -29,25 +29,16 @@
     <section id="start-panel" role="tabpanel" aria-labelledby="start-tab" tabindex="0">
       <div class="intro-flow">
         <h2>Follow one piece of work</h2>
-        <p>Each arrow is a possible handoff. A team produces something another team can use, such as a plan, a decision, or a set of findings.</p>
+        <p>Read each arrow from the competency that produces a piece of work to the competency that uses it. Select a step below to trace its incoming evidence and outgoing handoffs.</p>
         <ol class="overview-path example-path" aria-label="From system development to readiness">
           <li><button type="button" class="card" data-trace="le-099" data-domain="d009"><strong>099 · Develop</strong><span>Produce the integration map</span></button></li>
           <li><button type="button" class="card" data-trace="le-086" data-domain="d009"><strong>086 · Integrate</strong><span>Use the map to connect and test the system</span></button></li>
           <li><button type="button" class="card" data-trace="le-047" data-domain="d009"><strong>047 · Check readiness</strong><span>Use the test results to help decide if it’s ready</span></button></li>
         </ol>
         <p class="note">The work can loop back. For example, evaluation findings can lead to another round of design. Some inputs, such as stakeholder goals, come from outside the graph.</p>
-        <button type="button" class="open-graph" id="open-graph">Explore the graph</button>
+        <button type="button" class="open-graph" id="open-graph">Explore the full graph</button> <a class="stats-shortcut" href="#stats">Graph statistics and hubs</a>
       </div>
-      <details class="flow-stats">
-        <summary>Graph statistics</summary>
-        <dl id="degree-summary"></dl>
-        <p class="note">Degree counts incoming and outgoing competency handoffs. External inputs sit outside that count. Handoffs for the new delivery management competency are pending review.</p>
-        <table>
-          <caption>Competencies with the most handoffs</caption>
-          <thead><tr><th scope="col">Competency</th><th scope="col">Incoming</th><th scope="col">Outgoing</th><th scope="col">Total</th></tr></thead>
-          <tbody id="degree-hubs"></tbody>
-        </table>
-      </details>
+
     </section>
     <section id="explore-panel" role="tabpanel" aria-labelledby="explore-tab" tabindex="0" hidden>
       <div class="view-toggle" role="group" aria-label="Explore mode">
@@ -56,8 +47,21 @@
       </div>
       <section id="graph-view" aria-label="Full graph">
         <div id="full-graph">
+          <h2>Handoffs across competencies</h2>
+          <p class="note">Review where work enters, where it ends, and which competencies still need a handoff. Select a group to highlight its numbered nodes and arrows.</p>
+          <div class="role-controls" id="role-controls" role="group" aria-label="Highlight graph roles"></div>
+          <div id="role-matches" aria-live="polite"></div>
+          <p id="degree-summary" class="degree-line"></p>
+          <details class="flow-stats" id="graph-stats">
+            <summary>Graph statistics and hubs <span id="leading-hub"></span></summary>
+            <p class="note">Degree counts incoming and outgoing arrows between competencies. An arrow in each direction counts twice. External inputs are shown separately. Hubs have the most handoffs.</p>
+            <table><caption>Highest total degree, including ties for sixth place</caption>
+              <thead><tr><th scope="col">Competency</th><th scope="col">In</th><th scope="col">Out</th><th scope="col">Total</th></tr></thead>
+              <tbody id="degree-hubs"></tbody>
+            </table>
+          </details>
           <ul id="legend" class="legend" aria-label="Domain colors"></ul>
-      <p class="note">Each color is a domain. Hover to see the competency name or click for details. Purple dashed arrows show feedback. Gray dashed arrows show external inputs.</p>
+      <p class="note">Color shows domain. Hover or focus for a name. Select a number for details. Gray dashed arrows bring in evidence from outside the graph. Purple dashed arrows revisit an earlier step.</p>
       <div class="graph-controls">
         <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
         <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
@@ -72,7 +76,9 @@
         <p id="graph-detail-domain"></p>
         <h2 id="graph-detail-title"></h2>
         <p id="graph-detail-statement"></p>
-        <h3>Inputs</h3>
+        <p id="graph-detail-degree" class="degree-line"></p>
+        <section id="graph-detail-external" hidden><h3>External inputs</h3><ul></ul></section>
+        <h3>Inputs used</h3>
         <ul id="graph-detail-inputs"></ul>
         <h3>Output</h3>
         <p id="graph-detail-output"></p>

@@ -13,7 +13,7 @@ The original comparison references show where the Atlas records relevant work in
 
 Open **Sources** on a statement in the walkthrough for its links. The index below covers the reference table. Pasted tables have their own provenance.
 
-The December workbook includes the competency statements and a sourced criterion for each. Column H labels draft criteria and role notes. The Atlas also exports the matrix, mapped performance statements and source tasks. [December competency workbook](https://lecommons.org/competencies/downloads/learning-engineering-competencies-dec-2026.xlsx) · [Public Atlas](https://lecommons.org/competencies/) · [Atlas framework export](https://lecommons.org/competencies/downloads/learning-engineering-framework.xlsx)
+Column F in the December workbook holds the team’s target criteria. Column H provides the Atlas criteria and labeled role notes, with sources in I. G preserves historical AI suggestions. J records each competency’s provenance, and K gives an illustrative application or paper. The Atlas also exports the matrix, mapped performance statements and source tasks. [December competency workbook](https://lecommons.org/competencies/downloads/learning-engineering-competencies-dec-2026.xlsx) · [Public Atlas](https://lecommons.org/competencies/) · [Atlas framework export](https://lecommons.org/competencies/downloads/learning-engineering-framework.xlsx)
 
 ## How to update the presentation
 

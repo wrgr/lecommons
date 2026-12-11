@@ -1,5 +1,5 @@
-import data from './data.js?v=877cedd4d746';
-import {renderPerformanceContent} from './performance-view.js?v=877cedd4d746';
+import data from './data.js?v=d41752bcde76';
+import {renderPerformanceContent, renderWorkbookNotes} from './performance-view.js?v=d41752bcde76';
 
 const point = (radius, angle) => [radius * Math.cos(angle * Math.PI / 180), radius * Math.sin(angle * Math.PI / 180)];
 function sector(inner, outer, start, end) {
@@ -74,6 +74,7 @@ function renderApplication(row, step, responsibility, escape) {
   return `<details class="cycle-work-item" data-preserve-open="cycle-${id}-${row.id}"><summary><span>${escape(row.label)}</span><small>${escape(placement.label)}</small></summary>
     <p>${escape(row.statement)}</p>${placement.note ? `<p><strong>Why it applies here</strong> · ${escape(placement.note)}</p>` : ''}
     ${performance.map(item => `<section><h4>Performance statement</h4>${renderPerformanceContent(item, escape)}</section>`).join('')}
+    <details><summary>Workbook criteria and review notes for this competency</summary>${renderWorkbookNotes(row, escape) || '<p>No additional workbook notes.</p>'}</details>
     <button class="text-button" id="cycle-detail-${row.id}" data-select="${row.id}">Open competency details</button></details>`;
 }
 

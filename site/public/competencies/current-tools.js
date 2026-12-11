@@ -1,6 +1,6 @@
-import data from './data.js?v=877cedd4d746';
-import {byId, escape} from './model.js?v=877cedd4d746';
-import {linkToRow} from './matrix.js?v=877cedd4d746';
+import data from './data.js?v=d41752bcde76';
+import {byId, escape} from './model.js?v=d41752bcde76';
+import {linkToRow} from './matrix.js?v=d41752bcde76';
 
 const links = [
   ['ccc.html','CCC walkthrough','Step through the domains, cycle, and competencies with a worked example.'],
@@ -10,6 +10,9 @@ const links = [
   ['#references','Specialist references','Find external expertise and the competencies it informs.'],
   ['#scenarios','Practice scenarios','Work through decisions using competencies and their evidence.'],
   ['#objectives','Priority explorer','Set your priorities for a particular project.'],
+  ['#performance','Performance criteria','Review team targets beside the Atlas criteria and sources.'],
+  ['system-flow.html','System flow','Trace incoming and outgoing work on the full graph.'],
+  ['flow.html','Flow','Look up the inputs and outputs of one competency.'],
   ['#ontology','Ontology','Inspect relationships, identifiers, and validation rules.'],
   ['#onet','O*NET task crosswalk','Find the occupational tasks behind the Atlas’s performance statements.'],
   ['#sources','Sources and downloads','Access the current framework, source tasks, and exports.'],
@@ -35,7 +38,7 @@ export function renderCoverage(domain, stage) {
     <details><summary>Foundations used throughout the cycle</summary><ul>${foundations.map(c=>`<li>${linkToRow(c)}</li>`).join('')}</ul></details></main>`;
 }
 export function renderSources() {
-  const files=[['learning-engineering-competencies-dec-2026.xlsx','December workbook with sourced performance criteria · Excel'],['core-competency-matrix.xlsx','Competency matrix · Excel'],['core-competency-matrix.tsv','Matrix · tab-separated text'],['core-competency-matrix.csv','Matrix · CSV'],['learning-engineering-framework.xlsx','Full framework · Excel'],['framework.json','Framework · JSON'],['performance-statements.csv','Performance statements and criteria · CSV'],['onet-tasks.csv','O*NET source tasks · CSV'],['cycle-realignment.xlsx','Cycle crosswalk · Excel'],['learning-engineering-ontology-kit.zip','Ontology kit · ZIP'],['ontology-visual-guide.pdf','Ontology visual guide · PDF']];
+  const files=[['learning-engineering-competencies-dec-2026.xlsx','December workbook with sourced performance criteria · Excel'],['core-competency-matrix.xlsx','Competency matrix · Excel'],['core-competency-matrix.tsv','Matrix · tab-separated text'],['core-competency-matrix.csv','Matrix · CSV'],['learning-engineering-framework.xlsx','Full framework · Excel'],['framework.json','Framework · JSON'],['performance-review.csv','All performance criteria and review notes · CSV'],['performance-statements.csv','O*NET-mapped performance statements · CSV'],['onet-tasks.csv','O*NET source tasks · CSV'],['cycle-realignment.xlsx','Cycle crosswalk · Excel'],['learning-engineering-ontology-kit.zip','Ontology kit · ZIP'],['ontology-visual-guide.pdf','Ontology visual guide · PDF']];
   return `<main class="sources-page"><div class="section-intro"><h1>Sources and downloads</h1></div><p><a href="#onet">Browse the O*NET task crosswalk</a></p><h2>Current framework</h2><ul>${files.map(([file,label])=>`<li><a href="downloads/${file}" download>${label}</a></li>`).join('')}</ul><h2>Sources</h2>${data.sources.map(s=>`<article><h3>${escape(s.title)}</h3><p>${escape(s.note)}</p>${s.url?`<a href="${escape(s.url)}">View source</a>`:''}</article>`).join('')}
   <h2>Domain documents</h2><ul>${data.domains.map(d=>`<li><a href="downloads/domain-${d.id}.html">${escape(d.label)}</a></li>`).join('')}</ul></main>`;
 }

@@ -1,6 +1,6 @@
 {
   "title": "Learning Engineering Atlas",
-  "version": "2026-12-11.matrix43.1",
+  "version": "2026-12-11.matrix43.2",
   "reviewDate": "2026-12-11",
   "date": "2026-12-11",
   "status": "43 competencies from the December 11 workbook. The Atlas distinguishes sourced performance criteria, draft criteria and draft role notes.",
@@ -43,7 +43,7 @@
       "id": "d006",
       "label": "Professional Skills",
       "short": "Professional Skills",
-      "description": "Communicate across roles, coordinate decisions and change, and contribute to the profession."
+      "description": "Communicate across roles, coordinate decisions and change, manage delivery of agreed work, and contribute to the profession."
     },
     {
       "id": "d009",
@@ -323,7 +323,15 @@
       ],
       "responsibilityPlacements": [],
       "sourceRow": 5,
-      "sourceSubdomainDescription": "Judging where, when and how much AI belongs in an educational activity or workflow, and how responsibilities are shared between people and AI."
+      "sourceSubdomainDescription": "Judging where, when and how much AI belongs in an educational activity or workflow, and how responsibilities are shared between people and AI.",
+      "workbookSuggestions": [
+        "Test the system on representative tasks and learners, documenting where it fails",
+        "Explain in plain language how the system produces outputs and how far they can be trusted",
+        "Recommend whether and how much to use the system, based on purpose, stakes, context and likely impact on learners"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-081\nO*NET 30.1 · Adapted mapping · Task 3475 · Computer Systems Analysts (15-1211.00)\nOccupational task · “Assess the usefulness of pre-developed application packages and adapt them to a user environment.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 5. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 12.\n\nSupporting comparison · LE-Info-0134 · AI competency framework for teachers · 1.1 Human agency, CG1.1.1.\nhttps://doi.org/10.54675/ZJTE2084",
+      "practiceExamples": "Adaptive Multi-Modal Deepfake Detection for Safer Learning Environments [LE-Info-0274]\nFindings or Insights · The study judged reliability by comparing performance in controlled and more realistic conditions and examined false positives and demographic gaps.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25422"
     },
     {
       "id": "le-002",
@@ -407,7 +415,15 @@
           "note": "Consequences for learners shape which decisions a person must retain."
         }
       ],
-      "sourceRow": 6
+      "sourceRow": 6,
+      "workbookSuggestions": [
+        "Identify the human capabilities the work depends on, keeping those tasks with people",
+        "Specify which tasks and decisions the system handles and where a person is in the loop",
+        "Name who is accountable for each hand-off and decision, including how errors are caught and corrected"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-002\nO*NET 30.1 · Adapted mapping · Task 16167 · Information Technology Project Managers (15-1299.09)\nOccupational task · “Assign duties, responsibilities, and spans of authority to project personnel.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 6. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 8–13, 15 (title D, statement E).\n\nSupporting comparison · LE-Info-1436 · NASA Human Systems Integration Handbook · §5.2.2.2 Function Allocation, pp. 45–46.\nhttps://ntrs.nasa.gov/citations/20210010952",
+      "practiceExamples": "Human-AI Delegation Simulator [LE-Info-1427]\nBefore you begin · Fictional analyst exercise practices decisions about machine agency and human authority. Learning and broader deployment effects remain hypotheses.\nMapped reference passage\nhttps://capabilitymatters.org/guides/human-ai-delegation-simulator/"
     },
     {
       "id": "le-082",
@@ -488,7 +504,15 @@
       ],
       "responsibilityPlacements": [],
       "sourceRow": 7,
-      "sourceSubdomainDescription": "Communicating clearly with AI tools and making sense of what they communicate back. It covers expressing intent and context, refining outputs through dialogue, interpreting what AI systems report about their reasoning and status, and building AI into everyday professional practice.\n\nCritically assessing AI outputs, insights and media before they shape learning materials, research findings, analyses or decisions. It covers verifying accuracy, appraising quality and pedagogical fit, questioning how AI reached its conclusions, and judging the provenance of content."
+      "sourceSubdomainDescription": "Communicating clearly with AI tools and making sense of what they communicate back. It covers expressing intent and context, refining outputs through dialogue, interpreting what AI systems report about their reasoning and status, and building AI into everyday professional practice.\n\nCritically assessing AI outputs, insights and media before they shape learning materials, research findings, analyses or decisions. It covers verifying accuracy, appraising quality and pedagogical fit, questioning how AI reached its conclusions, and judging the provenance of content.",
+      "workbookSuggestions": [
+        "Specify the shared information: purpose, context, constraints, success criteria and current conditions",
+        "Design how system confidence, reasoning and sources are presented so users can check them",
+        "Build override and escalation routes, rehearsing them with the team"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-082\nO*NET 30.1 · Adapted mapping · Task 16386 · Human Factors Engineers and Ergonomists (17-2112.01)\nOccupational task · “Establish system operating or training requirements to ensure optimized human-machine interfaces.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 7. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 14.\n\nSupporting comparison · LE-Info-1433 · Co-Designing a Real-Time Classroom Orchestration Tool to Support Teacher–AI Complementarity · p. 34, item 10, Allow me to override the technology.\nhttps://doi.org/10.18608/jla.2019.62.3",
+      "practiceExamples": "Co-Designing a Real-Time Classroom Orchestration Tool to Support Teacher–AI Complementarity [LE-Info-1433]\np. 34, item 10, Allow me to override the technology · Teachers asked for an on-demand override of the tutoring system. The passage documents a requirement for transferring control.\nMapped reference passage\nhttps://doi.org/10.18608/jla.2019.62.3"
     },
     {
       "id": "le-005",
@@ -566,7 +590,15 @@
         }
       ],
       "sourceRow": 8,
-      "sourceSubdomainDescription": "Monitor performance"
+      "sourceSubdomainDescription": "Monitor performance",
+      "workbookSuggestions": [
+        "Set monitoring measures that show whether trust in the system is still warranted",
+        "Check machine outputs for accuracy and quality against trusted references before they are used",
+        "Record errors, overrides and mismatches between expected and actual performance"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-005\nO*NET 30.1 · Adapted mapping · Task 14675 · Computer Systems Engineers/Architects (15-1299.08)\nOccupational task · “Monitor system operation to detect potential problems.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 8. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 20–23, 57–58 (title D, statement E).\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Implementation Tools · Investigation During Implementation, p. 355.\nhttps://doi.org/10.4324/9781003276579-21",
+      "practiceExamples": "Epistemic Cognition and Uncertainty Navigation with a Domain-Specific AI Chatbot in STEM Education [LE-Info-0278]\nAbstract · The team examined learners' accounts of how they verified chatbot feedback and decided whether to revise their work.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25169"
     },
     {
       "id": "le-088",
@@ -640,7 +672,15 @@
       "sourceRow": 9,
       "subdomainDescription": "Ensure that system performance is effectively balancing human and machine effort and effectively managing risk",
       "sourceSubdomainDescription": "Risk management",
-      "draftRoleNote": "The learning engineer investigates teaming risks and unexpected effects with operators. The named risk owner accepts residual risk and acts on escalations."
+      "draftRoleNote": "The learning engineer investigates teaming risks and unexpected effects with operators. The named risk owner accepts residual risk and acts on escalations.",
+      "workbookSuggestions": [
+        "Identify where risk enters across the system life cycle, including high-stakes and out-of-scope situations",
+        "Plan monitoring, drift checks, incident response and a fallback for failure or attack",
+        "Address generative AI risks such as inaccurate output, data leakage and academic integrity in design and guidance"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-088\nO*NET 30.1 · Adapted mapping · Task 21142 · Occupational Health and Safety Specialists (19-5011.00)\nOccupational task · “Analyze incident data to identify trends in injuries, illnesses, accidents, or other hazards.”\n\nDraft role note source · 11:30 team review, Performance evidence and roles.",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 9. The December 8 competency workbook records the earlier version at row 9.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Tools for Understanding the Challenge · Failure mode and effects analysis, p. 241.\nhttps://doi.org/10.4324/9781003276579-13",
+      "practiceExamples": "LLM Safety in an Educational Context: A holistic approach [LE-Info-0275]\nAbstract · The team checked real learner interactions for behaviors that its starting risk frameworks did not cover.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25356"
     },
     {
       "id": "le-089",
@@ -698,7 +738,14 @@
       "sourceRow": 10,
       "subdomainDescription": "Ensure that system performance is effectively balancing human and machine effort and effectively managing risk",
       "sourceSubdomainDescription": "Adaptation",
-      "draftRoleNote": "The learning engineer tests changes within delegated authority. The designated decision owner authorizes material changes to who may act or decide."
+      "draftRoleNote": "The learning engineer tests changes within delegated authority. The designated decision owner authorizes material changes to who may act or decide.",
+      "workbookSuggestions": [
+        "Review the division of work as performance evidence accumulates",
+        "Revise roles, design decisions and guidance when a change alters what is safe or effective"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-089\nO*NET 30.1 · Adapted mapping · Task 16391 · Human Factors Engineers and Ergonomists (17-2112.01)\nOccupational task · “Conduct research to evaluate potential solutions related to changes in equipment design, procedures, manpower, personnel, or training.”\n\nDraft role note source · 11:30 team review, Performance evidence and roles.",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 10. The December 8 competency workbook records the earlier version at row 11.\n\nSupporting comparison · LE-Info-1437 · Towards hybrid human–AI learning technologies · Publisher-supplied abstract, six levels of automation model.\nhttps://doi.org/10.1111/ejed.12527",
+      "practiceExamples": "Towards hybrid human–AI learning technologies [LE-Info-1437]\nPublisher-supplied abstract, six levels of automation model · The conceptual model distinguishes six levels of automation and transitions in who controls learning. The mapped passage is the published abstract.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.1111/ejed.12527"
     },
     {
       "id": "le-097",
@@ -742,7 +789,15 @@
       "subdomain": "Data Measurement and Collection",
       "subdomainDescription": "Frame the question the data will answer and specify how progress or impact will be measured.\n\nCovers what a learning engineering team needs to understand about how data is collected, prepared, and brought together for analysis. Learning happens across many places: multiple platforms and applications, in-person sessions, mentoring, and on-the-job activity, so data often comes from several systems and methods. Data scientists and technical specialists collect, validate, clean, and integrate the data. Team members and the learning engineer understand the process, how quality is maintained, and what they must provide or decide, and contribute as their roles require. Detailed ethics practices are covered in the Ethics sub-domain.",
       "draftCriterion": "Link a representative learner task and a system requirement to a measure and a collection method. Explain why each measure can support the intended judgment.",
-      "criterionSource": "11:30 team review, Performance evidence and roles."
+      "criterionSource": "11:30 team review, Performance evidence and roles.",
+      "workbookSuggestions": [
+        "Define the problem, guiding questions and how success will be recognized, with stakeholders",
+        "Determine what must be measured and which metrics fit, recording why each was chosen",
+        "Confirm the documented success indicators with stakeholders and data scientists before data work begins"
+      ],
+      "atlasSource": "Source · 11:30 team review, Performance evidence and roles.\nLE-097 · No published Atlas criterion or mapped O*NET task.",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 11. The December 10 working-group draft introduced this Atlas entry on the Dec 10 worksheet, row 11.\n\nSupporting comparison · LE-Info-0177 · Systems Engineering Competency Framework (2nd edition) · Technical · Requirements Definition, TRDA06 (requirements, testing and acceptance). Covers the system side. Learner-side comparison · LE-Info-0797 · Learning Engineering Toolkit, Tools for Understanding the Challenge · Performance task analysis, p. 233.\nhttps://www.incose.org/resources-publications/publish-with-incose/competency-framework/",
+      "practiceExamples": "A Behaviorally Anchored Assessment Tool to Measure Tactical Thinking Proficiency [LE-Info-0367]\nAbstract · Uses a behaviorally anchored assessment of tactical thinking. It illustrates defining learner performance measures; a separate system measure would be needed to cover the full criterion.\nProposed example · confirm fit\nhttps://iitsec.xcdacademy.com/index.cfm/item/35549"
     },
     {
       "id": "le-007",
@@ -819,7 +874,14 @@
       ],
       "responsibilityPlacements": [],
       "sourceRow": 12,
-      "sourceSubdomainDescription": "Frame the question the data will answer and specify how progress or impact will be measured.\n\nCovers what a learning engineering team needs to understand about how data is collected, prepared, and brought together for analysis. Learning happens across many places: multiple platforms and applications, in-person sessions, mentoring, and on-the-job activity, so data often comes from several systems and methods. Data scientists and technical specialists collect, validate, clean, and integrate the data. Team members and the learning engineer understand the process, how quality is maintained, and what they must provide or decide, and contribute as their roles require. Detailed ethics practices are covered in the Ethics sub-domain."
+      "sourceSubdomainDescription": "Frame the question the data will answer and specify how progress or impact will be measured.\n\nCovers what a learning engineering team needs to understand about how data is collected, prepared, and brought together for analysis. Learning happens across many places: multiple platforms and applications, in-person sessions, mentoring, and on-the-job activity, so data often comes from several systems and methods. Data scientists and technical specialists collect, validate, clean, and integrate the data. Team members and the learning engineer understand the process, how quality is maintained, and what they must provide or decide, and contribute as their roles require. Detailed ethics practices are covered in the Ethics sub-domain.",
+      "workbookSuggestions": [
+        "Identify available data sources across digital and non-digital learning environments",
+        "Specify new instrumentation, including level of detail, identifiers and timing"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-007\nO*NET 30.1 · Adapted mapping · Task 21830 · Data Scientists (15-2051.00)\nOccupational task · “Design surveys, opinion polls, or other instruments to collect data.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 12. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 26–27 (title D, statement E).\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering Uses Data (Part 1): Instrumentation · Data requirements for instrumentation, p. 155.\nhttps://doi.org/10.4324/9781003276579-9",
+      "practiceExamples": "MATHstream and UpGrade: Using Rapid, Large-Scale Experimentation for Data-Driven Improvements in a Digital Learning Tool [LE-Info-0227]\nContent experiments · The team captured student data from variants of instructional content directly within the courseware.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.59668/2109.21773"
     },
     {
       "id": "le-068",
@@ -892,7 +954,15 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 13
+      "sourceRow": 13,
+      "workbookSuggestions": [
+        "Specify the standards and how data from different platforms will be combined and stored",
+        "Monitor collection against the instrumentation plan, resolving quality problems with data scientists",
+        "Review validation findings and error sources, agreeing with data scientists how to handle them"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-068\nO*NET 30.1 · Adapted mapping · Task 21826 · Data Scientists (15-2051.00)\nOccupational task · “Clean and manipulate raw data using statistical software.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 13. The December 1 alignment record identifies the Core competencies worksheet, row 10. It links prior framework le-008.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering Uses Data (Part 1): Instrumentation · Experience API and the Learning Record Store, p. 161.\nhttps://doi.org/10.4324/9781003276579-9",
+      "practiceExamples": "Intelligent Tutoring Authoring Tools to Assess Training Effectiveness [LE-Info-0350]\nAbstract · The research team combined internal tutoring records with standards-formatted records and evaluated the method using simulated data.\nIllustrative candidate · confirm fit to current wording\nhttps://iitsec.xcdacademy.com/index.cfm/item/37267"
     },
     {
       "id": "le-090",
@@ -956,7 +1026,14 @@
       "sourceRow": 14,
       "subdomainDescription": "Covers how prepared data becomes information, then knowledge, and then action, and how this repeats over time. Data scientists carry out the technical analysis. Learning engineering team members and learning engineers need to understand how analytics are done and what they can and cannot show, interpret the findings in the context of the solution, translate them into knowledge about what is working and what is not, and use that knowledge to make decisions and improve the solution. Data-informed decision-making is an iterative process: each cycle of question, data, analysis, decision, and change raises new questions and informs the next iteration.",
       "sourceSubdomainDescription": "Covers how prepared data becomes information, then knowledge, and then action, and how this repeats over time. Data scientists carry out the technical analysis. Learning engineering team members and learning engineers need to understand how analytics are done and what they can and cannot show, interpret the findings in the context of the solution, translate them into knowledge about what is working and what is not, and use that knowledge to make decisions and improve the solution. Data-informed decision-making is an iterative process: each cycle of question, data, analysis, decision, and change raises new questions and informs the next iteration.",
-      "draftRoleNote": "The learning engineer judges the fit and limits of an analysis with the analyst. The designated analyst carries out and checks the technical analysis."
+      "draftRoleNote": "The learning engineer judges the fit and limits of an analysis with the analyst. The designated analyst carries out and checks the technical analysis.",
+      "workbookSuggestions": [
+        "Match each guiding question to an appropriate analysis approach with data scientists",
+        "Explain the data, assumptions and method behind each result"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-090\nO*NET 30.1 · Adapted mapping · Task 21827 · Data Scientists (15-2051.00)\nOccupational task · “Compare models using statistical performance metrics, such as loss functions or proportion of explained variance.”\n\nDraft role note source · 11:30 team review, Performance evidence and roles.",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 14. The December 8 competency workbook records the earlier version at row 14.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering Uses Data (Part 2): Analytics · Kaplan LSAT preparation study, p. 179.\nhttps://doi.org/10.4324/9781003276579-10",
+      "practiceExamples": "From Immersion to Behavioral Intentions: Virtual Reality and Advanced Water Purification [LE-Info-0279]\nMethods, data analysis paragraph · The analysts explain how the exploratory sample limits inference and describe which statistics are useful for comparing self-reported intentions.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25408"
     },
     {
       "id": "le-069",
@@ -1031,7 +1108,16 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 15
+      "sourceRow": 15,
+      "workbookSuggestions": [
+        "Check the validity, representativeness and completeness of the data before using the findings",
+        "Read visualizations accurately, identifying any that mislead",
+        "Interpret findings against the questions and learning context, stating uncertainty",
+        "Translate findings into actionable information for decision-makers"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-069\nO*NET 30.1 · Adapted mapping · Task 21832 · Data Scientists (15-2051.00)\nOccupational task · “Identify relationships and trends or any factors that could affect the results of research.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 15. The December 1 alignment record identifies the Core competencies worksheet, row 11. It links prior framework le-017.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering Uses Data (Part 2): Analytics · Scooter the Tutor, p. 186.\nhttps://doi.org/10.4324/9781003276579-10",
+      "practiceExamples": "How Students Really Use Courseware: Visualizing Student Pathways in Integrated Chemistry Courseware [LE-Info-0273]\nAbstract · Instructors compared visualized usage patterns with the intended pathways and identified divergence.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25373"
     },
     {
       "id": "le-051",
@@ -1103,7 +1189,15 @@
       ],
       "responsibilityPlacements": [],
       "sourceRow": 16,
-      "sourceSubdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them."
+      "sourceSubdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them.",
+      "workbookSuggestions": [
+        "Define the performance or learning problem with stakeholders using needs, cause and task analysis",
+        "Analyze learners, context, constraints and barriers through observation, interviews or persona mapping",
+        "Document the findings and evidence, showing how they shape the design"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-051\nO*NET 30.1 · Close mapping · Task 22440 · Instructional Coordinators (25-9031.00)\nOccupational task · “Conduct needs assessments and strategic learning assessments to develop the basis for curriculum development or to update curricula.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 16. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary row 35 (title D, statement E).\n\nSupporting comparison · LE-Info-0223 · Designing a Sustainable and Impactful Digital Literacy Ecosystem in Maryland through Learning Engineering: A Case Study of Pratt Adventure & Beyond · Learner Population Needs Analysis.\nhttps://edtecharchives.org/conference_proceeding/2109/21725",
+      "practiceExamples": "Co-Designing a Study Platform for ASU Graduate Students to Enhance Learning Productivity and Performance Through Connection [LE-Info-0258]\nFocus Group Discussion · The team elicited current study behaviors and friction points directly from the intended learner group.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25420"
     },
     {
       "id": "le-098",
@@ -1145,7 +1239,15 @@
       "subdomain": "Design & Development",
       "subdomainDescription": "Understanding the problem, the learners and the context before any solution is designed, then applying human-centered, inclusive and evidence-based design to create and build the solution — the design process itself, how people learn, aligning objectives, assessments and activities, and producing or directing the materials. For this audience the goal is to understand the phases and deliverables well enough to review, sequence and sign off on them.",
       "draftCriterion": "State the learning challenge, intended learners, scope boundary and constraint. Identify a barrier that requires another response or explain why the proposed scope is warranted.",
-      "criterionSource": "11:30 team review, Performance evidence and roles."
+      "criterionSource": "11:30 team review, Performance evidence and roles.",
+      "workbookSuggestions": [
+        "Confirm the real problem and its framing with the people affected",
+        "Compare solution options on learning benefit, usability, cost, risk and life-cycle constraints",
+        "Recommend an intervention, explaining how it delivers the required capability"
+      ],
+      "atlasSource": "Source · 11:30 team review, Performance evidence and roles.\nLE-098 · No published Atlas criterion or mapped O*NET task.",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 17. The December 10 working-group draft introduced this Atlas entry on the Dec 10 worksheet, row 17.\n\nSupporting comparison · LE-Info-0177 · Systems Engineering Competency Framework (2nd edition) · Technical · Requirements Definition, TRDA02 and TRDA04 (constraints, stakeholders and needs). Covers system scoping. Learner-side comparison · LE-Info-0223 · Designing a Sustainable and Impactful Digital Literacy Ecosystem in Maryland through Learning Engineering: A Case Study of Pratt Adventure & Beyond · Learner Population Needs Analysis.\nhttps://www.incose.org/resources-publications/publish-with-incose/competency-framework/",
+      "practiceExamples": "Learning Engineering Toolkit — Tools for Understanding the Challenge\nFailure mode and effects analysis, p. 241 · Uses failure ranking and Five Whys to distinguish contextual barriers from preparation needs before choosing the scope of the intervention.\nProposed example · confirm fit\nhttps://doi.org/10.4324/9781003276579-13"
     },
     {
       "id": "le-014",
@@ -1222,7 +1324,16 @@
       ],
       "responsibilityPlacements": [],
       "sourceRow": 18,
-      "discussedCriterion": "Compare a feasible alternative against the learner capability, requirements and delivery constraints, and explain the choice of design."
+      "discussedCriterion": "Compare a feasible alternative against the learner capability, requirements and delivery constraints, and explain the choice of design.",
+      "workbookSuggestions": [
+        "Select a design process grounded in how people learn, justifying the choice",
+        "Write measurable objectives with aligned assessments and activities",
+        "Prototype and test the design with learners, recording what changed",
+        "Balance usability, accessibility, scalability, sustainability and cost, recording the trade-offs"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-014\nO*NET 30.1 · Adapted mapping · Task 20474 · Training and Development Specialists (13-1151.00)\nOccupational task · “Design, plan, organize, or direct orientation and training programs for employees or customers.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 18. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 38–40 (title D, statement E).\n\nSupporting comparison · LE-Info-0152 · Learning experience design (LXD) professional competencies: an exploratory job announcement analysis · Table 8, factor 1.\nhttps://doi.org/10.1007/s11423-023-10315-z",
+      "practiceExamples": "Operationalizing the Learning Engineering Process for Online Training [LE-Info-1078]\np. 6, Design Decision Tracking · Shows how the team traced Lightboard course design choices to learning-science principles while accounting for platform and user context.\nIllustrative candidate · confirm fit to current wording\nhttps://openlearning.mit.edu/mit-faculty/residential-digital-innovations/operationalizing-learning-engineering-process-online"
     },
     {
       "id": "le-076",
@@ -1296,7 +1407,15 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 19
+      "sourceRow": 19,
+      "workbookSuggestions": [
+        "Select the modality that fits the learning need, justifying the choice",
+        "Develop, or direct development of, materials across media",
+        "Check materials against quality and accessibility criteria before release"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-076\nO*NET 30.1 · Close mapping · Task 22444 · Instructional Coordinators (25-9031.00)\nOccupational task · “Develop instructional materials, such as lesson plans, handouts, or examinations.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 19. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 5.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering is Human-Centered · Pattern Pathway, digital prototype, p. 108.\nhttps://doi.org/10.4324/9781003276579-7",
+      "practiceExamples": "Educating Medical Professionals on Ventilator Use - The Learning Agency [LE-Info-0452]\nOur role · The partner team developed multimedia course materials aligned to the targeted training need for clinicians outside intensive care.\nIllustrative candidate · confirm fit to current wording\nhttps://the-learning-agency.com/case-study/educating-medical-professionals-on-ventilator-use/"
     },
     {
       "id": "le-077",
@@ -1378,7 +1497,14 @@
           "note": "Explicit handoffs and support make it possible for delivery owners to act."
         }
       ],
-      "sourceRow": 20
+      "sourceRow": 20,
+      "workbookSuggestions": [
+        "Plan the support learners and facilitators need, with the people who will deliver and adopt the solution",
+        "Provide feedback routes for learners and the community during deployment"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-077\nO*NET 30.1 · Adapted mapping · Task 6865 · Instructional Coordinators (25-9031.00)\nOccupational task · “Advise teaching and administrative staff in curriculum development, use of materials and equipment, and implementation of state and federal programs and procedures.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 20. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 6.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Implementation Tools · Learners Use and Support, p. 359.\nhttps://doi.org/10.4324/9781003276579-21",
+      "practiceExamples": "Educating Medical Professionals on Ventilator Use - The Learning Agency [LE-Info-0452]\nOur role · The delivery collaborators launched the course on an accessible platform at scale and provided course completion credit tied to an exit quiz.\nIllustrative candidate · confirm fit to current wording\nhttps://the-learning-agency.com/case-study/educating-medical-professionals-on-ventilator-use/"
     },
     {
       "id": "le-017",
@@ -1453,7 +1579,15 @@
       ],
       "responsibilityPlacements": [],
       "sourceRow": 21,
-      "sourceSubdomainDescription": "Getting the finished solution delivered and adopted — delivery modality, enabling facilitators, supporting transfer and managing rollout — then judging whether it worked and improving it: planning evaluation up front, measuring outcomes and impact, iterating the design on evidence, and communicating value."
+      "sourceSubdomainDescription": "Getting the finished solution delivered and adopted — delivery modality, enabling facilitators, supporting transfer and managing rollout — then judging whether it worked and improving it: planning evaluation up front, measuring outcomes and impact, iterating the design on evidence, and communicating value.",
+      "workbookSuggestions": [
+        "Select measures of learning and of performance or business impact, linked to the original goals",
+        "Measure results over time, including performance on the job where possible",
+        "Present the impact and its limits to stakeholders in terms they care about"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-017\nO*NET 30.1 · Close mapping · Task 22439 · Instructional Coordinators (25-9031.00)\nOccupational task · “Assess effectiveness and efficiency of instruction according to ease of instructional technology use and student learning, knowledge transfer, and satisfaction.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 21. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 31–32, 42–43 (title D, statement E).\n\nSupporting comparison · LE-Info-0152 · Learning experience design (LXD) professional competencies: an exploratory job announcement analysis · Table 8, factor 3.\nhttps://doi.org/10.1007/s11423-023-10315-z",
+      "practiceExamples": "MATHstream and UpGrade: Using Rapid, Large-Scale Experimentation for Data-Driven Improvements in a Digital Learning Tool [LE-Info-0227]\nRewind feature experiment, p. 202 · The team compared learner performance across rollout groups and used the result with user feedback to decide whether to deploy the feature.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.59668/2109.21773"
     },
     {
       "id": "le-092",
@@ -1510,7 +1644,15 @@
       "statement": "Revise the design in response to evaluation findings and the problem context.",
       "sourceRow": 22,
       "subdomainDescription": "Getting the finished solution delivered and adopted — delivery modality, enabling facilitators, supporting transfer and managing rollout — then judging whether it worked and improving it: planning evaluation up front, measuring outcomes and impact, iterating the design on evidence, and communicating value.",
-      "draftRoleNote": "The learning engineer coordinates the design revision and comparison with the prior version. Operating and release owners authorize deployment changes."
+      "draftRoleNote": "The learning engineer coordinates the design revision and comparison with the prior version. Operating and release owners authorize deployment changes.",
+      "workbookSuggestions": [
+        "Prioritize changes by expected effect on learning and feasibility, agreeing them with the team",
+        "Revise the design, objectives and assessments, recording the evidence for each change",
+        "Check that each revision produced the intended improvement"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-092\nO*NET 30.1 · Close mapping · Task 102 · Training and Development Specialists (13-1151.00)\nOccupational task · “Develop alternative training methods if expected improvements are not seen.”\n\nDraft role note source · 11:30 team review, Performance evidence and roles.",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 22. The December 8 competency workbook records the earlier version at row 22.\n\nSupporting comparison · LE-Info-0100 · The Learn2Analyze Educational Data Literacy Competence Profile (L2A-EDL-CP) - Learn2Analyze · 5. Data Application.\nhttps://www.learn2analyse.eu/proj/l2a-edl-cp/",
+      "practiceExamples": "Designing for Student Engagement with AI in Courseware: Lessons from Iterative Improvements to DOT in REAL CHEM [LE-Info-0280]\nResults · After reviewing interview and usage evidence, the team revised how learners encounter the tutor in the courseware.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25421"
     },
     {
       "id": "le-018",
@@ -1594,7 +1736,16 @@
           "note": "A data-use record identifies permitted purposes, limits, and who is accountable."
         }
       ],
-      "sourceRow": 23
+      "sourceRow": 23,
+      "workbookSuggestions": [
+        "Tie each data collection to a stated educational purpose, collecting only what is necessary",
+        "Design notice and consent processes, including guardian consent and learner assent for minors",
+        "Apply the laws and policies governing access, sharing and re-use of learner data",
+        "Support learners' and families' rights to access, correct and add context to their data"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-018\nO*NET 30.1 · Adapted mapping · Task 12954 · Social Science Research Assistants (19-4061.00)\nOccupational task · “Obtain informed consent of research subjects or their guardians.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 23. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 44, 46–47, 49 (title D, statement E).\n\nSupporting comparison · LE-Info-0172 · Ethical issues in learning analytics: a review of the field · 5. Openness and transparency, 5.2.\nhttps://doi.org/10.1007/s11423-021-09977-4",
+      "practiceExamples": "Ethical issues in learning analytics: a review of the field [LE-Info-0172]\n5. Openness and transparency, 5.2 · Requires accountable learning analytics owners to specify purposes and limits alongside informed consent and restrictions on onward use.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.1007/s11423-021-09977-4"
     },
     {
       "id": "le-022",
@@ -1685,7 +1836,15 @@
           "note": "The review identifies who is disadvantaged and what should change."
         }
       ],
-      "sourceRow": 24
+      "sourceRow": 24,
+      "workbookSuggestions": [
+        "Apply Universal Design for Learning and accessibility standards from the start of design",
+        "Examine data, measures, designs and AI outputs for bias and cultural validity across groups",
+        "Recommend mitigations with affected groups, checking that they worked"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-022\nO*NET 30.1 · Adapted mapping · Task 10870 · Equal Opportunity Representatives and Officers (13-1041.03)\nOccupational task · “Prepare reports of selection, survey, or other statistics and recommendations for corrective action.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 24. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 51–53, 55–56 (title D, statement E).\n\nSupporting comparison · LE-Info-0480 · Education Equity Requires Hard Truths About Race and Assessments - The Learning Agency · Assessment Awareness Matters and A Window With AI.\nhttps://the-learning-agency.com/insights/education-equity-requires-hard-truths-about-race-and-assessments/",
+      "practiceExamples": "Education Equity Requires Hard Truths About Race and Assessments - The Learning Agency [LE-Info-0480]\nAssessment Awareness Matters and A Window With AI · The author uses a concrete test-item example to surface disadvantage from a culturally loaded context and calls for changes to test design and algorithmic metrics.\nIllustrative candidate · confirm fit to current wording\nhttps://the-learning-agency.com/insights/education-equity-requires-hard-truths-about-race-and-assessments/"
     },
     {
       "id": "le-071",
@@ -1767,7 +1926,15 @@
           "note": "The decision rationale weighs benefits, harms, and obligations in light of affected people's perspectives."
         }
       ],
-      "sourceRow": 25
+      "sourceRow": 25,
+      "workbookSuggestions": [
+        "Identify the ethics frameworks, codes and policies that apply",
+        "Weigh benefit against harm and competing values, including who bears the burden",
+        "Raise ethical concerns early through the proper channel"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-071\nO*NET 30.1 · Adapted mapping · Task 16396 · Human Factors Engineers and Ergonomists (17-2112.01)\nOccupational task · “Advocate for end users in collaboration with other professionals, including engineers, designers, managers, or customers.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 25. The December 1 alignment record identifies the Core competencies worksheet, row 30. It links prior framework le-021.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering is Ethical · Ethical Examples from Everyday Education, p. 217.\nhttps://doi.org/10.4324/9781003276579-11",
+      "practiceExamples": "Terracotta: A Tool for Conducting Experimental Research on Student Learning [LE-Info-0387]\np. 11, ethics discussion · The authors weigh experimental control against learners’ right to support and explain a design that conceals assignment groups from instructors.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.31234/osf.io/ktavq"
     },
     {
       "id": "le-019",
@@ -1859,7 +2026,15 @@
           "note": "Safeguards protect personal or confidential information at points of exposure."
         }
       ],
-      "sourceRow": 26
+      "sourceRow": 26,
+      "workbookSuggestions": [
+        "Identify personal, learner, research and confidential information before it is used in any tool",
+        "Apply approved tools, access controls and de-identification suited to the use",
+        "Report suspected exposures promptly, helping correct the process that allowed them"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-019\nO*NET 30.1 · Adapted mapping · Task 5314 · Information Security Analysts (15-1212.00)\nOccupational task · “Develop plans to safeguard computer files against accidental or unauthorized modification, destruction, or disclosure and to meet emergency data processing needs.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 26. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 45, 63 (title D, statement E).\n\nSupporting comparison · LE-Info-0481 · Five Things to Know About Working with IES Data - The Learning Agency · 5. Mind the Export Restrictions.\nhttps://the-learning-agency.com/insights/five-things-to-know-about-working-with-ies-data/",
+      "practiceExamples": "Five Things to Know About Working with IES Data - The Learning Agency [LE-Info-0481]\n5. Mind the Export Restrictions · The guide describes the practitioner’s review handoff to the responsible data stewards and pairs it with secure collaboration practices for restricted student data.\nIllustrative candidate · confirm fit to current wording\nhttps://the-learning-agency.com/insights/five-things-to-know-about-working-with-ies-data/"
     },
     {
       "id": "le-006",
@@ -1949,7 +2124,14 @@
           "note": "The named policy owner and permitted uses establish accountability for AI use."
         }
       ],
-      "sourceRow": 27
+      "sourceRow": 27,
+      "workbookSuggestions": [
+        "Check planned AI uses against policy and law, consulting legal, privacy or compliance specialists",
+        "Set team conventions for when and how AI is used, including approved tools for sensitive data"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-006\nO*NET 30.1 · Adapted mapping · Task 21461 · Compliance Officers (13-1041.00)\nOccupational task · “Verify that all firm and regulatory policies and procedures have been documented, implemented, and communicated.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 27. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 24–25 (title D, statement E).\n\nSupporting comparison · LE-Info-1438 · AI Guidance for Schools Toolkit: Sample Guidance · Sample Guidance, We reaffirm adherence to existing policies and regulations.\nhttps://www.teachai.org/toolkit-guidance",
+      "practiceExamples": "University of Delaware Directive for Appropriate Use of Generative Artificial Intelligence Tools and Services [LE-Info-1431]\nProcedures → Use of University Information with Generative AI; see also Approved Generative AI · The directive specifies which tools may receive university information and who reviews requests.\nIllustrative candidate · confirm fit to current wording\nhttps://services.udel.edu/TDClient/32/Portal/KB/Article/1148/Directive-for-Appropriate-Use-of-Generative-Artificial-Intelligence-Tools-and-Services"
     },
     {
       "id": "le-084",
@@ -2030,7 +2212,14 @@
           "note": "The affected person can find and use the route to reconsideration or correction."
         }
       ],
-      "sourceRow": 28
+      "sourceRow": 28,
+      "workbookSuggestions": [
+        "Provide accessible routes for learners and educators to question a decision",
+        "Specify who is accountable and how decisions are audited, appealed and corrected"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-084\nO*NET 30.1 · Adapted mapping · Task 10869 · Equal Opportunity Representatives and Officers (13-1041.03)\nOccupational task · “Coordinate, monitor, or revise complaint procedures to ensure timely processing and review of complaints.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 28. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 27.\n\nSupporting comparison · LE-Info-1429 · Ofqual Handbook: Section I — Appeals and certificates · Condition I1, I1.1–I1.4; quoted sentence in I1.3.\nhttps://www.gov.uk/guidance/ofqual-handbook/section-i-appeals-and-certificates",
+      "practiceExamples": "FERPA Regulations: Amendment of Education Records [LE-Info-1430]\n34 CFR §§ 99.20–99.22, Subpart C; quoted clause in § 99.21(a) · After refusal to amend an education record, an eligible student or parent can request a hearing. If the institution upholds the challenge, § 99.21(b)(1) requires amendment and written notice. The remedy concerns inaccurate, misleading or privacy-violating record contents, rather than a general appeal against a grading judgment.\nIllustrative candidate · confirm fit to current wording\nhttps://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-C#p-99.21(a)"
     },
     {
       "id": "le-025",
@@ -2114,7 +2303,16 @@
           "note": "Documenting evidence and its limits lets others check a professional claim."
         }
       ],
-      "sourceRow": 29
+      "sourceRow": 29,
+      "workbookSuggestions": [
+        "Verify claims, citations and provenance before using them",
+        "Attribute sources, data and authorship accurately",
+        "Disclose AI contributions and conflicts of interest",
+        "Report limitations and unfavorable results, correcting errors when found"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-025\nO*NET 30.1 · Adapted mapping · Task 1780 · Editors (27-3041.00)\nOccupational task · “Verify facts, dates, and statistics, using standard reference sources.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 29. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 61, 64 (title D, statement E).\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering Uses Data (Part 2): Analytics · Kaplan LSAT preparation study, p. 179.\nhttps://doi.org/10.4324/9781003276579-10",
+      "practiceExamples": "AI-TA: Towards an Intelligent Question-Answer Teaching Assistant using Open-Source LLMs [LE-Info-1120]\nSection 6, Evaluation · Reports the evaluation sample and single-rater limit alongside comparative scores so others can assess the reliability of the claim.\nIllustrative candidate · confirm fit to current wording\nhttps://arxiv.org/abs/2311.02775"
     },
     {
       "id": "le-078",
@@ -2194,7 +2392,14 @@
       ],
       "responsibilityPlacements": [],
       "sourceRow": 30,
-      "sourceSubdomainDescription": "Core concepts, theories, and disciplines of the learning sciences that covers how people learn"
+      "sourceSubdomainDescription": "Core concepts, theories, and disciplines of the learning sciences that covers how people learn",
+      "workbookSuggestions": [
+        "Explain core concepts and theories accurately in plain language",
+        "Compare disciplinary perspectives, stating where theory is contested"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-078\nO*NET 30.1 · Adapted mapping · Task 5451 · School Psychologists (19-3034.00)\nOccupational task · “Promote an understanding of child development and its relationship to learning and behavior.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 30. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 8.\n\nSupporting comparison · LE-Info-1297 · Education Theorists: 15 Thinkers Every Teacher Should Know · Behaviour, Modelling and Self-Efficacy.\nhttps://www.structural-learning.com/post/education-theorists",
+      "practiceExamples": "How Dual Coding Helps Learning - The Learning Agency [LE-Info-0483]\nHow Dual Coding Helps Learning, classroom pedigree example · The article explains dual coding, compares it with matching instruction to purported learning styles, and illustrates the distinction with a classroom example.\nIllustrative candidate · confirm fit to current wording\nhttps://the-learning-agency.com/insights/how-dual-coding-helps-learning/"
     },
     {
       "id": "le-079",
@@ -2281,7 +2486,14 @@
         }
       ],
       "responsibilityPlacements": [],
-      "sourceRow": 31
+      "sourceRow": 31,
+      "workbookSuggestions": [
+        "Explain how cognitive, motivational and developmental processes interact for the learners",
+        "Explain how social interaction, culture and setting shape learning in the context"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-079\nO*NET 30.1 · Adapted mapping · Task 7567 · Industrial-Organizational Psychologists (19-3032.00)\nOccupational task · “Formulate and implement training programs, applying principles of learning and individual differences.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 31. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 9.\n\nSupporting comparison · LE-Info-1387 · From the science of learning (and development) to learning engineering · Abstract.\nhttps://doi.org/10.1080/10888691.2017.1421437",
+      "practiceExamples": "Engaged learning during distraction: a case study of successful working moms in distance education [LE-Info-1282]\nPrior knowledge and learner pacing · Explains how prior knowledge and the ability to pace study interact with environmental distractions in working mothers’ online coursework.\nIllustrative candidate · confirm fit to current wording\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10016174/"
     },
     {
       "id": "le-038",
@@ -2370,7 +2582,16 @@
       ],
       "responsibilityPlacements": [],
       "sourceRow": 32,
-      "sourceSubdomainDescription": "Moving from evidence to practice: evaluating and synthesizing learning sciences concepts and findings to interpret what the evidence means, then linking theory to practice and making context-appropriate recommendations that apply and adapt the science to learning solution"
+      "sourceSubdomainDescription": "Moving from evidence to practice: evaluating and synthesizing learning sciences concepts and findings to interpret what the evidence means, then linking theory to practice and making context-appropriate recommendations that apply and adapt the science to learning solution",
+      "workbookSuggestions": [
+        "Judge the methodology, strength and relevance of studies",
+        "Synthesize findings across sources, stating the confidence they support",
+        "Recommend applications adapted to the learners and context",
+        "Check that the recommendation worked, updating it from results"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-038\nO*NET 30.1 · Adapted mapping · Task 20224 · Industrial-Organizational Psychologists (19-3032.00)\nOccupational task · “Review research literature to remain current on psychological science issues.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 32. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 91–92 (title D, statement E).\n\nSupporting comparison · LE-Info-1132 · Learner Variability Project - Digital Promise · Our Learner Models.\nhttps://digitalpromise.org/programs/learner-variability-project/",
+      "practiceExamples": "Learner Variability Project - Digital Promise [LE-Info-1132]\nOur Learner Models · Reports a specialist-guided review that synthesizes findings across disciplines into models teachers can use to choose learning strategies.\nIllustrative candidate · confirm fit to current wording\nhttps://digitalpromise.org/programs/learner-variability-project/"
     },
     {
       "id": "le-030",
@@ -2454,7 +2675,15 @@
         }
       ],
       "sourceRow": 33,
-      "sourceSubdomainDescription": "Exchanging information clearly and purposefully with diverse audiences, translating between technical and non-technical worlds, and building constructive working relationships within and across multidisciplinary teams, including resolving conflict constructively."
+      "sourceSubdomainDescription": "Exchanging information clearly and purposefully with diverse audiences, translating between technical and non-technical worlds, and building constructive working relationships within and across multidisciplinary teams, including resolving conflict constructively.",
+      "workbookSuggestions": [
+        "Tailor message, medium and tone to each audience's goals and needs",
+        "Translate technical concepts and decision rationale across disciplines",
+        "Confirm the message was understood, adjusting as needed"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-030\nO*NET 30.1 · Adapted mapping · Task 21829 · Data Scientists (15-2051.00)\nOccupational task · “Deliver oral or written presentations of the results of mathematical modeling and data analysis to management or other end users.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 33. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 73–74 (title D, statement E).\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering Applies the Learning Sciences · Figure 2.8 discussion, p. 57.\nhttps://doi.org/10.4324/9781003276579-6",
+      "practiceExamples": "Powerful Teaching: Interview With Pooja Agarwal - The Learning Agency [LE-Info-0495]\nWhy Did You Write “Powerful Teaching?” · The authors explain how they translate cognitive science into exercises teachers can experience and transfer into classrooms.\nIllustrative candidate · confirm fit to current wording\nhttps://the-learning-agency.com/insights/powerful-teaching-interview-with-book-co-author-pooja-agarwal/"
     },
     {
       "id": "le-031",
@@ -2542,7 +2771,15 @@
           "note": "The shared goal and documented dependencies let specialists coordinate their contributions."
         }
       ],
-      "sourceRow": 34
+      "sourceRow": 34,
+      "workbookSuggestions": [
+        "Build trust across disciplines by respecting others' expertise",
+        "Share information openly, coordinating hand-offs with the team",
+        "Resolve tensions and competing priorities, focusing on the problem and evidence"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-031\nO*NET 30.1 · Adapted mapping · Task 21473 · Project Management Specialists (13-1082.00)\nOccupational task · “Plan, schedule, or coordinate project activities to meet deadlines.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 34. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 75–77 (title D, statement E).\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering is Human-Centered · The Participatory Design Team: It Takes a Village, p. 112.\nhttps://doi.org/10.4324/9781003276579-7",
+      "practiceExamples": "A Learning Engineering Approach to Transforming Teacher Practice Through Co-Designing Science Curricular for Multilingual Learners [LE-Info-0254]\nAbstract · Researchers worked with teachers and specialists to co-create the science unit through a joint summer institute.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25415"
     },
     {
       "id": "le-072",
@@ -2632,7 +2869,15 @@
         }
       ],
       "sourceRow": 35,
-      "sourceSubdomainDescription": "Reasoning rigorously about problems and choices, staying solutions-oriented, and adapting as situations change."
+      "sourceSubdomainDescription": "Reasoning rigorously about problems and choices, staying solutions-oriented, and adapting as situations change.",
+      "workbookSuggestions": [
+        "Analyze the problem by breaking it into parts to find root causes",
+        "Decide using stated criteria, evidence and stakeholder views, stating what is assumed",
+        "Record the rationale, revisiting the decision when new evidence arrives"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-072\nO*NET 30.1 · Adapted mapping · Task 7277 · Management Analysts (13-1111.00)\nOccupational task · “Analyze data gathered and develop solutions or alternative methods of proceeding.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 35. The December 1 alignment record identifies the Core competencies worksheet, row 37.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering Uses Data (Part 2): Analytics · Data Analysis is a Team Sport: Making Sense of Data, p. 181.\nhttps://doi.org/10.4324/9781003276579-10",
+      "practiceExamples": "Learning Engineering Toolkit — Learning Engineering Uses Data (Part 2): Analytics\nData Analysis is a Team Sport: Making Sense of Data, p. 181 · Shows how designers, psychometricians and implementation staff collectively probe alternative explanations of a low pass rate before recommending a fix.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.4324/9781003276579-10"
     },
     {
       "id": "le-034",
@@ -2716,7 +2961,16 @@
         }
       ],
       "sourceRow": 36,
-      "sourceSubdomainDescription": "Guiding, influencing and empowering people and work toward shared goals with integrity whether or not one holds formal authority; engaging stakeholders and managing expectations and buy-in; leading change; and connecting learning work to organizational strategy and value."
+      "sourceSubdomainDescription": "Guiding, influencing and empowering people and work toward shared goals with integrity whether or not one holds formal authority; engaging stakeholders and managing expectations and buy-in; leading change; and connecting learning work to organizational strategy and value.",
+      "workbookSuggestions": [
+        "Assess readiness, planning how the new practice will be introduced and sustained",
+        "Build a coalition of sponsors, champions and affected groups",
+        "Develop people's capability through coaching, training and examples",
+        "Track adoption, adjusting support to address resistance"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-034\nO*NET 30.1 · Adapted mapping · Task 7278 · Management Analysts (13-1111.00)\nOccupational task · “Confer with personnel concerned to ensure successful functioning of newly implemented systems or procedures.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 36. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 81–83, 86–88, 90 (title D, statement E).\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Implementation Tools · Professional Development, p. 359.\nhttps://doi.org/10.4324/9781003276579-21",
+      "practiceExamples": "Launching the ASSISTments Teacher Ambassador Program - The Learning Agency [LE-Info-0455]\nOur role, School leadership · The team organized an adoption program that equipped teacher ambassadors to support sustained classroom use.\nIllustrative candidate · confirm fit to current wording\nhttps://the-learning-agency.com/case-study/launching-assistments-teacher-ambassador/"
     },
     {
       "id": "le-100",
@@ -2753,7 +3007,11 @@
       "subdomain": "Strategy and Change",
       "draftCriterion": "Show the agreed deliverables, owners, milestones and available capacity. Use actual progress to identify a threatened commitment. Explain the trade-off, make or escalate the decision within delegated authority, and update the plan with those affected.",
       "criterionSource": "11:30 team review, Management in Professional Skills.",
-      "subdomainDescription": "Guiding, influencing and empowering people and work toward shared goals with integrity whether or not one holds formal authority; engaging stakeholders and managing expectations and buy-in; leading change; and connecting learning work to organizational strategy and value."
+      "subdomainDescription": "Guiding, influencing and empowering people and work toward shared goals with integrity whether or not one holds formal authority; engaging stakeholders and managing expectations and buy-in; leading change; and connecting learning work to organizational strategy and value.",
+      "workbookSuggestions": [],
+      "atlasSource": "Source · 11:30 team review, Management in Professional Skills.\nLE-100 (new management competency) · No published Atlas criterion or mapped O*NET task.",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 37. The team added delivery management under Professional Skills in the December 11 review of leadership and management.\n\nSupporting comparison · LE-Info-0164 · APM Competence Framework (3rd edition) · Competences 23–24, Schedule management and Resource management, pp. 49–52.\nhttps://www.apm.org.uk/resources/find-a-resource/competence-framework/",
+      "practiceExamples": "Invitation to Learning Engineering — Applying Learning Engineering in a Global Context — Project Alianza\nProject Alianza, community implementation plan · The implementation plan assigns rollout responsibilities and milestones with local partners. It illustrates delivery planning; the cited passage does not show how a threatened commitment was renegotiated.\nProposed example · confirm fit\nhttps://youtu.be/i6Op4EmApFc"
     },
     {
       "id": "le-035",
@@ -2836,7 +3094,14 @@
           "note": "Stakeholder agreement on value enables a defensible investment decision."
         }
       ],
-      "sourceRow": 38
+      "sourceRow": 38,
+      "workbookSuggestions": [
+        "Identify stakeholders, agreeing expectations and how they will be involved",
+        "Present the case linking the solution to business or mission outcomes, cost, productivity and risk"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-035\nO*NET 30.1 · Adapted mapping · Task 20476 · Training and Development Specialists (13-1151.00)\nOccupational task · “Monitor training costs and prepare budget reports to justify expenditures.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 38. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary row 89 (title D, statement E).\n\nSupporting comparison · LE-Info-0145 · New Zealand Association for Training and Development Competency Framework · Champions L&D with strategic stakeholders.\nhttps://nzatd.org.nz/competency-framework/",
+      "practiceExamples": "Invitation to Learning Engineering — Advancing Workforce Learning through Learning Engineering — Enterprise L&D\nEnterprise L&D case, CFO and business outcomes · Works with the CFO to relate the intervention to labor and operating targets and distinguishes the contribution from other corporate changes.\nIllustrative candidate · confirm fit to current wording\nhttps://www.youtube.com/watch?v=CIMkm7YqJnE"
     },
     {
       "id": "le-037",
@@ -2915,7 +3180,14 @@
         }
       ],
       "sourceRow": 39,
-      "sourceSubdomainDescription": "Continuously learning to keep every competency current as tools, evidence and regulations change, and contributing to the knowledge and standards of the profession."
+      "sourceSubdomainDescription": "Continuously learning to keep every competency current as tools, evidence and regulations change, and contributing to the knowledge and standards of the profession.",
+      "workbookSuggestions": [
+        "Update knowledge and practice as tools, evidence and regulations change",
+        "Share lessons through teaching, writing, mentoring or communities of practice"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-037\nO*NET 30.1 · Adapted mapping · Task 93 · Training and Development Specialists (13-1151.00)\nOccupational task · “Keep up with developments in area of expertise by reading current journals, books, or magazine articles.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 39. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 84–85 (title D, statement E).\n\nSupporting comparison · LE-Info-0240 · Learning Engineering Body of Knowledge · Methodology.\nhttps://doi.org/10.59668/2551.25392",
+      "practiceExamples": "Learning Engineering Body of Knowledge [LE-Info-0240]\nMethodology · Records the author comparing existing ICICLE competency work and refining a shared professional reference.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.59668/2551.25392"
     },
     {
       "id": "le-093",
@@ -2997,7 +3269,15 @@
       "statement": "Explain how the people, processes, and components of a learning system interact and how a change could affect them.",
       "subdomainDescription": "Understand the problem and system, define the learner capability, and trace needs to testable requirements.",
       "sourceRow": 40,
-      "sourceSubdomainDescription": "Apply systems thinking"
+      "sourceSubdomainDescription": "Apply systems thinking",
+      "workbookSuggestions": [
+        "Map the system boundary, stakeholders and component interactions",
+        "Analyze feedback loops, delays and assumptions that affect learning performance",
+        "Predict unintended effects on learners, teachers, data and technology before a change is made"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-093\nO*NET 30.1 · Adapted mapping · Task 7385 · Operations Research Analysts (15-2031.00)\nOccupational task · “Break systems into their components, assign numerical values to each component, and examine the mathematical relationships between them.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 40. The December 8 competency workbook records the earlier version at row 39. The December 9 systems review consolidated related work on modeling of learning-system behavior into this entry.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering is Engineering · Systems thinking and modular design, p. 133.\nhttps://doi.org/10.4324/9781003276579-8",
+      "practiceExamples": "Case Study: Learning Economy Foundation Competency Graph [LE-Info-0242]\nIntroduction · The paper traces the connection from standards-based learning records through a prediction service to what the learner sees.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.59668/2551.25396"
     },
     {
       "id": "le-085",
@@ -3077,7 +3357,14 @@
       ],
       "responsibilityPlacements": [],
       "sourceRow": 41,
-      "sourceSubdomainDescription": "Define the target learner capability"
+      "sourceSubdomainDescription": "Define the target learner capability",
+      "workbookSuggestions": [
+        "Derive required capabilities from stakeholder outcomes, identifying the gaps",
+        "Write measurable capability statements with conditions and standards"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-085\nO*NET 30.1 · Close mapping · Task 22441 · Instructional Coordinators (25-9031.00)\nOccupational task · “Define instructional, learning, or performance objectives.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 41. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 38.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Tools for Understanding the Challenge · Performance task analysis, p. 233.\nhttps://doi.org/10.4324/9781003276579-13",
+      "practiceExamples": "New way of organizing F16 maintenance training: blended learning solution [LE-Info-0339]\nAbstract · The instructional design team related desired task behavior to conditions and minimum performance criteria.\nIllustrative candidate · confirm fit to current wording\nhttps://iitsec.xcdacademy.com/index.cfm/item/35199"
     },
     {
       "id": "le-043",
@@ -3151,7 +3438,16 @@
       ],
       "responsibilityPlacements": [],
       "sourceRow": 42,
-      "sourceSubdomainDescription": "Define and trace system requirements"
+      "sourceSubdomainDescription": "Define and trace system requirements",
+      "workbookSuggestions": [
+        "Elicit requirements with stakeholders, starting from the problem rather than a solution",
+        "Write functional and nonfunctional requirements with measurable acceptance evidence",
+        "Trace each requirement from need through design to test evidence",
+        "Confirm validity with stakeholders, recording later changes"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-043\nO*NET 30.1 · Adapted mapping · Task 21463 · Project Management Specialists (13-1082.00)\nOccupational task · “Communicate with key stakeholders to determine project requirements and objectives.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 42. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 98–100 (title D, statement E).\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Human-Centered Design Tools · Figure 12.5, Example of a requirement template, p. 290.\nhttps://doi.org/10.4324/9781003276579-17",
+      "practiceExamples": "Coaching, Not Autocomplete: Early Evidence from ConnectInk’s AI‑Supported Personal Narrative Pilot [LE-Info-0257]\nDiscussion, p. 189 · The team describes translating authorship goals into requirements for non-generative, question-driven coaching that could be checked in use.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25414"
     },
     {
       "id": "le-099",
@@ -3196,7 +3492,15 @@
       "subdomain": "System Implementation",
       "subdomainDescription": "Coordinate development and integration so the learning solution fits the overall system.",
       "draftCriterion": "Trace an interface to a requirement, identify the responsible component owners and show how the integration team can test the exchange.",
-      "criterionSource": "11:30 team review, Performance evidence and roles."
+      "criterionSource": "11:30 team review, Performance evidence and roles.",
+      "workbookSuggestions": [
+        "Set clear direction and responsibilities for design and development work",
+        "Tailor the engineering process to project scale, risk and complexity",
+        "Track progress, removing barriers"
+      ],
+      "atlasSource": "Source · 11:30 team review, Performance evidence and roles.\nLE-099 · No published Atlas criterion or mapped O*NET task.",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 43. The December 10 working-group draft introduced this Atlas entry on the Dec 10 worksheet, row 42.\n\nSupporting comparison · LE-Info-0177 · Systems Engineering Competency Framework (2nd edition) · Technical · System Architecting and Interfaces.\nhttps://www.incose.org/resources-publications/publish-with-incose/competency-framework/",
+      "practiceExamples": "CLOSED-LOOP ADAPTIVE TRAINING -APPLICATIONS FOR SATELLITE OPERATOR TRAINING [LE-Info-0338]\nAbstract · Describes how simulation and tutoring components fit together in the system architecture. The example illustrates architecture definition; responsibility for team coordination needs confirmation.\nProposed example · confirm fit\nhttps://iitsec.xcdacademy.com/index.cfm/item/34760"
     },
     {
       "id": "le-086",
@@ -3273,7 +3577,15 @@
       ],
       "responsibilityPlacements": [],
       "sourceRow": 44,
-      "sourceSubdomainDescription": "Coordinate system integration"
+      "sourceSubdomainDescription": "Coordinate system integration",
+      "workbookSuggestions": [
+        "Document the architecture, component responsibilities, dependencies and interface owners",
+        "Define interfaces and data exchanges with engineers using agreed standards",
+        "Verify that exchanges preserve identity, meaning and required information"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-086\nO*NET 30.1 · Close mapping · Task 3468 · Computer Systems Analysts (15-1211.00)\nOccupational task · “Coordinate and link the computer systems within an organization to increase compatibility so that information can be shared.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 44. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 41.\n\nSupporting comparison · LE-Info-0177 · Systems Engineering Competency Framework (2nd edition) · Technical · Integration, TINA01 (interfaces and integration).\nhttps://www.incose.org/resources-publications/publish-with-incose/competency-framework/",
+      "practiceExamples": "I-PASS Handoff Bundle [LE-Info-1422]\nIn brief · The I-PASS bundle integrates a structured handoff with training and implementation support. This is an example of cross-role integration.\nIllustrative candidate · confirm fit to current wording\nhttps://capabilitymatters.org/case-studies/i-pass-handoff-bundle/"
     },
     {
       "id": "le-047",
@@ -3355,7 +3667,15 @@
       ],
       "responsibilityPlacements": [],
       "sourceRow": 45,
-      "sourceSubdomainDescription": "Judge readiness for use"
+      "sourceSubdomainDescription": "Judge readiness for use",
+      "workbookSuggestions": [
+        "Verify the solution against its requirements, recording discrepancies, corrections and retests",
+        "Validate the solution with representative users in realistic use",
+        "Report whether the right solution was built and what must change"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-047\nO*NET 30.1 · Adapted mapping · Task 14660 · Software Quality Assurance Analysts and Testers (15-1253.00)\nOccupational task · “Coordinate user or third-party testing.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 45. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary row 108 (title D, statement E). The December 9 systems review consolidated related work on verification of the integrated system against requirements into this entry.\n\nSupporting comparison · LE-Info-0401 · Cue Fidelity Evaluation: A Requirements-driven Approach to Training Effectiveness Evaluation · Abstract.\nhttps://iitsec.xcdacademy.com/index.cfm/item/36049",
+      "practiceExamples": "Cue Fidelity Evaluation: A Requirements-driven Approach to Training Effectiveness Evaluation [LE-Info-0361]\nAbstract · Compares simulated cues with task-derived requirements. This illustrates the verification part of readiness; learner performance in representative conditions supplies the validation evidence.\nIllustrative candidate · confirm fit to current wording\nhttps://iitsec.xcdacademy.com/index.cfm/item/36049"
     },
     {
       "id": "le-087",
@@ -3468,7 +3788,15 @@
         }
       ],
       "sourceRow": 46,
-      "sourceSubdomainDescription": "Coordinate system implementation"
+      "sourceSubdomainDescription": "Coordinate system implementation",
+      "workbookSuggestions": [
+        "Plan rollout, operation and support responsibilities with those who deliver and adopt the system",
+        "Coordinate initial use, adjusting the rollout from implementation evidence",
+        "Plan sustainment, cost and retirement across the life cycle"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-087\nO*NET 30.1 · Adapted mapping · Task 5318 · Information Security Analysts (15-1212.00)\nOccupational task · “Coordinate implementation of computer system plan with establishment personnel and outside vendors.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 46. The December 7 Atlas release records the earlier definition in its Competency Matrix, row 44. The December 9 systems review consolidated related work on change and release governance, sustainment and retirement into this entry.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Implementation Tools · Delivery, p. 359.\nhttps://doi.org/10.4324/9781003276579-21",
+      "practiceExamples": "Invitation to Learning Engineering — Applying Learning Engineering in a Global Context — Project Alianza\nProject Alianza, community implementation plan · Defines rollout responsibilities and shared milestones with local partners and community champions.\nMapped reference passage\nhttps://youtu.be/i6Op4EmApFc"
     },
     {
       "id": "le-049",
@@ -3560,7 +3888,15 @@
         }
       ],
       "sourceRow": 47,
-      "sourceSubdomainDescription": "Establish ownership for system risks"
+      "sourceSubdomainDescription": "Establish ownership for system risks",
+      "workbookSuggestions": [
+        "Identify risks to learner outcomes, delivery, privacy, accessibility and integration, assigning owners",
+        "Track planned responses, updating the risk register as conditions change",
+        "Escalate risks that exceed the team's authority"
+      ],
+      "atlasSource": "Source · Learning Engineering Atlas LE-049\nO*NET 30.1 · Adapted mapping · Task 16151 · Information Technology Project Managers (15-1299.09)\nOccupational task · “Perform risk assessments to develop response strategies.”",
+      "catalogProvenance": "Working-group framework, December 11 workbook, row 47. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 102, 110 (title D, statement E).\n\nSupporting comparison · LE-Info-1436 · NASA Human Systems Integration Handbook · Appendix A, §5.2 HSI Issue and Risk Processing, pp. A-23–24.\nhttps://ntrs.nasa.gov/citations/20210010952",
+      "practiceExamples": "Boston University Cyber Risk Management Standard [LE-Info-1432]\nProcedures → Registration of Risk; Review and Disposition of Risk; Escalation and Remediation · The university standard assigns a risk owner, tracks responses and sets an escalation path. It is a transferable institutional example.\nIllustrative candidate · confirm fit to current wording\nhttps://www.bu.edu/policies/cyber-risk-management-standard/"
     }
   ],
   "relationships": [
@@ -5396,7 +5732,7 @@
   "sources": [
     {
       "title": "Draft LE competency framework (December 2026) - sourced performance criteria.xlsx",
-      "note": "The December 11 worksheet provides the titles, statements, criteria and role notes. The original workbook preserves their review status.",
+      "note": "The December 11 worksheet supplies the competency titles and statements. Column F records the team's discussed criteria. Column G preserves historical, unreviewed AI-generated suggestions. Column H contains Atlas criteria and labeled drafts, including draft role notes. Column I identifies each criterion's source and any O*NET mapping. Column J traces the working-group wording and gives a supporting comparison. Column K illustrates the competency with a catalog passage and its review status.",
       "url": "https://lecommons.org/competencies/downloads/learning-engineering-competencies-dec-2026.xlsx"
     },
     {
@@ -5428,7 +5764,7 @@
     "file": "Draft LE competency framework (December 2026) - sourced performance criteria.xlsx",
     "download": "downloads/learning-engineering-competencies-dec-2026.xlsx",
     "sheet": "Dec 11 with performance - EDIT ",
-    "sha256": "f7caaa522afbee6f148894106c029a5b1961da1719267882acace315ceca6ec8"
+    "sha256": "7f9b974c208a1dd558e7e9102510d08ec6ac7c06c91cf49650092526cde5fffe"
   },
   "lastUpdated": "2026-12-11T13:05-05:00"
 }

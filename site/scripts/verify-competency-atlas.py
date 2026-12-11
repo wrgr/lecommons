@@ -27,7 +27,7 @@ def excel_rows(name, sheet_name):
         links = ET.fromstring(workbook.read('xl/_rels/workbook.xml.rels'))
         target = next(link.attrib['Target'] for link in links if link.attrib['Id'] == relationship)
         sheet = ET.fromstring(workbook.read(join('xl', target).lstrip('/')))
-        values = [[cell.findtext('x:is/x:t', default='', namespaces=XML)
+        values = [[cell.findtext('x:is/x:t', default=cell.findtext('x:v', default='', namespaces=XML), namespaces=XML)
                    for cell in row.findall('x:c', XML)] for row in sheet.findall('x:sheetData/x:row', XML)]
     return [dict(zip(values[0], row)) for row in values[1:]]
 
@@ -70,8 +70,25 @@ verify(tasks, excel_rows(full, 'ONET Tasks'), 'Framework workbook O*NET sources'
 notes = [{'Competency ID': row['id'], 'Status': label, 'Text': row[field]}
          for row in atlas['competencies']
          for field, label in [('draftCriterion', 'Draft performance criterion'),
-                              ('draftRoleNote', 'Draft role note'), ('discussedCriterion', 'Team-discussed criterion')]
+                              ('discussedCriterion', 'Team-discussed criterion'), ('draftRoleNote', 'Draft role note')]
          if row.get(field)]
+notes.extend({'Competency ID': row['id'], 'Status': 'Historical AI-generated suggestion', 'Text': text}
+             for row in atlas['competencies'] for text in row.get('workbookSuggestions', []))
 if notes:
-    verify(notes, excel_rows(full, 'Workbook Review Notes'), 'Framework workbook draft criteria and role notes')
+    verify(notes, excel_rows(full, 'Workbook Review Notes'), 'Framework workbook review evidence')
+if any('atlasSource' in row for row in atlas['competencies']):
+    review = []
+    for row in atlas['competencies']:
+        draft = row.get('draftCriterion')
+        suggestions = row.get('workbookSuggestions', [])
+        review.append({'Competency ID': row['id'], 'Workbook row': str(row['sourceRow']), 'Title': row['label'],
+                       'F · Team review target': row.get('discussedCriterion', ''),
+                       'G · Historical suggestions': '\n'.join(f'{n}. {text}' for n, text in enumerate(suggestions, 1)),
+                       'H · Atlas criterion': draft or row['performanceStatements'][0]['criteria'][0],
+                       'I · Atlas source': row['atlasSource'], 'Atlas criterion status': 'Draft' if draft else 'O*NET mapped',
+                       'H · Draft role note': row.get('draftRoleNote', ''),
+                       'J · Competency provenance': row['catalogProvenance'],
+                       'K · Applications and papers': row['practiceExamples']})
+    verify(review, excel_rows(full, 'Performance Review'), 'Performance review workbook')
+    verify(review, csv_rows('performance-review.csv'), 'Performance review CSV')
 print(f'Verified Atlas downloads against {atlas["version"]}.')

@@ -1,4 +1,4 @@
-import {mountGraph} from './system-flow-graph.js?v=877cedd4d746';
+import {mountGraph, summarizeHandoffs, roleDefinitions} from './system-flow-graph.js?v=review-roles';
 
 const element = (tag, text, className) => {
   const node = document.createElement(tag);
@@ -9,6 +9,7 @@ const element = (tag, text, className) => {
 
 function mount({domains, stages, responsibilities, nodes, edges, externalInputs, springLayout}) {
   const byId = new Map(nodes.map(node => [node.id, node]));
+  const {degrees, median} = summarizeHandoffs(nodes, edges);
   const domainLabels = new Map(domains.map(domain => [domain.id, domain.label]));
   const competency = document.querySelector('#competency');
   const domain = document.querySelector('#domain');
@@ -43,7 +44,7 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
     viewGraph.setAttribute('aria-pressed', String(full));
     viewTrace.setAttribute('aria-pressed', String(!full));
     if (full) {
-      graph ??= mountGraph({nodes, edges, externalInputs, springLayout, domainLabels, onSelect: select});
+      graph ??= mountGraph({nodes, edges, degrees, externalInputs, springLayout, domainLabels, onSelect: select});
       graph.show();
       history.replaceState(null, '', '#graph');
     } else {
@@ -161,37 +162,19 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
     return box;
   }
 
-  const degrees = nodes.map(node => {
-    const incoming = edges.filter(edge => edge.to === node.id).length;
-    const outgoing = edges.filter(edge => edge.from === node.id).length;
-    return {node, incoming, outgoing, total: incoming + outgoing};
-  });
-  const median = field => {
-    const values = degrees.map(entry => entry[field]).sort((a, b) => a - b);
-    return (values[Math.floor((values.length - 1) / 2)] + values[Math.floor(values.length / 2)]) / 2;
-  };
-  const summary = document.querySelector('#degree-summary');
-  for (const [label, value] of [
-    ['Both incoming and outgoing', `${degrees.filter(row => row.incoming && row.outgoing).length} of ${nodes.length}`],
-    ['Outgoing only', degrees.filter(row => !row.incoming && row.outgoing).length],
-    ['Incoming only', degrees.filter(row => row.incoming && !row.outgoing).length],
-    ['Isolates', degrees.filter(row => !row.total).length],
-    ['Median total degree', median('total')],
-    ['Median incoming', median('incoming')],
-    ['Median outgoing', median('outgoing')],
-  ]) {
-    const item = element('div');
-    item.append(element('dt', label), element('dd', String(value)));
-    summary.append(item);
-  }
-  const ranked = [...degrees].sort((a, b) => b.total - a.total);
+  document.querySelector('#degree-summary').textContent =
+    `Median degree ${median.total} · median incoming ${median.incoming} · median outgoing ${median.outgoing}`;
+  const ranked = [...degrees.values()].sort((a, b) => b.total - a.total || a.node.id.localeCompare(b.node.id));
   const hubTable = document.querySelector('#degree-hubs');
-  const cutoff = ranked[Math.min(5, ranked.length - 1)].total;
+  const cutoff = ranked[Math.min(5, ranked.length - 1)]?.total ?? 0;
+  const leaders = ranked.filter(row => row.total === ranked[0].total && row.total);
+  if (leaders.length) document.querySelector('#leading-hub').textContent =
+    ' · ' + leaders.map(({node, total}) => `${node.id.slice(3)} ${node.title} (${total})`).join(', ');
   for (const {node, incoming, outgoing, total} of ranked.filter(row => row.total >= cutoff)) {
     const row = element('tr');
     const heading = element('th');
     heading.scope = 'row';
-    const link = element('a', node.title);
+    const link = element('a', node.id.slice(3) + ' · ' + node.title);
     link.href = '#' + node.id;
     link.addEventListener('click', event => {
       event.preventDefault();
@@ -238,7 +221,7 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
       column('current', 'Selected competency', [center]),
       column('outgoing', 'Outgoing handoffs', outgoing.map(edge => handoff(edge, byId.get(edge.to)))),
     );
-    traceCount.textContent = `${incoming.length} incoming · ${outgoing.length} outgoing`;
+    traceCount.textContent = `${roleDefinitions[degrees.get(id).role].singular} · ${incoming.length} incoming · ${outgoing.length} outgoing`;
     for (const [key, button] of buttons) {
       button.setAttribute('aria-pressed', String(key === id));
       button.toggleAttribute('data-connected', neighbors.has(key));
@@ -257,6 +240,12 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
     if (byId.has(hash)) {
       switchView(false);
       select(hash);
+    } else if (hash === 'stats') {
+      switchView(true);
+      const stats = document.querySelector('#graph-stats');
+      stats.open = true;
+      stats.querySelector('summary').focus();
+      history.replaceState(null, '', '#stats');
     } else if (hash === 'graph') {
       switchView(true);
     } else {
@@ -271,7 +260,7 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
 }
 
 try {
-  const response = await fetch('downloads/system-flow.json?v=dec11-matrix43');
+  const response = await fetch('downloads/system-flow.json?v=review-roles');
   if (!response.ok) throw new Error('System flow data unavailable');
   mount(await response.json());
 } catch {

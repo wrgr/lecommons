@@ -1,7 +1,7 @@
-import {cycleSVG} from './cycle-view.js?v=877cedd4d746';
-import {renderPublicCycleExplorer as renderCycleExplorer} from './cycle-explorer.js?v=877cedd4d746';
-import {renderPerformanceStatements,renderCompetencyRequirements,relationshipLabel} from './performance-view.js?v=877cedd4d746';
-import data from './data.js?v=877cedd4d746';
+import {cycleSVG} from './cycle-view.js?v=d41752bcde76';
+import {renderPublicCycleExplorer as renderCycleExplorer} from './cycle-explorer.js?v=d41752bcde76';
+import {renderPerformanceStatements,renderCompetencyRequirements,relationshipLabel} from './performance-view.js?v=d41752bcde76';
+import data from './data.js?v=d41752bcde76';
 export const domainColors=['#517fa4','#438b94','#59936b','#9a719d','#bc8647','#5377ac','#a97666','#538d83'];
 const domainColor = Object.fromEntries(['d001','d002','d003','d004','d005','d006','d009'].map((id, i) => [id, domainColors[i]]));
 export const flowerLevels=['Domains','Subdomains','Competencies'];
@@ -208,7 +208,7 @@ export function renderFlower(domain,stage,escape,options={}){
  ${ctx.competency?`<div class="flower-detail-nav"><button class="text-button" id="flower-browse">← Selected wedges</button>${options.trail?.length?'<button class="text-button" id="flower-back">← Previous competency</button>':''}</div><section class="flower-selected-capability"><p class="eyebrow">${escape(hierarchy.find(d=>d.id===domain)?.short)} · ${ctx.competency.id.toUpperCase()}</p><h2 id="flower-rel-heading" tabindex="-1">${escape(ctx.competency.label)}</h2><p>${escape(ctx.competency.statement)}</p><button class="text-button" data-select="${ctx.competency.id}">Full evidence & competency details →</button>${options.performance?`<section class="flower-performance-detail"><h3>Performance statements and criteria</h3>${renderPerformanceStatements(ctx.competency,escape)}</section>`:''}${renderCompetencyRequirements(ctx.competency,escape,{external:options.external!==false})}</section>${renderRelationships(ctx,options,escape)}`:renderWedgeList(opened,options,escape)}
  </aside></div></div>
  <details class="flower-gap-tests" data-preserve-open="flower-documents"><summary>Supporting documents and downloads</summary><p><a href="downloads/core-competency-matrix.xlsx" download>Download the competency matrix</a> · <a href="downloads/performance-rollup.json" download>Download active performance statements and criteria · JSON</a></p>
- <details class="flower-specialists" data-preserve-open="flower-specialists"><summary>Domain documents & specialist references</summary><ul>${references.map(d=>`<li>${escape(d.label)} · <a href="downloads/domain-${d.id}.html#competencies">Competencies</a> · <a href="#references/${d.id}">Specialist references</a></li>`).join('')}</ul></details></details></main>`;
+ <details class="flower-specialists" data-preserve-open="flower-specialists"><summary>Domain documents & specialist references</summary><ul>${references.map(d=>`<li>${escape(d.label)} · <a href="downloads/domain-${d.id}.html">Competencies</a> · <a href="#references/${d.id}">Specialist references</a></li>`).join('')}</ul></details></details></main>`;
 }
 
 // A standalone export uses the same geometry and includes a full label key.

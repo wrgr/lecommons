@@ -1,17 +1,18 @@
-import data from './data.js?v=877cedd4d746';
-import bookmarkTargets from './bookmarks.js?v=877cedd4d746';
-import {inventory, byId, byReviewId, domainLabels, filterInventory, escape} from './model.js?v=877cedd4d746';
-import {renderHome} from './home-view.js?v=877cedd4d746';
-import {renderMatrix,renderInventory,renderInspector,linkToRow,coreCSV,coreTSV,option} from './matrix.js?v=877cedd4d746';
-import {renderOntology} from './ontology-view.js?v=877cedd4d746';
-import {renderOnetView,mountOnetView} from './onet-view.js?v=877cedd4d746';
-import {renderTools,renderSources,renderNotes,renderCoverage} from './current-tools.js?v=877cedd4d746';
-import {renderFlower,flowerExportSVG,flowerExtent} from './flower.js?v=877cedd4d746';
-import {createFlowerCamera,mountFlowerCamera} from './flower-camera.js?v=877cedd4d746';
-import {cycleContext,cycleSVG,renderCycleWork} from './cycle-view.js?v=877cedd4d746';
-import {updatePublicCycleSelectors} from './cycle-explorer.js?v=877cedd4d746';
-import {renderCompetencyGraph} from './competency-graph.js?v=877cedd4d746';
-import {renderScenarios,renderPriorities,renderReferences,handlePracticeEvent,exportPracticeState} from './practice.js?v=877cedd4d746';
+import data from './data.js?v=d41752bcde76';
+import bookmarkTargets from './bookmarks.js?v=d41752bcde76';
+import {inventory, byId, byReviewId, domainLabels, filterInventory, escape} from './model.js?v=d41752bcde76';
+import {renderHome} from './home-view.js?v=d41752bcde76';
+import {renderMatrix,renderInventory,renderInspector,linkToRow,coreCSV,coreTSV,option} from './matrix.js?v=d41752bcde76';
+import {renderPerformanceReview} from './performance-view.js?v=d41752bcde76';
+import {renderOntology} from './ontology-view.js?v=d41752bcde76';
+import {renderOnetView,mountOnetView} from './onet-view.js?v=d41752bcde76';
+import {renderTools,renderSources,renderNotes,renderCoverage} from './current-tools.js?v=d41752bcde76';
+import {renderFlower,flowerExportSVG,flowerExtent} from './flower.js?v=d41752bcde76';
+import {createFlowerCamera,mountFlowerCamera} from './flower-camera.js?v=d41752bcde76';
+import {cycleContext,cycleSVG,renderCycleWork} from './cycle-view.js?v=d41752bcde76';
+import {updatePublicCycleSelectors} from './cycle-explorer.js?v=d41752bcde76';
+import {renderCompetencyGraph} from './competency-graph.js?v=d41752bcde76';
+import {renderScenarios,renderPriorities,renderReferences,handlePracticeEvent,exportPracticeState} from './practice.js?v=d41752bcde76';
 
 const app=document.querySelector('#app');
 const noteKey='le-atlas-matrix45-notes-v1';
@@ -84,9 +85,9 @@ function readRingRoute(route) {
 }
 function ringOptions(name){return {...prefs,...ring,stage:ring.step,responsibility:ring.role,mode:name==='cycle'?'cycle':'domains'};}
 function syncControls(name,detail) {
-  const groups={core:'atlas',flower:'atlas',cycle:'atlas',references:'atlas',explore:'views',graph:'views',ontology:'views',onet:'views'};
+  const groups={core:'atlas',flower:'atlas',cycle:'atlas',references:'atlas',explore:'views',graph:'views',ontology:'views',onet:'views',performance:'views'};
   const group=groups[name]||(name==='home'?'home':'tools');
-  const tabs=group==='atlas'?[['core','Competencies'],['flower','Ring & wedges'],['cycle','Learning cycle'],['references','Specialist references']]:group==='views'?[['explore','Matrix'],['graph','Knowledge graph'],['ontology','Ontology'],['onet','O*NET']]:[['tools','All tools'],['coverage','Cycle coverage'],['scenarios','Scenarios'],['sources','Downloads'],['notes','Review notes']];
+  const tabs=group==='atlas'?[['core','Competencies'],['flower','Ring & wedges'],['cycle','Learning cycle'],['references','Specialist references']]:group==='views'?[['explore','Matrix'],['performance','Performance criteria'],['graph','Knowledge graph'],['ontology','Ontology'],['onet','O*NET']]:[['tools','All tools'],['coverage','Cycle coverage'],['scenarios','Scenarios'],['sources','Downloads'],['notes','Review notes']];
   document.querySelectorAll('[data-group]').forEach(el=>{if(el.dataset.group===group)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
   document.querySelector('#context-nav').innerHTML=group==='home'?'':`<nav class="context-tabs" aria-label="Related views">${tabs.map(([url,label])=>`<a data-context-view="${url}" href="${url==='flower'?ringHash():url==='cycle'?'#cycle/'+(ring.role||ring.step||'0'):'#'+url}" ${name===url?'aria-current="page"':''}>${escape(label)}</a>`).join('')}</nav>`;
   const strip=document.querySelector('.framework-strip');strip.hidden=['home','cycle','flower'].includes(name);
@@ -104,7 +105,7 @@ function unresolved(id) {
 function graph(id, rows) {
   if(!rows.length)return '<main class="sources-page"><h1>Knowledge graph</h1><p>No matching competencies.</p><button class="text-button" id="empty-reset">Reset filters</button></main>';
   const row=rows.find(r=>r.id===id)||rows[0];
-  return `<main class="explorer-main"><div class="section-intro"><h1>Knowledge graph</h1></div><div class="view-toolbar">
+  return `<main class="explorer-main"><div class="section-intro"><h1>Knowledge graph</h1><p>Choose a competency to see which capabilities support it, overlap with it, or are needed first under stated conditions. Open <a href="system-flow.html">System flow</a> to trace the work exchanged between competencies.</p></div><div class="view-toolbar">
     <label>Selected competency<select id="graph-example">${rows.map(c=>option(c.id,c.label,row.id)).join('')}</select></label>
     <label>Scope<select id="scope">${option('neighborhood','Selected and related',state.scope)}${option('all','All filtered competencies',state.scope)}</select></label>
     <label>Relationship<select id="relation">${[['','All types'],['support','Support'],['overlap','Overlap'],['prerequisite','Scoped prerequisite']].map(([v,l])=>option(v,l,state.relation)).join('')}</select></label>
@@ -122,6 +123,7 @@ function page(route) {
   if(name==='core'&&matched)return renderInspector(matched,notes[matched.id],'#core');
   if(name==='core')return renderInventory(filteredRows(),state.groupedOpen||Boolean(state.term||state.domain||state.stage));
   if(name==='graph')return graph(matched?.id,filteredRows());
+  if(name==='performance')return renderPerformanceReview(id,escape);
   if(name==='ontology')return renderOntology(matched?.id,segment);
   if(name==='onet')return renderOnetView(id);
   if(name==='coverage')return renderCoverage(Object.hasOwn(domainLabels,id)?id:'',segment);
@@ -212,7 +214,7 @@ function changeRoute() {
   }
   const explicit=byId.get(r.id)||byReviewId.get(r.id.toUpperCase());
   if(r.name==='graph' && explicit && !filteredRows().includes(explicit))Object.assign(state,{domain:'',stage:'',term:''});
-  if(r.name==='explore'&&r.id && !previousHash.startsWith('#explore/') && /^#(?:flower|cycle|core|scenarios|onet)(?:\/|$)/.test(previousHash))detailReturn=previousHash;
+  if(r.name==='explore'&&r.id && !previousHash.startsWith('#explore/') && /^#(?:flower|cycle|core|scenarios|onet|ontology|performance)(?:\/|$)/.test(previousHash))detailReturn=previousHash;
   else if(r.name==='explore'&&(!r.id||!previousHash.startsWith('#explore/')))detailReturn='#explore';
   previousHash=location.hash;
   detailSource='';
@@ -301,6 +303,7 @@ document.addEventListener('change', event=>{
   if(['domain','stage'].includes(f.id)){state[f.id]=f.value;applyFilters();return;}
   if(['scope','relation','zoom'].includes(f.id)){state[f.id]=f.value;render();return;}
   if(f.id==='matrix-detail'){state.matrixDetail=f.checked;render();return;}
+  if(f.id==='ontology-field'){navigate(`#ontology/${r.id||'le-085'}/${f.value}`);return;}
   if(f.id==='ontology-example'){navigate(`#ontology/${f.value}/${r.segment||'Competency'}`);return;}
   if(f.id==='graph-example'){navigate('#graph/'+f.value);return;}
   if(f.id==='cycle-context'){navigate('#cycle/'+f.value);return;}

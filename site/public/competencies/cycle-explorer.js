@@ -1,5 +1,5 @@
-import data from './data.js?v=877cedd4d746';
-import {cycleContext, cycleSVG, renderCycleWork} from './cycle-view.js?v=877cedd4d746';
+import data from './data.js?v=d41752bcde76';
+import {cycleContext, cycleSVG, renderCycleWork} from './cycle-view.js?v=d41752bcde76';
 
 export function updatePublicCycleSelectors(root, selection, domain) {
   for (const node of root.querySelectorAll('.atlas-cycle-explorer [data-flower-stage], .atlas-cycle-explorer [data-cycle-responsibility]')) {
@@ -31,7 +31,7 @@ export function renderPublicCycleExplorer(stepId, roleId, escape, options = {}) 
       <section class="atlas-cycle-steps" aria-labelledby="atlas-steps-title">
         <h2 id="atlas-steps-title">Six technical steps</h2>
         <ol>${data.stages.map(item => `<li><button type="button" data-flower-stage="${item.id}" aria-pressed="${!role && item.id === step.id}"><span aria-hidden="true">${item.id + 1}</span>${escape(item.label)}</button></li>`).join('')}</ol>
-        <p>Evidence can take the team back to an earlier step.</p>
+        <p>Evidence can take the team back to an earlier step. <a href="/practice/competencies/#maps">Trace an example through the maps</a>.</p>
         <button type="button" class="text-button atlas-cycle-jump" id="cycle-jump">View selected work</button>
       </section>
     </div>
@@ -43,7 +43,7 @@ export function renderPublicCycleExplorer(stepId, roleId, escape, options = {}) 
     <section id="cycle-work" class="cycle-work" aria-labelledby="cycle-work-heading" data-cycle-context="${escape(selection)}">${renderCycleWork(stepId, roleId, escape, options)}</section>
     <details class="cycle-audit-links" data-preserve-open="cycle-sources"><summary>Sources and downloads</summary>
       <p>Jodi Lis and William Gray-Roncal describe the cycle in <em>From Parts to Purpose: A Systems Approach to Learning Engineering</em>.</p>
-      <ul><li><button class="text-button" id="cycle-download">Download the wheel (SVG)</button></li><li><a href="downloads/cycle-realignment.xlsx" download>Download the cycle mappings (Excel)</a></li><li><a href="#coverage">See cycle coverage</a></li></ul>
+      <ul><li><button class="text-button" id="cycle-download">Download the wheel (SVG)</button></li><li><a href="downloads/cycle-realignment.xlsx" download>Download the cycle mappings (Excel)</a></li><li><a href="#coverage">See cycle coverage</a></li><li><a href="#performance/target">Review the team’s target criteria</a></li></ul>
     </details>
   </section>`;
 }

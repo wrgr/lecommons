@@ -266,3 +266,32 @@ select {
 @media (max-width: 760px) {
   .example-path { grid-template-columns: 1fr; }
 }
+
+.role-controls { display: flex; flex-wrap: wrap; gap: .45rem; margin-block: .8rem; }
+.role-controls button { min-width: 7.2rem; display: grid; grid-template-columns: auto 1fr; gap: 0 .55rem; align-items: center; text-align: left; padding: .5rem .7rem; border: 1px solid #a9beb8; border-radius: .45rem; color: inherit; background: white; font: inherit; cursor: pointer; }
+.role-controls button[aria-pressed="true"] { border-color: #155d55; box-shadow: inset 0 0 0 1px #155d55; background: #e9f3ef; }
+.role-controls button small { grid-column: 2; color: #425a60; }
+.role-controls button::before { content: ''; grid-row: span 2; width: .85rem; height: .85rem; border: 2px solid #355057; border-radius: 50%; }
+.role-controls button[data-role="all"]::before { display: none; }
+.role-controls button[data-role="all"] small { grid-column: 1; }
+.role-controls [data-role="source"]::before, .graph-node[data-role="source"] { border-radius: .22rem; }
+.role-controls [data-role="sink"]::before { border-radius: .1rem; transform: rotate(45deg); }
+.graph-node[data-role="sink"] { border-radius: .22rem; transform: translate(-50%, -50%) rotate(45deg); width: 32px; height: 32px; }
+.graph-node[data-role="sink"] span { transform: rotate(-45deg); }
+.role-controls [data-role="isolate"]::before, .graph-node[data-role="isolate"] { outline: 2px dashed #34454d; outline-offset: 2px; }
+.graph-node.context-node { opacity: .32; }
+.graph-node:focus-visible { outline: 3px solid #102d3b; outline-offset: 3px; }
+#role-matches { display: flex; flex-wrap: wrap; gap: .25rem .75rem; }
+#role-matches button { background: transparent; border: 0; padding: .2rem 0; color: #155d55; text-align: left; text-decoration: underline; font: inherit; font-size: .9rem; cursor: pointer; }
+.degree-line { margin-block: .65rem; font-weight: 650; }
+#leading-hub { font-weight: 400; }
+#degree-hubs a { overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .role-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .role-controls button { min-width: 0; padding-inline: .55rem; }
+  .role-controls small { font-size: .78rem; }
+}
+
+.group-link-list { display: flex; flex-wrap: wrap; gap: .25rem .75rem; }
+#role-matches summary { color: #155d55; cursor: pointer; }
+.stats-shortcut { display: inline-block; margin-inline-start: .75rem; margin-top: .7rem; }

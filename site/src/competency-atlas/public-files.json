@@ -40,6 +40,7 @@
   "downloads/ontology.jsonld",
   "downloads/ontology.ttl",
   "downloads/performance-rollup.json",
+  "downloads/performance-review.csv",
   "downloads/performance-statements.csv",
   "downloads/scenario-walkthroughs.json",
   "downloads/shapes.ttl",

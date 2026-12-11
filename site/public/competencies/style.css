@@ -566,6 +566,27 @@ footer { display:flex; flex-wrap:wrap; gap:1rem; justify-content:space-between; 
 
 .current-sheet td:nth-child(2), .current-sheet td:nth-child(4), .current-inspector > header p {white-space:pre-line}
 
+/* Workbook review and the path through one ontology record */
+.review-criteria {max-width:76rem;margin:auto;padding:clamp(1rem,3vw,2.5rem)}
+.review-criteria .section-intro p,.ontology-view .section-intro p {max-width:70ch;line-height:1.5}
+.review-filters,.ontology-path {display:flex;flex-wrap:wrap;gap:.5rem;margin:1.25rem 0}
+.review-filters a,.ontology-path a {color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:.45rem;padding:.55rem .8rem;text-decoration:none}
+.review-filters a[aria-current],.ontology-path a[aria-current] {color:#174f48;border-color:#397164;background:#e9f3ee}
+.review-filters b {padding-left:.25rem;font-variant-numeric:tabular-nums}
+.review-records {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));gap:.7rem;align-items:start}
+.review-records article,.ontology-example-story {border:1px solid var(--line);border-radius:.55rem;padding:1rem 1.15rem;background:white}
+.review-records h3,.review-records p,.ontology-example-story p {margin:.4rem 0 .6rem}
+.review-records small,.ontology-path small {color:var(--muted)}
+.review-records ol,.performance-statements ol {padding-left:1.35rem;line-height:1.5}
+.review-records article section + section {border-top:1px solid var(--line);margin-top:.8rem;padding-top:.75rem}
+.ontology-path a {flex:1 1 9rem;min-width:0}
+.ontology-path small,.ontology-path strong {display:block}
+.ontology-example-story {margin-bottom:1rem;line-height:1.5}
+.ontology-example-control select {max-width:100%;min-width:0}
+@media (max-width:690px){.ontology-path{display:grid;grid-template-columns:1fr 1fr}.ontology-view{min-width:0}.ontology-example-control{display:block}.ontology-example-control select{display:block;width:100%}}
+
+.atlas-source .source-lines {white-space:pre-line;overflow-wrap:anywhere}
+
 .atlas-entry{width:100%;max-width:1200px;padding-block:clamp(30px,6vw,72px)}
 .atlas-entry-intro{background:#143b46;color:#eef7f5;border-radius:12px;padding:clamp(24px,5vw,58px)}
 .atlas-entry-intro h1{color:white;font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.04;margin:0 0 12px}

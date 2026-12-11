@@ -1,6 +1,6 @@
-import data from './data.js?v=877cedd4d746';
-import {escape, byId, relationLabel, relatedTo, placementLabel} from './model.js?v=877cedd4d746';
-import {renderPerformanceStatements,renderCompetencyRequirements} from './performance-view.js?v=877cedd4d746';
+import data from './data.js?v=d41752bcde76';
+import {escape, byId, relationLabel, relatedTo, placementLabel} from './model.js?v=d41752bcde76';
+import {renderPerformanceStatements,renderCompetencyRequirements} from './performance-view.js?v=d41752bcde76';
 
 const headings = ['Domain','Subdomain','Competency title','Competency statement'];
 export const coreRows = rows => [headings, ...rows.map(row => [row.domainLabel, row.subdomain, row.label, row.statement])];
@@ -43,10 +43,11 @@ export function renderInspector(row, decision = {}, returnHash = '#explore') {
     const other=byId.get(edge.a===row.id?edge.b:edge.a);
     return `<li><strong>${relationLabel(edge,row.id)}</strong> · ${linkToRow(other)}<p>${escape(edge.note)}</p><p class="muted">${escape(edge.scopeNote)}</p></li>`;
   }).join('');
-  return `<main class="current-inspector"><a href="${escape(returnHash)}">← Back to ${returnHash.startsWith('#flower')?'ring and wedges':returnHash.startsWith('#scenarios')?'scenario':returnHash.startsWith('#cycle')?'learning cycle':returnHash.startsWith('#core')?'competency list':returnHash.startsWith('#onet')?'O*NET crosswalk':'matrix'}</a>
+  return `<main class="current-inspector"><a href="${escape(returnHash)}">← Back to ${returnHash.startsWith('#flower')?'ring and wedges':returnHash.startsWith('#scenarios')?'scenario':returnHash.startsWith('#cycle')?'learning cycle':returnHash.startsWith('#core')?'competency list':returnHash.startsWith('#onet')?'O*NET crosswalk':returnHash.startsWith('#performance')?'performance criteria':returnHash.startsWith('#ontology')?'ontology':'matrix'}</a>
     <header class="section-intro"><p class="eyebrow">${escape(row.domainLabel)} · ${escape(row.subdomain)}</p><h1>${escape(row.label)}</h1><p class="definition">${escape(row.statement)}</p><small>${row.id.toUpperCase()} · ${row.reviewId}</small></header>
     <section><h2>Performance and evidence</h2>${renderPerformanceStatements(row,escape)}</section>${renderCompetencyRequirements(row,escape)}
     <section><h2>Cycle placement</h2><p>Primary placement · ${escape(placementLabel(row.primary))}</p><ul>${placements(row.stagePlacements,data.stages,'step')}${placements(row.responsibilityPlacements,data.responsibilities,'responsibility')}</ul></section>
+    <p><a href="evidence.html#${escape(row.id)}">Open catalog passages and applications for this competency</a></p>
     <section><h2>Related competencies</h2>${links?`<ul>${links}</ul>`:'<p>No scoped connections are recorded.</p>'}<a href="#graph/${row.id}">Open the knowledge graph</a> · <a href="#ontology/${row.id}/Competency">Inspect the ontology</a></section>
     <details class="review-editor"><summary>Your review notes</summary><label>Decision<select data-decision="${row.id}">${decisionOptions.map(v=>option(v,v,decision.status||'Open')).join('')}</select></label><label>Notes<textarea data-notes="${row.id}">${escape(decision.notes)}</textarea></label><button id="export-notes" class="text-button">Download your notes</button></details></main>`;
 }
