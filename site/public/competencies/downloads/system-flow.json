@@ -395,7 +395,8 @@
       "inputs": [
         "Adoption observations",
         "interpreted findings",
-        "assessment evidence"
+        "assessment evidence",
+        "Verification and validation results"
       ],
       "output": "Evaluation findings and improvement priorities"
     },
@@ -747,7 +748,7 @@
         "Integrated learning system and integration test results",
         "acceptance criteria"
       ],
-      "output": "Readiness decision and verification record"
+      "output": "Readiness decision and verification record · Verification and validation results"
     },
     {
       "id": "le-087",
@@ -1359,6 +1360,13 @@
       "from": "le-047",
       "to": "le-087",
       "input": "Readiness decision and verification record",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-047",
+      "to": "le-017",
+      "input": "Verification and validation results",
       "direct": true,
       "revisitsEarlierStep": false
     },

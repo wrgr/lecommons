@@ -35,7 +35,8 @@ le-077,20,Design,Design & Development,Support learners during adoption,Support l
 implementation plan",Learner support materials and adoption observations,21
 le-017,21,Design,Evaluate and revise,Evaluate and translate findings,Synthesize evidence about the learning solution to understand quality and performance.,"Adoption observations
 interpreted findings
-assessment evidence",Evaluation findings and improvement priorities,22
+assessment evidence
+Verification and validation results",Evaluation findings and improvement priorities,22
 le-092,22,Design,Evaluate and revise,Iterate & revise,Revise and iterate the design based on design evaluation and problem context.,"Evaluation findings and improvement priorities
 problem scope",Revised design and iteration backlog,18
 le-018,23,Ethics,Learner Rights and Participation,Protect learner rights in data use,Define the purposes and limits of data collection.,"Data inventory
@@ -86,7 +87,7 @@ learning solution design specification",System development plan and delivery rec
 le-086,43,Systems Engineering,System Implementation,Coordinate system integration,Integrate learning solution with overall system architecture.,"Developed learning solution and content
 System integration map (system architecture and interfaces)",Integrated learning system and integration test results,44
 le-047,44,Systems Engineering,Readiness and Operation,Judge readiness for use,Verify and validate requirements through testing and analysis.,"Integrated learning system and integration test results
-acceptance criteria",Readiness decision and verification record,45
+acceptance criteria",Readiness decision and verification record · Verification and validation results,"45, 21"
 le-087,45,Systems Engineering,Readiness and Operation,Coordinate system implementation,Coordinate the initial use of the learning system and manage iterative improvement.,"Readiness decision and verification record
 rollout constraints",Implementation plan and operational feedback,20
 le-049,46,Systems Engineering,Readiness and Operation,Risk management,Assess and track risks throughout the development and implementation process.,"System interaction map and change impacts
