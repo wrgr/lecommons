@@ -260,3 +260,52 @@ select {
   .overview-path li:not(:last-child)::after { content: '↓'; top: 100%; left: 1rem; transform: none; line-height: .9rem; }
   .overview-bands { grid-template-columns: 1fr; }
 }
+
+.graph-lane .node {
+  background: color-mix(in srgb, var(--domain) 34%, white);
+  border-color: var(--domain);
+  min-height: 2.4rem;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.graph-lane .node:hover, .graph-lane .node[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--domain) 48%, white);
+}
+.graph-tooltip {
+  position: fixed;
+  z-index: 3;
+  max-width: min(24rem, calc(100vw - 1rem));
+  padding: .35rem .6rem;
+  border-radius: .3rem;
+  color: white;
+  background: #173039;
+  font-size: .9rem;
+  pointer-events: none;
+}
+#graph-details {
+  box-sizing: border-box;
+  width: min(38rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  border: 1px solid #91a7a3;
+  border-inline-start: .45rem solid var(--domain);
+  border-radius: .55rem;
+  padding: 1.15rem;
+  color: inherit;
+}
+#graph-details::backdrop { background: #17303980; }
+#graph-details form { float: right; margin: 0 0 .6rem .6rem; }
+#graph-details button {
+  font: inherit;
+  background: #f5f8f7;
+  color: inherit;
+  border: 1px solid #91a7a3;
+  border-radius: .35rem;
+  padding: .35rem .6rem;
+  cursor: pointer;
+}
+#graph-detail-domain { font-weight: 650; font-size: .9rem; color: #425a60; }
+#graph-details h3 { font-size: 1rem; margin-top: .75rem; }
+#graph-details ul { margin-top: .2rem; }
+#graph-detail-atlas { display: inline-block; margin-top: .75rem; }

@@ -1,4 +1,4 @@
-import {mountGraph} from './system-flow-graph.js?v=8dbea36f6e40';
+import {mountGraph} from './system-flow-graph.js?v=60ec4a093418';
 
 const element = (tag, text, className) => {
   const node = document.createElement(tag);
@@ -237,7 +237,7 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs}
 }
 
 try {
-  const response = await fetch('downloads/system-flow.json?v=validation-results');
+  const response = await fetch('downloads/system-flow.json?v=numbered-nodes');
   if (!response.ok) throw new Error('System flow data unavailable');
   mount(await response.json());
 } catch {

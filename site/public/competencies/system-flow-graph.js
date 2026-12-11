@@ -8,6 +8,47 @@ export function mountGraph({stages, responsibilities, nodes, edges, externalInpu
   const clear = document.querySelector('#clear-highlight');
   const status = document.querySelector('#graph-selection');
   const buttons = new Map();
+  const tooltip = document.querySelector('#graph-tooltip');
+  const details = document.querySelector('#graph-details');
+
+  function hideName() {
+    tooltip.hidden = true;
+  }
+
+  function showName(button, node) {
+    if (details.open) return;
+    const box = button.getBoundingClientRect();
+    tooltip.textContent = node.title;
+    tooltip.hidden = false;
+    const left = Math.max(8, Math.min(box.left, window.innerWidth - tooltip.offsetWidth - 8));
+    const below = box.bottom + 6;
+    tooltip.style.left = left + 'px';
+    tooltip.style.top = (below + tooltip.offsetHeight < window.innerHeight
+      ? below : Math.max(8, box.top - tooltip.offsetHeight - 6)) + 'px';
+  }
+
+  function showDetails(node) {
+    hideName();
+    details.dataset.domain = node.domain;
+    document.querySelector('#graph-detail-domain').textContent = node.id.toUpperCase() + ' · ' + domainLabels.get(node.domain);
+    document.querySelector('#graph-detail-title').textContent = node.title;
+    document.querySelector('#graph-detail-statement').textContent = node.statement;
+    document.querySelector('#graph-detail-output').textContent = node.output;
+    document.querySelector('#graph-detail-atlas').href = './#explore/' + node.id;
+    const inputs = new Map(node.inputs.map(input => [input.toLowerCase(), input]));
+    for (const edge of edges.filter(edge => edge.to === node.id)) {
+      if (!inputs.has(edge.input.toLowerCase())) inputs.set(edge.input.toLowerCase(), edge.input);
+    }
+    document.querySelector('#graph-detail-inputs').replaceChildren(...[...inputs.values()].map(input => {
+      const item = document.createElement('li');
+      item.textContent = input;
+      return item;
+    }));
+    details.showModal();
+  }
+
+  window.addEventListener('scroll', hideName, true);
+  window.addEventListener('resize', hideName);
   let active;
   let zoom = 1;
 
@@ -24,12 +65,18 @@ export function mountGraph({stages, responsibilities, nodes, edges, externalInpu
       button.className = 'node card';
       button.dataset.domain = node.domain;
       button.setAttribute('aria-pressed', 'false');
-      const title = document.createElement('span');
-      title.textContent = node.title;
-      const domain = document.createElement('small');
-      domain.textContent = domainLabels.get(node.domain);
-      button.append(title, domain);
-      button.addEventListener('click', () => onSelect(node.id));
+      const number = node.id.toUpperCase();
+      button.textContent = number;
+      button.setAttribute('aria-label', number + ' · ' + node.title);
+      button.setAttribute('aria-haspopup', 'dialog');
+      button.addEventListener('pointerenter', () => showName(button, node));
+      button.addEventListener('pointerleave', hideName);
+      button.addEventListener('focus', () => showName(button, node));
+      button.addEventListener('blur', hideName);
+      button.addEventListener('click', () => {
+        onSelect(node.id);
+        showDetails(node);
+      });
       const inputs = externalInputs[node.id];
       if (inputs) {
         const group = document.createElement('div');

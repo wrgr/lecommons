@@ -1,7 +1,7 @@
-import {cycleSVG} from './cycle-view.js?v=8dbea36f6e40';
-import {renderPublicCycleExplorer as renderCycleExplorer} from './cycle-explorer.js?v=8dbea36f6e40';
-import {renderPerformanceStatements,renderCompetencyRequirements,relationshipLabel} from './performance-view.js?v=8dbea36f6e40';
-import data from './data.js?v=8dbea36f6e40';
+import {cycleSVG} from './cycle-view.js?v=60ec4a093418';
+import {renderPublicCycleExplorer as renderCycleExplorer} from './cycle-explorer.js?v=60ec4a093418';
+import {renderPerformanceStatements,renderCompetencyRequirements,relationshipLabel} from './performance-view.js?v=60ec4a093418';
+import data from './data.js?v=60ec4a093418';
 export const domainColors=['#517fa4','#438b94','#59936b','#9a719d','#bc8647','#5377ac','#a97666','#538d83'];
 const domainColor = Object.fromEntries(['d001','d002','d003','d004','d005','d006','d009'].map((id, i) => [id, domainColors[i]]));
 export const flowerLevels=['Domains','Subdomains','Competencies'];

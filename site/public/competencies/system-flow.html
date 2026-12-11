@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Trace how learning engineering competency outputs feed inputs across the learning engineering cycle.">
   <title>System flow · Learning Engineering Atlas</title>
-  <link rel="stylesheet" href="system-flow.css?v=overview">
-  <script type="module" src="system-flow.js?v=validation-results"></script>
+  <link rel="stylesheet" href="system-flow.css?v=numbered-nodes">
+  <script type="module" src="system-flow.js?v=numbered-nodes"></script>
 </head>
 <body>
 <main>
@@ -67,7 +67,7 @@
         </div>
       </div>
       <div id="full-graph" hidden>
-      <p class="note">Purple dashes · feedback. Gray dashes · external inputs.</p>
+      <p class="note">Hover for names. Select for details. Purple dashes · feedback. Gray dashes · external inputs.</p>
       <div class="graph-controls">
         <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
         <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
@@ -76,6 +76,18 @@
         <button type="button" id="clear-highlight" disabled>Clear highlight</button>
       </div>
       <p id="graph-selection" role="status"></p>
+      <div id="graph-tooltip" class="graph-tooltip" hidden aria-hidden="true"></div>
+      <dialog id="graph-details" aria-labelledby="graph-detail-title">
+        <form method="dialog"><button type="submit" autofocus>Close</button></form>
+        <p id="graph-detail-domain"></p>
+        <h2 id="graph-detail-title"></h2>
+        <p id="graph-detail-statement"></p>
+        <h3>Inputs</h3>
+        <ul id="graph-detail-inputs"></ul>
+        <h3>Output</h3>
+        <p id="graph-detail-output"></p>
+        <a id="graph-detail-atlas">Open in the Competency Atlas</a>
+      </dialog>
       <div id="graph-scroll" tabindex="0" aria-label="Scrollable graph of all competency handoffs">
         <div id="graph-layout">
           <canvas id="graph-edges" aria-hidden="true"></canvas>
