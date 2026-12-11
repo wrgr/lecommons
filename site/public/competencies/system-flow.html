@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Trace how learning engineering competency outputs feed inputs across the learning engineering cycle.">
   <title>System flow · Learning Engineering Atlas</title>
-  <link rel="stylesheet" href="system-flow.css?v=spring-layout">
-  <script type="module" src="system-flow.js?v=spring-layout"></script>
+  <link rel="stylesheet" href="system-flow.css?v=guided-tabs">
+  <script type="module" src="system-flow.js?v=guided-tabs"></script>
 </head>
 <body>
 <main>
@@ -17,57 +17,47 @@
   </nav>
   <header>
     <h1>System flow</h1>
-    <p>Follow how one competency’s output feeds another’s input. Select a competency to trace its incoming and outgoing handoffs.</p>
+    <p>See how the work of one competency helps someone carry out the next.</p>
   </header>
   <p id="status" role="status">Loading system flow…</p>
   <noscript><p>Enable JavaScript to explore this view or open the <a href="downloads/system-flow.json">system flow data</a>.</p></noscript>
   <section id="explorer" hidden>
-    <div class="view-toggle" role="group" aria-label="System flow display">
-      <button type="button" id="show-trace" aria-controls="trace-view" aria-pressed="true">Trace one competency</button>
-      <button type="button" id="show-graph" aria-controls="graph-view" aria-pressed="false">All connections</button>
+    <div class="view-toggle" role="tablist" aria-label="System flow">
+      <button type="button" role="tab" id="start-tab" aria-controls="start-panel" aria-selected="true">Start here</button>
+      <button type="button" role="tab" id="explore-tab" aria-controls="explore-panel" aria-selected="false" tabindex="-1">Explore</button>
     </div>
-    <div class="toolbar" id="flow-toolbar">
-      <label for="competency">Competency <select id="competency"></select></label>
-      <label for="domain" id="domain-filter">Filter cycle by domain <select id="domain"><option value="">All domains</option></select></label>
-      <a href="downloads/system-flow.json" download>Download handoffs</a>
-    </div>
-    <ul id="legend" class="legend" aria-label="Domain colors"></ul>
-
-    <section id="graph-view" aria-labelledby="graph-title" hidden>
-      <div class="section-heading overview-heading">
-        <h2 id="graph-title">System overview</h2>
-        <button type="button" id="show-full-graph" aria-controls="full-graph" aria-expanded="false">Show full graph</button>
-      </div>
-      <div id="graph-overview">
-        <p class="overview-source">Learner evidence · setting constraints</p>
-        <ol class="overview-path" aria-label="Example progression through the six steps">
-          <li><button type="button" class="card" data-trace="le-051" data-domain="d003">Frame needs</button></li>
-          <li><button type="button" class="card" data-trace="le-043" data-domain="d009">Set requirements</button></li>
-          <li><button type="button" class="card" data-trace="le-099" data-domain="d009">Plan development</button></li>
-          <li><button type="button" class="card" data-trace="le-086" data-domain="d009">Integrate</button></li>
-          <li><button type="button" class="card" data-trace="le-047" data-domain="d009">Verify readiness</button></li>
-          <li><button type="button" class="card" data-trace="le-087" data-domain="d009">Roll out &amp; learn</button></li>
+    <section id="start-panel" role="tabpanel" aria-labelledby="start-tab" tabindex="0">
+      <div class="intro-flow">
+        <h2>Follow one piece of work</h2>
+        <p>Each arrow is a possible handoff. A team produces something another team can use, such as a plan, a decision, or a set of findings.</p>
+        <ol class="overview-path example-path" aria-label="From system development to readiness">
+          <li><button type="button" class="card" data-trace="le-099" data-domain="d009"><strong>099 · Develop</strong><span>Produce the integration map</span></button></li>
+          <li><button type="button" class="card" data-trace="le-086" data-domain="d009"><strong>086 · Integrate</strong><span>Use the map to connect and test the system</span></button></li>
+          <li><button type="button" class="card" data-trace="le-047" data-domain="d009"><strong>047 · Check readiness</strong><span>Use the test results to help decide if it’s ready</span></button></li>
         </ol>
-        <div class="overview-bands">
-          <section aria-labelledby="overview-feedback">
-            <h3 id="overview-feedback">Feedback loops</h3>
-            <ul>
-              <li><button type="button" data-trace="le-017">Evaluation</button> <span aria-label="feeds back to">↶</span> <button type="button" data-trace="le-014">Design</button></li>
-              <li><button type="button" data-trace="le-005">Monitoring</button> <span aria-label="feeds back to">↶</span> <button type="button" data-trace="le-082">Coordination</button></li>
-            </ul>
-          </section>
-          <section aria-labelledby="overview-support">
-            <h3 id="overview-support">Across the cycle</h3>
-            <ul>
-              <li><button type="button" data-trace="le-038" data-domain="d005">Research</button></li>
-              <li><button type="button" data-trace="le-018" data-domain="d004">Data rights</button></li>
-              <li><button type="button" data-trace="le-031" data-domain="d006">Teamwork</button></li>
-            </ul>
-          </section>
-        </div>
+        <p class="note">The work can loop back. For example, evaluation findings can lead to another round of design. Some inputs, such as stakeholder goals, come from outside the graph.</p>
+        <button type="button" class="open-graph" id="open-graph">Explore the graph</button>
       </div>
-      <div id="full-graph" hidden>
-      <p class="note">Hover for names · Click for details · Dashed arrows: purple feedback, gray external inputs</p>
+      <details class="flow-stats">
+        <summary>Graph statistics</summary>
+        <dl id="degree-summary"></dl>
+        <p class="note">Degree counts incoming and outgoing competency handoffs. External inputs sit outside that count.</p>
+        <table>
+          <caption>Competencies with the most handoffs</caption>
+          <thead><tr><th scope="col">Competency</th><th scope="col">Incoming</th><th scope="col">Outgoing</th><th scope="col">Total</th></tr></thead>
+          <tbody id="degree-hubs"></tbody>
+        </table>
+      </details>
+    </section>
+    <section id="explore-panel" role="tabpanel" aria-labelledby="explore-tab" tabindex="0" hidden>
+      <div class="view-toggle" role="group" aria-label="Explore mode">
+        <button type="button" id="view-graph" aria-controls="graph-view" aria-pressed="true">Full graph</button>
+        <button type="button" id="view-trace" aria-controls="trace-view" aria-pressed="false">Trace one competency</button>
+      </div>
+      <section id="graph-view" aria-label="Full graph">
+        <div id="full-graph">
+          <ul id="legend" class="legend" aria-label="Domain colors"></ul>
+      <p class="note">Each color is a domain. Hover to see the competency name or click for details. Purple dashed arrows show feedback. Gray dashed arrows show external inputs.</p>
       <div class="graph-controls">
         <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
         <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
@@ -86,6 +76,7 @@
         <ul id="graph-detail-inputs"></ul>
         <h3>Output</h3>
         <p id="graph-detail-output"></p>
+        <button type="button" id="trace-graph-selection">Trace this competency</button>
         <a id="graph-detail-atlas">Open in the Competency Atlas</a>
       </dialog>
       <div id="graph-scroll" tabindex="0" aria-label="Scrollable graph of all competency handoffs">
@@ -96,20 +87,11 @@
       </div>
       </div>
     </section>
-    <section class="flow-stats" aria-labelledby="stats-title">
-      <h2 id="stats-title">Graph statistics</h2>
-      <dl id="degree-summary"></dl>
-      <p class="note">Degree counts incoming and outgoing competency handoffs. External inputs sit outside that count.</p>
-      <details>
-        <summary>Competencies with the most handoffs</summary>
-        <table>
-          <thead><tr><th scope="col">Competency</th><th scope="col">Incoming</th><th scope="col">Outgoing</th><th scope="col">Total</th></tr></thead>
-          <tbody id="degree-hubs"></tbody>
-        </table>
-      </details>
-    </section>
-
-    <div id="trace-view">
+    <div id="trace-view" hidden>
+    <div class="toolbar" id="flow-toolbar">
+      <label for="competency">Competency <select id="competency"></select></label>
+      <a href="downloads/system-flow.json" download>Download handoffs</a>
+    </div>
     <section class="trace" aria-labelledby="trace-title">
       <div class="section-heading">
         <h2 id="trace-title">Trace a handoff</h2>
@@ -119,16 +101,14 @@
       <p class="note">These are illustrative handoffs. A product can supply part of an input or inform it alongside other evidence.</p>
     </section>
 
-    <section aria-labelledby="cycle-title">
-      <div class="section-heading">
-        <h2 id="cycle-title">Progress across the learning engineering cycle</h2>
-      </div>
-      <p class="note">Competencies appear where they primarily contribute. Earlier-step handoffs show where evidence can reopen a decision.</p>
+    <details class="cycle-list">
+      <summary>Browse competencies by cycle step</summary>
+      <label for="domain">Filter by domain <select id="domain"><option value="">All domains</option></select></label>
       <div id="cycle" class="cycle" tabindex="0" aria-label="Six steps of the learning engineering cycle"></div>
       <div id="continuing" class="continuing"></div>
-    </section>
+    </details>
     </div>
-
+    </section>
   </section>
 </main>
 </body>

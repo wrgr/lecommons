@@ -1,4 +1,4 @@
-import {mountGraph} from './system-flow-graph.js?v=1c8042350fdd';
+import {mountGraph} from './system-flow-graph.js?v=9ecc2b9eafcb';
 
 const element = (tag, text, className) => {
   const node = document.createElement(tag);
@@ -18,48 +18,72 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
   const buttons = new Map();
   const graphView = document.querySelector('#graph-view');
   const traceView = document.querySelector('#trace-view');
-  const showTrace = document.querySelector('#show-trace');
-  const showGraph = document.querySelector('#show-graph');
-  const domainFilter = document.querySelector('#domain-filter');
-  const fullGraph = document.querySelector('#full-graph');
-  const overview = document.querySelector('#graph-overview');
-  const showFull = document.querySelector('#show-full-graph');
-  const toolbar = document.querySelector('#flow-toolbar');
+  const startTab = document.querySelector('#start-tab');
+  const exploreTab = document.querySelector('#explore-tab');
+  const startPanel = document.querySelector('#start-panel');
+  const explorePanel = document.querySelector('#explore-panel');
+  const viewGraph = document.querySelector('#view-graph');
+  const viewTrace = document.querySelector('#view-trace');
+  const dialog = document.querySelector('#graph-details');
   let graph;
 
-  function setGraphDetail(full) {
-    fullGraph.hidden = !full;
-    overview.hidden = full;
-    toolbar.hidden = !full;
-    legend.hidden = !full;
-    showFull.setAttribute('aria-expanded', String(full));
-    showFull.textContent = full ? 'Show overview' : 'Show full graph';
+  function showTab(explore) {
+    startPanel.hidden = explore;
+    explorePanel.hidden = !explore;
+    for (const [tab, selected] of [[startTab, !explore], [exploreTab, explore]]) {
+      tab.setAttribute('aria-selected', String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+    }
+  }
+
+  function switchView(full) {
+    showTab(true);
+    graphView.hidden = !full;
+    traceView.hidden = full;
+    viewGraph.setAttribute('aria-pressed', String(full));
+    viewTrace.setAttribute('aria-pressed', String(!full));
     if (full) {
       graph ??= mountGraph({nodes, edges, externalInputs, springLayout, domainLabels, onSelect: select});
       graph.show();
+      history.replaceState(null, '', '#graph');
+    } else {
+      history.replaceState(null, '', '#' + competency.value);
     }
   }
-  showFull.addEventListener('click', () => setGraphDetail(fullGraph.hidden));
-  for (const shortcut of overview.querySelectorAll('[data-trace]')) {
+
+  startTab.addEventListener('click', () => {
+    showTab(false);
+    history.replaceState(null, '', location.pathname + location.search);
+  });
+  exploreTab.addEventListener('click', () => switchView(!graphView.hidden));
+  for (const tab of [startTab, exploreTab]) {
+    tab.addEventListener('keydown', event => {
+      if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      const target = event.key === 'Home' ? startTab : event.key === 'End' ? exploreTab
+        : tab === startTab ? exploreTab : startTab;
+      target.click();
+      target.focus();
+    });
+  }
+  document.querySelector('#open-graph').addEventListener('click', () => {
+    switchView(true);
+    exploreTab.focus();
+  });
+  viewTrace.addEventListener('click', () => switchView(false));
+  viewGraph.addEventListener('click', () => switchView(true));
+  document.querySelector('#trace-graph-selection').addEventListener('click', () => {
+    dialog.close();
+    switchView(false);
+    competency.focus();
+  });
+  for (const shortcut of startPanel.querySelectorAll('[data-trace]')) {
     shortcut.addEventListener('click', () => {
       switchView(false);
       select(shortcut.dataset.trace);
-      document.querySelector('#trace-title').scrollIntoView({block: 'start'});
-      competency.focus({preventScroll: true});
+      competency.focus();
     });
   }
-
-  function switchView(all) {
-    graphView.hidden = !all;
-    traceView.hidden = all;
-    domainFilter.hidden = all;
-    showTrace.setAttribute('aria-pressed', String(!all));
-    showGraph.setAttribute('aria-pressed', String(all));
-    if (all) setGraphDetail(false);
-    else toolbar.hidden = legend.hidden = false;
-  }
-  showTrace.addEventListener('click', () => switchView(false));
-  showGraph.addEventListener('click', () => switchView(true));
 
   for (const entry of domains) {
     domain.add(new Option(entry.label, entry.id));
@@ -191,7 +215,7 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
   function select(id) {
     if (!byId.has(id)) return;
     competency.value = id;
-    if (!graphView.hidden && !fullGraph.hidden) graph?.highlight(id);
+    if (!explorePanel.hidden && !graphView.hidden) graph?.highlight(id);
     const current = byId.get(id);
     const incoming = edges.filter(edge => edge.to === id);
     const outgoing = edges.filter(edge => edge.from === id);
@@ -219,7 +243,7 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
       button.setAttribute('aria-pressed', String(key === id));
       button.toggleAttribute('data-connected', neighbors.has(key));
     }
-    if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
+    if (!explorePanel.hidden && !traceView.hidden) history.replaceState(null, '', '#' + id);
   }
 
   domain.addEventListener('change', () => {
@@ -228,12 +252,22 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
     }
   });
   competency.addEventListener('change', () => select(competency.value));
-  addEventListener('hashchange', () => select(location.hash.slice(1)));
-  const initial = location.hash.slice(1);
-  const defaultId = byId.has('le-099') ? 'le-099' : nodes[0].id;
-  select(byId.has(initial) ? initial : defaultId);
+  function route() {
+    const hash = location.hash.slice(1);
+    if (byId.has(hash)) {
+      switchView(false);
+      select(hash);
+    } else if (hash === 'graph') {
+      switchView(true);
+    } else {
+      showTab(false);
+    }
+  }
+  select(byId.has('le-099') ? 'le-099' : nodes[0].id);
   document.querySelector('#status').textContent = `${nodes.length} competencies · ${edges.length} proposed handoffs`;
   document.querySelector('#explorer').hidden = false;
+  route();
+  addEventListener('hashchange', route);
 }
 
 try {
