@@ -147,6 +147,7 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
     });
     item.append(link, element('p', 'Output · ' + byId.get(edge.from).output),
       element('p', (edge.direct ? 'Supplies input · ' : 'Informs input · ') + edge.input));
+    if (edge.note) item.append(element('p', edge.note, 'note'));
     if (edge.revisitsEarlierStep) item.append(element('p', '↶ Revisits an earlier step', 'earlier'));
     return item;
   }
@@ -230,9 +231,8 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
     const detail = element('a', 'Open the competency’s Flow view');
     detail.href = 'flow.html#row-' + current.row;
     center.append(inputs, element('p', 'Output · ' + current.output), detail);
-    const inputCards = externalInputs[id]
-      ? [externalCard(externalInputs[id])]
-      : incoming.map(edge => handoff(edge, byId.get(edge.from)));
+    const inputCards = incoming.map(edge => handoff(edge, byId.get(edge.from)));
+    if (externalInputs[id]) inputCards.push(externalCard(externalInputs[id]));
     trace.replaceChildren(
       column('incoming', 'Incoming handoffs', inputCards),
       column('current', 'Selected competency', [center]),
@@ -271,7 +271,7 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs,
 }
 
 try {
-  const response = await fetch('downloads/system-flow.json?v=spring-layout');
+  const response = await fetch('downloads/system-flow.json?v=dec11-handoffs');
   if (!response.ok) throw new Error('System flow data unavailable');
   mount(await response.json());
 } catch {

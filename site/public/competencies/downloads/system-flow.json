@@ -33,6 +33,15 @@
     "le-093": [
       "System boundary",
       "component and stakeholder information"
+    ],
+    "le-069": [
+      "Analyst-produced results"
+    ],
+    "le-017": [
+      "Observed learner task results from assessors or delivery teams"
+    ],
+    "le-047": [
+      "Representative learner and operator trial evidence"
     ]
   },
   "springLayout": {
@@ -40,176 +49,176 @@
     "height": 680,
     "positions": {
       "le-081": [
-        907.2,
-        99.1
+        200.1,
+        133.0
       ],
       "le-002": [
-        829.9,
-        153.7
+        271.0,
+        186.0
       ],
       "le-082": [
-        768.0,
-        219.1
+        321.5,
+        252.3
       ],
       "le-005": [
-        643.9,
-        250.0
+        448.2,
+        294.5
       ],
       "le-088": [
-        630.6,
-        186.4
+        443.7,
+        241.7
       ],
       "le-089": [
-        729.4,
-        180.8
+        364.3,
+        221.0
       ],
       "le-097": [
-        344.9,
-        415.1
+        668.9,
+        438.2
       ],
       "le-007": [
-        317.7,
-        530.3
+        713.3,
+        537.8
       ],
       "le-068": [
-        353.4,
-        569.5
+        682.4,
+        580.9
       ],
       "le-090": [
-        409.2,
-        512.5
+        626.0,
+        539.1
       ],
       "le-069": [
-        499.8,
-        458.5
+        539.1,
+        500.1
       ],
       "le-051": [
-        187.1,
-        266.5
+        718.0,
+        258.2
       ],
       "le-098": [
-        245.0,
-        300.6
+        741.8,
+        313.7
       ],
       "le-014": [
-        303.4,
-        217.3
+        666.1,
+        244.2
       ],
       "le-076": [
-        423.3,
-        257.3
+        582.6,
+        307.8
       ],
       "le-077": [
-        566.2,
-        305.3
+        486.8,
+        352.6
       ],
       "le-017": [
-        503.1,
-        359.9
+        537.6,
+        395.4
       ],
       "le-092": [
-        337.2,
-        291.0
+        635.4,
+        303.6
       ],
       "le-018": [
-        302.9,
+        735.7,
         622.0
       ],
       "le-022": [
-        247.6,
-        227.2
+        560.8,
+        259.4
       ],
       "le-071": [
-        461.1,
-        327.5
+        582.0,
+        424.2
       ],
       "le-019": [
-        369.5,
-        464.6
+        651.1,
+        488.1
       ],
       "le-006": [
-        860.2,
-        199.7
+        237.2,
+        226.9
       ],
       "le-084": [
-        700.1,
-        283.6
+        371.3,
+        315.6
       ],
       "le-025": [
-        551.9,
-        442.9
+        487.8,
+        486.4
       ],
       "le-078": [
-        130.3,
-        275.3
+        819.9,
+        257.0
       ],
       "le-079": [
-        119.5,
-        203.2
+        791.8,
+        195.1
       ],
       "le-038": [
-        178.0,
-        137.5
+        751.2,
+        141.3
       ],
       "le-030": [
-        549.1,
-        386.2
+        498.2,
+        434.5
       ],
       "le-031": [
-        502.5,
-        159.8
+        528.5,
+        217.4
       ],
       "le-072": [
-        343.2,
-        348.8
+        711.5,
+        406.6
       ],
       "le-034": [
-        611.6,
-        332.8
+        444.2,
+        384.1
       ],
       "le-035": [
-        182.9,
-        363.9
+        801.6,
+        350.9
       ],
       "le-037": [
-        112.8,
+        796.3,
         58.0
       ],
       "le-093": [
-        452.0,
-        197.8
+        654.1,
+        353.2
       ],
       "le-085": [
-        269.5,
-        347.6
+        707.1,
+        353.8
       ],
       "le-043": [
-        359.5,
-        242.9
+        688.4,
+        302.1
       ],
       "le-099": [
-        400.1,
-        208.9
+        614.0,
+        255.0
       ],
       "le-086": [
-        411.5,
-        309.0
+        629.2,
+        400.0
       ],
       "le-047": [
-        473.0,
-        275.8
+        595.4,
+        359.2
       ],
       "le-087": [
-        563.8,
-        244.2
+        501.0,
+        300.4
       ],
       "le-049": [
-        505.2,
-        233.7
+        538.7,
+        337.6
       ]
     }
   },
-  "lastUpdated": "2026-12-10T17:59:00-05:00",
+  "lastUpdated": "2026-12-11T11:23-05:00",
   "domains": [
     {
       "id": "d001",
@@ -344,7 +353,8 @@
       },
       "inputs": [
         "Context-specific capability assessment",
-        "decision inventory"
+        "decision inventory",
+        "Proposed authority change"
       ],
       "output": "Work and decision authority matrix"
     },
@@ -440,7 +450,8 @@
       },
       "inputs": [
         "Success criteria and assessment plan",
-        "system data inventory"
+        "system data inventory",
+        "Permitted purposes and collection limits"
       ],
       "output": "Data source and instrumentation plan"
     },
@@ -474,7 +485,7 @@
         "Validated analysis dataset",
         "success criteria and assessment plan"
       ],
-      "output": "Validated analysis plan and results"
+      "output": "Analysis method rationale and limits"
     },
     {
       "id": "le-069",
@@ -487,8 +498,9 @@
         "id": 5
       },
       "inputs": [
-        "Validated analysis plan and results",
-        "context evidence"
+        "Analysis method rationale and limits",
+        "Analyst-produced results",
+        "Context evidence"
       ],
       "output": "Interpreted findings and implications"
     },
@@ -585,8 +597,11 @@
       },
       "inputs": [
         "Adoption observations",
-        "interpreted findings",
-        "assessment evidence",
+        "Interpreted performance findings",
+        "Human–machine performance observations",
+        "Sources and limits of evaluation claims",
+        "Success criteria and assessment plan",
+        "Observed learner task results from assessors or delivery teams",
         "Verification and validation results"
       ],
       "output": "Evaluation findings and improvement priorities"
@@ -637,7 +652,9 @@
       "inputs": [
         "Learner and context needs analysis",
         "design or measure",
-        "representation evidence"
+        "representation evidence",
+        "Reviewed challenges",
+        "Observed unequal effects"
       ],
       "output": "Equity findings and recommended changes"
     },
@@ -960,7 +977,11 @@
       },
       "inputs": [
         "Integrated learning system and integration test results",
-        "acceptance criteria"
+        "acceptance criteria",
+        "Target learner capability",
+        "Safeguard test evidence",
+        "Equity findings and unresolved barriers",
+        "Representative learner and operator trial evidence"
       ],
       "output": "Readiness decision and verification record · Verification and validation results"
     },
@@ -1031,14 +1052,24 @@
       "to": "le-088",
       "input": "Human–machine performance record",
       "direct": true,
-      "revisitsEarlierStep": false
+      "revisitsEarlierStep": false,
+      "note": "Use risk thresholds set with the accountable owner."
     },
     {
       "from": "le-005",
       "to": "le-017",
-      "input": "assessment evidence",
+      "input": "Human–machine performance observations",
       "direct": false,
-      "revisitsEarlierStep": false
+      "revisitsEarlierStep": false,
+      "note": "Use observations to explain how people and machines performed in the workflow."
+    },
+    {
+      "from": "le-005",
+      "to": "le-022",
+      "input": "Observed unequal effects",
+      "direct": false,
+      "revisitsEarlierStep": false,
+      "note": "Share a confidentiality-protected summary when monitoring suggests unequal effects."
     },
     {
       "from": "le-088",
@@ -1067,6 +1098,14 @@
       "input": "Handoff, review and takeover protocol",
       "direct": false,
       "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-089",
+      "to": "le-002",
+      "input": "Proposed authority change",
+      "direct": false,
+      "revisitsEarlierStep": true,
+      "note": "Refer material changes in decision rights to the authorized owner. Routine adjustments follow delegated authority."
     },
     {
       "from": "le-097",
@@ -1115,28 +1154,32 @@
       "to": "le-090",
       "input": "Validated analysis dataset",
       "direct": false,
-      "revisitsEarlierStep": false
+      "revisitsEarlierStep": false,
+      "note": "The data team prepares the records. The learning engineer checks what they represent."
     },
     {
       "from": "le-090",
       "to": "le-069",
-      "input": "Validated analysis plan and results",
+      "input": "Analysis method rationale and limits",
       "direct": true,
-      "revisitsEarlierStep": false
+      "revisitsEarlierStep": false,
+      "note": "The analyst supplies the results separately. The method rationale explains how to interpret them."
     },
     {
       "from": "le-069",
       "to": "le-017",
-      "input": "interpreted findings",
+      "input": "Interpreted performance findings",
       "direct": false,
-      "revisitsEarlierStep": false
+      "revisitsEarlierStep": false,
+      "note": "Include observed learner task performance when available. Record any evidence gap."
     },
     {
       "from": "le-069",
       "to": "le-025",
       "input": "underlying sources and methods",
       "direct": false,
-      "revisitsEarlierStep": false
+      "revisitsEarlierStep": false,
+      "note": "Include references to the underlying sources and methods."
     },
     {
       "from": "le-069",
@@ -1258,11 +1301,20 @@
       "revisitsEarlierStep": false
     },
     {
+      "from": "le-077",
+      "to": "le-022",
+      "input": "Reviewed challenges",
+      "direct": false,
+      "revisitsEarlierStep": false,
+      "note": "Share a confidentiality-protected summary when reviewed challenges suggest unequal effects."
+    },
+    {
       "from": "le-017",
       "to": "le-092",
       "input": "Evaluation findings and improvement priorities",
       "direct": true,
-      "revisitsEarlierStep": false
+      "revisitsEarlierStep": false,
+      "note": "Use this path when evaluation recommends revision."
     },
     {
       "from": "le-017",
@@ -1300,6 +1352,14 @@
       "revisitsEarlierStep": false
     },
     {
+      "from": "le-018",
+      "to": "le-007",
+      "input": "Permitted purposes and collection limits",
+      "direct": false,
+      "revisitsEarlierStep": false,
+      "note": "Apply when a proposed event or field involves learner data."
+    },
+    {
       "from": "le-022",
       "to": "le-014",
       "input": "Equity findings and recommended changes",
@@ -1312,6 +1372,14 @@
       "input": "Equity findings and recommended changes",
       "direct": true,
       "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-022",
+      "to": "le-047",
+      "input": "Equity findings and unresolved barriers",
+      "direct": false,
+      "revisitsEarlierStep": false,
+      "note": "Apply when barriers affect readiness. Identify who can resolve or accept the outstanding issue."
     },
     {
       "from": "le-071",
@@ -1340,6 +1408,14 @@
       "input": "Confidentiality controls and handling procedures",
       "direct": true,
       "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-019",
+      "to": "le-047",
+      "input": "Safeguard test evidence",
+      "direct": false,
+      "revisitsEarlierStep": false,
+      "note": "Apply when readiness depends on a confidentiality safeguard."
     },
     {
       "from": "le-006",
@@ -1372,9 +1448,10 @@
     {
       "from": "le-025",
       "to": "le-017",
-      "input": "assessment evidence",
+      "input": "Sources and limits of evaluation claims",
       "direct": false,
-      "revisitsEarlierStep": false
+      "revisitsEarlierStep": false,
+      "note": "Use the source record to judge what a claim can support."
     },
     {
       "from": "le-025",
@@ -1437,7 +1514,8 @@
       "to": "le-098",
       "input": "Reasoned decision and rationale",
       "direct": true,
-      "revisitsEarlierStep": false
+      "revisitsEarlierStep": false,
+      "note": "Reopen the scope if new evidence changes the shared decision."
     },
     {
       "from": "le-072",
@@ -1517,6 +1595,14 @@
       "revisitsEarlierStep": false
     },
     {
+      "from": "le-085",
+      "to": "le-047",
+      "input": "Target learner capability",
+      "direct": false,
+      "revisitsEarlierStep": false,
+      "note": "Use the target task to interpret what representative learners achieve."
+    },
+    {
       "from": "le-043",
       "to": "le-014",
       "input": "testable requirements",
@@ -1549,14 +1635,16 @@
       "to": "le-086",
       "input": "System integration map (system architecture and interfaces)",
       "direct": true,
-      "revisitsEarlierStep": false
+      "revisitsEarlierStep": false,
+      "note": "Component owners record the agreed interfaces in the map so the integration team can test each exchange."
     },
     {
       "from": "le-099",
       "to": "le-047",
       "input": "System development plan and delivery record",
       "direct": true,
-      "revisitsEarlierStep": false
+      "revisitsEarlierStep": false,
+      "note": "The delivery record identifies the build being assessed."
     },
     {
       "from": "le-086",
@@ -1591,21 +1679,24 @@
       "to": "le-005",
       "input": "Operational feedback from rollout",
       "direct": false,
-      "revisitsEarlierStep": false
+      "revisitsEarlierStep": false,
+      "note": "Unsafe reliance can trigger an operational review."
     },
     {
       "from": "le-087",
       "to": "le-077",
       "input": "implementation plan",
       "direct": false,
-      "revisitsEarlierStep": false
+      "revisitsEarlierStep": false,
+      "note": "Delivery adaptations can prompt a rollout review."
     },
     {
       "from": "le-087",
       "to": "le-049",
       "input": "risk observations",
       "direct": false,
-      "revisitsEarlierStep": false
+      "revisitsEarlierStep": false,
+      "note": "Crossing an agreed threshold can trigger review or rollback."
     },
     {
       "from": "le-049",

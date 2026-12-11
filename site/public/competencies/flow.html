@@ -17,7 +17,7 @@ a { color: #145850; } select { font: inherit; max-width: 100%; }
 </style></head><body>
 <nav class="flow-tabs" aria-label="Competency views"><a href="./">Competency Atlas</a><a href="flow.html" aria-current="page">Flow view</a><a href="system-flow.html">System flow</a></nav>
 <header><h1>Learning Engineering Competency Flow</h1>
-<p>Last updated <time datetime="2026-12-10T17:59:00-05:00">December 10, 2026 at 5:59 PM ET</time></p><p>Working draft based on the <strong>Dec 10</strong> worksheet in 10_Dec for review Draft LE competency framework (2).xlsx. Inputs, outputs and handoffs are proposed.</p>
+<p>Last updated <time datetime="2026-12-11T11:23-05:00">December 11, 2026</time></p><p>Working draft based on the <strong>Dec 10</strong> worksheet in 10_Dec for review Draft LE competency framework (2).xlsx. Inputs, outputs and handoffs are proposed.</p>
 <p><a href="downloads/competency-flow.csv">Download the flow as CSV</a></p></header>
 <label for="domain">Domain</label> <select id="domain"><option value="">All domains</option><option>AI / Human Machine Teaming</option><option>Data and Analytics</option><option>Design</option><option>Ethics</option><option>Learning Sciences</option><option>Professional Skills</option><option>Systems Engineering</option></select>
 <main><article id="row-5" data-domain="AI / Human Machine Teaming">
@@ -28,7 +28,7 @@ a { color: #145850; } select { font: inherit; max-width: 100%; }
     <p class="handoffs">Feeds into <a href="#row-6">Allocate work and decision authority</a></p>
     </article><article id="row-6" data-domain="AI / Human Machine Teaming">
     <p class="source">AI / Human Machine Teaming · workbook row 6</p>
-    <div class="flow"><section><h3>Inputs</h3><ul><li>Context-specific capability assessment</li><li>decision inventory</li></ul></section><span aria-hidden="true">→</span>
+    <div class="flow"><section><h3>Inputs</h3><ul><li>Context-specific capability assessment</li><li>decision inventory</li><li>Proposed authority change</li></ul></section><span aria-hidden="true">→</span>
     <section><h3>Competency</h3><strong>Allocate work and decision authority</strong><p>Specify what work a system may do independently and which decisions people must retain, taking account of what each can reliably do and the consequences for learners.</p></section>
     <span aria-hidden="true">→</span><section><h3>Output</h3><p>Work and decision authority matrix</p></section></div>
     <p class="handoffs">Feeds into <a href="#row-7">Design coordination</a>, <a href="#row-10">Adaptation</a></p>
@@ -43,7 +43,7 @@ a { color: #145850; } select { font: inherit; max-width: 100%; }
     <div class="flow"><section><h3>Inputs</h3><ul><li>Handoff, review and takeover protocol</li><li>operating logs</li></ul></section><span aria-hidden="true">→</span>
     <section><h3>Competency</h3><strong>Monitor performance </strong><p>Observe human and machine actions and outputs in the context of overall system operation.</p></section>
     <span aria-hidden="true">→</span><section><h3>Output</h3><p>Human–machine performance record</p></section></div>
-    <p class="handoffs">Feeds into <a href="#row-9">Human machine teaming risk management</a></p>
+    <p class="handoffs">Feeds into <a href="#row-9">Human machine teaming risk management</a>, <a href="#row-21">Evaluate and translate findings</a>, <a href="#row-24">Address equity and representation in learning solution.</a> (Share a confidentiality-protected summary when monitoring suggests unequal effects.)</p>
     </article><article id="row-9" data-domain="AI / Human Machine Teaming">
     <p class="source">AI / Human Machine Teaming · workbook row 9</p>
     <div class="flow"><section><h3>Inputs</h3><ul><li>Human–machine performance record</li><li>risk thresholds</li></ul></section><span aria-hidden="true">→</span>
@@ -55,7 +55,7 @@ a { color: #145850; } select { font: inherit; max-width: 100%; }
     <div class="flow"><section><h3>Inputs</h3><ul><li>Human–machine risk and opportunity findings</li><li>work and decision authority matrix</li></ul></section><span aria-hidden="true">→</span>
     <section><h3>Competency</h3><strong>Adaptation</strong><p>Adjust the roles and responsibilities within the system by recalibrating agency and coordination approach.</p></section>
     <span aria-hidden="true">→</span><section><h3>Output</h3><p>Revised authority matrix and handoff protocol</p></section></div>
-    <p class="handoffs">Feeds into <a href="#row-7">Design coordination</a></p>
+    <p class="handoffs">Feeds into <a href="#row-7">Design coordination</a>, <a href="#row-6">Allocate work and decision authority</a> (Refer material changes in decision rights to the authorized owner. Routine adjustments follow delegated authority.)</p>
     </article><article id="row-11" data-domain="Data and Analytics">
     <p class="source">Data and Analytics · workbook row 11</p>
     <div class="flow"><section><h3>Inputs</h3><ul><li>Problem scope</li><li>target learner capability</li></ul></section><span aria-hidden="true">→</span>
@@ -64,7 +64,7 @@ a { color: #145850; } select { font: inherit; max-width: 100%; }
     <p class="handoffs">Feeds into <a href="#row-12">Identity and instrument data</a>, <a href="#row-14">Explain data analysis</a></p>
     </article><article id="row-12" data-domain="Data and Analytics">
     <p class="source">Data and Analytics · workbook row 12</p>
-    <div class="flow"><section><h3>Inputs</h3><ul><li>Success criteria and assessment plan</li><li>system data inventory</li></ul></section><span aria-hidden="true">→</span>
+    <div class="flow"><section><h3>Inputs</h3><ul><li>Success criteria and assessment plan</li><li>system data inventory</li><li>Permitted purposes and collection limits</li></ul></section><span aria-hidden="true">→</span>
     <section><h3>Competency</h3><strong>Identity and instrument data</strong><p>Identify which data sources are available and what instrumentation is required to monitor and measure the learning solution.
 </p></section>
     <span aria-hidden="true">→</span><section><h3>Output</h3><p>Data source and instrumentation plan</p></section></div>
@@ -79,11 +79,11 @@ a { color: #145850; } select { font: inherit; max-width: 100%; }
     <p class="source">Data and Analytics · workbook row 14</p>
     <div class="flow"><section><h3>Inputs</h3><ul><li>Validated analysis dataset</li><li>success criteria and assessment plan</li></ul></section><span aria-hidden="true">→</span>
     <section><h3>Competency</h3><strong>Explain data analysis</strong><p>Validating data analysis approach and methods and how the analysis maps to requirements. </p></section>
-    <span aria-hidden="true">→</span><section><h3>Output</h3><p>Validated analysis plan and results</p></section></div>
+    <span aria-hidden="true">→</span><section><h3>Output</h3><p>Analysis method rationale and limits</p></section></div>
     <p class="handoffs">Feeds into <a href="#row-15">Intepret data findings</a></p>
     </article><article id="row-15" data-domain="Data and Analytics">
     <p class="source">Data and Analytics · workbook row 15</p>
-    <div class="flow"><section><h3>Inputs</h3><ul><li>Validated analysis plan and results</li><li>context evidence</li></ul></section><span aria-hidden="true">→</span>
+    <div class="flow"><section><h3>Inputs</h3><ul><li>Analysis method rationale and limits</li><li>Analyst-produced results</li><li>Context evidence</li></ul></section><span aria-hidden="true">→</span>
     <section><h3>Competency</h3><strong>Intepret data findings</strong><p>Interpret and contextualize data findings context to guide the iterative process.</p></section>
     <span aria-hidden="true">→</span><section><h3>Output</h3><p>Interpreted findings and implications</p></section></div>
     <p class="handoffs">Feeds into <a href="#row-21">Evaluate and translate findings</a></p>
@@ -116,14 +116,14 @@ a { color: #145850; } select { font: inherit; max-width: 100%; }
     <div class="flow"><section><h3>Inputs</h3><ul><li>Developed learning solution and content</li><li>implementation plan</li></ul></section><span aria-hidden="true">→</span>
     <section><h3>Competency</h3><strong>Support learners during adoption</strong><p>Support learner community and solution deployment. </p></section>
     <span aria-hidden="true">→</span><section><h3>Output</h3><p>Learner support materials and adoption observations</p></section></div>
-    <p class="handoffs">Feeds into <a href="#row-21">Evaluate and translate findings</a></p>
+    <p class="handoffs">Feeds into <a href="#row-21">Evaluate and translate findings</a>, <a href="#row-24">Address equity and representation in learning solution.</a> (Share a confidentiality-protected summary when reviewed challenges suggest unequal effects.)</p>
     </article><article id="row-21" data-domain="Design">
     <p class="source">Design · workbook row 21</p>
-    <div class="flow"><section><h3>Inputs</h3><ul><li>Adoption observations</li><li>interpreted findings</li><li>assessment evidence</li><li>Verification and validation results</li></ul></section><span aria-hidden="true">→</span>
+    <div class="flow"><section><h3>Inputs</h3><ul><li>Adoption observations</li><li>Interpreted performance findings</li><li>Human–machine performance observations</li><li>Sources and limits of evaluation claims</li><li>Success criteria and assessment plan</li><li>Observed learner task results from assessors or delivery teams</li><li>Verification and validation results</li></ul></section><span aria-hidden="true">→</span>
     <section><h3>Competency</h3><strong>Evaluate and translate findings</strong><p>Synthesize evidence about the learning solution to understand quality and performance.
 </p></section>
     <span aria-hidden="true">→</span><section><h3>Output</h3><p>Evaluation findings and improvement priorities</p></section></div>
-    <p class="handoffs">Feeds into <a href="#row-22">Iterate &amp; revise</a></p>
+    <p class="handoffs">Feeds into <a href="#row-22">Iterate &amp; revise</a> (Use this path when evaluation recommends revision.)</p>
     </article><article id="row-22" data-domain="Design">
     <p class="source">Design · workbook row 22</p>
     <div class="flow"><section><h3>Inputs</h3><ul><li>Evaluation findings and improvement priorities</li><li>problem scope</li></ul></section><span aria-hidden="true">→</span>
@@ -135,13 +135,14 @@ a { color: #145850; } select { font: inherit; max-width: 100%; }
     <div class="flow"><section><h3>Inputs</h3><ul><li>Data inventory</li><li>intended uses</li><li>learner rights obligations</li></ul></section><span aria-hidden="true">→</span>
     <section><h3>Competency</h3><strong>Protect learner rights in data use</strong><p>Define the purposes and limits of data collection. </p></section>
     <span aria-hidden="true">→</span><section><h3>Output</h3><p>Data-use limits and purpose record</p></section></div>
-    <p class="handoffs">Feeds into <a href="#row-13">Collect and prepare data</a></p>
+    <p class="handoffs">Feeds into <a href="#row-13">Collect and prepare data</a>, <a href="#row-12">Identity and instrument data</a> (Apply when a proposed event or field involves learner data.)</p>
     </article><article id="row-24" data-domain="Ethics">
     <p class="source">Ethics · workbook row 24</p>
-    <div class="flow"><section><h3>Inputs</h3><ul><li>Learner and context needs analysis</li><li>design or measure</li><li>representation evidence</li></ul></section><span aria-hidden="true">→</span>
+    <div class="flow"><section><h3>Inputs</h3><ul><li>Learner and context needs analysis</li><li>design or measure</li><li>representation evidence</li><li>Reviewed challenges</li><li>Observed unequal effects</li></ul></section><span aria-hidden="true">→</span>
     <section><h3>Competency</h3><strong>Address equity and representation in learning solution.</strong><p>Consider diverse user community in system design and to recommend changes to a design, measure, or decision process.</p></section>
     <span aria-hidden="true">→</span><section><h3>Output</h3><p>Equity findings and recommended changes</p></section></div>
 
+    <p class="handoffs">Feeds into <a href="#row-44">Judge readiness for use</a> (Apply when barriers affect readiness. Identify who can resolve or accept the outstanding issue.)</p>
     </article><article id="row-25" data-domain="Ethics">
     <p class="source">Ethics · workbook row 25</p>
     <div class="flow"><section><h3>Inputs</h3><ul><li>Consequential decision options</li><li>evidence of benefits and harms</li></ul></section><span aria-hidden="true">→</span>
@@ -154,6 +155,7 @@ a { color: #145850; } select { font: inherit; max-width: 100%; }
     <section><h3>Competency</h3><strong>Safeguard confidential information</strong><p>Protect personal and confidential information wherever it could be exposed or misused.</p></section>
     <span aria-hidden="true">→</span><section><h3>Output</h3><p>Confidentiality controls and handling procedures</p></section></div>
 
+    <p class="handoffs">Feeds into <a href="#row-44">Judge readiness for use</a> (Apply when readiness depends on a confidentiality safeguard.)</p>
     </article><article id="row-27" data-domain="Ethics">
     <p class="source">Ethics · workbook row 27</p>
     <div class="flow"><section><h3>Inputs</h3><ul><li>Proposed AI or human assistance uses</li><li>policy owner requirements</li></ul></section><span aria-hidden="true">→</span>
@@ -172,6 +174,7 @@ a { color: #145850; } select { font: inherit; max-width: 100%; }
     <section><h3>Competency</h3><strong>Communicate sources and evidence honestly</strong><p>Document the sources and limits of the evidence behind a claim so others can check it.</p></section>
     <span aria-hidden="true">→</span><section><h3>Output</h3><p>Evidence and limitations record</p></section></div>
 
+    <p class="handoffs">Feeds into <a href="#row-21">Evaluate and translate findings</a> (Use the source record to judge what a claim can support.)</p>
     </article><article id="row-30" data-domain="Learning Sciences">
     <p class="source">Learning Sciences · workbook row 30</p>
     <div class="flow"><section><h3>Inputs</h3><ul><li>Learning science literature</li><li>learning question</li></ul></section><span aria-hidden="true">→</span>
@@ -240,7 +243,7 @@ a { color: #145850; } select { font: inherit; max-width: 100%; }
     <div class="flow"><section><h3>Inputs</h3><ul><li>Learner and context needs analysis</li><li>stakeholder priorities</li></ul></section><span aria-hidden="true">→</span>
     <section><h3>Competency</h3><strong>Define the target learner capability</strong><p>Specify what learners must be able to do, under what conditions, and to what standard.</p></section>
     <span aria-hidden="true">→</span><section><h3>Output</h3><p>Target learner capability and performance standard</p></section></div>
-    <p class="handoffs">Feeds into <a href="#row-11">Defining learning solution success evidence</a>, <a href="#row-41">Define and trace system requirements</a></p>
+    <p class="handoffs">Feeds into <a href="#row-11">Defining learning solution success evidence</a>, <a href="#row-41">Define and trace system requirements</a>, <a href="#row-44">Judge readiness for use</a> (Use the target task to interpret what representative learners achieve.)</p>
     </article><article id="row-41" data-domain="Systems Engineering">
     <p class="source">Systems Engineering · workbook row 41</p>
     <div class="flow"><section><h3>Inputs</h3><ul><li>Target learner capability and performance standard</li><li>system interaction map and change impacts</li></ul></section><span aria-hidden="true">→</span>
@@ -252,7 +255,7 @@ a { color: #145850; } select { font: inherit; max-width: 100%; }
     <div class="flow"><section><h3>Inputs</h3><ul><li>Testable requirements and traceability matrix</li><li>learning solution design specification</li></ul></section><span aria-hidden="true">→</span>
     <section><h3>Competency</h3><strong>Coordinate system development</strong><p>Coordinate with design and development team to create the learning solution.</p></section>
     <span aria-hidden="true">→</span><section><h3>Output</h3><ul><li>System development plan and delivery record</li><li>System integration map (system architecture and interfaces)</li></ul></section></div>
-    <p class="handoffs">Feeds into <a href="#row-43">Coordinate system integration</a> and <a href="#row-44">Judge readiness for use</a></p>
+    <p class="handoffs">Feeds into <a href="#row-43">Coordinate system integration</a>, <a href="#row-44">Judge readiness for use</a></p>
 
     </article><article id="row-43" data-domain="Systems Engineering">
     <p class="source">Systems Engineering · workbook row 43</p>
@@ -262,10 +265,10 @@ a { color: #145850; } select { font: inherit; max-width: 100%; }
     <p class="handoffs">Feeds into <a href="#row-44">Judge readiness for use</a></p>
     </article><article id="row-44" data-domain="Systems Engineering">
     <p class="source">Systems Engineering · workbook row 44</p>
-    <div class="flow"><section><h3>Inputs</h3><ul><li>Integrated learning system and integration test results</li><li>acceptance criteria</li></ul></section><span aria-hidden="true">→</span>
+    <div class="flow"><section><h3>Inputs</h3><ul><li>Integrated learning system and integration test results</li><li>acceptance criteria</li><li>Target learner capability</li><li>Safeguard test evidence</li><li>Equity findings and unresolved barriers</li><li>Representative learner and operator trial evidence</li></ul></section><span aria-hidden="true">→</span>
     <section><h3>Competency</h3><strong>Judge readiness for use</strong><p>Verify and validate requirements through testing and analysis. </p></section>
     <span aria-hidden="true">→</span><section><h3>Output</h3><ul><li>Readiness decision and verification record</li><li>Verification and validation results</li></ul></section></div>
-    <p class="handoffs">Feeds into <a href="#row-45">Coordinate system implementation</a> and <a href="#row-21">Evaluate and translate findings</a></p>
+    <p class="handoffs">Feeds into <a href="#row-45">Coordinate system implementation</a>, <a href="#row-21">Evaluate and translate findings</a></p>
     </article><article id="row-45" data-domain="Systems Engineering">
     <p class="source">Systems Engineering · workbook row 45</p>
     <div class="flow"><section><h3>Inputs</h3><ul><li>Readiness decision and verification record</li><li>rollout constraints</li></ul></section><span aria-hidden="true">→</span>
