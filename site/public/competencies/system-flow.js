@@ -1,4 +1,4 @@
-import {mountGraph} from './system-flow-graph.js?v=e35b73699748';
+import {mountGraph} from './system-flow-graph.js?v=38c0945ad4e6';
 
 const element = (tag, text, className) => {
   const node = document.createElement(tag);
@@ -21,7 +21,33 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs}
   const showTrace = document.querySelector('#show-trace');
   const showGraph = document.querySelector('#show-graph');
   const domainFilter = document.querySelector('#domain-filter');
+  const fullGraph = document.querySelector('#full-graph');
+  const overview = document.querySelector('#graph-overview');
+  const showFull = document.querySelector('#show-full-graph');
+  const toolbar = document.querySelector('#flow-toolbar');
   let graph;
+
+  function setGraphDetail(full) {
+    fullGraph.hidden = !full;
+    overview.hidden = full;
+    toolbar.hidden = !full;
+    legend.hidden = !full;
+    showFull.setAttribute('aria-expanded', String(full));
+    showFull.textContent = full ? 'Show overview' : 'Show full graph';
+    if (full) {
+      graph ??= mountGraph({stages, responsibilities, nodes, edges, externalInputs, domainLabels, onSelect: select});
+      graph.show();
+    }
+  }
+  showFull.addEventListener('click', () => setGraphDetail(fullGraph.hidden));
+  for (const shortcut of overview.querySelectorAll('[data-trace]')) {
+    shortcut.addEventListener('click', () => {
+      switchView(false);
+      select(shortcut.dataset.trace);
+      document.querySelector('#trace-title').scrollIntoView({block: 'start'});
+      competency.focus({preventScroll: true});
+    });
+  }
 
   function switchView(all) {
     graphView.hidden = !all;
@@ -29,10 +55,8 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs}
     domainFilter.hidden = all;
     showTrace.setAttribute('aria-pressed', String(!all));
     showGraph.setAttribute('aria-pressed', String(all));
-    if (all) {
-      graph ??= mountGraph({stages, responsibilities, nodes, edges, externalInputs, domainLabels, onSelect: select});
-      graph.show();
-    }
+    if (all) setGraphDetail(false);
+    else toolbar.hidden = legend.hidden = false;
   }
   showTrace.addEventListener('click', () => switchView(false));
   showGraph.addEventListener('click', () => switchView(true));
@@ -167,7 +191,7 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs}
   function select(id) {
     if (!byId.has(id)) return;
     competency.value = id;
-    if (!graphView.hidden) graph?.highlight(id);
+    if (!graphView.hidden && !fullGraph.hidden) graph?.highlight(id);
     const current = byId.get(id);
     const incoming = edges.filter(edge => edge.to === id);
     const outgoing = edges.filter(edge => edge.from === id);

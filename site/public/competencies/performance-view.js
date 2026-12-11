@@ -1,4 +1,4 @@
-import data from './data.js?v=e35b73699748';
+import data from './data.js?v=38c0945ad4e6';
 export {relationLabel as relationshipLabel} from './model.js';
 
 const byCompetency = new Map(data.competencies.map(row => [row.id, row]));

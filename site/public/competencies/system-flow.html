@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Trace how learning engineering competency outputs feed inputs across the learning engineering cycle.">
   <title>System flow · Learning Engineering Atlas</title>
-  <link rel="stylesheet" href="system-flow.css?v=external-inputs">
-  <script type="module" src="system-flow.js?v=external-inputs"></script>
+  <link rel="stylesheet" href="system-flow.css?v=overview">
+  <script type="module" src="system-flow.js?v=overview"></script>
 </head>
 <body>
 <main>
@@ -26,13 +26,65 @@
       <button type="button" id="show-trace" aria-controls="trace-view" aria-pressed="true">Trace one competency</button>
       <button type="button" id="show-graph" aria-controls="graph-view" aria-pressed="false">All connections</button>
     </div>
-    <div class="toolbar">
+    <div class="toolbar" id="flow-toolbar">
       <label for="competency">Competency <select id="competency"></select></label>
       <label for="domain" id="domain-filter">Filter cycle by domain <select id="domain"><option value="">All domains</option></select></label>
       <a href="downloads/system-flow.json" download>Download handoffs</a>
     </div>
     <ul id="legend" class="legend" aria-label="Domain colors"></ul>
 
+    <section id="graph-view" aria-labelledby="graph-title" hidden>
+      <div class="section-heading overview-heading">
+        <h2 id="graph-title">System overview</h2>
+        <button type="button" id="show-full-graph" aria-controls="full-graph" aria-expanded="false">Show full graph</button>
+      </div>
+      <div id="graph-overview">
+        <p class="overview-source">Learner evidence · setting constraints</p>
+        <ol class="overview-path" aria-label="Example progression through the six steps">
+          <li><button type="button" class="card" data-trace="le-051" data-domain="d003">Frame needs</button></li>
+          <li><button type="button" class="card" data-trace="le-043" data-domain="d009">Set requirements</button></li>
+          <li><button type="button" class="card" data-trace="le-099" data-domain="d009">Plan development</button></li>
+          <li><button type="button" class="card" data-trace="le-086" data-domain="d009">Integrate</button></li>
+          <li><button type="button" class="card" data-trace="le-047" data-domain="d009">Verify readiness</button></li>
+          <li><button type="button" class="card" data-trace="le-087" data-domain="d009">Roll out &amp; learn</button></li>
+        </ol>
+        <div class="overview-bands">
+          <section aria-labelledby="overview-feedback">
+            <h3 id="overview-feedback">Feedback loops</h3>
+            <ul>
+              <li><button type="button" data-trace="le-017">Evaluation</button> <span aria-label="feeds back to">↶</span> <button type="button" data-trace="le-014">Design</button></li>
+              <li><button type="button" data-trace="le-005">Monitoring</button> <span aria-label="feeds back to">↶</span> <button type="button" data-trace="le-082">Coordination</button></li>
+            </ul>
+          </section>
+          <section aria-labelledby="overview-support">
+            <h3 id="overview-support">Across the cycle</h3>
+            <ul>
+              <li><button type="button" data-trace="le-038" data-domain="d005">Research</button></li>
+              <li><button type="button" data-trace="le-018" data-domain="d004">Data rights</button></li>
+              <li><button type="button" data-trace="le-031" data-domain="d006">Teamwork</button></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+      <div id="full-graph" hidden>
+      <p class="note">Purple dashes · feedback. Gray dashes · external inputs.</p>
+      <div class="graph-controls">
+        <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+        <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" id="fit-graph">Fit graph</button>
+        <span id="zoom-level" aria-live="polite"></span>
+        <button type="button" id="clear-highlight" disabled>Clear highlight</button>
+      </div>
+      <p id="graph-selection" role="status"></p>
+      <div id="graph-scroll" tabindex="0" aria-label="Scrollable graph of all competency handoffs">
+        <div id="graph-layout">
+          <canvas id="graph-edges" aria-hidden="true"></canvas>
+          <div id="graph-stages"></div>
+          <div id="graph-continuing"></div>
+        </div>
+      </div>
+      </div>
+    </section>
     <section class="flow-stats" aria-labelledby="stats-title">
       <h2 id="stats-title">Graph statistics</h2>
       <dl id="degree-summary"></dl>
@@ -66,25 +118,6 @@
     </section>
     </div>
 
-    <section id="graph-view" aria-labelledby="graph-title" hidden>
-      <div class="section-heading"><h2 id="graph-title">All connections</h2></div>
-      <p class="note">Arrows go from outputs to inputs. Purple dashed arrows revisit an earlier step. Gray dashed arrows show inputs from outside the mapped graph. Select a competency to highlight its handoffs.</p>
-      <div class="graph-controls">
-        <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
-        <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
-        <button type="button" id="fit-graph">Fit graph</button>
-        <span id="zoom-level" aria-live="polite"></span>
-        <button type="button" id="clear-highlight" disabled>Clear highlight</button>
-      </div>
-      <p id="graph-selection" role="status"></p>
-      <div id="graph-scroll" tabindex="0" aria-label="Scrollable graph of all competency handoffs">
-        <div id="graph-layout">
-          <canvas id="graph-edges" aria-hidden="true"></canvas>
-          <div id="graph-stages"></div>
-          <div id="graph-continuing"></div>
-        </div>
-      </div>
-    </section>
   </section>
 </main>
 </body>

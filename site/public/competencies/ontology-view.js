@@ -1,6 +1,6 @@
-import data from './data.js?v=e35b73699748';
-import {byId, relatedTo, relationLabel, placementLabel, escape} from './model.js?v=e35b73699748';
-import {linkToRow, option} from './matrix.js?v=e35b73699748';
+import data from './data.js?v=38c0945ad4e6';
+import {byId, relatedTo, relationLabel, placementLabel, escape} from './model.js?v=38c0945ad4e6';
+import {linkToRow, option} from './matrix.js?v=38c0945ad4e6';
 
 const performances = data.competencies.flatMap(c => c.performanceStatements);
 const classes = [

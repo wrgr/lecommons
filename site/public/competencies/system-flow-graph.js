@@ -1,5 +1,6 @@
 export function mountGraph({stages, responsibilities, nodes, edges, externalInputs, domainLabels, onSelect}) {
-  const panel = document.querySelector('#graph-view');
+  const view = document.querySelector('#graph-view');
+  const panel = document.querySelector('#full-graph');
   const viewport = document.querySelector('#graph-scroll');
   const layout = document.querySelector('#graph-layout');
   const canvas = document.querySelector('#graph-edges');
@@ -57,7 +58,7 @@ export function mountGraph({stages, responsibilities, nodes, edges, externalInpu
   lane('#graph-continuing', 'Across the cycle', 'across');
 
   function draw() {
-    if (panel.hidden || !context) return;
+    if (view.hidden || panel.hidden || !context) return;
     const width = layout.offsetWidth;
     const height = layout.offsetHeight;
     const density = window.devicePixelRatio || 1;

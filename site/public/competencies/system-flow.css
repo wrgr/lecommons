@@ -183,3 +183,80 @@ select {
   border: 3px solid transparent;
   border-top-color: #596971;
 }
+
+#graph-view { margin-bottom: 1.25rem; }
+#graph-overview {
+  padding: clamp(.8rem, 2vw, 1.4rem);
+  border: 1px solid #cadad5;
+  border-radius: .7rem;
+  background: #fff;
+}
+.overview-heading { align-items: center; justify-content: space-between; gap: .6rem; margin-bottom: .65rem; }
+#show-full-graph {
+  font: inherit;
+  color: #155d55;
+  background: white;
+  border: 1px solid #91a7a3;
+  border-radius: .4rem;
+  padding: .35rem .65rem;
+  cursor: pointer;
+}
+.overview-source {
+  display: inline-block;
+  position: relative;
+  margin-bottom: .8rem;
+  padding: .25rem .5rem;
+  border: 1px dashed #596971;
+  border-radius: .3rem;
+  color: #425a60;
+  font-size: .86rem;
+}
+.overview-source::after {
+  content: '';
+  position: absolute;
+  left: 1rem;
+  top: 100%;
+  height: .8rem;
+  border-left: 1px dashed #596971;
+}
+.overview-path {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1.35rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.overview-path li { display: grid; position: relative; min-width: 0; }
+.overview-path li:not(:last-child)::after {
+  content: '→';
+  position: absolute;
+  top: 50%;
+  left: calc(100% + .2rem);
+  transform: translateY(-50%);
+  color: #35695e;
+}
+.overview-path button { color: inherit; text-align: left; font: inherit; font-weight: 700; cursor: pointer; }
+.overview-bands { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.25rem; }
+.overview-bands section { padding-top: .65rem; border-top: 1px solid #cadad5; }
+.overview-bands h3 { font-size: .92rem; }
+.overview-bands ul { display: flex; flex-wrap: wrap; gap: .35rem .7rem; margin: .3rem 0 0; padding: 0; list-style: none; }
+.overview-bands button {
+  padding: .16rem .35rem;
+  border: 0;
+  border-radius: .3rem;
+  background: #edf4f2;
+  color: inherit;
+  font: inherit;
+  font-size: .86rem;
+  cursor: pointer;
+}
+.overview-bands button[data-domain] { border-inline-start: .2rem solid var(--domain); }
+.overview-bands button:hover, .overview-path button:hover { text-decoration: underline; }
+.overview-bands span { color: #82538b; font-weight: 700; }
+#flow-toolbar[hidden], #legend[hidden] { display: none; }
+@media (max-width: 760px) {
+  .overview-path { grid-template-columns: 1fr; gap: .9rem; }
+  .overview-path li:not(:last-child)::after { content: '↓'; top: 100%; left: 1rem; transform: none; line-height: .9rem; }
+  .overview-bands { grid-template-columns: 1fr; }
+}
