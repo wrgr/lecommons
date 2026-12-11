@@ -1,0 +1,1372 @@
+{
+  "lastUpdated": "2026-12-10T17:59:00-05:00",
+  "domains": [
+    {
+      "id": "d001",
+      "label": "AI / Human Machine Teaming"
+    },
+    {
+      "id": "d002",
+      "label": "Data and Analytics"
+    },
+    {
+      "id": "d003",
+      "label": "Design"
+    },
+    {
+      "id": "d004",
+      "label": "Ethics"
+    },
+    {
+      "id": "d005",
+      "label": "Learning Sciences"
+    },
+    {
+      "id": "d006",
+      "label": "Professional Skills"
+    },
+    {
+      "id": "d009",
+      "label": "Systems Engineering"
+    }
+  ],
+  "stages": [
+    {
+      "id": 0,
+      "label": "Frame the Problem and System",
+      "shortLabel": "Frame the problem",
+      "question": "What is the learning challenge, for whom, and within what boundary?",
+      "outcome": "An agreed problem frame with a boundary, sponsor, accountable lead, and assumptions to test."
+    },
+    {
+      "id": 1,
+      "label": "Define Capability and Requirements",
+      "shortLabel": "Define capability",
+      "question": "What must people be able to do, and what conditions must the solution meet?",
+      "outcome": "Prioritized requirements linked to needs, owners, acceptance criteria, planned checks, and evidence of intended capability."
+    },
+    {
+      "id": 2,
+      "label": "Architect and Choose the Solution",
+      "shortLabel": "Architect & choose",
+      "question": "Which arrangement of people, activities, tools, machines, and data best meets the requirements?",
+      "outcome": "A selected architecture with component responsibilities, interfaces, owners, trade-offs, assumptions, and unresolved risks."
+    },
+    {
+      "id": 3,
+      "label": "Connect and Instrument",
+      "shortLabel": "Connect & instrument",
+      "question": "How do the parts work together, and how will we see what happens?",
+      "outcome": "Connected elements with defined responsibilities and interfaces, plus an instrumentation and data-quality plan."
+    },
+    {
+      "id": 4,
+      "label": "Verify and Validate",
+      "shortLabel": "Verify & validate",
+      "question": "Was it built as specified, and does it serve its learning purpose?",
+      "outcome": "Evidence supporting a decision to release, revise, investigate further, or stop, with the conditions and limits of that decision."
+    },
+    {
+      "id": 5,
+      "label": "Operate, Measure, and Iterate",
+      "shortLabel": "Operate & iterate",
+      "question": "How do we sustain the solution, learn from its use, and change it responsibly?",
+      "outcome": "A maintained solution, versioned baseline, reviewed evidence, and decisions to adjust, redesign, scale, or retire."
+    }
+  ],
+  "responsibilities": [
+    {
+      "id": "lead",
+      "label": "Lead the Team and the Change",
+      "shortLabel": "Lead the team & the change",
+      "outcome": "The team identifies an accountable lead, assigns decision authority, resolves dependencies, and secures sponsorship for adoption, follow-up evidence, and redesign. Named owners carry decisions across transitions.",
+      "steps": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "responsible",
+      "label": "Be Responsible by Design",
+      "shortLabel": "Be responsible by design",
+      "outcome": "Carry fairness, privacy, safety, accessibility, learner agency, well-being, and accountability through requirements, design, evidence, and operation. Give affected people usable routes to participate and challenge decisions.",
+      "steps": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "le-081",
+      "row": 5,
+      "title": "Judge what a system can do in context",
+      "domain": "d001",
+      "primary": {
+        "kind": "step",
+        "id": 2
+      },
+      "inputs": [
+        "Use case",
+        "system test evidence",
+        "stakes"
+      ],
+      "output": "Context-specific capability assessment"
+    },
+    {
+      "id": "le-002",
+      "row": 6,
+      "title": "Allocate work and decision authority",
+      "domain": "d001",
+      "primary": {
+        "kind": "step",
+        "id": 2
+      },
+      "inputs": [
+        "Context-specific capability assessment",
+        "decision inventory"
+      ],
+      "output": "Work and decision authority matrix"
+    },
+    {
+      "id": "le-082",
+      "row": 7,
+      "title": "Design coordination",
+      "domain": "d001",
+      "primary": {
+        "kind": "step",
+        "id": 2
+      },
+      "inputs": [
+        "Work and decision authority matrix",
+        "workflow scenarios"
+      ],
+      "output": "Handoff, review and takeover protocol"
+    },
+    {
+      "id": "le-005",
+      "row": 8,
+      "title": "Monitor performance",
+      "domain": "d001",
+      "primary": {
+        "kind": "step",
+        "id": 5
+      },
+      "inputs": [
+        "Handoff, review and takeover protocol",
+        "operating logs"
+      ],
+      "output": "Human–machine performance record"
+    },
+    {
+      "id": "le-088",
+      "row": 9,
+      "title": "Human machine teaming risk management",
+      "domain": "d001",
+      "primary": {
+        "kind": "step",
+        "id": 5
+      },
+      "inputs": [
+        "Human–machine performance record",
+        "risk thresholds"
+      ],
+      "output": "Human–machine risk and opportunity findings"
+    },
+    {
+      "id": "le-089",
+      "row": 10,
+      "title": "Adaptation",
+      "domain": "d001",
+      "primary": {
+        "kind": "step",
+        "id": 5
+      },
+      "inputs": [
+        "Human–machine risk and opportunity findings",
+        "work and decision authority matrix"
+      ],
+      "output": "Revised authority matrix and handoff protocol"
+    },
+    {
+      "id": "le-097",
+      "row": 11,
+      "title": "Defining learning solution success evidence",
+      "domain": "d002",
+      "primary": {
+        "kind": "step",
+        "id": 1
+      },
+      "inputs": [
+        "Problem scope",
+        "target learner capability"
+      ],
+      "output": "Success criteria and assessment plan"
+    },
+    {
+      "id": "le-007",
+      "row": 12,
+      "title": "Identity and instrument data",
+      "domain": "d002",
+      "primary": {
+        "kind": "step",
+        "id": 1
+      },
+      "inputs": [
+        "Success criteria and assessment plan",
+        "system data inventory"
+      ],
+      "output": "Data source and instrumentation plan"
+    },
+    {
+      "id": "le-068",
+      "row": 13,
+      "title": "Collect and prepare data",
+      "domain": "d002",
+      "primary": {
+        "kind": "step",
+        "id": 3
+      },
+      "inputs": [
+        "Data source and instrumentation plan",
+        "data-use limits"
+      ],
+      "output": "Validated analysis dataset and handling plan"
+    },
+    {
+      "id": "le-090",
+      "row": 14,
+      "title": "Explain data analysis",
+      "domain": "d002",
+      "primary": {
+        "kind": "step",
+        "id": 4
+      },
+      "inputs": [
+        "Validated analysis dataset",
+        "success criteria and assessment plan"
+      ],
+      "output": "Validated analysis plan and results"
+    },
+    {
+      "id": "le-069",
+      "row": 15,
+      "title": "Intepret data findings",
+      "domain": "d002",
+      "primary": {
+        "kind": "step",
+        "id": 5
+      },
+      "inputs": [
+        "Validated analysis plan and results",
+        "context evidence"
+      ],
+      "output": "Interpreted findings and implications"
+    },
+    {
+      "id": "le-051",
+      "row": 16,
+      "title": "Analyze learner and context",
+      "domain": "d003",
+      "primary": {
+        "kind": "step",
+        "id": 0
+      },
+      "inputs": [
+        "Learner and stakeholder evidence",
+        "setting constraints"
+      ],
+      "output": "Learner and context needs analysis"
+    },
+    {
+      "id": "le-098",
+      "row": 17,
+      "title": "Scope the problem",
+      "domain": "d003",
+      "primary": {
+        "kind": "step",
+        "id": 0
+      },
+      "inputs": [
+        "Learner and context needs analysis",
+        "stakeholder priorities"
+      ],
+      "output": "Problem scope and intervention brief"
+    },
+    {
+      "id": "le-014",
+      "row": 18,
+      "title": "Design learning solution",
+      "domain": "d003",
+      "primary": {
+        "kind": "step",
+        "id": 2
+      },
+      "inputs": [
+        "Problem scope and intervention brief",
+        "research-informed design choices",
+        "testable requirements"
+      ],
+      "output": "Learning solution design specification"
+    },
+    {
+      "id": "le-076",
+      "row": 19,
+      "title": "Develop learning solution",
+      "domain": "d003",
+      "primary": {
+        "kind": "step",
+        "id": 2
+      },
+      "inputs": [
+        "Learning solution design specification",
+        "testable requirements"
+      ],
+      "output": "Developed learning solution and content"
+    },
+    {
+      "id": "le-077",
+      "row": 20,
+      "title": "Support learners during adoption",
+      "domain": "d003",
+      "primary": {
+        "kind": "step",
+        "id": 5
+      },
+      "inputs": [
+        "Developed learning solution and content",
+        "implementation plan"
+      ],
+      "output": "Learner support materials and adoption observations"
+    },
+    {
+      "id": "le-017",
+      "row": 21,
+      "title": "Evaluate and translate findings",
+      "domain": "d003",
+      "primary": {
+        "kind": "step",
+        "id": 5
+      },
+      "inputs": [
+        "Adoption observations",
+        "interpreted findings",
+        "assessment evidence"
+      ],
+      "output": "Evaluation findings and improvement priorities"
+    },
+    {
+      "id": "le-092",
+      "row": 22,
+      "title": "Iterate & revise",
+      "domain": "d003",
+      "primary": {
+        "kind": "step",
+        "id": 5
+      },
+      "inputs": [
+        "Evaluation findings and improvement priorities",
+        "problem scope"
+      ],
+      "output": "Revised design and iteration backlog"
+    },
+    {
+      "id": "le-018",
+      "row": 23,
+      "title": "Protect learner rights in data use",
+      "domain": "d004",
+      "primary": {
+        "kind": "responsibility",
+        "id": "responsible"
+      },
+      "inputs": [
+        "Data inventory",
+        "intended uses",
+        "learner rights obligations"
+      ],
+      "output": "Data-use limits and purpose record"
+    },
+    {
+      "id": "le-022",
+      "row": 24,
+      "title": "Address equity and representation in learning solution.",
+      "domain": "d004",
+      "primary": {
+        "kind": "responsibility",
+        "id": "responsible"
+      },
+      "inputs": [
+        "Learner and context needs analysis",
+        "design or measure",
+        "representation evidence"
+      ],
+      "output": "Equity findings and recommended changes"
+    },
+    {
+      "id": "le-071",
+      "row": 25,
+      "title": "Justify consequential decisions on ethical grounds",
+      "domain": "d004",
+      "primary": {
+        "kind": "responsibility",
+        "id": "responsible"
+      },
+      "inputs": [
+        "Consequential decision options",
+        "evidence of benefits and harms"
+      ],
+      "output": "Ethical decision rationale"
+    },
+    {
+      "id": "le-019",
+      "row": 26,
+      "title": "Safeguard confidential information",
+      "domain": "d004",
+      "primary": {
+        "kind": "responsibility",
+        "id": "responsible"
+      },
+      "inputs": [
+        "Information inventory",
+        "access and exposure risks"
+      ],
+      "output": "Confidentiality controls and handling procedures"
+    },
+    {
+      "id": "le-006",
+      "row": 27,
+      "title": "Define conditions for responsible AI and other assistant use",
+      "domain": "d004",
+      "primary": {
+        "kind": "responsibility",
+        "id": "responsible"
+      },
+      "inputs": [
+        "Proposed AI or human assistance uses",
+        "policy owner requirements"
+      ],
+      "output": "Approved assistance and information-sharing conditions"
+    },
+    {
+      "id": "le-084",
+      "row": 28,
+      "title": "Provide a method to challenge decisions.",
+      "domain": "d004",
+      "primary": {
+        "kind": "responsibility",
+        "id": "responsible"
+      },
+      "inputs": [
+        "Consequential decision workflow",
+        "affected stakeholder needs"
+      ],
+      "output": "Challenge and review procedure"
+    },
+    {
+      "id": "le-025",
+      "row": 29,
+      "title": "Communicate sources and evidence honestly",
+      "domain": "d004",
+      "primary": {
+        "kind": "responsibility",
+        "id": "responsible"
+      },
+      "inputs": [
+        "Claims",
+        "underlying sources and methods"
+      ],
+      "output": "Evidence and limitations record"
+    },
+    {
+      "id": "le-078",
+      "row": 30,
+      "title": "Explain core concepts and theories of learning",
+      "domain": "d005",
+      "primary": {
+        "kind": "across",
+        "id": null
+      },
+      "inputs": [
+        "Learning science literature",
+        "learning question"
+      ],
+      "output": "Learning theory explanation"
+    },
+    {
+      "id": "le-079",
+      "row": 31,
+      "title": "Explain learning processes in context",
+      "domain": "d005",
+      "primary": {
+        "kind": "across",
+        "id": null
+      },
+      "inputs": [
+        "Learning theory explanation",
+        "learner and context needs analysis"
+      ],
+      "output": "Contextual explanation of learning processes"
+    },
+    {
+      "id": "le-038",
+      "row": 32,
+      "title": "Adapt Research to Practice",
+      "domain": "d005",
+      "primary": {
+        "kind": "across",
+        "id": null
+      },
+      "inputs": [
+        "Research findings",
+        "contextual explanation of learning processes"
+      ],
+      "output": "Research-informed design choices"
+    },
+    {
+      "id": "le-030",
+      "row": 33,
+      "title": "Communicate across disciplines and audiences",
+      "domain": "d006",
+      "primary": {
+        "kind": "responsibility",
+        "id": "lead"
+      },
+      "inputs": [
+        "Technical findings or decisions",
+        "audience needs"
+      ],
+      "output": "Audience-specific explanation and decision record"
+    },
+    {
+      "id": "le-031",
+      "row": 34,
+      "title": "Coordination and Collaboration",
+      "domain": "d006",
+      "primary": {
+        "kind": "responsibility",
+        "id": "lead"
+      },
+      "inputs": [
+        "Team roles",
+        "shared objectives",
+        "work dependencies"
+      ],
+      "output": "Coordination agreement and handoff commitments"
+    },
+    {
+      "id": "le-072",
+      "row": 35,
+      "title": "Critical Thinking",
+      "domain": "d006",
+      "primary": {
+        "kind": "responsibility",
+        "id": "lead"
+      },
+      "inputs": [
+        "Problem scope",
+        "options",
+        "evidence and assumptions"
+      ],
+      "output": "Reasoned decision and rationale"
+    },
+    {
+      "id": "le-034",
+      "row": 36,
+      "title": "Lead adoption of changes in practice",
+      "domain": "d006",
+      "primary": {
+        "kind": "responsibility",
+        "id": "lead"
+      },
+      "inputs": [
+        "Proposed practice change",
+        "adoption barriers",
+        "team capability"
+      ],
+      "output": "Change adoption and capability-building plan"
+    },
+    {
+      "id": "le-035",
+      "row": 37,
+      "title": "Align learning priorities with stakeholder goals",
+      "domain": "d006",
+      "primary": {
+        "kind": "responsibility",
+        "id": "lead"
+      },
+      "inputs": [
+        "Organizational goals",
+        "proposed learning priorities"
+      ],
+      "output": "Stakeholder priorities and alignment rationale"
+    },
+    {
+      "id": "le-037",
+      "row": 38,
+      "title": "Keep professional practice current",
+      "domain": "d006",
+      "primary": {
+        "kind": "responsibility",
+        "id": "lead"
+      },
+      "inputs": [
+        "Professional community contributions",
+        "developments in practice"
+      ],
+      "output": "Practice updates and shared learning"
+    },
+    {
+      "id": "le-093",
+      "row": 39,
+      "title": "Apply systems thinking",
+      "domain": "d009",
+      "primary": {
+        "kind": "step",
+        "id": 0
+      },
+      "inputs": [
+        "System boundary",
+        "component and stakeholder information"
+      ],
+      "output": "System interaction map and change impacts"
+    },
+    {
+      "id": "le-085",
+      "row": 40,
+      "title": "Define the target learner capability",
+      "domain": "d009",
+      "primary": {
+        "kind": "step",
+        "id": 1
+      },
+      "inputs": [
+        "Learner and context needs analysis",
+        "stakeholder priorities"
+      ],
+      "output": "Target learner capability and performance standard"
+    },
+    {
+      "id": "le-043",
+      "row": 41,
+      "title": "Define and trace system requirements",
+      "domain": "d009",
+      "primary": {
+        "kind": "step",
+        "id": 1
+      },
+      "inputs": [
+        "Target learner capability and performance standard",
+        "system interaction map and change impacts"
+      ],
+      "output": "Testable requirements and traceability matrix"
+    },
+    {
+      "id": "le-099",
+      "row": 42,
+      "title": "Coordinate system development",
+      "domain": "d009",
+      "primary": {
+        "kind": "step",
+        "id": 2
+      },
+      "inputs": [
+        "Testable requirements and traceability matrix",
+        "learning solution design specification"
+      ],
+      "output": "System development plan and delivery record"
+    },
+    {
+      "id": "le-086",
+      "row": 43,
+      "title": "Coordinate system integration",
+      "domain": "d009",
+      "primary": {
+        "kind": "step",
+        "id": 3
+      },
+      "inputs": [
+        "Developed learning solution and content",
+        "system architecture and interfaces"
+      ],
+      "output": "Integrated learning system and integration test results"
+    },
+    {
+      "id": "le-047",
+      "row": 44,
+      "title": "Judge readiness for use",
+      "domain": "d009",
+      "primary": {
+        "kind": "step",
+        "id": 4
+      },
+      "inputs": [
+        "Integrated learning system and integration test results",
+        "acceptance criteria"
+      ],
+      "output": "Readiness decision and verification record"
+    },
+    {
+      "id": "le-087",
+      "row": 45,
+      "title": "Coordinate system implementation",
+      "domain": "d009",
+      "primary": {
+        "kind": "step",
+        "id": 5
+      },
+      "inputs": [
+        "Readiness decision and verification record",
+        "rollout constraints"
+      ],
+      "output": "Implementation plan and operational feedback"
+    },
+    {
+      "id": "le-049",
+      "row": 46,
+      "title": "Risk management",
+      "domain": "d009",
+      "primary": {
+        "kind": "responsibility",
+        "id": "responsible"
+      },
+      "inputs": [
+        "System interaction map and change impacts",
+        "risk observations"
+      ],
+      "output": "System risk register and mitigation actions"
+    }
+  ],
+  "edges": [
+    {
+      "from": "le-081",
+      "to": "le-002",
+      "input": "Context-specific capability assessment",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-002",
+      "to": "le-082",
+      "input": "Work and decision authority matrix",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-002",
+      "to": "le-089",
+      "input": "work and decision authority matrix",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-082",
+      "to": "le-005",
+      "input": "Handoff, review and takeover protocol",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-005",
+      "to": "le-088",
+      "input": "Human–machine performance record",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-005",
+      "to": "le-017",
+      "input": "assessment evidence",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-088",
+      "to": "le-089",
+      "input": "Human–machine risk and opportunity findings",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-088",
+      "to": "le-049",
+      "input": "risk observations",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-089",
+      "to": "le-082",
+      "input": "Work and decision authority matrix",
+      "direct": false,
+      "revisitsEarlierStep": true
+    },
+    {
+      "from": "le-089",
+      "to": "le-005",
+      "input": "Handoff, review and takeover protocol",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-097",
+      "to": "le-007",
+      "input": "Success criteria and assessment plan",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-097",
+      "to": "le-090",
+      "input": "success criteria and assessment plan",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-097",
+      "to": "le-017",
+      "input": "assessment evidence",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-007",
+      "to": "le-068",
+      "input": "Data source and instrumentation plan",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-007",
+      "to": "le-018",
+      "input": "Data inventory",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-007",
+      "to": "le-019",
+      "input": "Information inventory",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-068",
+      "to": "le-090",
+      "input": "Validated analysis dataset",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-090",
+      "to": "le-069",
+      "input": "Validated analysis plan and results",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-069",
+      "to": "le-017",
+      "input": "interpreted findings",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-069",
+      "to": "le-025",
+      "input": "underlying sources and methods",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-069",
+      "to": "le-030",
+      "input": "Technical findings or decisions",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-051",
+      "to": "le-098",
+      "input": "Learner and context needs analysis",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-051",
+      "to": "le-022",
+      "input": "Learner and context needs analysis",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-051",
+      "to": "le-079",
+      "input": "learner and context needs analysis",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-051",
+      "to": "le-085",
+      "input": "Learner and context needs analysis",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-098",
+      "to": "le-097",
+      "input": "Problem scope",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-098",
+      "to": "le-014",
+      "input": "Problem scope and intervention brief",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-098",
+      "to": "le-092",
+      "input": "problem scope",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-098",
+      "to": "le-078",
+      "input": "learning question",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-098",
+      "to": "le-072",
+      "input": "Problem scope",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-014",
+      "to": "le-076",
+      "input": "Learning solution design specification",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-014",
+      "to": "le-022",
+      "input": "design or measure",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-014",
+      "to": "le-099",
+      "input": "learning solution design specification",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-076",
+      "to": "le-077",
+      "input": "Developed learning solution and content",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-076",
+      "to": "le-086",
+      "input": "Developed learning solution and content",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-077",
+      "to": "le-017",
+      "input": "Adoption observations",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-077",
+      "to": "le-034",
+      "input": "adoption barriers",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-017",
+      "to": "le-092",
+      "input": "Evaluation findings and improvement priorities",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-017",
+      "to": "le-071",
+      "input": "evidence of benefits and harms",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-017",
+      "to": "le-030",
+      "input": "Technical findings or decisions",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-092",
+      "to": "le-014",
+      "input": "Revised design and iteration backlog",
+      "direct": true,
+      "revisitsEarlierStep": true
+    },
+    {
+      "from": "le-092",
+      "to": "le-099",
+      "input": "Revised design and iteration backlog",
+      "direct": true,
+      "revisitsEarlierStep": true
+    },
+    {
+      "from": "le-018",
+      "to": "le-068",
+      "input": "data-use limits",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-022",
+      "to": "le-014",
+      "input": "Equity findings and recommended changes",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-022",
+      "to": "le-092",
+      "input": "Equity findings and recommended changes",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-071",
+      "to": "le-030",
+      "input": "Technical findings or decisions",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-071",
+      "to": "le-047",
+      "input": "Ethical decision rationale",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-019",
+      "to": "le-068",
+      "input": "Confidentiality controls and handling procedures",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-019",
+      "to": "le-086",
+      "input": "Confidentiality controls and handling procedures",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-006",
+      "to": "le-002",
+      "input": "Approved assistance and information-sharing conditions",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-006",
+      "to": "le-082",
+      "input": "Approved assistance and information-sharing conditions",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-084",
+      "to": "le-082",
+      "input": "Challenge and review procedure",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-084",
+      "to": "le-077",
+      "input": "Challenge and review procedure",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-025",
+      "to": "le-017",
+      "input": "assessment evidence",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-025",
+      "to": "le-030",
+      "input": "Evidence and limitations record",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-078",
+      "to": "le-079",
+      "input": "Learning theory explanation",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-079",
+      "to": "le-038",
+      "input": "contextual explanation of learning processes",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-038",
+      "to": "le-014",
+      "input": "research-informed design choices",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-030",
+      "to": "le-077",
+      "input": "Audience-specific explanation and decision record",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-030",
+      "to": "le-034",
+      "input": "Audience-specific explanation and decision record",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-031",
+      "to": "le-099",
+      "input": "Coordination agreement and handoff commitments",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-031",
+      "to": "le-087",
+      "input": "Coordination agreement and handoff commitments",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-072",
+      "to": "le-098",
+      "input": "Reasoned decision and rationale",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-072",
+      "to": "le-071",
+      "input": "Consequential decision options",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-034",
+      "to": "le-077",
+      "input": "Change adoption and capability-building plan",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-034",
+      "to": "le-087",
+      "input": "Change adoption and capability-building plan",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-035",
+      "to": "le-098",
+      "input": "stakeholder priorities",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-035",
+      "to": "le-085",
+      "input": "stakeholder priorities",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-037",
+      "to": "le-038",
+      "input": "Practice updates and shared learning",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-093",
+      "to": "le-043",
+      "input": "system interaction map and change impacts",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-093",
+      "to": "le-086",
+      "input": "system architecture and interfaces",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-093",
+      "to": "le-049",
+      "input": "System interaction map and change impacts",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-085",
+      "to": "le-097",
+      "input": "target learner capability",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-085",
+      "to": "le-043",
+      "input": "Target learner capability and performance standard",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-043",
+      "to": "le-014",
+      "input": "testable requirements",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-043",
+      "to": "le-076",
+      "input": "testable requirements",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-043",
+      "to": "le-099",
+      "input": "Testable requirements and traceability matrix",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-043",
+      "to": "le-047",
+      "input": "acceptance criteria",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-099",
+      "to": "le-086",
+      "input": "System development plan and delivery record",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-099",
+      "to": "le-047",
+      "input": "System development plan and delivery record",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-086",
+      "to": "le-047",
+      "input": "Integrated learning system and integration test results",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-086",
+      "to": "le-049",
+      "input": "risk observations",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-047",
+      "to": "le-087",
+      "input": "Readiness decision and verification record",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-087",
+      "to": "le-005",
+      "input": "operating logs",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-087",
+      "to": "le-077",
+      "input": "implementation plan",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-087",
+      "to": "le-049",
+      "input": "risk observations",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-049",
+      "to": "le-071",
+      "input": "evidence of benefits and harms",
+      "direct": false,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-049",
+      "to": "le-099",
+      "input": "System risk register and mitigation actions",
+      "direct": true,
+      "revisitsEarlierStep": false
+    },
+    {
+      "from": "le-049",
+      "to": "le-047",
+      "input": "System risk register and mitigation actions",
+      "direct": true,
+      "revisitsEarlierStep": false
+    }
+  ]
+}

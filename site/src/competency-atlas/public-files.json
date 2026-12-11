@@ -44,6 +44,7 @@
   "downloads/shapes.ttl",
   "downloads/specialist-references.csv",
   "downloads/specialist-references.json",
+  "downloads/system-flow.json",
   "evidence.html",
   "flow.html",
   "flower-camera.js",
@@ -56,5 +57,8 @@
   "ontology-view.js",
   "performance-view.js",
   "practice.js",
-  "style.css"
+  "style.css",
+  "system-flow.css",
+  "system-flow.html",
+  "system-flow.js"
 ]

@@ -12,6 +12,7 @@ export function renderHome() {
     <nav class="atlas-entry-tools" aria-label="Other Atlas tools">
       <a href="#onet">O*NET crosswalk</a>
       <a href="flow.html">Flow view</a>
+      <a href="system-flow.html">System flow</a>
       <a href="evidence.html">Competency evidence map</a>
       <a href="#sources">Downloads and sources</a>
       <a href="#tools">All Atlas tools</a>

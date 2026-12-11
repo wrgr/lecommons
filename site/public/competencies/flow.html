@@ -3,6 +3,9 @@
 <title>Learning Engineering Competency Flow</title>
 <style>
 body { margin: 2rem auto; max-width: 74rem; padding: 0 1rem; font: 1rem/1.5 system-ui,sans-serif; color: #172b34; background: #f5f8f7; }
+.flow-tabs { display: flex; flex-wrap: wrap; gap: 0 .4rem; border-bottom: 1px solid #c8d9d4; margin-bottom: 1.5rem; }
+.flow-tabs a { padding: .65rem .8rem; text-decoration: none; }
+.flow-tabs a[aria-current="page"] { border-bottom: .2rem solid #155d55; font-weight: 700; }
 article { margin: 1rem 0; padding: 1rem; border: 1px solid #a9beb8; border-radius: .7rem; background: white; }
 article:target { outline: 3px solid #19685e; }
 .flow { display: grid; grid-template-columns: 1fr auto 2fr auto 1fr; align-items: center; gap: .65rem; }
@@ -12,7 +15,8 @@ h3, .source { margin-top: 0; } h3 { font-size: .95rem; color: #145850; }
 a { color: #145850; } select { font: inherit; max-width: 100%; }
 @media(max-width: 700px) { .flow { grid-template-columns: 1fr; } .flow > span { transform: rotate(90deg); justify-self: center; } }
 </style></head><body>
-<header><p><a href="./">Competency Atlas</a></p><h1>Learning Engineering Competency Flow</h1>
+<nav class="flow-tabs" aria-label="Competency views"><a href="./">Competency Atlas</a><a href="flow.html" aria-current="page">Flow view</a><a href="system-flow.html">System flow</a></nav>
+<header><h1>Learning Engineering Competency Flow</h1>
 <p>Last updated <time datetime="2026-12-10T17:59:00-05:00">December 10, 2026 at 5:59 PM ET</time></p><p>Working draft based on the <strong>Dec 10</strong> worksheet in 10_Dec for review Draft LE competency framework (2).xlsx. Inputs, outputs and handoffs are proposed.</p>
 <p><a href="downloads/competency-flow.csv">Download the flow as CSV</a></p></header>
 <label for="domain">Domain</label> <select id="domain"><option value="">All domains</option><option>AI / Human Machine Teaming</option><option>Data and Analytics</option><option>Design</option><option>Ethics</option><option>Learning Sciences</option><option>Professional Skills</option><option>Systems Engineering</option></select>

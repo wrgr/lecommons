@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trace how learning engineering competency outputs feed inputs across the learning engineering cycle.">
+  <title>System flow · Learning Engineering Atlas</title>
+  <link rel="stylesheet" href="system-flow.css">
+  <script type="module" src="system-flow.js"></script>
+</head>
+<body>
+<main>
+  <nav class="flow-tabs" aria-label="Competency views">
+    <a href="./">Competency Atlas</a>
+    <a href="flow.html">Flow view</a>
+    <a href="system-flow.html" aria-current="page">System flow</a>
+  </nav>
+  <header>
+    <h1>System flow</h1>
+    <p>Follow how one competency’s output feeds another’s input. Select a competency to trace its incoming and outgoing handoffs.</p>
+  </header>
+  <p id="status" role="status">Loading system flow…</p>
+  <noscript><p>Enable JavaScript to explore this view or open the <a href="downloads/system-flow.json">system flow data</a>.</p></noscript>
+  <section id="explorer" hidden>
+    <div class="toolbar">
+      <label for="competency">Competency <select id="competency"></select></label>
+      <label for="domain">Filter cycle by domain <select id="domain"><option value="">All domains</option></select></label>
+      <a href="downloads/system-flow.json" download>Download handoffs</a>
+    </div>
+    <ul id="legend" class="legend" aria-label="Domain colors"></ul>
+
+    <section class="trace" aria-labelledby="trace-title">
+      <div class="section-heading">
+        <h2 id="trace-title">Trace a handoff</h2>
+        <span id="trace-count" role="status"></span>
+      </div>
+      <div class="trace-grid" id="trace"></div>
+      <p class="note">These are illustrative handoffs. A product can supply part of an input or inform it alongside other evidence.</p>
+    </section>
+
+    <section aria-labelledby="cycle-title">
+      <div class="section-heading">
+        <h2 id="cycle-title">Progress across the learning engineering cycle</h2>
+      </div>
+      <p class="note">Competencies appear where they primarily contribute. Earlier-step handoffs show where evidence can reopen a decision.</p>
+      <div id="cycle" class="cycle" tabindex="0" aria-label="Six steps of the learning engineering cycle"></div>
+      <div id="continuing" class="continuing"></div>
+    </section>
+  </section>
+</main>
+</body>
+</html>
