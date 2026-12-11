@@ -1,4 +1,4 @@
-import data from './data.js?v=60ec4a093418';
+import data from './data.js?v=1c8042350fdd';
 
 export const inventory = data.competencies;
 export const domainLabels = Object.fromEntries(data.domains.map(d => [d.id, d.label]));

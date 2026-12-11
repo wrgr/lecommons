@@ -1,4 +1,4 @@
-import {mountGraph} from './system-flow-graph.js?v=60ec4a093418';
+import {mountGraph} from './system-flow-graph.js?v=1c8042350fdd';
 
 const element = (tag, text, className) => {
   const node = document.createElement(tag);
@@ -7,7 +7,7 @@ const element = (tag, text, className) => {
   return node;
 };
 
-function mount({domains, stages, responsibilities, nodes, edges, externalInputs}) {
+function mount({domains, stages, responsibilities, nodes, edges, externalInputs, springLayout}) {
   const byId = new Map(nodes.map(node => [node.id, node]));
   const domainLabels = new Map(domains.map(domain => [domain.id, domain.label]));
   const competency = document.querySelector('#competency');
@@ -35,7 +35,7 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs}
     showFull.setAttribute('aria-expanded', String(full));
     showFull.textContent = full ? 'Show overview' : 'Show full graph';
     if (full) {
-      graph ??= mountGraph({stages, responsibilities, nodes, edges, externalInputs, domainLabels, onSelect: select});
+      graph ??= mountGraph({nodes, edges, externalInputs, springLayout, domainLabels, onSelect: select});
       graph.show();
     }
   }
@@ -237,7 +237,7 @@ function mount({domains, stages, responsibilities, nodes, edges, externalInputs}
 }
 
 try {
-  const response = await fetch('downloads/system-flow.json?v=numbered-nodes');
+  const response = await fetch('downloads/system-flow.json?v=spring-layout');
   if (!response.ok) throw new Error('System flow data unavailable');
   mount(await response.json());
 } catch {

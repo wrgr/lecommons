@@ -1,4 +1,4 @@
-export function mountGraph({stages, responsibilities, nodes, edges, externalInputs, domainLabels, onSelect}) {
+export function mountGraph({nodes, edges, externalInputs, springLayout, domainLabels, onSelect}) {
   const view = document.querySelector('#graph-view');
   const panel = document.querySelector('#full-graph');
   const viewport = document.querySelector('#graph-scroll');
@@ -52,107 +52,101 @@ export function mountGraph({stages, responsibilities, nodes, edges, externalInpu
   let active;
   let zoom = 1;
 
-  function lane(id, label, kind, placement) {
-    const section = document.createElement('section');
-    section.className = 'graph-lane';
-    const heading = document.createElement('h3');
-    heading.textContent = label;
-    section.append(heading);
-    for (const node of nodes.filter(node => node.primary.kind === kind &&
-         (kind === 'across' || node.primary.id === placement))) {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'node card';
-      button.dataset.domain = node.domain;
-      button.setAttribute('aria-pressed', 'false');
-      const number = node.id.toUpperCase();
-      button.textContent = number;
-      button.setAttribute('aria-label', number + ' · ' + node.title);
-      button.setAttribute('aria-haspopup', 'dialog');
-      button.addEventListener('pointerenter', () => showName(button, node));
-      button.addEventListener('pointerleave', hideName);
-      button.addEventListener('focus', () => showName(button, node));
-      button.addEventListener('blur', hideName);
-      button.addEventListener('click', () => {
-        onSelect(node.id);
-        showDetails(node);
-      });
-      const inputs = externalInputs[node.id];
-      if (inputs) {
-        const group = document.createElement('div');
-        group.className = 'graph-entry';
-        const source = document.createElement('div');
-        source.className = 'external-input';
-        source.id = 'external-' + node.id;
-        const label = document.createElement('strong');
-        label.textContent = 'External inputs';
-        const description = document.createElement('span');
-        description.textContent = inputs.join(' · ');
-        source.append(label, description);
-        button.setAttribute('aria-describedby', source.id);
-        group.append(source, button);
-        section.append(group);
-      } else {
-        section.append(button);
-      }
-      buttons.set(node.id, button);
-    }
-    document.querySelector(id).append(section);
+  const {width, height, positions} = springLayout;
+  const nodeLayer = document.querySelector('#graph-nodes');
+  const radius = 19;
+  const edgeKeys = new Set(edges.map(edge => edge.from + '/' + edge.to));
+  layout.style.width = width + 'px';
+  layout.style.height = height + 'px';
+
+  for (const node of nodes) {
+    const button = document.createElement('button');
+    const [x, y] = positions[node.id];
+    button.type = 'button';
+    button.className = 'node graph-node';
+    button.dataset.domain = node.domain;
+    button.style.left = x + 'px';
+    button.style.top = y + 'px';
+    button.textContent = node.id.split('-').at(-1);
+    button.setAttribute('aria-label', node.id.toUpperCase() + ' · ' + node.title);
+    button.setAttribute('aria-pressed', 'false');
+    button.setAttribute('aria-haspopup', 'dialog');
+    button.addEventListener('pointerenter', () => showName(button, node));
+    button.addEventListener('pointerleave', hideName);
+    button.addEventListener('focus', () => showName(button, node));
+    button.addEventListener('blur', hideName);
+    button.addEventListener('click', () => {
+      onSelect(node.id);
+      showDetails(node);
+    });
+    buttons.set(node.id, button);
+    nodeLayer.append(button);
   }
 
-  for (const stage of stages) lane('#graph-stages', stage.label, 'step', stage.id);
-  for (const duty of responsibilities) lane('#graph-continuing', duty.label, 'responsibility', duty.id);
-  lane('#graph-continuing', 'Across the cycle', 'across');
+  function arrow(x, y, angle) {
+    const size = 7;
+    context.beginPath();
+    context.moveTo(x, y);
+    context.lineTo(x - size * Math.cos(angle) + 3 * Math.sin(angle),
+      y - size * Math.sin(angle) - 3 * Math.cos(angle));
+    context.lineTo(x - size * Math.cos(angle) - 3 * Math.sin(angle),
+      y - size * Math.sin(angle) + 3 * Math.cos(angle));
+    context.fill();
+  }
+
+  function paintLink(start, end, {color, opacity, dashed, bend = 0, focused = false}) {
+    const [x1, y1] = start;
+    const [x2, y2] = end;
+    const angle = Math.atan2(y2 - y1, x2 - x1);
+    const cx = (x1 + x2) / 2 - bend * Math.sin(angle);
+    const cy = (y1 + y2) / 2 + bend * Math.cos(angle);
+    context.globalAlpha = opacity;
+    context.strokeStyle = context.fillStyle = color;
+    context.lineWidth = focused ? 2.4 : 1.15;
+    context.setLineDash(dashed ? [4, 4] : []);
+    context.beginPath();
+    context.moveTo(x1, y1);
+    context.quadraticCurveTo(cx, cy, x2, y2);
+    context.stroke();
+    arrow(x2, y2, Math.atan2(y2 - cy, x2 - cx));
+  }
 
   function draw() {
     if (view.hidden || panel.hidden || !context) return;
-    const width = layout.offsetWidth;
-    const height = layout.offsetHeight;
     const density = window.devicePixelRatio || 1;
     canvas.width = width * density;
     canvas.height = height * density;
     canvas.style.width = width + 'px';
     canvas.style.height = height + 'px';
     context.scale(density, density);
-    const frame = layout.getBoundingClientRect();
-    const positions = new Map([...buttons].map(([id, button]) => {
-      const rect = button.getBoundingClientRect();
-      return [id, {left: (rect.left - frame.left) / zoom, right: (rect.right - frame.left) / zoom,
-        y: (rect.top + rect.height / 2 - frame.top) / zoom}];
-    }));
 
-    function connect(edge, highlighted) {
-      const start = positions.get(edge.from);
-      const end = positions.get(edge.to);
-      const sameColumn = Math.abs(start.left - end.left) < 4;
-      const rightward = end.left > start.left || sameColumn;
-      const x1 = rightward ? start.right : start.left;
-      const x2 = sameColumn || !rightward ? end.right + 3 : end.left - 3;
-      const offset = Math.max(12, Math.min(85, Math.abs(x2 - x1) * .32));
-      const c1 = x1 + (rightward ? offset : -offset);
-      const c2 = x2 + (sameColumn || !rightward ? offset : -offset);
-      const color = edge.revisitsEarlierStep ? '#82538b' : '#35695e';
-
-      context.globalAlpha = highlighted ? .92 : active ? .12 : .52;
-      context.strokeStyle = context.fillStyle = color;
-      context.lineWidth = highlighted ? 2.25 : 1.25;
-      context.setLineDash(edge.revisitsEarlierStep ? [4, 4] : []);
-      context.beginPath();
-      context.moveTo(x1, start.y);
-      context.bezierCurveTo(c1, start.y, c2, end.y, x2, end.y);
-      context.stroke();
-
-      const arrow = sameColumn || !rightward ? 6 : -6;
-      context.beginPath();
-      context.moveTo(x2, end.y);
-      context.lineTo(x2 + arrow, end.y - 3);
-      context.lineTo(x2 + arrow, end.y + 3);
-      context.fill();
+    const selected = edge => edge.from === active || edge.to === active;
+    const ordered = [...edges.filter(edge => !selected(edge)), ...edges.filter(selected)];
+    for (const edge of ordered) {
+      const [x1, y1] = positions[edge.from];
+      const [x2, y2] = positions[edge.to];
+      const angle = Math.atan2(y2 - y1, x2 - x1);
+      const dx = Math.cos(angle) * (radius + 2);
+      const dy = Math.sin(angle) * (radius + 2);
+      const focused = selected(edge);
+      const color = edge.revisitsEarlierStep ? '#82538b' : focused
+        ? (edge.to === active ? '#166b91' : '#216c51') : '#425a60';
+      paintLink([x1 + dx, y1 + dy], [x2 - dx, y2 - dy], {
+        color, opacity: focused ? .95 : active ? .13 : .5, focused,
+        dashed: edge.revisitsEarlierStep,
+        bend: edgeKeys.has(edge.to + '/' + edge.from) ? 17 : 0,
+      });
     }
 
-    const highlighted = edge => edge.from === active || edge.to === active;
-    for (const edge of edges) if (!highlighted(edge)) connect(edge, false);
-    for (const edge of edges) if (highlighted(edge)) connect(edge, true);
+    for (const id of Object.keys(externalInputs)) {
+      const [x, y] = positions[id];
+      const angle = Math.atan2(y - height / 2, x - width / 2);
+      const point = distance => [x + Math.cos(angle) * distance, y + Math.sin(angle) * distance];
+      paintLink(point(radius + 31), point(radius + 3), {
+        color: '#596971', opacity: !active || active === id ? .85 : .18,
+        dashed: true, focused: active === id,
+      });
+    }
   }
 
   function highlight(id) {
@@ -177,7 +171,7 @@ export function mountGraph({stages, responsibilities, nodes, edges, externalInpu
     draw();
   }
   function fit() {
-    setZoom(Math.min(1, viewport.clientWidth / layout.offsetWidth));
+    setZoom(Math.min(1, viewport.clientWidth / width, parseFloat(getComputedStyle(viewport).maxHeight) / height));
     viewport.scrollTo(0, 0);
   }
   document.querySelector('#zoom-out').addEventListener('click', () => setZoom(zoom - .15));
