@@ -1,15 +1,15 @@
-import data from './data.js?v=b959d65b8f32';
-import {escape, byId, relationLabel, relatedTo, placementLabel} from './model.js?v=b959d65b8f32';
-import {renderPerformanceStatements,renderCompetencyRequirements} from './performance-view.js?v=b959d65b8f32';
+import data from './data.js?v=25072f208051';
+import {escape, byId, relationLabel, relatedTo, placementLabel} from './model.js?v=25072f208051';
+import {renderPerformanceStatements,renderCompetencyRequirements} from './performance-view.js?v=25072f208051';
 
 const headings = ['Domain','Subdomain','Competency title','Competency statement'];
 export const coreRows = (rows, detail=false) => [
-  detail ? [...headings,'New team member','Learning engineer','O*NET & sources'] : headings,
+  detail ? [...headings,'New team member','Learning engineer','O*NET & sources','Proposed classification'] : headings,
   ...rows.map(row => {
     const base = [row.domainLabel,row.subdomain,row.label,row.statement];
     const {member,engineer,sources} = row.roleCriteria;
     const bullets = lines=>lines.map(t=>'• '+t).join('\n');
-    return detail ? [...base,bullets(member),bullets(engineer),sources] : base;
+    return detail ? [...base,bullets(member),bullets(engineer),sources,row.roleCriteria.proposedClassification] : base;
   })
 ];
 export const coreCSV = (rows, detail=false) => coreRows(rows,detail).map(values => values.map(s => '"' + s.replaceAll('"','""') + '"').join(',')).join('\r\n') + '\r\n';

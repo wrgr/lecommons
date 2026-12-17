@@ -1,7 +1,7 @@
-import data from './data.js?v=b959d65b8f32';
-import {roleBlocks} from './performance-view.js?v=b959d65b8f32';
-import {escape} from './model.js?v=b959d65b8f32';
-import {option,linkToRow} from './matrix.js?v=b959d65b8f32';
+import data from './data.js?v=25072f208051';
+import {roleBlocks} from './performance-view.js?v=25072f208051';
+import {escape} from './model.js?v=25072f208051';
+import {option,linkToRow} from './matrix.js?v=25072f208051';
 
 const tasks = new Map(data.onetTasks.map(task => [task.id,{...task,mappings:[]}]));
 for (const row of data.competencies) {

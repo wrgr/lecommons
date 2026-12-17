@@ -105,7 +105,7 @@ for row in atlas['competencies']:
         'Subdomain': row['subdomain'], 'Competency statement': row['statement'],
         'New team member': '\n'.join('• ' + line for line in pair['member']),
         'Learning engineer': '\n'.join('• ' + line for line in pair['engineer']),
-        'O*NET & sources': pair['sources']})
+        'O*NET & sources': pair['sources'], 'Proposed classification': pair['proposedClassification']})
     comparisons.append({'Competency':row['id'].upper(), 'Task ID':task['id'], 'Occupation':task['occupation'],
         'Fit':task['fit'], 'Task wording':task['statement'], 'Occupation URL':task['url']})
 verify(expected_roles, excel_rows(workbook.name, roles['sheet'], 4), 'Public role workbook')

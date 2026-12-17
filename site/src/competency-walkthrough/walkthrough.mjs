@@ -116,6 +116,7 @@ export function bootWalkthrough(doc, win, data) {
     return `<section class="review-evidence" aria-label="Role criteria for ${escape(row.label)}">
       ${block('New team member', member)}
       ${block('Learning engineer', engineer)}
+      <p><strong>Proposed classification</strong> · ${escape(row.roleCriteria.proposedClassification)}</p>
       <details><summary>O*NET and sources · H${row.roleCriteria.row}</summary>
         <p>${atlasLink('#onet/' + onet.id, 'O*NET ' + onet.id + ' · ' + onet.fit + ' · ' + onet.occupation)}</p>
         <ul>${catalog.map(c => `<li><a href="${escape(c.url)}">${escape(c.label)}</a></li>`).join('')}</ul>
@@ -162,6 +163,7 @@ export function bootWalkthrough(doc, win, data) {
     return `<details class="review-index"><summary>Review the workbook columns</summary>
       <p>Start with the competency statement in E. Column F covers ${atlasLink('#performance/member', r.shared + ' shared expectations for new team members')}. A blank means the work depends on the assignment.</p>
       <p>Column G describes what the learning engineer manages. Column H links to occupational examples and catalog sources. ${atlasLink('#performance', 'Compare both roles')}.</p>
+      <p>Column I proposes how each competency fits a learning engineer position. This is separate from onboarding. ${atlasLink('#performance/hiring', 'Review the proposed core and a sample job description')}.</p>
       <p>${atlasLink(data.review.workbook, 'Download the source workbook (.xlsx)')}</p></details>`;
   }
   function scanRows(domain, rows) {

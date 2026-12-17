@@ -368,6 +368,10 @@
       "le:primaryPlacement": {
         "@id": "le:stage/2"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -523,6 +527,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/5"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -680,6 +688,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:responsibility/responsible"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -840,6 +852,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/1"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -1009,6 +1025,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/2"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Definitional"
       },
       "le:requiredKnowledge": [
         {
@@ -1183,6 +1203,10 @@
       "le:primaryPlacement": {
         "@id": "le:stage/5"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Definitional"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -1348,6 +1372,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:responsibility/responsible"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -1527,6 +1555,10 @@
       "le:primaryPlacement": {
         "@id": "le:responsibility/responsible"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -1700,6 +1732,10 @@
       "le:primaryPlacement": {
         "@id": "le:responsibility/responsible"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -1868,6 +1904,10 @@
       "le:primaryPlacement": {
         "@id": "le:responsibility/responsible"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Professional essential"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -2030,6 +2070,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:responsibility/lead"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -2208,6 +2252,10 @@
       "le:primaryPlacement": {
         "@id": "le:responsibility/lead"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Professional essential"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -2372,6 +2420,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:responsibility/lead"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -2539,6 +2591,10 @@
       "le:primaryPlacement": {
         "@id": "le:responsibility/lead"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -2686,6 +2742,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:responsibility/lead"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -2836,6 +2896,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:placement/across-cycle"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Definitional"
       },
       "le:requiredKnowledge": [
         {
@@ -2989,6 +3053,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/1"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -3164,6 +3232,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/4"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -3353,6 +3425,10 @@
       "le:primaryPlacement": {
         "@id": "le:responsibility/responsible"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -3501,6 +3577,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/0"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Definitional"
       },
       "le:requiredKnowledge": [
         {
@@ -3659,6 +3739,10 @@
       "le:primaryPlacement": {
         "@id": "le:stage/3"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -3812,6 +3896,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/5"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -3972,6 +4060,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:responsibility/responsible"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Professional essential"
       },
       "le:requiredKnowledge": [
         {
@@ -4140,6 +4232,10 @@
       "le:primaryPlacement": {
         "@id": "le:responsibility/lead"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Professional essential"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -4286,6 +4382,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/2"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -4434,6 +4534,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/5"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -4591,6 +4695,10 @@
       "le:primaryPlacement": {
         "@id": "le:placement/across-cycle"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -4747,6 +4855,10 @@
       "le:primaryPlacement": {
         "@id": "le:placement/across-cycle"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -4897,6 +5009,10 @@
       "le:primaryPlacement": {
         "@id": "le:stage/2"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -5043,6 +5159,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/2"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -5191,6 +5311,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:responsibility/responsible"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -5356,6 +5480,10 @@
       "le:primaryPlacement": {
         "@id": "le:stage/1"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Definitional"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -5518,6 +5646,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/3"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -5702,6 +5834,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/5"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -5890,6 +6026,10 @@
       "le:primaryPlacement": {
         "@id": "le:stage/5"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
+      },
       "le:reviewId": "R47",
       "le:roleComparison": {
         "@language": "en",
@@ -5992,6 +6132,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/5"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:reviewId": "R48",
       "le:roleComparison": {
@@ -6096,6 +6240,10 @@
       "le:primaryPlacement": {
         "@id": "le:stage/4"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
+      },
       "le:reviewId": "R49",
       "le:roleComparison": {
         "@language": "en",
@@ -6191,6 +6339,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/5"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Definitional"
       },
       "le:reviewId": "R51",
       "le:roleComparison": {
@@ -6326,6 +6478,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/0"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Definitional"
       },
       "le:requiredKnowledge": [
         {
@@ -6467,6 +6623,10 @@
       "le:primaryPlacement": {
         "@id": "le:stage/1"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Definitional"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -6577,6 +6737,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:stage/0"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:requiredKnowledge": [
         {
@@ -6697,6 +6861,10 @@
       "le:primaryPlacement": {
         "@id": "le:stage/2"
       },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
+      },
       "le:requiredKnowledge": [
         {
           "@language": "en",
@@ -6812,6 +6980,10 @@
       },
       "le:primaryPlacement": {
         "@id": "le:responsibility/lead"
+      },
+      "le:proposedClassification": {
+        "@language": "en",
+        "@value": "Role-dependent"
       },
       "le:reviewId": "R59",
       "le:roleComparison": {
@@ -11358,7 +11530,7 @@
     {
       "@id": "le:ontology",
       "@type": "owl:Ontology",
-      "owl:versionInfo": "2026-12-16.matrix43.roles.1",
+      "owl:versionInfo": "2026-12-17.matrix43.classification.1",
       "rdfs:label": {
         "@language": "en",
         "@value": "Learning Engineering Atlas"
@@ -13019,6 +13191,17 @@
       },
       "rdfs:range": {
         "@id": "le:CyclePlacement"
+      }
+    },
+    {
+      "@id": "le:proposedClassification",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "proposed classification for Delphi review"
+      },
+      "rdfs:range": {
+        "@id": "rdf:langString"
       }
     },
     {

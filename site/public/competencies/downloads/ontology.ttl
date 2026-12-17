@@ -718,6 +718,10 @@ le:primaryPlacement a owl:ObjectProperty ;
     rdfs:domain le:Competency ;
     rdfs:range le:CyclePlacement .
 
+le:proposedClassification a owl:DatatypeProperty ;
+    rdfs:label "proposed classification for Delphi review"@en ;
+    rdfs:range rdf:langString .
+
 le:relevantToDomain a owl:ObjectProperty ;
     rdfs:label "offers context for a domain"@en ;
     rdfs:domain le:FrameworkReference ;
@@ -815,6 +819,7 @@ Project Alianza, community implementation plan · The implementation plan assign
 Proposed example · confirm fit
 https://youtu.be/i6Op4EmApFc"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:reviewId "R59" ;
     le:roleComparison """O*NET 21470 · proposed · Project Management Specialists
 LE-Info-0164 · APM Competence Framework · pp. 49–52"""@en ;
@@ -1715,7 +1720,7 @@ le:informsPerformance a owl:ObjectProperty ;
 
 le:ontology a owl:Ontology ;
     rdfs:label "Learning Engineering Atlas"@en ;
-    owl:versionInfo "2026-12-16.matrix43.roles.1" .
+    owl:versionInfo "2026-12-17.matrix43.classification.1" .
 
 le:overlapsWith a owl:ObjectProperty,
         owl:SymmetricProperty ;
@@ -1791,6 +1796,7 @@ Abstract · The team checked real learner interactions for behaviors that its st
 Illustrative candidate · confirm fit to current wording
 https://edtecharchives.org/conference_proceeding/2551/25356"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:reviewId "R47" ;
     le:roleComparison """O*NET 21142 · adapted · Occupational Health and Safety Specialists
 LE-Info-0797 · Learning Engineering Toolkit · p. 241"""@en ;
@@ -1832,6 +1838,7 @@ Publisher-supplied abstract, six levels of automation model · The conceptual mo
 Illustrative candidate · confirm fit to current wording
 https://doi.org/10.1111/ejed.12527"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:reviewId "R48" ;
     le:roleComparison """O*NET 16391 · adapted · Human Factors Engineers and Ergonomists
 LE-Info-1437 · Towards hybrid human–AI learning technologies"""@en ;
@@ -1872,6 +1879,7 @@ Methods, data analysis paragraph · The analysts explain how the exploratory sam
 Illustrative candidate · confirm fit to current wording
 https://edtecharchives.org/conference_proceeding/2551/25408"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:reviewId "R49" ;
     le:roleComparison """O*NET 21827 · adapted · Data Scientists
 LE-Info-0797 · Learning Engineering Toolkit · p. 179"""@en ;
@@ -1911,6 +1919,7 @@ Results · After reviewing interview and usage evidence, the team revised how le
 Illustrative candidate · confirm fit to current wording
 https://edtecharchives.org/conference_proceeding/2551/25421"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
+    le:proposedClassification "Definitional"@en ;
     le:reviewId "R51" ;
     le:roleComparison """O*NET 102 · close · Training and Development Specialists
 LE-Info-0100 · Learn2Analyze · Data Application"""@en ;
@@ -1948,6 +1957,7 @@ Failure mode and effects analysis, p. 241 · Uses failure ranking and Five Whys 
 Proposed example · confirm fit
 https://doi.org/10.4324/9781003276579-13"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/0> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Intervention scoping"@en,
         "Problem framing"@en ;
     le:reviewId "R57" ;
@@ -2511,6 +2521,7 @@ Abstract · Uses a behaviorally anchored assessment of tactical thinking. It ill
 Proposed example · confirm fit
 https://iitsec.xcdacademy.com/index.cfm/item/35549"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1> ;
+    le:proposedClassification "Definitional"@en ;
     le:requiredKnowledge "Assessment design"@en,
         "Validity"@en ;
     le:reviewId "R56" ;
@@ -2615,6 +2626,7 @@ Abstract · Describes how simulation and tutoring components fit together in the
 Proposed example · confirm fit
 https://iitsec.xcdacademy.com/index.cfm/item/34760"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Development planning"@en,
         "Requirements traceability"@en,
         "Team coordination"@en ;
@@ -2982,6 +2994,7 @@ Data Analysis is a Team Sport: Making Sense of Data, p. 181 · Shows how designe
 Illustrative candidate · confirm fit to current wording
 https://doi.org/10.4324/9781003276579-10"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:proposedClassification "Professional essential"@en ;
     le:requiredKnowledge "Decision alternatives and criteria"@en,
         "Triggers for revisiting a decision"@en,
         "Uncertainty and dissent"@en ;
@@ -3156,6 +3169,7 @@ Enterprise L&D case, CFO and business outcomes · Works with the CFO to relate t
 Illustrative candidate · confirm fit to current wording
 https://www.youtube.com/watch?v=CIMkm7YqJnE"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Investment reasoning and constraints"@en,
         "Learner outcomes and organizational value"@en,
         "Stakeholder priorities"@en ;
@@ -3337,6 +3351,7 @@ Methodology · Records the author comparing existing ICICLE competency work and 
 Illustrative candidate · confirm fit to current wording
 https://doi.org/10.59668/2551.25392"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Changes in evidence and tools"@en,
         "Reflective practice"@en,
         "Risk and professional obligations"@en ;
@@ -3386,6 +3401,7 @@ Findings or Insights · The study judged reliability by comparing performance in
 Illustrative candidate · confirm fit to current wording
 https://edtecharchives.org/conference_proceeding/2551/25422"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Representative samples and baselines"@en,
         "System limitations, failure modes, and uncertainty"@en,
         "Task–technology fit"@en ;
@@ -3436,6 +3452,7 @@ p. 34, item 10, Allow me to override the technology · Teachers asked for an on-
 Mapped reference passage
 https://doi.org/10.18608/jla.2019.62.3"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Coordination and shared information"@en,
         "Handoffs, control transfer, and recovery"@en,
         "Human review and correction"@en ;
@@ -3519,6 +3536,7 @@ Abstract · The team examined learners' accounts of how they verified chatbot fe
 Illustrative candidate · confirm fit to current wording
 https://edtecharchives.org/conference_proceeding/2551/25169"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Monitoring signals and thresholds"@en,
         "Reliance calibration"@en,
         "Takeover, fallback, and escalation"@en ;
@@ -3571,6 +3589,7 @@ https://doi.org/10.1007/s11423-021-09977-4"""@en ;
 Illustrative candidate · confirm fit to current wording
 https://doi.org/10.1007/s11423-021-09977-4"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Data stewardship"@en,
         "Learner rights and participation"@en,
         "Purpose limitation, consent, and reuse"@en ;
@@ -3625,6 +3644,7 @@ Section 6, Evaluation · Reports the evaluation sample and single-rater limit al
 Illustrative candidate · confirm fit to current wording
 https://arxiv.org/abs/2311.02775"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:proposedClassification "Professional essential"@en ;
     le:requiredKnowledge "Accurate representation of evidence"@en,
         "Attribution and source provenance"@en,
         "Uncertainty, limitations, and corrections"@en ;
@@ -3680,6 +3700,7 @@ Procedures → Registration of Risk; Review and Disposition of Risk; Escalation 
 Illustrative candidate · confirm fit to current wording
 https://www.bu.edu/policies/cyber-risk-management-standard/"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Authority to accept or resolve risk"@en,
         "Risk ownership"@en,
         "Thresholds for escalation"@en ;
@@ -3732,6 +3753,7 @@ Abstract · The research team combined internal tutoring records with standards-
 Illustrative candidate · confirm fit to current wording
 https://iitsec.xcdacademy.com/index.cfm/item/37267"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Duplicates, omissions, and comparability"@en,
         "Identifiers, units, and transformations"@en,
         "Interoperability and semantic alignment"@en ;
@@ -3782,6 +3804,7 @@ p. 11, ethics discussion · The authors weigh experimental control against learn
 Illustrative candidate · confirm fit to current wording
 https://doi.org/10.31234/osf.io/ktavq"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:proposedClassification "Professional essential"@en ;
     le:requiredKnowledge "Affected perspectives and reasons for decisions"@en,
         "Competing benefits, harms, and obligations"@en,
         "Ethical frameworks"@en ;
@@ -3832,6 +3855,7 @@ Our role · The partner team developed multimedia course materials aligned to th
 Illustrative candidate · confirm fit to current wording
 https://the-learning-agency.com/case-study/educating-medical-professionals-on-ventilator-use/"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Accessibility and usability principles"@en,
         "Design-to-production specifications"@en,
         "Prototype fidelity and tryouts"@en ;
@@ -3882,6 +3906,7 @@ How Dual Coding Helps Learning, classroom pedigree example · The article explai
 Illustrative candidate · confirm fit to current wording
 https://the-learning-agency.com/insights/how-dual-coding-helps-learning/"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#placement/across-cycle> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Comparative explanatory reasoning"@en,
         "Core learning-science concepts"@en,
         "Theories of cognition, learning through participation, and development"@en ;
@@ -3946,6 +3971,7 @@ Why Did You Write “Powerful Teaching?” · The authors explain how they trans
 Illustrative candidate · confirm fit to current wording
 https://the-learning-agency.com/insights/powerful-teaching-interview-with-book-co-author-pooja-agarwal/"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Audience and task analysis"@en,
         "Checking understanding and usability"@en,
         "Plain-language, accessible explanation"@en ;
@@ -4001,6 +4027,7 @@ Prior knowledge and learner pacing · Explains how prior knowledge and the abili
 Illustrative candidate · confirm fit to current wording
 https://pmc.ncbi.nlm.nih.gov/articles/PMC10016174/"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#placement/across-cycle> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Cognition, development, and motivation"@en,
         "Interactions among individual and environmental conditions"@en,
         "Participation, culture, and setting"@en ;
@@ -4053,6 +4080,7 @@ Introduction · The paper traces the connection from standards-based learning re
 Illustrative candidate · confirm fit to current wording
 https://doi.org/10.59668/2551.25396"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/0> ;
+    le:proposedClassification "Definitional"@en ;
     le:requiredKnowledge "Assumptions and limits of prediction"@en,
         "Feedback and unintended consequences"@en,
         "System boundaries, actors, and interactions"@en ;
@@ -4117,6 +4145,7 @@ Procedures → Use of University Information with Generative AI; see also Approv
 Illustrative candidate · confirm fit to current wording
 https://services.udel.edu/TDClient/32/Portal/KB/Article/1148/Directive-for-Appropriate-Use-of-Generative-Artificial-Intelligence-Tools-and-Services"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Acceptable input and disclosure"@en,
         "Permitted AI uses"@en,
         "Policy ownership and review"@en ;
@@ -4171,6 +4200,7 @@ Our role, School leadership · The team organized an adoption program that equip
 Illustrative candidate · confirm fit to current wording
 https://the-learning-agency.com/case-study/launching-assistments-teacher-ambassador/"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Change adoption"@en,
         "Ownership and continued use"@en,
         "Support and follow-up"@en ;
@@ -4222,6 +4252,7 @@ Focus Group Discussion · The team elicited current study behaviors and friction
 Illustrative candidate · confirm fit to current wording
 https://edtecharchives.org/conference_proceeding/2551/25420"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/0> ;
+    le:proposedClassification "Definitional"@en ;
     le:requiredKnowledge "Learning and non-learning causes"@en,
         "Performance-gap analysis"@en,
         "Task and context evidence"@en ;
@@ -4273,6 +4304,7 @@ https://www.gov.uk/guidance/ofqual-handbook/section-i-appeals-and-certificates""
 Illustrative candidate · confirm fit to current wording
 https://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-C#p-99.21(a)"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Decision ownership and escalation"@en,
         "Decision review and correction"@en,
         "Notice, access, and recourse"@en ;
@@ -4349,6 +4381,7 @@ Assessment Awareness Matters and A Window With AI · The author uses a concrete 
 Illustrative candidate · confirm fit to current wording
 https://the-learning-agency.com/insights/education-equity-requires-hard-truths-about-race-and-assessments/"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Affected-group evidence"@en,
         "Exclusion and representation"@en,
         "Proxy measures and differential effects"@en ;
@@ -4402,6 +4435,7 @@ Our role · The delivery collaborators launched the course on an accessible plat
 Illustrative candidate · confirm fit to current wording
 https://the-learning-agency.com/case-study/educating-medical-professionals-on-ventilator-use/"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Adaptation and fidelity"@en,
         "Facilitation and handover guidance"@en,
         "Implementation context"@en ;
@@ -4456,6 +4490,7 @@ Before you begin · Fictional analyst exercise practices decisions about machine
 Mapped reference passage
 https://capabilitymatters.org/guides/human-ai-delegation-simulator/"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Human and machine capabilities"@en,
         "Retained decision rights and consequences"@en,
         "Task decomposition"@en ;
@@ -4510,6 +4545,7 @@ Content experiments · The team captured student data from variants of instructi
 Illustrative candidate · confirm fit to current wording
 https://doi.org/10.59668/2109.21773"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Decision questions and constructs"@en,
         "Operational definitions of measures"@en,
         "Validity and collection burden"@en ;
@@ -4566,6 +4602,7 @@ https://the-learning-agency.com/insights/five-things-to-know-about-working-with-
 Illustrative candidate · confirm fit to current wording
 https://the-learning-agency.com/insights/five-things-to-know-about-working-with-ies-data/"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Access controls and data lifecycle"@en,
         "Confidentiality and disclosure"@en,
         "Exposure and misuse scenarios"@en ;
@@ -4622,6 +4659,7 @@ Our Learner Models · Reports a specialist-guided review that synthesizes findin
 Illustrative candidate · confirm fit to current wording
 https://digitalpromise.org/programs/learner-variability-project/"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#placement/across-cycle> ;
+    le:proposedClassification "Definitional"@en ;
     le:requiredKnowledge "Research search and relevance"@en,
         "Study design, bias, and limitations"@en,
         "Synthesis of converging and conflicting findings"@en ;
@@ -4683,6 +4721,7 @@ Discussion, p. 189 · The team describes translating authorship goals into requi
 Illustrative candidate · confirm fit to current wording
 https://edtecharchives.org/conference_proceeding/2551/25414"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Functional and nonfunctional requirements"@en,
         "Requirements elicitation"@en,
         "Traceability, acceptance criteria, and test coverage"@en ;
@@ -4738,6 +4777,7 @@ Abstract · Instructors compared visualized usage patterns with the intended pat
 Illustrative candidate · confirm fit to current wording
 https://edtecharchives.org/conference_proceeding/2551/25373"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Association, inference, and decision limits"@en,
         "Interpretation in context"@en,
         "Sources of uncertainty and bias"@en ;
@@ -4802,6 +4842,7 @@ Rewind feature experiment, p. 202 · The team compared learner performance acros
 Illustrative candidate · confirm fit to current wording
 https://doi.org/10.59668/2109.21773"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
+    le:proposedClassification "Definitional"@en ;
     le:requiredKnowledge "Competing explanations"@en,
         "Iterative design and follow-up checks"@en,
         "Outcome evidence and implementation conditions"@en ;
@@ -4861,6 +4902,7 @@ Abstract · Researchers worked with teachers and specialists to co-create the sc
 Illustrative candidate · confirm fit to current wording
 https://edtecharchives.org/conference_proceeding/2551/25415"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:proposedClassification "Professional essential"@en ;
     le:requiredKnowledge "Dependencies, handoffs, and accountability"@en,
         "Interdisciplinary roles"@en,
         "Shared goals and specialist boundaries"@en ;
@@ -4915,6 +4957,7 @@ Abstract · The instructional design team related desired task behavior to condi
 Illustrative candidate · confirm fit to current wording
 https://iitsec.xcdacademy.com/index.cfm/item/35199"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1> ;
+    le:proposedClassification "Definitional"@en ;
     le:requiredKnowledge "Conditions of performance"@en,
         "Observable performance"@en,
         "Standards for success and evidence of transfer"@en ;
@@ -4969,6 +5012,7 @@ In brief · The I-PASS bundle integrates a structured handoff with training and 
 Illustrative candidate · confirm fit to current wording
 https://capabilitymatters.org/case-studies/i-pass-handoff-bundle/"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Handoff ownership, failure, and issue resolution"@en,
         "Integration sequencing"@en,
         "Interface contracts and data meaning"@en ;
@@ -5029,6 +5073,7 @@ Project Alianza, community implementation plan · Defines rollout responsibiliti
 Mapped reference passage
 https://youtu.be/i6Op4EmApFc"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Configuration and change impact"@en,
         "Learning delivery conditions and support responsibilities"@en,
         "Lifecycle support and sustainment"@en,
@@ -5200,6 +5245,7 @@ p. 6, Design Decision Tracking · Shows how the team traced Lightboard course de
 Illustrative candidate · confirm fit to current wording
 https://openlearning.mit.edu/mit-faculty/residential-digital-innovations/operationalizing-learning-engineering-process-online"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2> ;
+    le:proposedClassification "Definitional"@en ;
     le:requiredKnowledge "Alignment of practice, feedback, and assessment"@en,
         "Inclusive and accessible design principles"@en,
         "Learning principles and transfer"@en ;
@@ -5261,6 +5307,7 @@ Abstract · Compares simulated cues with task-derived requirements. This illustr
 Illustrative candidate · confirm fit to current wording
 https://iitsec.xcdacademy.com/index.cfm/item/36049"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
+    le:proposedClassification "Role-dependent"@en ;
     le:requiredKnowledge "Configuration and test evidence"@en,
         "Discrepancies and disposition"@en,
         "Representative users and settings"@en,

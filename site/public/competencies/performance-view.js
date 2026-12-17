@@ -1,6 +1,6 @@
-import {domainColor} from './model.js?v=b959d65b8f32';
-import data from './data.js?v=b959d65b8f32';
-export {relationLabel as relationshipLabel} from './model.js?v=b959d65b8f32';
+import {domainColor} from './model.js?v=25072f208051';
+import data from './data.js?v=25072f208051';
+export {relationLabel as relationshipLabel} from './model.js?v=25072f208051';
 
 const byCompetency = new Map(data.competencies.map(row => [row.id, row]));
 const byTask = new Map(data.onetTasks.map(task => [String(task.id), task]));
@@ -73,27 +73,67 @@ export function renderPerformanceStatements(row, escape) {
   const reference = row.performanceStatements.map(item =>
     `<section data-performance-id="${escape(item.id)}" class="performance-group"><h4>Performance statement</h4>${renderPerformanceContent(item, escape)}</section>`
   ).join('');
-  return `<div class="performance-statements">${roleBlocks(row,escape)}${roleSources(row,escape)}
+  return `<div class="performance-statements">${roleBlocks(row,escape)}${classification(row,escape)}${roleSources(row,escape)}
     <details class="role-history"><summary>December 11 evidence and review history</summary>
     ${reference}${renderWorkbookNotes(row,escape)}</details></div>`;
 }
 
+const proposal = data.classificationReview;
+const classifications = proposal.groups.map(group=>({
+  ...group, matches:row=>row.roleCriteria.proposedClassification===group.label
+}));
+
+function classification(row, escape) {
+  const group=classifications.find(g=>g.matches(row));
+  return `<a class="proposed-class ${group.id}" href="#performance/${group.id}">Proposed · ${escape(group.label)}</a>`;
+}
+
+function hiringGuide(filter, escape) {
+  const selected = classifications.find(g=>g.id===filter);
+  const categories = classifications.map(g=>{
+    const n=data.competencies.filter(g.matches).length;
+    return `<a class="proposed-class ${g.id}" href="#performance/${g.id}" ${g===selected?'aria-current="page"':''}>
+      <strong>${escape(g.label)} · ${n}</strong><span>${escape(g.description)}</span></a>`;
+  }).join('');
+  return `<section class="hiring-guide">
+    <nav aria-label="Proposed classifications">${categories}</nav>
+    <p><strong>Delphi review</strong> · ${escape(proposal.question)}</p>
+    <details ${selected?'':'open'}><summary>Example job requirements for a learning engineer</summary>
+      <p>Ask candidates for an example of how they worked with others to improve learning. These five requirements bring together the proposed core.</p>
+      <ul>
+        <li>Frame a learning challenge in terms of learners, their setting and the performance they need to achieve.</li>
+        <li>Apply learning sciences and human-centered engineering design to develop learning solutions.</li>
+        <li>Define measurable outcomes and use evidence to evaluate and improve solutions.</li>
+        <li>Coordinate contributions across disciplines and explain how they interact in the learning system.</li>
+        <li>Exercise ethical judgment and justify decisions when evidence is incomplete.</li>
+      </ul>
+      <p>Add requirements for the work this person will own. A measurement role might include planning instrumentation (LE-007). A systems integration role might include coordinating integration (LE-086). Applicable ethical and legal duties always apply.</p>
+    </details>
+    <p><a href="#performance/hiring">Review the proposed core together</a> · <a href="#performance/all">All performance criteria</a></p>
+  </section>`;
+}
+
 const reviewGroups = [
+  ...classifications,
+  {id:'hiring', label:'Proposed core', matches:r=>classifications.slice(0,2).some(g=>g.matches(r))},
   {id:'all', label:'All competencies', matches:()=>true},
   {id:'member', label:'Shared onboarding', matches:r=>r.roleCriteria.member.length},
-  {id:'assigned',label:'Role-specific', matches:r=>!r.roleCriteria.member.length},
+  {id:'assigned',label:'No shared onboarding criterion', matches:r=>!r.roleCriteria.member.length},
   {id:'draft',label:'Proposed O*NET comparisons', matches:r=>r.roleCriteria.onet.fit==='Proposed'}
 ];
 
 export function renderPerformanceReview(filter, escape) {
-  const active = reviewGroups.find(g=>g.id===filter) ?? reviewGroups[0];
+  const active = reviewGroups.find(g=>g.id===filter) ?? reviewGroups.find(g=>g.id==='all');
   const rows = data.competencies.filter(active.matches);
-  const nav = reviewGroups.map(g=>`<a href="#performance/${g.id}" ${active===g?'aria-current="page"':''}>${g.label} <b>${data.competencies.filter(g.matches).length}</b></a>`).join('');
-  return `<main class="review-criteria"><header class="section-intro"><p class="eyebrow">Draft for review</p><h1>Performance criteria by role</h1>
+  const hiring = active.id==='hiring' || classifications.includes(active);
+  const nav = reviewGroups.filter(g=>!classifications.includes(g)).map(g=>`<a href="#performance/${g.id}" ${active===g?'aria-current="page"':''}>${g.label} <b>${data.competencies.filter(g.matches).length}</b></a>`).join('');
+  return `<main class="review-criteria"><header class="section-intro"><p class="eyebrow">${hiring?escape(proposal.status):'Draft for review'}</p><h1>${hiring?'Which competencies belong in a job description?':'Performance criteria by role'}</h1>
+    ${hiring?`<p>Start with the eight competencies that define the practice and the four professional expectations. Select additional competencies to fit the position. This proposal has yet to be validated for hiring.</p>
+    <p>Column I concerns learning engineer roles. Column F separately describes onboarding for new team members.</p>`:`
     <p>Start with the competency statement. What should a new team member understand and why? What does the learning engineer manage?</p>
-    <p>Every competency has learning engineer criteria. A new team member section appears only for shared onboarding expectations. Other responsibilities depend on the assignment.</p>
+    <p>Every competency has learning engineer criteria. A new team member section appears only for shared onboarding expectations. Other responsibilities depend on the assignment.</p>`}
     <div class="atlas-view-actions"><a href="${escape(data.roleReview.download)}" download>Review workbook · Excel</a><a href="downloads/performance-review.csv" download>Criteria and sources · CSV</a><a href="#onet">O*NET crosswalk</a></div></header>
-    <nav class="review-filters" aria-label="Filter performance criteria">${nav}</nav>
+    ${hiring ? hiringGuide(filter,escape) + `<h2>${escape(active.label)} · ${rows.length}</h2>` : `<nav class="review-filters" aria-label="Filter performance criteria">${nav}</nav>`}
     <nav class="review-domains" aria-label="Jump to domain">${data.domains.filter(d=>rows.some(r=>r.domain===d.id)).map(d=>`<button type="button" class="text-button" data-review-jump="role-${d.id}">${escape(d.label)}</button>`).join('')}</nav>
     ${data.domains.map(d=>{
       const group=rows.filter(r=>r.domain===d.id);
@@ -101,7 +141,7 @@ export function renderPerformanceReview(filter, escape) {
         <div class="review-records">${group.map(r=>`<article>
           <header><small>${r.id.toUpperCase()} · ${escape(r.subdomain)}</small><h3><a href="#explore/${r.id}">${escape(r.label)}</a></h3></header>
           <p class="role-statement">${escape(r.statement)}</p>
-          ${roleBlocks(r,escape)}${roleSources(r,escape)}
+          ${roleBlocks(r,escape)}${classification(r,escape)}${roleSources(r,escape)}
         </article>`).join('')}</div></section>` : '';
     }).join('')}</main>`;
 }

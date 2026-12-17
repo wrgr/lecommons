@@ -1,8 +1,8 @@
 {
   "title": "Learning Engineering Atlas",
-  "version": "2026-12-16.matrix43.roles.1",
-  "reviewDate": "2026-12-16",
-  "date": "2026-12-16",
+  "version": "2026-12-17.matrix43.classification.1",
+  "reviewDate": "2026-12-17",
+  "date": "2026-12-17",
   "status": "Draft role criteria for 43 competencies. The December 11 competency statements and evidence remain the framework baseline.",
   "baseline": {
     "workbook": "downloads/core-competency-matrix.xlsx"
@@ -333,6 +333,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 5. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 12.\n\nSupporting comparison · LE-Info-0134 · AI competency framework for teachers · 1.1 Human agency, CG1.1.1.\nhttps://doi.org/10.54675/ZJTE2084",
       "practiceExamples": "Adaptive Multi-Modal Deepfake Detection for Safer Learning Environments [LE-Info-0274]\nFindings or Insights · The study judged reliability by comparing performance in controlled and more realistic conditions and examined false positives and demographic gaps.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25422",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 5,
         "member": [
           "Explains what the system is meant to do and why its reliability depends on the setting, the learners and the consequences of an error."
@@ -451,6 +452,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 6. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 8–13, 15 (title D, statement E).\n\nSupporting comparison · LE-Info-1436 · NASA Human Systems Integration Handbook · §5.2.2.2 Function Allocation, pp. 45–46.\nhttps://ntrs.nasa.gov/citations/20210010952",
       "practiceExamples": "Human-AI Delegation Simulator [LE-Info-1427]\nBefore you begin · Fictional analyst exercise practices decisions about machine agency and human authority. Learning and broader deployment effects remain hypotheses.\nMapped reference passage\nhttps://capabilitymatters.org/guides/human-ai-delegation-simulator/",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 6,
         "member": [
           "Explains which decisions people keep, which the system can make and why the consequences for learners matter in drawing that line."
@@ -566,6 +568,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 7. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 14.\n\nSupporting comparison · LE-Info-1433 · Co-Designing a Real-Time Classroom Orchestration Tool to Support Teacher–AI Complementarity · p. 34, item 10, Allow me to override the technology.\nhttps://doi.org/10.18608/jla.2019.62.3",
       "practiceExamples": "Co-Designing a Real-Time Classroom Orchestration Tool to Support Teacher–AI Complementarity [LE-Info-1433]\np. 34, item 10, Allow me to override the technology · Teachers asked for an on-demand override of the tutoring system. The passage documents a requirement for transferring control.\nMapped reference passage\nhttps://doi.org/10.18608/jla.2019.62.3",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 7,
         "member": [
           "Explains where people can review, correct or take over the system’s work and why those opportunities matter to learners."
@@ -678,6 +681,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 8. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 20–23, 57–58 (title D, statement E).\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Implementation Tools · Investigation During Implementation, p. 355.\nhttps://doi.org/10.4324/9781003276579-21",
       "practiceExamples": "Epistemic Cognition and Uncertainty Navigation with a Domain-Specific AI Chatbot in STEM Education [LE-Info-0278]\nAbstract · The team examined learners' accounts of how they verified chatbot feedback and decided whether to revise their work.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25169",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 8,
         "member": [],
         "engineer": [
@@ -784,6 +788,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 9. The December 8 competency workbook records the earlier version at row 9.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Tools for Understanding the Challenge · Failure mode and effects analysis, p. 241.\nhttps://doi.org/10.4324/9781003276579-13",
       "practiceExamples": "LLM Safety in an Educational Context: A holistic approach [LE-Info-0275]\nAbstract · The team checked real learner interactions for behaviors that its starting risk frameworks did not cover.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25356",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 9,
         "member": [],
         "engineer": [
@@ -873,6 +878,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 10. The December 8 competency workbook records the earlier version at row 11.\n\nSupporting comparison · LE-Info-1437 · Towards hybrid human–AI learning technologies · Publisher-supplied abstract, six levels of automation model.\nhttps://doi.org/10.1111/ejed.12527",
       "practiceExamples": "Towards hybrid human–AI learning technologies [LE-Info-1437]\nPublisher-supplied abstract, six levels of automation model · The conceptual model distinguishes six levels of automation and transitions in who controls learning. The mapped passage is the published abstract.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.1111/ejed.12527",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 10,
         "member": [],
         "engineer": [
@@ -949,6 +955,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 11. The December 10 working-group draft introduced this Atlas entry on the Dec 10 worksheet, row 11.\n\nSupporting comparison · LE-Info-0177 · Systems Engineering Competency Framework (2nd edition) · Technical · Requirements Definition, TRDA06 (requirements, testing and acceptance). Covers the system side. Learner-side comparison · LE-Info-0797 · Learning Engineering Toolkit, Tools for Understanding the Challenge · Performance task analysis, p. 233.\nhttps://www.incose.org/resources-publications/publish-with-incose/competency-framework/",
       "practiceExamples": "A Behaviorally Anchored Assessment Tool to Measure Tactical Thinking Proficiency [LE-Info-0367]\nAbstract · Uses a behaviorally anchored assessment of tactical thinking. It illustrates defining learner performance measures; a separate system measure would be needed to cover the full criterion.\nProposed example · confirm fit\nhttps://iitsec.xcdacademy.com/index.cfm/item/35549",
       "roleCriteria": {
+        "proposedClassification": "Definitional",
         "row": 11,
         "member": [
           "Explains what success means for learners and for the system, and why each needs its own evidence."
@@ -1063,6 +1070,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 12. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 26–27 (title D, statement E).\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering Uses Data (Part 1): Instrumentation · Data requirements for instrumentation, p. 155.\nhttps://doi.org/10.4324/9781003276579-9",
       "practiceExamples": "MATHstream and UpGrade: Using Rapid, Large-Scale Experimentation for Data-Driven Improvements in a Digital Learning Tool [LE-Info-0227]\nContent experiments · The team captured student data from variants of instructional content directly within the courseware.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.59668/2109.21773",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 12,
         "member": [],
         "engineer": [
@@ -1168,6 +1176,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 13. The December 1 alignment record identifies the Core competencies worksheet, row 10. It links prior framework le-008.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering Uses Data (Part 1): Instrumentation · Experience API and the Learning Record Store, p. 161.\nhttps://doi.org/10.4324/9781003276579-9",
       "practiceExamples": "Intelligent Tutoring Authoring Tools to Assess Training Effectiveness [LE-Info-0350]\nAbstract · The research team combined internal tutoring records with standards-formatted records and evaluated the method using simulated data.\nIllustrative candidate · confirm fit to current wording\nhttps://iitsec.xcdacademy.com/index.cfm/item/37267",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 13,
         "member": [
           "Describes how the team prepares and checks learning data, why those checks matter and how their own contribution affects data quality."
@@ -1265,6 +1274,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 14. The December 8 competency workbook records the earlier version at row 14.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering Uses Data (Part 2): Analytics · Kaplan LSAT preparation study, p. 179.\nhttps://doi.org/10.4324/9781003276579-10",
       "practiceExamples": "From Immersion to Behavioral Intentions: Virtual Reality and Advanced Water Purification [LE-Info-0279]\nMethods, data analysis paragraph · The analysts explain how the exploratory sample limits inference and describe which statistics are useful for comparing self-reported intentions.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25408",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 14,
         "member": [],
         "engineer": [
@@ -1373,6 +1383,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 15. The December 1 alignment record identifies the Core competencies worksheet, row 11. It links prior framework le-017.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering Uses Data (Part 2): Analytics · Scooter the Tutor, p. 186.\nhttps://doi.org/10.4324/9781003276579-10",
       "practiceExamples": "How Students Really Use Courseware: Visualizing Student Pathways in Integrated Chemistry Courseware [LE-Info-0273]\nAbstract · Instructors compared visualized usage patterns with the intended pathways and identified divergence.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25373",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 15,
         "member": [
           "Explains what a finding can tell the team, why the learning context matters and how the finding can guide the next change."
@@ -1479,6 +1490,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 16. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary row 35 (title D, statement E).\n\nSupporting comparison · LE-Info-0223 · Designing a Sustainable and Impactful Digital Literacy Ecosystem in Maryland through Learning Engineering: A Case Study of Pratt Adventure & Beyond · Learner Population Needs Analysis.\nhttps://edtecharchives.org/conference_proceeding/2109/21725",
       "practiceExamples": "Co-Designing a Study Platform for ASU Graduate Students to Enhance Learning Productivity and Performance Through Connection [LE-Info-0258]\nFocus Group Discussion · The team elicited current study behaviors and friction points directly from the intended learner group.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25420",
       "roleCriteria": {
+        "proposedClassification": "Definitional",
         "row": 16,
         "member": [
           "Explains why the team studies learners, their work and their setting before design, and how those findings shape what learners need to be able to do."
@@ -1555,6 +1567,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 17. The December 10 working-group draft introduced this Atlas entry on the Dec 10 worksheet, row 17.\n\nSupporting comparison · LE-Info-0177 · Systems Engineering Competency Framework (2nd edition) · Technical · Requirements Definition, TRDA02 and TRDA04 (constraints, stakeholders and needs). Covers system scoping. Learner-side comparison · LE-Info-0223 · Designing a Sustainable and Impactful Digital Literacy Ecosystem in Maryland through Learning Engineering: A Case Study of Pratt Adventure & Beyond · Learner Population Needs Analysis.\nhttps://www.incose.org/resources-publications/publish-with-incose/competency-framework/",
       "practiceExamples": "Learning Engineering Toolkit — Tools for Understanding the Challenge\nFailure mode and effects analysis, p. 241 · Uses failure ranking and Five Whys to distinguish contextual barriers from preparation needs before choosing the scope of the intervention.\nProposed example · confirm fit\nhttps://doi.org/10.4324/9781003276579-13",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 17,
         "member": [],
         "engineer": [
@@ -1669,6 +1682,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 18. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 38–40 (title D, statement E).\n\nSupporting comparison · LE-Info-0152 · Learning experience design (LXD) professional competencies: an exploratory job announcement analysis · Table 8, factor 1.\nhttps://doi.org/10.1007/s11423-023-10315-z",
       "practiceExamples": "Operationalizing the Learning Engineering Process for Online Training [LE-Info-1078]\np. 6, Design Decision Tracking · Shows how the team traced Lightboard course design choices to learning-science principles while accounting for platform and user context.\nIllustrative candidate · confirm fit to current wording\nhttps://openlearning.mit.edu/mit-faculty/residential-digital-innovations/operationalizing-learning-engineering-process-online",
       "roleCriteria": {
+        "proposedClassification": "Definitional",
         "row": 18,
         "member": [
           "Describes what design, development and evaluation each contribute and where their work fits.",
@@ -1778,6 +1792,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 19. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 5.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering is Human-Centered · Pattern Pathway, digital prototype, p. 108.\nhttps://doi.org/10.4324/9781003276579-7",
       "practiceExamples": "Educating Medical Professionals on Ventilator Use - The Learning Agency [LE-Info-0452]\nOur role · The partner team developed multimedia course materials aligned to the targeted training need for clinicians outside intensive care.\nIllustrative candidate · confirm fit to current wording\nhttps://the-learning-agency.com/case-study/educating-medical-professionals-on-ventilator-use/",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 19,
         "member": [],
         "engineer": [
@@ -1891,6 +1906,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 20. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 6.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Implementation Tools · Learners Use and Support, p. 359.\nhttps://doi.org/10.4324/9781003276579-21",
       "practiceExamples": "Educating Medical Professionals on Ventilator Use - The Learning Agency [LE-Info-0452]\nOur role · The delivery collaborators launched the course on an accessible platform at scale and provided course completion credit tied to an exit quiz.\nIllustrative candidate · confirm fit to current wording\nhttps://the-learning-agency.com/case-study/educating-medical-professionals-on-ventilator-use/",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 20,
         "member": [],
         "engineer": [
@@ -1998,6 +2014,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 21. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 31–32, 42–43 (title D, statement E).\n\nSupporting comparison · LE-Info-0152 · Learning experience design (LXD) professional competencies: an exploratory job announcement analysis · Table 8, factor 3.\nhttps://doi.org/10.1007/s11423-023-10315-z",
       "practiceExamples": "MATHstream and UpGrade: Using Rapid, Large-Scale Experimentation for Data-Driven Improvements in a Digital Learning Tool [LE-Info-0227]\nRewind feature experiment, p. 202 · The team compared learner performance across rollout groups and used the result with user feedback to decide whether to deploy the feature.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.59668/2109.21773",
       "roleCriteria": {
+        "proposedClassification": "Definitional",
         "row": 21,
         "member": [
           "Explains how the team judges whether a design worked and why it needs evidence about both delivery and learner performance to decide what to keep or change."
@@ -2089,6 +2106,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 22. The December 8 competency workbook records the earlier version at row 22.\n\nSupporting comparison · LE-Info-0100 · The Learn2Analyze Educational Data Literacy Competence Profile (L2A-EDL-CP) - Learn2Analyze · 5. Data Application.\nhttps://www.learn2analyse.eu/proj/l2a-edl-cp/",
       "practiceExamples": "Designing for Student Engagement with AI in Courseware: Lessons from Iterative Improvements to DOT in REAL CHEM [LE-Info-0280]\nResults · After reviewing interview and usage evidence, the team revised how learners encounter the tutor in the courseware.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25421",
       "roleCriteria": {
+        "proposedClassification": "Definitional",
         "row": 22,
         "member": [],
         "engineer": [
@@ -2206,6 +2224,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 23. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 44, 46–47, 49 (title D, statement E).\n\nSupporting comparison · LE-Info-0172 · Ethical issues in learning analytics: a review of the field · 5. Openness and transparency, 5.2.\nhttps://doi.org/10.1007/s11423-021-09977-4",
       "practiceExamples": "Ethical issues in learning analytics: a review of the field [LE-Info-0172]\n5. Openness and transparency, 5.2 · Requires accountable learning analytics owners to specify purposes and limits alongside informed consent and restrictions on onward use.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.1007/s11423-021-09977-4",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 23,
         "member": [
           "Explains what learner data the team may collect, how it may be used and why these limits protect learners’ rights."
@@ -2331,6 +2350,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 24. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 51–53, 55–56 (title D, statement E).\n\nSupporting comparison · LE-Info-0480 · Education Equity Requires Hard Truths About Race and Assessments - The Learning Agency · Assessment Awareness Matters and A Window With AI.\nhttps://the-learning-agency.com/insights/education-equity-requires-hard-truths-about-race-and-assessments/",
       "practiceExamples": "Education Equity Requires Hard Truths About Race and Assessments - The Learning Agency [LE-Info-0480]\nAssessment Awareness Matters and A Window With AI · The author uses a concrete test-item example to surface disadvantage from a culturally loaded context and calls for changes to test design and algorithmic metrics.\nIllustrative candidate · confirm fit to current wording\nhttps://the-learning-agency.com/insights/education-equity-requires-hard-truths-about-race-and-assessments/",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 24,
         "member": [],
         "engineer": [
@@ -2445,6 +2465,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 25. The December 1 alignment record identifies the Core competencies worksheet, row 30. It links prior framework le-021.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering is Ethical · Ethical Examples from Everyday Education, p. 217.\nhttps://doi.org/10.4324/9781003276579-11",
       "practiceExamples": "Terracotta: A Tool for Conducting Experimental Research on Student Learning [LE-Info-0387]\np. 11, ethics discussion · The authors weigh experimental control against learners’ right to support and explain a design that conceals assignment groups from instructors.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.31234/osf.io/ktavq",
       "roleCriteria": {
+        "proposedClassification": "Professional essential",
         "row": 25,
         "member": [],
         "engineer": [
@@ -2569,6 +2590,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 26. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 45, 63 (title D, statement E).\n\nSupporting comparison · LE-Info-0481 · Five Things to Know About Working with IES Data - The Learning Agency · 5. Mind the Export Restrictions.\nhttps://the-learning-agency.com/insights/five-things-to-know-about-working-with-ies-data/",
       "practiceExamples": "Five Things to Know About Working with IES Data - The Learning Agency [LE-Info-0481]\n5. Mind the Export Restrictions · The guide describes the practitioner’s review handoff to the responsible data stewards and pairs it with secure collaboration practices for restricted student data.\nIllustrative candidate · confirm fit to current wording\nhttps://the-learning-agency.com/insights/five-things-to-know-about-working-with-ies-data/",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 26,
         "member": [
           "Explains what counts as confidential information and why sharing it with the wrong person or tool can put learners at risk."
@@ -2692,6 +2714,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 27. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 24–25 (title D, statement E).\n\nSupporting comparison · LE-Info-1438 · AI Guidance for Schools Toolkit: Sample Guidance · Sample Guidance, We reaffirm adherence to existing policies and regulations.\nhttps://www.teachai.org/toolkit-guidance",
       "practiceExamples": "University of Delaware Directive for Appropriate Use of Generative Artificial Intelligence Tools and Services [LE-Info-1431]\nProcedures → Use of University Information with Generative AI; see also Approved Generative AI · The directive specifies which tools may receive university information and who reviews requests.\nIllustrative candidate · confirm fit to current wording\nhttps://services.udel.edu/TDClient/32/Portal/KB/Article/1148/Directive-for-Appropriate-Use-of-Generative-Artificial-Intelligence-Tools-and-Services",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 27,
         "member": [],
         "engineer": [
@@ -2804,6 +2827,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 28. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 27.\n\nSupporting comparison · LE-Info-1429 · Ofqual Handbook: Section I — Appeals and certificates · Condition I1, I1.1–I1.4; quoted sentence in I1.3.\nhttps://www.gov.uk/guidance/ofqual-handbook/section-i-appeals-and-certificates",
       "practiceExamples": "FERPA Regulations: Amendment of Education Records [LE-Info-1430]\n34 CFR §§ 99.20–99.22, Subpart C; quoted clause in § 99.21(a) · After refusal to amend an education record, an eligible student or parent can request a hearing. If the institution upholds the challenge, § 99.21(b)(1) requires amendment and written notice. The remedy concerns inaccurate, misleading or privacy-violating record contents, rather than a general appeal against a grading judgment.\nIllustrative candidate · confirm fit to current wording\nhttps://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-C#p-99.21(a)",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 28,
         "member": [],
         "engineer": [
@@ -2921,6 +2945,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 29. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 61, 64 (title D, statement E).\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering Uses Data (Part 2): Analytics · Kaplan LSAT preparation study, p. 179.\nhttps://doi.org/10.4324/9781003276579-10",
       "practiceExamples": "AI-TA: Towards an Intelligent Question-Answer Teaching Assistant using Open-Source LLMs [LE-Info-1120]\nSection 6, Evaluation · Reports the evaluation sample and single-rater limit alongside comparative scores so others can assess the reliability of the claim.\nIllustrative candidate · confirm fit to current wording\nhttps://arxiv.org/abs/2311.02775",
       "roleCriteria": {
+        "proposedClassification": "Professional essential",
         "row": 29,
         "member": [
           "Explains why others need to know where a claim comes from and what the evidence can support, including for claims they contribute."
@@ -3034,6 +3059,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 30. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 8.\n\nSupporting comparison · LE-Info-1297 · Education Theorists: 15 Thinkers Every Teacher Should Know · Behaviour, Modelling and Self-Efficacy.\nhttps://www.structural-learning.com/post/education-theorists",
       "practiceExamples": "How Dual Coding Helps Learning - The Learning Agency [LE-Info-0483]\nHow Dual Coding Helps Learning, classroom pedigree example · The article explains dual coding, compares it with matching instruction to purported learning styles, and illustrates the distinction with a classroom example.\nIllustrative candidate · confirm fit to current wording\nhttps://the-learning-agency.com/insights/how-dual-coding-helps-learning/",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 30,
         "member": [
           "Explains key ideas about how people learn and why different explanations of learning can lead to different design choices."
@@ -3154,6 +3180,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 31. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 9.\n\nSupporting comparison · LE-Info-1387 · From the science of learning (and development) to learning engineering · Abstract.\nhttps://doi.org/10.1080/10888691.2017.1421437",
       "practiceExamples": "Engaged learning during distraction: a case study of successful working moms in distance education [LE-Info-1282]\nPrior knowledge and learner pacing · Explains how prior knowledge and the ability to pace study interact with environmental distractions in working mothers’ online coursework.\nIllustrative candidate · confirm fit to current wording\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10016174/",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 31,
         "member": [
           "Explains how social, cultural and environmental conditions shape learning and why a design that works in one setting may need to change in another."
@@ -3278,6 +3305,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 32. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 91–92 (title D, statement E).\n\nSupporting comparison · LE-Info-1132 · Learner Variability Project - Digital Promise · Our Learner Models.\nhttps://digitalpromise.org/programs/learner-variability-project/",
       "practiceExamples": "Learner Variability Project - Digital Promise [LE-Info-1132]\nOur Learner Models · Reports a specialist-guided review that synthesizes findings across disciplines into models teachers can use to choose learning strategies.\nIllustrative candidate · confirm fit to current wording\nhttps://digitalpromise.org/programs/learner-variability-project/",
       "roleCriteria": {
+        "proposedClassification": "Definitional",
         "row": 32,
         "member": [],
         "engineer": [
@@ -3394,6 +3422,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 33. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 73–74 (title D, statement E).\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering Applies the Learning Sciences · Figure 2.8 discussion, p. 57.\nhttps://doi.org/10.4324/9781003276579-6",
       "practiceExamples": "Powerful Teaching: Interview With Pooja Agarwal - The Learning Agency [LE-Info-0495]\nWhy Did You Write “Powerful Teaching?” · The authors explain how they translate cognitive science into exercises teachers can experience and transfer into classrooms.\nIllustrative candidate · confirm fit to current wording\nhttps://the-learning-agency.com/insights/powerful-teaching-interview-with-book-co-author-pooja-agarwal/",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 33,
         "member": [
           "Explains what different audiences need to understand about their contribution and why the same explanation may not work for everyone."
@@ -3516,6 +3545,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 34. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 75–77 (title D, statement E).\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering is Human-Centered · The Participatory Design Team: It Takes a Village, p. 112.\nhttps://doi.org/10.4324/9781003276579-7",
       "practiceExamples": "A Learning Engineering Approach to Transforming Teacher Practice Through Co-Designing Science Curricular for Multilingual Learners [LE-Info-0254]\nAbstract · Researchers worked with teachers and specialists to co-create the science unit through a joint summer institute.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25415",
       "roleCriteria": {
+        "proposedClassification": "Professional essential",
         "row": 34,
         "member": [
           "Describes how their contribution depends on others and why timing, shared expectations and early notice of problems matter."
@@ -3640,6 +3670,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 35. The December 1 alignment record identifies the Core competencies worksheet, row 37.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering Uses Data (Part 2): Analytics · Data Analysis is a Team Sport: Making Sense of Data, p. 181.\nhttps://doi.org/10.4324/9781003276579-10",
       "practiceExamples": "Learning Engineering Toolkit — Learning Engineering Uses Data (Part 2): Analytics\nData Analysis is a Team Sport: Making Sense of Data, p. 181 · Shows how designers, psychometricians and implementation staff collectively probe alternative explanations of a low pass rate before recommending a fix.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.4324/9781003276579-10",
       "roleCriteria": {
+        "proposedClassification": "Professional essential",
         "row": 35,
         "member": [
           "Explains why the team compares options and how an assumption or a gap in the evidence could change a decision."
@@ -3760,6 +3791,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 36. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 81–83, 86–88, 90 (title D, statement E).\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Implementation Tools · Professional Development, p. 359.\nhttps://doi.org/10.4324/9781003276579-21",
       "practiceExamples": "Launching the ASSISTments Teacher Ambassador Program - The Learning Agency [LE-Info-0455]\nOur role, School leadership · The team organized an adoption program that equipped teacher ambassadors to support sustained classroom use.\nIllustrative candidate · confirm fit to current wording\nhttps://the-learning-agency.com/case-study/launching-assistments-teacher-ambassador/",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 36,
         "member": [
           "Explains what a proposed change means for their work and why people may need support to adopt and sustain it."
@@ -3827,6 +3859,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 37. The team added delivery management under Professional Skills in the December 11 review of leadership and management.\n\nSupporting comparison · LE-Info-0164 · APM Competence Framework (3rd edition) · Competences 23–24, Schedule management and Resource management, pp. 49–52.\nhttps://www.apm.org.uk/resources/find-a-resource/competence-framework/",
       "practiceExamples": "Invitation to Learning Engineering — Applying Learning Engineering in a Global Context — Project Alianza\nProject Alianza, community implementation plan · The implementation plan assigns rollout responsibilities and milestones with local partners. It illustrates delivery planning; the cited passage does not show how a threatened commitment was renegotiated.\nProposed example · confirm fit\nhttps://youtu.be/i6Op4EmApFc",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 37,
         "member": [
           "Explains how their commitments fit the agreed scope and schedule and why delays or competing demands can affect the whole team."
@@ -3943,6 +3976,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 38. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary row 89 (title D, statement E).\n\nSupporting comparison · LE-Info-0145 · New Zealand Association for Training and Development Competency Framework · Champions L&D with strategic stakeholders.\nhttps://nzatd.org.nz/competency-framework/",
       "practiceExamples": "Invitation to Learning Engineering — Advancing Workforce Learning through Learning Engineering — Enterprise L&D\nEnterprise L&D case, CFO and business outcomes · Works with the CFO to relate the intervention to labor and operating targets and distinguishes the contribution from other corporate changes.\nIllustrative candidate · confirm fit to current wording\nhttps://www.youtube.com/watch?v=CIMkm7YqJnE",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 38,
         "member": [
           "Explains how their work supports both learner outcomes and organizational goals, and why those priorities can sometimes conflict."
@@ -4055,6 +4089,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 39. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 84–85 (title D, statement E).\n\nSupporting comparison · LE-Info-0240 · Learning Engineering Body of Knowledge · Methodology.\nhttps://doi.org/10.59668/2551.25392",
       "practiceExamples": "Learning Engineering Body of Knowledge [LE-Info-0240]\nMethodology · Records the author comparing existing ICICLE competency work and refining a shared professional reference.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.59668/2551.25392",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 39,
         "member": [
           "Explains how participation in the learning engineering community helps them keep their practice current and why sharing experience benefits others."
@@ -4171,6 +4206,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 40. The December 8 competency workbook records the earlier version at row 39. The December 9 systems review consolidated related work on modeling of learning-system behavior into this entry.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering is Engineering · Systems thinking and modular design, p. 133.\nhttps://doi.org/10.4324/9781003276579-8",
       "practiceExamples": "Case Study: Learning Economy Foundation Competency Graph [LE-Info-0242]\nIntroduction · The paper traces the connection from standards-based learning records through a prediction service to what the learner sees.\nIllustrative candidate · confirm fit to current wording\nhttps://doi.org/10.59668/2551.25396",
       "roleCriteria": {
+        "proposedClassification": "Definitional",
         "row": 40,
         "member": [
           "Explains how people, processes and technology depend on one another and why a change in their own area can affect learning elsewhere in the system."
@@ -4284,6 +4320,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 41. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 38.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Tools for Understanding the Challenge · Performance task analysis, p. 233.\nhttps://doi.org/10.4324/9781003276579-13",
       "practiceExamples": "New way of organizing F16 maintenance training: blended learning solution [LE-Info-0339]\nAbstract · The instructional design team related desired task behavior to conditions and minimum performance criteria.\nIllustrative candidate · confirm fit to current wording\nhttps://iitsec.xcdacademy.com/index.cfm/item/35199",
       "roleCriteria": {
+        "proposedClassification": "Definitional",
         "row": 41,
         "member": [
           "Describes what learners must be able to do, under what conditions and to what standard, and why this guides both design and assessment."
@@ -4393,6 +4430,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 42. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 98–100 (title D, statement E).\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Human-Centered Design Tools · Figure 12.5, Example of a requirement template, p. 290.\nhttps://doi.org/10.4324/9781003276579-17",
       "practiceExamples": "Coaching, Not Autocomplete: Early Evidence from ConnectInk’s AI‑Supported Personal Narrative Pilot [LE-Info-0257]\nDiscussion, p. 189 · The team describes translating authorship goals into requirements for non-generative, question-driven coaching that could be checked in use.\nIllustrative candidate · confirm fit to current wording\nhttps://edtecharchives.org/conference_proceeding/2551/25414",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 42,
         "member": [
           "Explains how learner and stakeholder needs become requirements and why each needs a clear way to tell whether it has been met."
@@ -4472,6 +4510,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 43. The December 10 working-group draft introduced this Atlas entry on the Dec 10 worksheet, row 42.\n\nSupporting comparison · LE-Info-0177 · Systems Engineering Competency Framework (2nd edition) · Technical · System Architecting and Interfaces.\nhttps://www.incose.org/resources-publications/publish-with-incose/competency-framework/",
       "practiceExamples": "CLOSED-LOOP ADAPTIVE TRAINING -APPLICATIONS FOR SATELLITE OPERATOR TRAINING [LE-Info-0338]\nAbstract · Describes how simulation and tutoring components fit together in the system architecture. The example illustrates architecture definition; responsibility for team coordination needs confirmation.\nProposed example · confirm fit\nhttps://iitsec.xcdacademy.com/index.cfm/item/34760",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 43,
         "member": [],
         "engineer": [
@@ -4581,6 +4620,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 44. The December 4 Atlas release records the earlier definition in its Competency Matrix, row 41.\n\nSupporting comparison · LE-Info-0177 · Systems Engineering Competency Framework (2nd edition) · Technical · Integration, TINA01 (interfaces and integration).\nhttps://www.incose.org/resources-publications/publish-with-incose/competency-framework/",
       "practiceExamples": "I-PASS Handoff Bundle [LE-Info-1422]\nIn brief · The I-PASS bundle integrates a structured handoff with training and implementation support. This is an example of cross-role integration.\nIllustrative candidate · confirm fit to current wording\nhttps://capabilitymatters.org/case-studies/i-pass-handoff-bundle/",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 44,
         "member": [],
         "engineer": [
@@ -4695,6 +4735,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 45. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary row 108 (title D, statement E). The December 9 systems review consolidated related work on verification of the integrated system against requirements into this entry.\n\nSupporting comparison · LE-Info-0401 · Cue Fidelity Evaluation: A Requirements-driven Approach to Training Effectiveness Evaluation · Abstract.\nhttps://iitsec.xcdacademy.com/index.cfm/item/36049",
       "practiceExamples": "Cue Fidelity Evaluation: A Requirements-driven Approach to Training Effectiveness Evaluation [LE-Info-0361]\nAbstract · Compares simulated cues with task-derived requirements. This illustrates the verification part of readiness; learner performance in representative conditions supplies the validation evidence.\nIllustrative candidate · confirm fit to current wording\nhttps://iitsec.xcdacademy.com/index.cfm/item/36049",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 45,
         "member": [],
         "engineer": [
@@ -4840,6 +4881,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 46. The December 7 Atlas release records the earlier definition in its Competency Matrix, row 44. The December 9 systems review consolidated related work on change and release governance, sustainment and retirement into this entry.\n\nSupporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Implementation Tools · Delivery, p. 359.\nhttps://doi.org/10.4324/9781003276579-21",
       "practiceExamples": "Invitation to Learning Engineering — Applying Learning Engineering in a Global Context — Project Alianza\nProject Alianza, community implementation plan · Defines rollout responsibilities and shared milestones with local partners and community champions.\nMapped reference passage\nhttps://youtu.be/i6Op4EmApFc",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 46,
         "member": [],
         "engineer": [
@@ -4964,6 +5006,7 @@
       "catalogProvenance": "Working-group framework, December 11 workbook, row 47. The November 30 Atlas derivation traces this competency to the group’s November draft, Summary rows 102, 110 (title D, statement E).\n\nSupporting comparison · LE-Info-1436 · NASA Human Systems Integration Handbook · Appendix A, §5.2 HSI Issue and Risk Processing, pp. A-23–24.\nhttps://ntrs.nasa.gov/citations/20210010952",
       "practiceExamples": "Boston University Cyber Risk Management Standard [LE-Info-1432]\nProcedures → Registration of Risk; Review and Disposition of Risk; Escalation and Remediation · The university standard assigns a risk owner, tracks responses and sets an escalation path. It is a transferable institutional example.\nIllustrative candidate · confirm fit to current wording\nhttps://www.bu.edu/policies/cyber-risk-management-standard/",
       "roleCriteria": {
+        "proposedClassification": "Role-dependent",
         "row": 47,
         "member": [],
         "engineer": [
@@ -6860,11 +6903,32 @@
     "sheet": "Dec 11 with performance - EDIT ",
     "sha256": "7f9b974c208a1dd558e7e9102510d08ec6ac7c06c91cf49650092526cde5fffe"
   },
-  "lastUpdated": "2026-12-16T21:14:39+00:00",
+  "lastUpdated": "2026-12-17T16:14:14+00:00",
   "roleReview": {
     "download": "downloads/role-criteria.xlsx",
-    "sha256": "6d43126e3fd746006d866a653491158b409c9df1ade73ae406de7adbde545503",
+    "sha256": "465938d3ae6c9a4c5c6b562a9e5d794c57ee2b7c76919eca4503c85e416dd3da",
     "sheet": "Criteria",
     "status": "Draft for review"
+  },
+  "classificationReview": {
+    "status": "Proposed for Delphi review",
+    "question": "Could someone practice as a learning engineer without demonstrating this competency? What evidence would support your judgment?",
+    "groups": [
+      {
+        "id": "definitional",
+        "label": "Definitional",
+        "description": "Connects learning science, human-centered design and evidence to improve learning. A learning engineer can explain how this part fits into the whole process."
+      },
+      {
+        "id": "professional",
+        "label": "Professional essential",
+        "description": "Expected of every learning engineer for responsible professional practice across disciplines."
+      },
+      {
+        "id": "role-dependent",
+        "label": "Role-dependent",
+        "description": "The scope, setting and responsibilities of the position determine whether this competency is required."
+      }
+    ]
   }
 }

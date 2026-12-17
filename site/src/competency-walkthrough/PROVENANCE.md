@@ -13,7 +13,7 @@ The original comparison references show where the Atlas records relevant work in
 
 Open **Sources** on a statement in the walkthrough for its links. The index below covers the reference table. Pasted tables have their own provenance.
 
-In the [role criteria workbook](https://lecommons.org/competencies/downloads/role-criteria.xlsx), read the competency statement in E first. F describes what every new team member should understand. A blank means the expectation depends on the assignment. G describes what the learning engineer manages. H links to O*NET and the resource catalog. [Public Atlas](https://lecommons.org/competencies/#performance) · [Full framework](https://lecommons.org/competencies/downloads/learning-engineering-framework.xlsx)
+In the [role criteria workbook](https://lecommons.org/competencies/downloads/role-criteria.xlsx), read the competency statement in E first. F describes what every new team member should understand. A blank means the expectation depends on the assignment. G describes what the learning engineer manages. H links to O*NET and the resource catalog. Column I proposes [three classifications for Delphi review](https://lecommons.org/competencies/#performance/hiring). These describe learning engineer roles independently of the onboarding expectations in F. [Public Atlas](https://lecommons.org/competencies/#performance) · [Full framework](https://lecommons.org/competencies/downloads/learning-engineering-framework.xlsx)
 
 ## How to update the presentation
 

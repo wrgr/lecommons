@@ -1,179 +1,179 @@
-﻿ID,Competency,Domain,Subdomain,Competency statement,New team member,Learning engineer,O*NET & sources,Source links
+﻿ID,Competency,Domain,Subdomain,Competency statement,New team member,Learning engineer,O*NET & sources,Proposed classification,Source links
 LE-081,Judge what a system can do in context,AI / Human Machine Teaming,System Capabilities and Decision Authority,"Judge what a system can reliably do in its intended setting given the purpose, stakes, context and likely impact on learners.","• Explains what the system is meant to do and why its reliability depends on the setting, the learners and the consequences of an error.","• Guides specialists in evaluating the system under the conditions learners will face.
 • Agrees with decision makers on limits for its use in light of the evidence.","O*NET 3475 · adapted · Computer Systems Analysts
-LE-Info-0134 · AI competency framework for teachers · §1.1","https://www.onetonline.org/link/summary/15-1211.00
+LE-Info-0134 · AI competency framework for teachers · §1.1",Role-dependent,"https://www.onetonline.org/link/summary/15-1211.00
 https://doi.org/10.54675/ZJTE2084"
 LE-002,Allocate work and decision authority,AI / Human Machine Teaming,System Capabilities and Decision Authority,"Specify what work a system may do independently and which decisions people must retain, taking account of what each can reliably do and the consequences for learners.","• Explains which decisions people keep, which the system can make and why the consequences for learners matter in drawing that line.","• Brings specialists and decision makers to agreement on what the system may do independently.
 • Confirms that the design reflects those limits and that people can review automated decisions.","O*NET 16167 · adapted · Information Technology Project Managers
-LE-Info-1436 · NASA Human Systems Integration Handbook · pp. 45–46","https://www.onetonline.org/link/summary/15-1299.09
+LE-Info-1436 · NASA Human Systems Integration Handbook · pp. 45–46",Role-dependent,"https://www.onetonline.org/link/summary/15-1299.09
 https://ntrs.nasa.gov/citations/20210010952"
 LE-082,Design coordination,AI / Human Machine Teaming,Coordination and Work Direction,"Design how people and machines exchange information and transfer control so people can review, correct, or take over the work.","• Explains where people can review, correct or take over the system’s work and why those opportunities matter to learners.","• Coordinates how people and systems share control.
 • Confirms with users that they have the information, time and authority to intervene when needed.","O*NET 16386 · adapted · Human Factors Engineers and Ergonomists
-LE-Info-1433 · Teacher–AI complementarity · p. 34","https://www.onetonline.org/link/summary/17-2112.01
+LE-Info-1433 · Teacher–AI complementarity · p. 34",Role-dependent,"https://www.onetonline.org/link/summary/17-2112.01
 https://doi.org/10.18608/jla.2019.62.3"
 LE-005,Monitor human–machine performance,AI / Human Machine Teaming,Coordination and Work Direction,Monitor human and machine actions and outputs against agreed indicators to identify deviations during use.,,"• Agrees with specialists on signs that people and the system are working as intended.
 • Leads the review of departures from expectations and determines which need a response.","O*NET 14675 · adapted · Computer Systems Engineers/Architects
-LE-Info-0797 · Learning Engineering Toolkit · p. 355","https://www.onetonline.org/link/summary/15-1299.08
+LE-Info-0797 · Learning Engineering Toolkit · p. 355",Role-dependent,"https://www.onetonline.org/link/summary/15-1299.08
 https://doi.org/10.4324/9781003276579-21"
 LE-088,Assess risks and unexpected effects in human–machine teaming,AI / Human Machine Teaming,Intervention,Assess observed human–machine performance for known risks and emerging benefits or harms.,,"• Leads specialists and affected groups in reviewing known risks and unexpected benefits or harms to learners.
 • Agrees with those responsible on how the findings should change the design or its use.","O*NET 21142 · adapted · Occupational Health and Safety Specialists
-LE-Info-0797 · Learning Engineering Toolkit · p. 241","https://www.onetonline.org/link/summary/19-5011.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 241",Role-dependent,"https://www.onetonline.org/link/summary/19-5011.00
 https://doi.org/10.4324/9781003276579-13"
 LE-089,Adapt human–machine roles and coordination,AI / Human Machine Teaming,Intervention,"Adjust human and machine roles, decision authority and coordination in response to evidence from use.",,"• Guides decisions about changing roles or authority when evidence from use warrants it.
 • Confirms that the people affected understand the change and that the team can judge its effect.","O*NET 16391 · adapted · Human Factors Engineers and Ergonomists
-LE-Info-1437 · Towards hybrid human–AI learning technologies","https://www.onetonline.org/link/summary/17-2112.01
+LE-Info-1437 · Towards hybrid human–AI learning technologies",Role-dependent,"https://www.onetonline.org/link/summary/17-2112.01
 https://doi.org/10.1111/ejed.12527"
 LE-097,Define success criteria and an assessment approach,Data and Analytics,Data Measurement and Collection,Define measurable success criteria and an assessment approach for learner and system performance.,"• Explains what success means for learners and for the system, and why each needs its own evidence.","• Brings stakeholders, designers and data specialists to agreement on what counts as success.
 • Confirms that the assessments can show whether learners meet the target and the system meets its requirements.","O*NET 22446 · proposed · Instructional Coordinators
 LE-Info-0177 · INCOSE · TRDA06
-LE-Info-0797 · Learning Engineering Toolkit · p. 233","https://www.onetonline.org/link/summary/25-9031.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 233",Definitional,"https://www.onetonline.org/link/summary/25-9031.00
 https://www.incose.org/resources-publications/publish-with-incose/competency-framework/
 https://doi.org/10.4324/9781003276579-13"
 LE-007,Identify data sources and plan instrumentation,Data and Analytics,Data Measurement and Collection,Specify the available data sources and instrumentation needed to measure learning solution performance.,,"• Coordinates designers and data specialists so the solution captures the evidence needed to judge success across settings.
 • Confirms that collection stays within agreed limits on learner data.","O*NET 21830 · adapted · Data Scientists
-LE-Info-0797 · Learning Engineering Toolkit · p. 155","https://www.onetonline.org/link/summary/15-2051.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 155",Role-dependent,"https://www.onetonline.org/link/summary/15-2051.00
 https://doi.org/10.4324/9781003276579-9"
 LE-068,Explain data collection and preparation,Data and Analytics,Data Measurement and Collection,"Explain how the team collects, stores, prepares and validates learning data for analysis, using applicable standards.","• Describes how the team prepares and checks learning data, why those checks matter and how their own contribution affects data quality.","• Oversees how the team collects, stores and prepares data under agreed standards.
 • Decides with data specialists which quality issues must be resolved before analysis.","O*NET 21826 · adapted · Data Scientists
-LE-Info-0797 · Learning Engineering Toolkit · p. 161","https://www.onetonline.org/link/summary/15-2051.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 161",Role-dependent,"https://www.onetonline.org/link/summary/15-2051.00
 https://doi.org/10.4324/9781003276579-9"
 LE-090,Explain the choice of analysis methods,Data and Analytics,Data Interpretation,Justify the analysis approach for the evaluation question in light of the requirements and the limits of the evidence.,,"• Reviews with analysts whether the proposed approach can answer the evaluation question.
 • Makes clear to decision makers which conclusions the evidence and methods can support.","O*NET 21827 · adapted · Data Scientists
-LE-Info-0797 · Learning Engineering Toolkit · p. 179","https://www.onetonline.org/link/summary/15-2051.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 179",Role-dependent,"https://www.onetonline.org/link/summary/15-2051.00
 https://doi.org/10.4324/9781003276579-10"
 LE-069,Interpret data findings,Data and Analytics,Data Interpretation,Interpret data findings in context to guide the next iteration.,"• Explains what a finding can tell the team, why the learning context matters and how the finding can guide the next change.","• Leads designers and analysts in interpreting findings in context.
 • Agrees with stakeholders on what the findings warrant changing and what the team still needs to learn.","O*NET 21832 · adapted · Data Scientists
-LE-Info-0797 · Learning Engineering Toolkit · p. 186","https://www.onetonline.org/link/summary/15-2051.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 186",Role-dependent,"https://www.onetonline.org/link/summary/15-2051.00
 https://doi.org/10.4324/9781003276579-10"
 LE-051,Analyze learner and context,Design,Design & Development,Conduct a needs analysis to understand the learning opportunity and challenges that need to be addressed.,"• Explains why the team studies learners, their work and their setting before design, and how those findings shape what learners need to be able to do.","• Coordinates a review of learner needs and barriers with designers, subject experts and stakeholders.
 • Confirms that evidence from that review guides the target capability and requirements.","O*NET 22440 · close · Instructional Coordinators
-LE-Info-0223 · Pratt Adventure & Beyond · needs analysis","https://www.onetonline.org/link/summary/25-9031.00
+LE-Info-0223 · Pratt Adventure & Beyond · needs analysis",Definitional,"https://www.onetonline.org/link/summary/25-9031.00
 https://edtecharchives.org/conference_proceeding/2109/21725"
 LE-098,Scope the problem,Design,Design & Development,Define the problem and the scope of any warranted intervention with stakeholders using evidence about learners and their context.,,"• Guides stakeholders in deciding whether a learning intervention is warranted.
 • Secures agreement on which parts of the problem it can address and which need another response.","O*NET 7379 · proposed · Operations Research Analysts
 LE-Info-0177 · INCOSE · TRDA02 and TRDA04
-LE-Info-0223 · Pratt Adventure & Beyond · needs analysis","https://www.onetonline.org/link/summary/15-2031.00
+LE-Info-0223 · Pratt Adventure & Beyond · needs analysis",Role-dependent,"https://www.onetonline.org/link/summary/15-2031.00
 https://www.incose.org/resources-publications/publish-with-incose/competency-framework/
 https://edtecharchives.org/conference_proceeding/2109/21725"
 LE-014,Design learning solution,Design,Design & Development,Design a learning experience that develops and assesses the intended learner capability within the requirements and constraints.,"• Describes what design, development and evaluation each contribute and where their work fits.
 • Explains why learners need to practice and be assessed on the capability named in the objectives.","• Coordinates the design team so learners can develop and demonstrate the intended capability within agreed constraints.
 • Before sign-off, confirms that design choices reflect requirements and learning research and that the team can measure learning.","O*NET 20474 · adapted · Training and Development Specialists
-LE-Info-0152 · LXD professional competencies · Table 8, factor 1","https://www.onetonline.org/link/summary/13-1151.00
+LE-Info-0152 · LXD professional competencies · Table 8, factor 1",Definitional,"https://www.onetonline.org/link/summary/13-1151.00
 https://doi.org/10.1007/s11423-023-10315-z"
 LE-076,Develop learning solution,Design,Design & Development,"Develop the learning solution and its content, applying design principles based on solution requirements.",,"• Coordinates developers and content specialists around the agreed design.
 • Resolves conflicts among design, technical and delivery needs while protecting the intended learning experience and the means to evaluate it.","O*NET 22444 · close · Instructional Coordinators
-LE-Info-0797 · Learning Engineering Toolkit · p. 108","https://www.onetonline.org/link/summary/25-9031.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 108",Role-dependent,"https://www.onetonline.org/link/summary/25-9031.00
 https://doi.org/10.4324/9781003276579-7"
 LE-077,Support learners during adoption,Design,Design & Development,Support learners and delivery teams as they put the learning solution into use.,,"• Coordinates support for learners and delivery teams as they begin using the solution.
 • Ensures that the people responsible for delivery or design respond to barriers revealed by early use.","O*NET 6865 · adapted · Instructional Coordinators
-LE-Info-0797 · Learning Engineering Toolkit · p. 359","https://www.onetonline.org/link/summary/25-9031.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 359",Role-dependent,"https://www.onetonline.org/link/summary/25-9031.00
 https://doi.org/10.4324/9781003276579-21"
 LE-017,Evaluate and translate findings,Design,Evaluate and revise,"Recommend whether to retain, revise or discontinue the design based on delivery and learner performance against agreed criteria.",• Explains how the team judges whether a design worked and why it needs evidence about both delivery and learner performance to decide what to keep or change.,"• Leads the evaluation team in judging who benefited, under what conditions and against which criteria.
 • Recommends keeping, revising or retiring the design and agrees on what to check again after rollout.","O*NET 22439 · close · Instructional Coordinators
-LE-Info-0152 · LXD professional competencies · Table 8, factor 3","https://www.onetonline.org/link/summary/25-9031.00
+LE-Info-0152 · LXD professional competencies · Table 8, factor 3",Definitional,"https://www.onetonline.org/link/summary/25-9031.00
 https://doi.org/10.1007/s11423-023-10315-z"
 LE-092,Iterate & revise,Design,Evaluate and revise,Revise the design in response to evaluation findings and the problem context.,,"• Guides the design team in prioritizing changes based on evaluation findings and the original problem.
 • Confirms that revisions meet current requirements and that the team can compare results with the previous design.","O*NET 102 · close · Training and Development Specialists
-LE-Info-0100 · Learn2Analyze · Data Application","https://www.onetonline.org/link/summary/13-1151.00
+LE-Info-0100 · Learn2Analyze · Data Application",Definitional,"https://www.onetonline.org/link/summary/13-1151.00
 https://www.learn2analyse.eu/proj/l2a-edl-cp/"
 LE-018,Protect learner rights in data use,Ethics,Learner Rights and Participation,Define the purposes and limits of collecting and using learner data to protect learner rights.,"• Explains what learner data the team may collect, how it may be used and why these limits protect learners’ rights.","• Agrees with learners’ representatives and policy owners on the purposes and limits of data use.
 • Confirms that the design respects those limits, learners understand them and proposed new uses receive review.","O*NET 12954 · adapted · Social Science Research Assistants
-LE-Info-0172 · Ethical issues in learning analytics · §5.2","https://www.onetonline.org/link/summary/19-4061.00
+LE-Info-0172 · Ethical issues in learning analytics · §5.2",Role-dependent,"https://www.onetonline.org/link/summary/19-4061.00
 https://doi.org/10.1007/s11423-021-09977-4"
 LE-022,Address equity and representation in the learning solution,Ethics,Fairness and Ethical Judgment,"Recommend changes to a design, measure or decision process when evidence shows barriers, underrepresentation or unequal effects across learner groups.",,"• Brings designers and analysts together to assess barriers, missing perspectives and unequal effects across groups.
 • Recommends changes and ensures the next evaluation can show whether they helped.","O*NET 10870 · adapted · Equal Opportunity Representatives and Officers
-LE-Info-0480 · The Learning Agency · Equity and assessments","https://www.onetonline.org/link/summary/13-1041.03
+LE-Info-0480 · The Learning Agency · Equity and assessments",Role-dependent,"https://www.onetonline.org/link/summary/13-1041.03
 https://the-learning-agency.com/insights/education-equity-requires-hard-truths-about-race-and-assessments/"
 LE-071,Justify consequential decisions on ethical grounds,Ethics,Fairness and Ethical Judgment,"Justify decisions by weighing benefits, harms, and obligations to affected learners and users.",,"• Leads decision makers in weighing benefits, harms and duties to those affected.
 • Ensures that the reasons for the decision are recorded and can be explained to learners and users.","O*NET 16396 · adapted · Human Factors Engineers and Ergonomists
-LE-Info-0797 · Learning Engineering Toolkit · p. 217","https://www.onetonline.org/link/summary/17-2112.01
+LE-Info-0797 · Learning Engineering Toolkit · p. 217",Professional essential,"https://www.onetonline.org/link/summary/17-2112.01
 https://doi.org/10.4324/9781003276579-11"
 LE-019,Safeguard confidential information,Ethics,Data Protection and Accountability,Protect personal and confidential information wherever it could be exposed or misused.,• Explains what counts as confidential information and why sharing it with the wrong person or tool can put learners at risk.,"• Coordinates privacy and security specialists so protections cover every setting where information may be exposed.
 • Confirms that the team understands its responsibilities and that someone is accountable for responding to breaches.","O*NET 5314 · adapted · Information Security Analysts
-LE-Info-0481 · The Learning Agency · Working with IES data","https://www.onetonline.org/link/summary/15-1212.00
+LE-Info-0481 · The Learning Agency · Working with IES data",Role-dependent,"https://www.onetonline.org/link/summary/15-1212.00
 https://the-learning-agency.com/insights/five-things-to-know-about-working-with-ies-data/"
 LE-006,Define conditions for responsible AI and other assistant use,Ethics,Data Protection and Accountability,Agree with policy owners on permitted machine or human assistance and on what information may be shared when developing a learning solution.,,"• Agrees with policy owners on permitted forms of human and machine assistance and what information may be shared.
 • Keeps the team’s practices consistent with those agreements as tools and policies change.","O*NET 21461 · adapted · Compliance Officers
-LE-Info-1438 · TeachAI · Sample Guidance","https://www.onetonline.org/link/summary/13-1041.00
+LE-Info-1438 · TeachAI · Sample Guidance",Role-dependent,"https://www.onetonline.org/link/summary/13-1041.00
 https://www.teachai.org/toolkit-guidance"
 LE-084,Provide a method to challenge decisions,Ethics,Data Protection and Accountability,Work with stakeholders to establish how affected people can challenge consequential decisions.,,"• Works with affected people and decision makers to establish an accessible way to challenge decisions.
 • Ensures reviewers have the authority and resources to resolve challenges and that recurring concerns inform improvement.","O*NET 10869 · adapted · Equal Opportunity Representatives and Officers
-LE-Info-1429 · Ofqual Handbook · Condition I1","https://www.onetonline.org/link/summary/13-1041.03
+LE-Info-1429 · Ofqual Handbook · Condition I1",Role-dependent,"https://www.onetonline.org/link/summary/13-1041.03
 https://www.gov.uk/guidance/ofqual-handbook/section-i-appeals-and-certificates"
 LE-025,Communicate sources and evidence honestly,Ethics,Professional Integrity,Document the sources and limits of the evidence behind a claim so others can check it.,"• Explains why others need to know where a claim comes from and what the evidence can support, including for claims they contribute.","• Sets expectations for how the team credits sources and explains uncertainty.
 • Reviews consequential claims, including their own, so others can check the evidence and recognize its limits.","O*NET 1780 · adapted · Editors
-LE-Info-0797 · Learning Engineering Toolkit · p. 179","https://www.onetonline.org/link/summary/27-3041.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 179",Professional essential,"https://www.onetonline.org/link/summary/27-3041.00
 https://doi.org/10.4324/9781003276579-10"
 LE-078,Explain core concepts and theories of learning,Learning Sciences,Foundations of learning,"Explain core concepts, theories and schools of thought about how people learn.",• Explains key ideas about how people learn and why different explanations of learning can lead to different design choices.,"• Guides discussion between learning scientists and designers about how learners are expected to develop the intended capability.
 • Ensures the team can explain how that reasoning informs instruction and assessment.","O*NET 5451 · adapted · School Psychologists
-LE-Info-1297 · Education Theorists · Modelling and self-efficacy","https://www.onetonline.org/link/summary/19-3034.00
+LE-Info-1297 · Education Theorists · Modelling and self-efficacy",Role-dependent,"https://www.onetonline.org/link/summary/19-3034.00
 https://www.structural-learning.com/post/education-theorists"
 LE-079,Explain learning processes in context,Learning Sciences,Foundations of learning,"Explain how learning processes interact with social, cultural, and environmental conditions to shape learning in a particular setting.","• Explains how social, cultural and environmental conditions shape learning and why a design that works in one setting may need to change in another.","• Coordinates design and evaluation so both account for the conditions that influence learning.
 • Leads the team in judging what needs to change before using the solution in a new setting.","O*NET 7567 · adapted · Industrial-Organizational Psychologists
-LE-Info-1387 · From the science of learning to learning engineering","https://www.onetonline.org/link/summary/19-3032.00
+LE-Info-1387 · From the science of learning to learning engineering",Role-dependent,"https://www.onetonline.org/link/summary/19-3032.00
 https://doi.org/10.1080/10888691.2017.1421437"
 LE-038,Adapt research to practice,Learning Sciences,Evidence to Practice,Use appraised learning theory and research to choose or adapt a design for the intended learners and setting.,,"• Brings learning scientists and designers together to judge which findings apply to the intended learners and under what conditions.
 • Ensures the team can explain how the evidence shaped the design and where adaptation is needed.","O*NET 20224 · adapted · Industrial-Organizational Psychologists
-LE-Info-1132 · Digital Promise · Learner Variability Project","https://www.onetonline.org/link/summary/19-3032.00
+LE-Info-1132 · Digital Promise · Learner Variability Project",Definitional,"https://www.onetonline.org/link/summary/19-3032.00
 https://digitalpromise.org/programs/learner-variability-project/"
 LE-030,Communicate across disciplines and audiences,Professional Skills,Interdisciplinary Work,"Explain technical ideas, findings, and decisions using language and formats suited to the intended audience.",• Explains what different audiences need to understand about their contribution and why the same explanation may not work for everyone.,"• Guides communication across disciplines so each audience understands the decisions that affect its work.
 • Checks for misunderstandings and adapts explanations to resolve them.","O*NET 21829 · adapted · Data Scientists
-LE-Info-0797 · Learning Engineering Toolkit · p. 57","https://www.onetonline.org/link/summary/15-2051.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 57",Role-dependent,"https://www.onetonline.org/link/summary/15-2051.00
 https://doi.org/10.4324/9781003276579-6"
 LE-031,Coordinate and collaborate across disciplines,Professional Skills,Interdisciplinary Work,Build and sustain the working relationships needed to coordinate contributions across disciplines.,"• Describes how their contribution depends on others and why timing, shared expectations and early notice of problems matter.","• Builds agreement across disciplines about how contributions fit together and who relies on them.
 • Helps colleagues resolve disagreements that could undermine their shared work.","O*NET 21473 · adapted · Project Management Specialists
-LE-Info-0797 · Learning Engineering Toolkit · p. 112","https://www.onetonline.org/link/summary/13-1082.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 112",Professional essential,"https://www.onetonline.org/link/summary/13-1082.00
 https://doi.org/10.4324/9781003276579-7"
 LE-072,Apply critical thinking,Professional Skills,Interdisciplinary Work,Justify a shared response to a problem by comparing feasible alternatives and their supporting evidence.,• Explains why the team compares options and how an assumption or a gap in the evidence could change a decision.,"• Guides the team in weighing options, evidence and uncertainty.
 • Records the reasons for the decision and what would prompt reconsideration.
 • Helps the team use the results to improve how it makes similar decisions.","O*NET 7277 · adapted · Management Analysts
-LE-Info-0797 · Learning Engineering Toolkit · p. 181","https://www.onetonline.org/link/summary/13-1111.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 181",Professional essential,"https://www.onetonline.org/link/summary/13-1111.00
 https://doi.org/10.4324/9781003276579-10"
 LE-034,Lead adoption of changes,Professional Skills,Strategy and Change,Lead change as a deliberate practice and develop the capability of people to adopt and sustain a change in practice.,• Explains what a proposed change means for their work and why people may need support to adopt and sustain it.,"• Leads the change with the people affected.
 • Adapts support with delivery leaders based on evidence of what helps or prevents people from sustaining the new practice.","O*NET 7278 · adapted · Management Analysts
-LE-Info-0797 · Learning Engineering Toolkit · p. 359","https://www.onetonline.org/link/summary/13-1111.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 359",Role-dependent,"https://www.onetonline.org/link/summary/13-1111.00
 https://doi.org/10.4324/9781003276579-21"
 LE-100,Manage delivery of learning engineering work,Professional Skills,Strategy and Change,Manage the learning engineering work to deliver the agreed scope.,• Explains how their commitments fit the agreed scope and schedule and why delays or competing demands can affect the whole team.,"• Manages scope, schedules and resources across disciplines.
 • Resolves competing demands with stakeholders and ensures that those responsible for follow-up have the time and authority to act.","O*NET 21470 · proposed · Project Management Specialists
-LE-Info-0164 · APM Competence Framework · pp. 49–52","https://www.onetonline.org/link/summary/13-1082.00
+LE-Info-0164 · APM Competence Framework · pp. 49–52",Role-dependent,"https://www.onetonline.org/link/summary/13-1082.00
 https://www.apm.org.uk/resources/find-a-resource/competence-framework/"
 LE-035,Align learning priorities with stakeholder goals,Professional Skills,Strategy and Change,Work with stakeholders to explain how a proposed learning solution supports learner outcomes and organizational priorities.,"• Explains how their work supports both learner outcomes and organizational goals, and why those priorities can sometimes conflict.","• Guides stakeholders in reconciling learner needs with organizational priorities.
 • Ensures the agreed goals shape the scope and measures of success as needs or evidence change.","O*NET 20476 · adapted · Training and Development Specialists
-LE-Info-0145 · NZATD Competency Framework","https://www.onetonline.org/link/summary/13-1151.00
+LE-Info-0145 · NZATD Competency Framework",Role-dependent,"https://www.onetonline.org/link/summary/13-1151.00
 https://nzatd.org.nz/competency-framework/"
 LE-037,Keep professional practice current,Professional Skills,Professional Practice and Contribution,Participate in the professional learning engineering community to remain current and to share best practices and to give back.,• Explains how participation in the learning engineering community helps them keep their practice current and why sharing experience benefits others.,"• Guides the team in reviewing how new evidence and developments affect practice.
 • Keeps their own practice current, supports colleagues’ growth and shares lessons with the profession.","O*NET 93 · adapted · Training and Development Specialists
-LE-Info-0240 · Learning Engineering Body of Knowledge","https://www.onetonline.org/link/summary/13-1151.00
+LE-Info-0240 · Learning Engineering Body of Knowledge",Role-dependent,"https://www.onetonline.org/link/summary/13-1151.00
 https://doi.org/10.59668/2551.25392"
 LE-093,Apply systems thinking,Systems Engineering,System Framing and Requirements,"Explain how the people, processes, and components of a learning system interact and how a change could affect them.","• Explains how people, processes and technology depend on one another and why a change in their own area can affect learning elsewhere in the system.","• Maintains a shared view of how the system fits together.
 • Brings the relevant specialists into decisions so the team considers effects on learners and other parts of the system before approving changes.","O*NET 7385 · adapted · Operations Research Analysts
-LE-Info-0797 · Learning Engineering Toolkit · p. 133","https://www.onetonline.org/link/summary/15-2031.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 133",Definitional,"https://www.onetonline.org/link/summary/15-2031.00
 https://doi.org/10.4324/9781003276579-8"
 LE-085,Define the target learner capability,Systems Engineering,System Framing and Requirements,"Specify what learners must be able to do, under what conditions, and to what standard.","• Describes what learners must be able to do, under what conditions and to what standard, and why this guides both design and assessment.","• Leads stakeholders and subject experts to agreement on the intended performance, conditions and standard.
 • Keeps requirements, design and assessment aligned when that agreement changes.","O*NET 22441 · close · Instructional Coordinators
-LE-Info-0797 · Learning Engineering Toolkit · p. 233","https://www.onetonline.org/link/summary/25-9031.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 233",Definitional,"https://www.onetonline.org/link/summary/25-9031.00
 https://doi.org/10.4324/9781003276579-13"
 LE-043,Define and trace system requirements,Systems Engineering,System Framing and Requirements,Translate learner and stakeholder needs into testable requirements linked to design decisions and acceptance criteria.,• Explains how learner and stakeholder needs become requirements and why each needs a clear way to tell whether it has been met.,"• Coordinates agreement on testable requirements with stakeholders and systems engineers.
 • Ensures that each requirement can be traced to a need, a design decision and an acceptance criterion as the work evolves.","O*NET 21463 · adapted · Project Management Specialists
-LE-Info-0797 · Learning Engineering Toolkit · p. 290","https://www.onetonline.org/link/summary/13-1082.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 290",Role-dependent,"https://www.onetonline.org/link/summary/13-1082.00
 https://doi.org/10.4324/9781003276579-17"
 LE-099,Coordinate system development,Systems Engineering,System Implementation,Coordinate with development teams to define the learning solution’s architecture and interfaces.,,"• Coordinates architecture decisions with systems engineers and developers.
 • Resolves competing requirements so components can work together and support the intended learning, human oversight and data collection.","O*NET 14682 · proposed · Computer Systems Engineers/Architects
-LE-Info-0177 · INCOSE · System architecting and interfaces","https://www.onetonline.org/link/summary/15-1299.08
+LE-Info-0177 · INCOSE · System architecting and interfaces",Role-dependent,"https://www.onetonline.org/link/summary/15-1299.08
 https://www.incose.org/resources-publications/publish-with-incose/competency-framework/"
 LE-086,Coordinate system integration,Systems Engineering,System Implementation,Coordinate integration of the learning solution with the wider system so the intended exchanges work end to end.,,"• Coordinates technical teams and owners of connected systems around the exchanges the solution depends on.
 • Confirms that the intended information reaches those who need it in usable form across the whole system.","O*NET 3468 · close · Computer Systems Analysts
-LE-Info-0177 · INCOSE · Integration, TINA01","https://www.onetonline.org/link/summary/15-1211.00
+LE-Info-0177 · INCOSE · Integration, TINA01",Role-dependent,"https://www.onetonline.org/link/summary/15-1211.00
 https://www.incose.org/resources-publications/publish-with-incose/competency-framework/"
 LE-047,Judge readiness for use,Systems Engineering,Readiness and Operation,Judge readiness for use from verification of the integrated system against its requirements and validation of the learning intervention against the target learner capability.,,"• Leads separate reviews of whether the system meets its requirements and whether learners can perform as intended after the intervention.
 • Agrees with decision makers on readiness for use and how to handle remaining risks.","O*NET 14660 · adapted · Software Quality Assurance Analysts and Testers
-LE-Info-0401 · Cue Fidelity Evaluation · Abstract","https://www.onetonline.org/link/summary/15-1253.00
+LE-Info-0401 · Cue Fidelity Evaluation · Abstract",Role-dependent,"https://www.onetonline.org/link/summary/15-1253.00
 https://iitsec.xcdacademy.com/index.cfm/item/36049"
 LE-087,Coordinate system implementation,Systems Engineering,Readiness and Operation,Coordinate the initial use of the learning system and manage iterative improvement.,,"• Coordinates delivery, support and monitoring from first use.
 • Guides the team in deciding which early problems need immediate attention and which should inform the next improvement cycle.","O*NET 5318 · adapted · Information Security Analysts
-LE-Info-0797 · Learning Engineering Toolkit · p. 359","https://www.onetonline.org/link/summary/15-1212.00
+LE-Info-0797 · Learning Engineering Toolkit · p. 359",Role-dependent,"https://www.onetonline.org/link/summary/15-1212.00
 https://doi.org/10.4324/9781003276579-21"
 LE-049,Manage learning-system risks,Systems Engineering,Readiness and Operation,Assess and track learning-system risks and their responses with the accountable owners throughout development and implementation.,,"• Maintains a shared view of risks across disciplines throughout development and use.
 • Agrees with accountable owners on how to respond and when remaining risk warrants a change of course.","O*NET 16151 · adapted · Information Technology Project Managers
-LE-Info-1436 · NASA Human Systems Integration Handbook · pp. A-23–24","https://www.onetonline.org/link/summary/15-1299.09
+LE-Info-1436 · NASA Human Systems Integration Handbook · pp. A-23–24",Role-dependent,"https://www.onetonline.org/link/summary/15-1299.09
 https://ntrs.nasa.gov/citations/20210010952"

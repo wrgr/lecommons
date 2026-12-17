@@ -1,6 +1,6 @@
-import data from './data.js?v=b959d65b8f32';
-import {byId, escape} from './model.js?v=b959d65b8f32';
-import {linkToRow} from './matrix.js?v=b959d65b8f32';
+import data from './data.js?v=25072f208051';
+import {byId, escape} from './model.js?v=25072f208051';
+import {linkToRow} from './matrix.js?v=25072f208051';
 
 const links = [
   ['/practice/competencies/','CCC walkthrough','Step through the domains, cycle, and competencies with a worked example.'],
