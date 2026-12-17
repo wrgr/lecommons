@@ -18,7 +18,7 @@ def csv_rows(name, delimiter=','):
         return list(csv.DictReader(source, delimiter=delimiter))
 
 
-def excel_rows(name, sheet_name):
+def excel_rows(name, sheet_name, header=1):
     with ZipFile(DOWNLOADS / name) as workbook:
         book = ET.fromstring(workbook.read('xl/workbook.xml'))
         tab = book.find(f'x:sheets/x:sheet[@name="{sheet_name}"]', XML)
@@ -29,7 +29,7 @@ def excel_rows(name, sheet_name):
         sheet = ET.fromstring(workbook.read(join('xl', target).lstrip('/')))
         values = [[cell.findtext('x:is/x:t', default=cell.findtext('x:v', default='', namespaces=XML), namespaces=XML)
                    for cell in row.findall('x:c', XML)] for row in sheet.findall('x:sheetData/x:row', XML)]
-    return [dict(zip(values[0], row)) for row in values[1:]]
+    return [dict(zip(values[header - 1], row)) for row in values[header:]]
 
 
 def verify(expected, actual, name):
@@ -89,6 +89,27 @@ if any('atlasSource' in row for row in atlas['competencies']):
                        'H · Draft role note': row.get('draftRoleNote', ''),
                        'J · Competency provenance': row['catalogProvenance'],
                        'K · Applications and papers': row['practiceExamples']})
-    verify(review, excel_rows(full, 'Performance Review'), 'Performance review workbook')
-    verify(review, csv_rows('performance-review.csv'), 'Performance review CSV')
+    verify(review, excel_rows(full, 'December 11 Review'), 'December 11 review history')
+
+roles = atlas['roleReview']
+workbook = DOWNLOADS.parent / roles['download']
+assert hashlib.sha256(workbook.read_bytes()).hexdigest() == roles['sha256']
+with ZipFile(workbook) as archive:
+    tabs = ET.fromstring(archive.read('xl/workbook.xml')).find('x:sheets', XML)
+    assert [sheet.attrib['name'] for sheet in tabs] == ['Criteria', 'O-NET comparisons']
+expected_roles, comparisons = [], []
+for row in atlas['competencies']:
+    pair = row['roleCriteria']
+    task = pair['onet']
+    expected_roles.append({'ID': row['id'].upper(), 'Competency': row['label'], 'Domain': row['domainLabel'],
+        'Subdomain': row['subdomain'], 'Competency statement': row['statement'],
+        'New team member': '\n'.join('• ' + line for line in pair['member']),
+        'Learning engineer': '\n'.join('• ' + line for line in pair['engineer']),
+        'O*NET & sources': pair['sources']})
+    comparisons.append({'Competency':row['id'].upper(), 'Task ID':task['id'], 'Occupation':task['occupation'],
+        'Fit':task['fit'], 'Task wording':task['statement'], 'Occupation URL':task['url']})
+verify(expected_roles, excel_rows(workbook.name, roles['sheet'], 4), 'Public role workbook')
+verify(expected_roles, excel_rows(full, 'Performance Review'), 'Framework role criteria')
+verify(expected_roles, csv_rows('performance-review.csv'), 'Performance review CSV')
+verify(comparisons, csv_rows('onet-comparisons.csv'), 'O*NET comparisons')
 print(f'Verified Atlas downloads against {atlas["version"]}.')

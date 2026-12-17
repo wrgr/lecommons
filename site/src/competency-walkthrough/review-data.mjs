@@ -25,7 +25,7 @@ export function prepareReview(atlas, flow, base, guide) {
       ? atlas.stages.filter(step => row.stages.includes(step.id))
       : [...atlas.stages, ...atlas.responsibilities].filter(place => place.id === row.primary.id);
     assert.ok(cycleChoices.length, 'Missing cycle placement for ' + id);
-    return {id, domain, subdomain, label, statement, sourceRow, performance, draftCriterion, criterionSource,
+    return {id, domain, subdomain, label, statement, sourceRow, roleCriteria: row.roleCriteria, performance, draftCriterion, criterionSource,
       cycleChoices: cycleChoices.map(({id, label}) => ({id, label})),
       scopedClaims: atlas.relationships.filter(edge => edge.a === id || edge.b === id).length,
       atlasSource: row.atlasSource, catalogProvenance: row.catalogProvenance, practiceExamples: row.practiceExamples,
@@ -69,6 +69,7 @@ export function prepareReview(atlas, flow, base, guide) {
     suggestions: competencies.reduce((total, row) => total + row.workbookSuggestions.length, 0),
     handoffs: flow.edges.length, inferredHandoffs: flow.edges.filter(edge => edge.inferred).length,
     relationships: atlas.relationships.length, handoffExample: sample.input,
-    workbook: atlas.competencySource.download,
+    workbook: atlas.roleReview.download,
+    shared: competencies.filter(c => c.roleCriteria.member.length).length,
   }};
 }

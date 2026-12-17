@@ -245,8 +245,8 @@
     {
       "id": "onet",
       "title": "O*NET task mappings",
-      "question": "What task informed this criterion?",
-      "read": "Search for an occupation, task or competency. Each mapping shows the original task, how the Atlas adapted it and the resulting performance evidence.",
+      "question": "How does this competency relate to work in other occupations?",
+      "read": "Search for an occupation, task or competency. Read the original task alongside the role criteria. Proposed comparisons are marked for review.",
       "example": "Compare the source task for readiness with what the Atlas asks a learning engineer to demonstrate.",
       "links": [
         [

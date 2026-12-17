@@ -1,25 +1,33 @@
-import data from './data.js?v=92ec40bb59d7';
-import {escape, byId, relationLabel, relatedTo, placementLabel} from './model.js?v=92ec40bb59d7';
-import {renderPerformanceStatements,renderCompetencyRequirements} from './performance-view.js?v=92ec40bb59d7';
+import data from './data.js?v=b959d65b8f32';
+import {escape, byId, relationLabel, relatedTo, placementLabel} from './model.js?v=b959d65b8f32';
+import {renderPerformanceStatements,renderCompetencyRequirements} from './performance-view.js?v=b959d65b8f32';
 
 const headings = ['Domain','Subdomain','Competency title','Competency statement'];
-export const coreRows = rows => [headings, ...rows.map(row => [row.domainLabel, row.subdomain, row.label, row.statement])];
-export const coreCSV = rows => coreRows(rows).map(values => values.map(s => '"' + s.replaceAll('"','""') + '"').join(',')).join('\r\n') + '\r\n';
-export const coreTSV = rows => coreRows(rows).map(values => values.map(s => /[\t\r\n"]/.test(s) ? '"' + s.replaceAll('"', '""') + '"' : s).join('\t')).join('\n') + '\n';
+export const coreRows = (rows, detail=false) => [
+  detail ? [...headings,'New team member','Learning engineer','O*NET & sources'] : headings,
+  ...rows.map(row => {
+    const base = [row.domainLabel,row.subdomain,row.label,row.statement];
+    const {member,engineer,sources} = row.roleCriteria;
+    const bullets = lines=>lines.map(t=>'• '+t).join('\n');
+    return detail ? [...base,bullets(member),bullets(engineer),sources] : base;
+  })
+];
+export const coreCSV = (rows, detail=false) => coreRows(rows,detail).map(values => values.map(s => '"' + s.replaceAll('"','""') + '"').join(',')).join('\r\n') + '\r\n';
+export const coreTSV = (rows, detail=false) => coreRows(rows,detail).map(values => values.map(s => /[\t\r\n"]/.test(s) ? '"' + s.replaceAll('"', '""') + '"' : s).join('\t')).join('\n') + '\n';
 export const option = (value, label, current) => `<option value="${escape(value)}"${String(value) === String(current) ? ' selected' : ''}>${escape(label)}</option>`;
 export const linkToRow = row => `<a href="#explore/${row.id}">${escape(row.label)}</a>`;
 
 export function renderMatrix(rows, detail = false) {
   return `<main class="explorer-main current-matrix"><div class="section-intro"><h1>Competency matrix</h1></div>
-    <section class="flat-matrix"><div class="sheet-caption"><span>${rows.length} of ${data.competencies.length} competencies</span><a href="downloads/learning-engineering-competencies-dec-2026.xlsx" download>Full December workbook</a><a href="downloads/core-competency-matrix.xlsx" download>Excel</a><button class="text-button" id="copy-matrix">Copy visible rows</button><button class="text-button" id="csv-matrix">Download visible CSV</button></div>
-    <label class="matrix-detail-toggle"><input id="matrix-detail" type="checkbox" ${detail?'checked':''}> Show performance statements and criteria</label>
-    <div class="flat-sheet-scroll hierarchy-matrix-scroll" tabindex="0" role="region" aria-label="Competency matrix"><table class="flat-sheet competency-sheet current-sheet"><thead><tr>${headings.map(h=>`<th scope="col">${h}</th>`).join('')}${detail?'<th scope="col">Performance statement and criterion</th>':''}</tr></thead>
+    <section class="flat-matrix"><div class="sheet-caption"><span>${rows.length} of ${data.competencies.length} competencies</span><a href="downloads/role-criteria.xlsx" download>Role criteria and sources</a><a href="downloads/core-competency-matrix.xlsx" download>Excel</a><button class="text-button" id="copy-matrix">Copy visible rows</button><button class="text-button" id="csv-matrix">Download visible CSV</button></div>
+    <label class="matrix-detail-toggle"><input id="matrix-detail" type="checkbox" ${detail?'checked':''}> Show role criteria and sources</label>
+    <div class="flat-sheet-scroll hierarchy-matrix-scroll" tabindex="0" role="region" aria-label="Competency matrix"><table class="flat-sheet competency-sheet current-sheet"><thead><tr>${headings.map(h=>`<th scope="col">${h}</th>`).join('')}${detail?'<th scope="col">Role criteria and sources</th>':''}</tr></thead>
     <tbody>${rows.map(r=>`<tr><td>${escape(r.domainLabel)}</td><td>${escape(r.subdomain)}</td><th scope="row">${linkToRow(r)}</th><td>${escape(r.statement)}</td>${detail?`<td>${renderPerformanceStatements(r,escape)}</td>`:''}</tr>`).join('')}</tbody></table></div>
     ${rows.length?'':'<p class="empty">No competencies match these filters. <button id="empty-reset" class="text-button">Reset filters</button></p>'}</section></main>`;
 }
 
 export function renderInventory(rows, groupedOpen = false) {
-  return `<main class="core-page current-core"><div class="section-intro"><h1>Competencies by domain</h1><p>Select a competency for its performance statement, evidence, and connections.</p></div>
+  return `<main class="core-page current-core"><div class="section-intro"><h1>Competencies by domain</h1><p>Select a competency for its role criteria, evidence, and connections.</p></div>
   <div class="atlas-view-actions"><a href="#explore">View as a matrix</a><button class="text-button" id="grouped-open">${groupedOpen?'Collapse domains':'Expand domains'}</button></div>
   ${data.domains.map(d=>{
     const group = rows.filter(r=>r.domain===d.id);
@@ -45,7 +53,7 @@ export function renderInspector(row, decision = {}, returnHash = '#explore') {
   }).join('');
   return `<main class="current-inspector"><a href="${escape(returnHash)}">← Back to ${returnHash.startsWith('#flower')?'ring and wedges':returnHash.startsWith('#scenarios')?'scenario':returnHash.startsWith('#cycle')?'learning cycle':returnHash.startsWith('#core')?'competency list':returnHash.startsWith('#onet')?'O*NET crosswalk':returnHash.startsWith('#performance')?'performance criteria':returnHash.startsWith('#ontology')?'ontology':'matrix'}</a>
     <header class="section-intro"><p class="eyebrow">${escape(row.domainLabel)} · ${escape(row.subdomain)}</p><h1>${escape(row.label)}</h1><p class="definition">${escape(row.statement)}</p><small>${row.id.toUpperCase()} · ${row.reviewId}</small></header>
-    <section><h2>Performance and evidence</h2>${renderPerformanceStatements(row,escape)}</section>${renderCompetencyRequirements(row,escape)}
+    <section><h2>Performance criteria by role</h2>${renderPerformanceStatements(row,escape)}</section>${renderCompetencyRequirements(row,escape)}
     <section><h2>Cycle placement</h2><p>Primary placement · ${escape(placementLabel(row.primary))}</p><ul>${placements(row.stagePlacements,data.stages,'step')}${placements(row.responsibilityPlacements,data.responsibilities,'responsibility')}</ul></section>
     <p><a href="evidence.html#${escape(row.id)}">Open catalog passages and applications for this competency</a></p>
     <section><h2>Related competencies</h2>${links?`<ul>${links}</ul>`:'<p>No scoped connections are recorded.</p>'}<a href="#graph/${row.id}">Open the knowledge graph</a> · <a href="#ontology/${row.id}/Competency">Inspect the ontology</a></section>

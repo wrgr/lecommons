@@ -587,6 +587,25 @@ footer { display:flex; flex-wrap:wrap; gap:1rem; justify-content:space-between; 
 
 .atlas-source .source-lines {white-space:pre-line;overflow-wrap:anywhere}
 
+/* Role review uses the same order as the review workbook. */
+.review-domains{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem 1rem;margin-bottom:1.8rem}
+.review-domains .text-button{font-size:.94rem;padding:.25rem 0;text-decoration:underline;text-underline-offset:.22em}
+.role-domain>h2{scroll-margin-top:8rem;border-left:.32rem solid var(--accent);padding-left:.75rem;margin:2rem 0 1rem}
+.role-domain .review-records{grid-template-columns:minmax(0,1fr);gap:1rem}
+.role-domain article{border-top:3px solid var(--accent);padding:clamp(.9rem,2.2vw,1.55rem)}
+.role-domain h3{font-size:1.28rem;line-height:1.3}
+.role-domain .role-statement{max-width:85ch;line-height:1.5}
+.role-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:.75rem;margin:.9rem 0}
+.role-block{background:#edf6f3;padding:.85rem 1rem;line-height:1.5;border-radius:.4rem;overflow-wrap:anywhere;color:#153d37}
+.role-block.member{background:#eef4fa;color:#203f5c}
+.role-pair .role-block ul,.role-source ul{list-style:disc;margin:.45rem 0 0;padding-left:1.25rem}
+.role-pair .role-block li,.role-source li{display:list-item;margin:.3rem 0;padding:0;line-height:1.5}
+.role-source,.role-history{line-height:1.5;margin-top:.65rem;overflow-wrap:anywhere}
+.role-source summary,.role-history summary{cursor:pointer;font-weight:600}
+.role-source summary{color:#205951}
+.role-source .source-lines{white-space:pre-line}
+.current-sheet .role-pair{grid-template-columns:minmax(0,1fr)}
+
 .atlas-entry{width:100%;max-width:1200px;padding-block:clamp(30px,6vw,72px)}
 .atlas-entry-intro{background:#143b46;color:#eef7f5;border-radius:12px;padding:clamp(24px,5vw,58px)}
 .atlas-entry-intro h1{color:white;font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.04;margin:0 0 12px}

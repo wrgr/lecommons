@@ -1,7 +1,7 @@
-import data from './data.js?v=92ec40bb59d7';
-import {cyclePlacement} from './cycle-view.js?v=92ec40bb59d7';
-import {renderPerformanceStatements,renderCompetencyRequirements,relationshipLabel} from './performance-view.js?v=92ec40bb59d7';
-import {inventory,domainLabels,flywheelStages,inventoryLinks} from './model.js?v=92ec40bb59d7';
+import data from './data.js?v=b959d65b8f32';
+import {cyclePlacement} from './cycle-view.js?v=b959d65b8f32';
+import {renderPerformanceStatements,renderCompetencyRequirements,relationshipLabel} from './performance-view.js?v=b959d65b8f32';
+import {inventory,domainLabels,flywheelStages,inventoryLinks} from './model.js?v=b959d65b8f32';
 const wrap=(label,max=29)=>{
  const lines=[''];for(const word of label.split(' ')){const i=lines.length-1;if((lines[i]+' '+word).trim().length>max&&lines[i])lines.push(word);else lines[i]=(lines[i]+' '+word).trim();}return lines;
 };

@@ -1,5 +1,5 @@
-import data from './data.js?v=92ec40bb59d7';
-import {cycleContext, cycleSVG, renderCycleWork} from './cycle-view.js?v=92ec40bb59d7';
+import data from './data.js?v=b959d65b8f32';
+import {cycleContext, cycleSVG, renderCycleWork} from './cycle-view.js?v=b959d65b8f32';
 
 export function updatePublicCycleSelectors(root, selection, domain) {
   for (const node of root.querySelectorAll('.atlas-cycle-explorer [data-flower-stage], .atlas-cycle-explorer [data-cycle-responsibility]')) {
@@ -43,7 +43,7 @@ export function renderPublicCycleExplorer(stepId, roleId, escape, options = {}) 
     <section id="cycle-work" class="cycle-work" aria-labelledby="cycle-work-heading" data-cycle-context="${escape(selection)}">${renderCycleWork(stepId, roleId, escape, options)}</section>
     <details class="cycle-audit-links" data-preserve-open="cycle-sources"><summary>Sources and downloads</summary>
       <p>Jodi Lis and William Gray-Roncal describe the cycle in <em>From Parts to Purpose: A Systems Approach to Learning Engineering</em>.</p>
-      <ul><li><button class="text-button" id="cycle-download">Download the wheel (SVG)</button></li><li><a href="downloads/cycle-realignment.xlsx" download>Download the cycle mappings (Excel)</a></li><li><a href="#coverage">See cycle coverage</a></li><li><a href="#performance/target">Review the team’s target criteria</a></li></ul>
+      <ul><li><button class="text-button" id="cycle-download">Download the wheel (SVG)</button></li><li><a href="downloads/cycle-realignment.xlsx" download>Download the cycle mappings (Excel)</a></li><li><a href="#coverage">See cycle coverage</a></li><li><a href="#performance">Performance criteria by role</a></li></ul>
     </details>
   </section>`;
 }

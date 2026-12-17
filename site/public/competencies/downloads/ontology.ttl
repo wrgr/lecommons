@@ -641,6 +641,10 @@ le:draftRoleNote a owl:DatatypeProperty ;
     rdfs:label "draft role note"@en ;
     rdfs:range rdf:langString .
 
+le:engineerCriterion a owl:DatatypeProperty ;
+    rdfs:label "draft performance criterion for a learning engineer"@en ;
+    rdfs:range rdf:langString .
+
 le:exampleEvidence a owl:DatatypeProperty ;
     rdfs:label "example evidence"@en ;
     rdfs:range rdf:langString .
@@ -689,6 +693,10 @@ le:mappingFit a owl:DatatypeProperty ;
     rdfs:label "O*NET mapping fit"@en ;
     rdfs:range xsd:string .
 
+le:memberCriterion a owl:DatatypeProperty ;
+    rdfs:label "draft shared onboarding criterion for a new team member"@en ;
+    rdfs:range rdf:langString .
+
 le:ownership a owl:DatatypeProperty ;
     rdfs:label "learning engineer and specialist responsibilities"@en ;
     rdfs:range rdf:langString .
@@ -722,6 +730,10 @@ le:requiredKnowledge a owl:DatatypeProperty ;
 le:reviewId a owl:DatatypeProperty ;
     rdfs:label "matrix review ID"@en ;
     rdfs:range xsd:string .
+
+le:roleComparison a owl:DatatypeProperty ;
+    rdfs:label "occupational and catalog comparisons for the role review"@en ;
+    rdfs:range rdf:langString .
 
 le:scope a owl:DatatypeProperty ;
     rdfs:label "scope of the connection"@en ;
@@ -790,9 +802,12 @@ https://www.apm.org.uk/resources/find-a-resource/competence-framework/"""@en ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
     le:criterionSource "11:30 team review, Management in Professional Skills."@en ;
     le:draftCriterion "Show the agreed deliverables, owners, milestones and available capacity. Use actual progress to identify a threatened commitment. Explain the trade-off, make or escalate the decision within delegated authority, and update the plan with those affected."@en ;
+    le:engineerCriterion "Manages scope, schedules and resources across disciplines."@en,
+        "Resolves competing demands with stakeholders and ensures that those responsible for follow-up have the time and authority to act."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-100-responsibility-lead> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d006> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s32> ;
+    le:memberCriterion "Explains how their commitments fit the agreed scope and schedule and why delays or competing demands can affect the whole team."@en ;
     le:ownership "Manage the learning engineering work to deliver the agreed scope."@en ;
     le:placementRationale "Delivery management contributes to leading the team and the change. This cycle placement is editorial."@en ;
     le:practiceExamples """Invitation to Learning Engineering — Applying Learning Engineering in a Global Context — Project Alianza
@@ -801,6 +816,8 @@ Proposed example · confirm fit
 https://youtu.be/i6Op4EmApFc"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
     le:reviewId "R59" ;
+    le:roleComparison """O*NET 21470 · proposed · Project Management Specialists
+LE-Info-0164 · APM Competence Framework · pp. 49–52"""@en ;
     le:statement "Manage the learning engineering work to deliver the agreed scope."@en .
 
 <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-002-responsibility-responsible> a le:CycleMapping ;
@@ -1698,7 +1715,7 @@ le:informsPerformance a owl:ObjectProperty ;
 
 le:ontology a owl:Ontology ;
     rdfs:label "Learning Engineering Atlas"@en ;
-    owl:versionInfo "2026-12-11.matrix43.2" .
+    owl:versionInfo "2026-12-16.matrix43.roles.1" .
 
 le:overlapsWith a owl:ObjectProperty,
         owl:SymmetricProperty ;
@@ -1722,6 +1739,9 @@ le:scopedPrerequisiteFor a owl:ObjectProperty ;
     rdfs:domain le:Competency ;
     rdfs:range le:Competency ;
     owl:inverseOf le:hasScopedPrerequisite .
+
+<urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#source/Performance%20criteria%20by%20role%20%C2%B7%20December%2016%20review> dct:description "The working group’s December 15 draft informs these role criteria. The statement comes first, followed by shared expectations for new team members, learning engineer responsibilities and linked comparisons. Four O*NET comparisons are proposed for review."@en ;
+    dct:title "Performance criteria by role · December 16 review"@en .
 
 le:supportedBy a owl:ObjectProperty ;
     rdfs:label "is supported by"@en ;
@@ -1756,6 +1776,8 @@ Supporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Tools for
 https://doi.org/10.4324/9781003276579-13"""@en ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
     le:draftRoleNote "The learning engineer investigates teaming risks and unexpected effects with operators. The named risk owner accepts residual risk and acts on escalations."@en ;
+    le:engineerCriterion "Agrees with those responsible on how the findings should change the design or its use."@en,
+        "Leads specialists and affected groups in reviewing known risks and unexpected benefits or harms to learners."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-088-responsibility-responsible>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-088-stage-4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-088-stage-5> ;
@@ -1770,6 +1792,8 @@ Illustrative candidate · confirm fit to current wording
 https://edtecharchives.org/conference_proceeding/2551/25356"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:reviewId "R47" ;
+    le:roleComparison """O*NET 21142 · adapted · Occupational Health and Safety Specialists
+LE-Info-0797 · Learning Engineering Toolkit · p. 241"""@en ;
     le:secondaryResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:statement "Assess observed human–machine performance for known risks and emerging benefits or harms."@en ;
@@ -1795,6 +1819,8 @@ Draft role note source · 11:30 team review, Performance evidence and roles."""@
 Supporting comparison · LE-Info-1437 · Towards hybrid human–AI learning technologies · Publisher-supplied abstract, six levels of automation model.
 https://doi.org/10.1111/ejed.12527"""@en ;
     le:draftRoleNote "The learning engineer tests changes within delegated authority. The designated decision owner authorizes material changes to who may act or decide."@en ;
+    le:engineerCriterion "Confirms that the people affected understand the change and that the team can judge its effect."@en,
+        "Guides decisions about changing roles or authority when evidence from use warrants it."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-089-stage-5> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-089-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d001> ;
@@ -1807,6 +1833,8 @@ Illustrative candidate · confirm fit to current wording
 https://doi.org/10.1111/ejed.12527"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:reviewId "R48" ;
+    le:roleComparison """O*NET 16391 · adapted · Human Factors Engineers and Ergonomists
+LE-Info-1437 · Towards hybrid human–AI learning technologies"""@en ;
     le:statement "Adjust human and machine roles, decision authority and coordination in response to evidence from use."@en ;
     le:workbookSuggestion "Review the division of work as performance evidence accumulates"@en,
         "Revise roles, design decisions and guidance when a change alters what is safe or effective"@en .
@@ -1830,6 +1858,8 @@ Draft role note source · 11:30 team review, Performance evidence and roles."""@
 Supporting comparison · LE-Info-0797 · Learning Engineering Toolkit, Learning Engineering Uses Data (Part 2): Analytics · Kaplan LSAT preparation study, p. 179.
 https://doi.org/10.4324/9781003276579-10"""@en ;
     le:draftRoleNote "The learning engineer judges the fit and limits of an analysis with the analyst. The designated analyst carries out and checks the technical analysis."@en ;
+    le:engineerCriterion "Makes clear to decision makers which conclusions the evidence and methods can support."@en,
+        "Reviews with analysts whether the proposed approach can answer the evaluation question."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-090-stage-4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-090-stage-5> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-090-onet-p1> ;
@@ -1843,6 +1873,8 @@ Illustrative candidate · confirm fit to current wording
 https://edtecharchives.org/conference_proceeding/2551/25408"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:reviewId "R49" ;
+    le:roleComparison """O*NET 21827 · adapted · Data Scientists
+LE-Info-0797 · Learning Engineering Toolkit · p. 179"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:statement "Justify the analysis approach for the evaluation question in light of the requirements and the limits of the evidence."@en ;
     le:workbookSuggestion "Explain the data, assumptions and method behind each result"@en,
@@ -1866,6 +1898,8 @@ Draft role note source · 11:30 team review, Performance evidence and roles."""@
 Supporting comparison · LE-Info-0100 · The Learn2Analyze Educational Data Literacy Competence Profile (L2A-EDL-CP) - Learn2Analyze · 5. Data Application.
 https://www.learn2analyse.eu/proj/l2a-edl-cp/"""@en ;
     le:draftRoleNote "The learning engineer coordinates the design revision and comparison with the prior version. Operating and release owners authorize deployment changes."@en ;
+    le:engineerCriterion "Confirms that revisions meet current requirements and that the team can compare results with the previous design."@en,
+        "Guides the design team in prioritizing changes based on evaluation findings and the original problem."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-092-stage-5> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-092-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d003> ;
@@ -1878,6 +1912,8 @@ Illustrative candidate · confirm fit to current wording
 https://edtecharchives.org/conference_proceeding/2551/25421"""@en ;
     le:primaryPlacement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:reviewId "R51" ;
+    le:roleComparison """O*NET 102 · close · Training and Development Specialists
+LE-Info-0100 · Learn2Analyze · Data Application"""@en ;
     le:statement "Revise the design in response to evaluation findings and the problem context."@en ;
     le:workbookSuggestion "Check that each revision produced the intended improvement"@en,
         "Prioritize changes by expected effect on learning and feasibility, agreeing them with the team"@en,
@@ -1900,6 +1936,8 @@ https://www.incose.org/resources-publications/publish-with-incose/competency-fra
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice> ;
     le:criterionSource "11:30 team review, Performance evidence and roles."@en ;
     le:draftCriterion "State the learning challenge, intended learners, scope boundary and constraint. Identify a barrier that requires another response or explain why the proposed scope is warranted."@en ;
+    le:engineerCriterion "Guides stakeholders in deciding whether a learning intervention is warranted."@en,
+        "Secures agreement on which parts of the problem it can address and which need another response."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-098-stage-0> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d003> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s21> ;
@@ -1913,6 +1951,9 @@ https://doi.org/10.4324/9781003276579-13"""@en ;
     le:requiredKnowledge "Intervention scoping"@en,
         "Problem framing"@en ;
     le:reviewId "R57" ;
+    le:roleComparison """O*NET 7379 · proposed · Operations Research Analysts
+LE-Info-0177 · INCOSE · TRDA02 and TRDA04
+LE-Info-0223 · Pratt Adventure & Beyond · needs analysis"""@en ;
     le:statement "Define the problem and the scope of any warranted intervention with stakeholders using evidence about learners and their context."@en ;
     le:workbookSuggestion "Compare solution options on learning benefit, usability, cost, risk and life-cycle constraints"@en,
         "Confirm the real problem and its framing with the people affected"@en,
@@ -2457,9 +2498,12 @@ https://www.incose.org/resources-publications/publish-with-incose/competency-fra
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/measurement> ;
     le:criterionSource "11:30 team review, Performance evidence and roles."@en ;
     le:draftCriterion "Link a representative learner task and a system requirement to a measure and a collection method. Explain why each measure can support the intended judgment."@en ;
+    le:engineerCriterion "Brings stakeholders, designers and data specialists to agreement on what counts as success."@en,
+        "Confirms that the assessments can show whether learners meet the target and the system meets its requirements."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-097-stage-1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d002> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s03> ;
+    le:memberCriterion "Explains what success means for learners and for the system, and why each needs its own evidence."@en ;
     le:ownership "The learning engineer agrees on measurable success criteria and an assessment approach with measurement specialists."@en ;
     le:placementRationale "The learning engineer agrees on measurable success criteria and an assessment approach with measurement specialists."@en ;
     le:practiceExamples """A Behaviorally Anchored Assessment Tool to Measure Tactical Thinking Proficiency [LE-Info-0367]
@@ -2470,6 +2514,9 @@ https://iitsec.xcdacademy.com/index.cfm/item/35549"""@en ;
     le:requiredKnowledge "Assessment design"@en,
         "Validity"@en ;
     le:reviewId "R56" ;
+    le:roleComparison """O*NET 22446 · proposed · Instructional Coordinators
+LE-Info-0177 · INCOSE · TRDA06
+LE-Info-0797 · Learning Engineering Toolkit · p. 233"""@en ;
     le:statement "Define measurable success criteria and an assessment approach for learner and system performance."@en ;
     le:workbookSuggestion "Confirm the documented success indicators with stakeholders and data scientists before data work begins"@en,
         "Define the problem, guiding questions and how success will be recognized, with stakeholders"@en,
@@ -2556,6 +2603,8 @@ https://www.incose.org/resources-publications/publish-with-incose/competency-fra
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
     le:criterionSource "11:30 team review, Performance evidence and roles."@en ;
     le:draftCriterion "Trace an interface to a requirement, identify the responsible component owners and show how the integration team can test the exchange."@en ;
+    le:engineerCriterion "Coordinates architecture decisions with systems engineers and developers."@en,
+        "Resolves competing requirements so components can work together and support the intended learning, human oversight and data collection."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-099-stage-2> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d009> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s34> ;
@@ -2570,6 +2619,8 @@ https://iitsec.xcdacademy.com/index.cfm/item/34760"""@en ;
         "Requirements traceability"@en,
         "Team coordination"@en ;
     le:reviewId "R58" ;
+    le:roleComparison """O*NET 14682 · proposed · Computer Systems Engineers/Architects
+LE-Info-0177 · INCOSE · System architecting and interfaces"""@en ;
     le:statement "Coordinate with development teams to define the learning solution’s architecture and interfaces."@en ;
     le:workbookSuggestion "Set clear direction and responsibilities for design and development work"@en,
         "Tailor the engineering process to project scale, risk and complexity"@en,
@@ -2912,6 +2963,9 @@ https://doi.org/10.4324/9781003276579-10"""@en ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/delivery>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:engineerCriterion "Guides the team in weighing options, evidence and uncertainty."@en,
+        "Helps the team use the results to improve how it makes similar decisions."@en,
+        "Records the reasons for the decision and what would prompt reconsideration."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-072-responsibility-lead>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-072-stage-0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-072-stage-2>,
@@ -2919,6 +2973,7 @@ https://doi.org/10.4324/9781003276579-10"""@en ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-072-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d006> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s13> ;
+    le:memberCriterion "Explains why the team compares options and how an assumption or a gap in the evidence could change a decision."@en ;
     le:overlapsWith <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-071> ;
     le:ownership "The learning engineer facilitates informed collective decisions and records when to reconsider them."@en ;
     le:placementRationale "Shared decisions and review conditions help disciplines act together."@en ;
@@ -2931,6 +2986,8 @@ https://doi.org/10.4324/9781003276579-10"""@en ;
         "Triggers for revisiting a decision"@en,
         "Uncertainty and dissent"@en ;
     le:reviewId "R30" ;
+    le:roleComparison """O*NET 7277 · adapted · Management Analysts
+LE-Info-0797 · Learning Engineering Toolkit · p. 181"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
@@ -3083,12 +3140,15 @@ https://nzatd.org.nz/competency-framework/"""@en ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/delivery>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/sponsor> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:engineerCriterion "Ensures the agreed goals shape the scope and measures of success as needs or evidence change."@en,
+        "Guides stakeholders in reconciling learner needs with organizational priorities."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-035-responsibility-lead>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-035-stage-0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-035-stage-1> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-035-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d006> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s32> ;
+    le:memberCriterion "Explains how their work supports both learner outcomes and organizational goals, and why those priorities can sometimes conflict."@en ;
     le:ownership "The learning engineer explains the investment rationale. Sponsors authorize funding and resource commitments."@en ;
     le:placementRationale "Stakeholder agreement on value enables a defensible investment decision."@en ;
     le:practiceExamples """Invitation to Learning Engineering — Advancing Workforce Learning through Learning Engineering — Enterprise L&D
@@ -3100,6 +3160,8 @@ https://www.youtube.com/watch?v=CIMkm7YqJnE"""@en ;
         "Learner outcomes and organizational value"@en,
         "Stakeholder priorities"@en ;
     le:reviewId "R31" ;
+    le:roleComparison """O*NET 20476 · adapted · Training and Development Specialists
+LE-Info-0145 · NZATD Competency Framework"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1> ;
     le:statement "Work with stakeholders to explain how a proposed learning solution supports learner outcomes and organizational priorities."@en ;
@@ -3260,11 +3322,14 @@ https://doi.org/10.59668/2551.25392"""@en ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/policy>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:engineerCriterion "Guides the team in reviewing how new evidence and developments affect practice."@en,
+        "Keeps their own practice current, supports colleagues’ growth and shares lessons with the profession."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-037-responsibility-lead>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-037-stage-5> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-037-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d006> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s15> ;
+    le:memberCriterion "Explains how participation in the learning engineering community helps them keep their practice current and why sharing experience benefits others."@en ;
     le:ownership "The learning engineer owns their own practice update and consults the expertise relevant to the change."@en ;
     le:placementRationale "Maintaining current professional practice supports credible leadership through a change."@en ;
     le:practiceExamples """Learning Engineering Body of Knowledge [LE-Info-0240]
@@ -3276,6 +3341,8 @@ https://doi.org/10.59668/2551.25392"""@en ;
         "Reflective practice"@en,
         "Risk and professional obligations"@en ;
     le:reviewId "R33" ;
+    le:roleComparison """O*NET 93 · adapted · Training and Development Specialists
+LE-Info-0240 · Learning Engineering Body of Knowledge"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:statement "Participate in the professional learning engineering community to remain current and to share best practices and to give back."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-038> ;
@@ -3304,11 +3371,14 @@ https://doi.org/10.54675/ZJTE2084"""@en ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/human-factors>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
+    le:engineerCriterion "Agrees with decision makers on limits for its use in light of the evidence."@en,
+        "Guides specialists in evaluating the system under the conditions learners will face."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-081-stage-2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-081-stage-4> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-081-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d001> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s23> ;
+    le:memberCriterion "Explains what the system is meant to do and why its reliability depends on the setting, the learners and the consequences of an error."@en ;
     le:ownership "The learning engineer judges task fit and elicits technical explanations or test support from specialists as needed."@en ;
     le:placementRationale "The capability assessment establishes where a system can reliably contribute to the proposed work."@en ;
     le:practiceExamples """Adaptive Multi-Modal Deepfake Detection for Safer Learning Environments [LE-Info-0274]
@@ -3320,6 +3390,8 @@ https://edtecharchives.org/conference_proceeding/2551/25422"""@en ;
         "System limitations, failure modes, and uncertainty"@en,
         "Task–technology fit"@en ;
     le:reviewId "R11" ;
+    le:roleComparison """O*NET 3475 · adapted · Computer Systems Analysts
+LE-Info-0134 · AI competency framework for teachers · §1.1"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:statement "Judge what a system can reliably do in its intended setting given the purpose, stakes, context and likely impact on learners."@en ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-002> ;
@@ -3348,12 +3420,15 @@ https://doi.org/10.18608/jla.2019.62.3"""@en ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/delivery>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/human-factors>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
+    le:engineerCriterion "Confirms with users that they have the information, time and authority to intervene when needed."@en,
+        "Coordinates how people and systems share control."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-082-stage-2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-082-stage-3>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-082-stage-4> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-082-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d001> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s24> ;
+    le:memberCriterion "Explains where people can review, correct or take over the system’s work and why those opportunities matter to learners."@en ;
     le:ownership "The learning engineer designs the operational interaction with users and system specialists. Technical specialists implement interfaces."@en ;
     le:placementRationale "A scenario describes how information and control move between a person and a machine."@en ;
     le:practiceExamples """Co-Designing a Real-Time Classroom Orchestration Tool to Support Teacher–AI Complementarity [LE-Info-1433]
@@ -3365,6 +3440,8 @@ https://doi.org/10.18608/jla.2019.62.3"""@en ;
         "Handoffs, control transfer, and recovery"@en,
         "Human review and correction"@en ;
     le:reviewId "R13" ;
+    le:roleComparison """O*NET 16386 · adapted · Human Factors Engineers and Ergonomists
+LE-Info-1433 · Teacher–AI complementarity · p. 34"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:statement "Design how people and machines exchange information and transfer control so people can review, correct, or take over the work."@en ;
@@ -3428,6 +3505,8 @@ https://doi.org/10.4324/9781003276579-21"""@en ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/human-factors>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:engineerCriterion "Agrees with specialists on signs that people and the system are working as intended."@en,
+        "Leads the review of departures from expectations and determines which need a response."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-005-responsibility-responsible>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-005-stage-5> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-005-onet-p1> ;
@@ -3444,6 +3523,8 @@ https://edtecharchives.org/conference_proceeding/2551/25169"""@en ;
         "Reliance calibration"@en,
         "Takeover, fallback, and escalation"@en ;
     le:reviewId "R16" ;
+    le:roleComparison """O*NET 14675 · adapted · Computer Systems Engineers/Architects
+LE-Info-0797 · Learning Engineering Toolkit · p. 355"""@en ;
     le:secondaryResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
     le:statement "Monitor human and machine actions and outputs against agreed indicators to identify deviations during use."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-002> ;
@@ -3474,12 +3555,15 @@ https://doi.org/10.1007/s11423-021-09977-4"""@en ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/policy>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/privacy> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:engineerCriterion "Agrees with learners’ representatives and policy owners on the purposes and limits of data use."@en,
+        "Confirms that the design respects those limits, learners understand them and proposed new uses receive review."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-018-responsibility-responsible>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-018-stage-1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-018-stage-3> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-018-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d004> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s28> ;
+    le:memberCriterion "Explains what learner data the team may collect, how it may be used and why these limits protect learners’ rights."@en ;
     le:ownership "The learning engineer specifies learning-use needs with consent, privacy, and stewardship owners who determine applicable permissions."@en ;
     le:placementRationale "A data-use record identifies permitted purposes, limits, and who is accountable."@en ;
     le:practiceExamples """Ethical issues in learning analytics: a review of the field [LE-Info-0172]
@@ -3491,6 +3575,8 @@ https://doi.org/10.1007/s11423-021-09977-4"""@en ;
         "Learner rights and participation"@en,
         "Purpose limitation, consent, and reuse"@en ;
     le:reviewId "R21" ;
+    le:roleComparison """O*NET 12954 · adapted · Social Science Research Assistants
+LE-Info-0172 · Ethical issues in learning analytics · §5.2"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> ;
     le:statement "Define the purposes and limits of collecting and using learner data to protect learner rights."@en ;
@@ -3523,12 +3609,15 @@ https://doi.org/10.4324/9781003276579-10"""@en ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/policy>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/research> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:engineerCriterion "Reviews consequential claims, including their own, so others can check the evidence and recognize its limits."@en,
+        "Sets expectations for how the team credits sources and explains uncertainty."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-025-responsibility-responsible>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-025-stage-4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-025-stage-5> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-025-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d004> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s31> ;
+    le:memberCriterion "Explains why others need to know where a claim comes from and what the evidence can support, including for claims they contribute."@en ;
     le:ownership "The learning engineer owns the accuracy of their claim and seeks subject or evidence expertise when checking disputed sources."@en ;
     le:placementRationale "Documenting evidence and its limits lets others check a professional claim."@en ;
     le:practiceExamples """AI-TA: Towards an Intelligent Question-Answer Teaching Assistant using Open-Source LLMs [LE-Info-1120]
@@ -3540,6 +3629,8 @@ https://arxiv.org/abs/2311.02775"""@en ;
         "Attribution and source provenance"@en,
         "Uncertainty, limitations, and corrections"@en ;
     le:reviewId "R27" ;
+    le:roleComparison """O*NET 1780 · adapted · Editors
+LE-Info-0797 · Learning Engineering Toolkit · p. 179"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:statement "Document the sources and limits of the evidence behind a claim so others can check it."@en ;
@@ -3573,6 +3664,8 @@ https://ntrs.nasa.gov/citations/20210010952"""@en ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/policy>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/systems> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:engineerCriterion "Agrees with accountable owners on how to respond and when remaining risk warrants a change of course."@en,
+        "Maintains a shared view of risks across disciplines throughout development and use."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-049-responsibility-responsible>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-049-stage-1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-049-stage-4>,
@@ -3591,6 +3684,8 @@ https://www.bu.edu/policies/cyber-risk-management-standard/"""@en ;
         "Risk ownership"@en,
         "Thresholds for escalation"@en ;
     le:reviewId "R42" ;
+    le:roleComparison """O*NET 16151 · adapted · Information Technology Project Managers
+LE-Info-1436 · NASA Human Systems Integration Handbook · pp. A-23–24"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
@@ -3622,11 +3717,14 @@ https://doi.org/10.4324/9781003276579-9"""@en ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/sfia9> ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/analytics>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/data-engineering> ;
+    le:engineerCriterion "Decides with data specialists which quality issues must be resolved before analysis."@en,
+        "Oversees how the team collects, stores and prepares data under agreed standards."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-068-stage-3>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-068-stage-4> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-068-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d002> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s03> ;
+    le:memberCriterion "Describes how the team prepares and checks learning data, why those checks matter and how their own contribution affects data quality."@en ;
     le:ownership "Data specialists carry out joins and transformations. The learning engineer judges whether the combined records still represent the learning event of interest."@en ;
     le:placementRationale "Comparing records from different sources shows whether the combined values retain their meaning."@en ;
     le:practiceExamples """Intelligent Tutoring Authoring Tools to Assess Training Effectiveness [LE-Info-0350]
@@ -3638,6 +3736,8 @@ https://iitsec.xcdacademy.com/index.cfm/item/37267"""@en ;
         "Identifiers, units, and transformations"@en,
         "Interoperability and semantic alignment"@en ;
     le:reviewId "R19" ;
+    le:roleComparison """O*NET 21826 · adapted · Data Scientists
+LE-Info-0797 · Learning Engineering Toolkit · p. 161"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:statement "Explain how the team collects, stores, prepares and validates learning data for analysis, using applicable standards."@en ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-022>,
@@ -3666,6 +3766,8 @@ https://doi.org/10.4324/9781003276579-11"""@en ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/policy>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:engineerCriterion "Ensures that the reasons for the decision are recorded and can be explained to learners and users."@en,
+        "Leads decision makers in weighing benefits, harms and duties to those affected."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-071-responsibility-responsible>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-071-stage-2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-071-stage-5> ;
@@ -3684,6 +3786,8 @@ https://doi.org/10.31234/osf.io/ktavq"""@en ;
         "Competing benefits, harms, and obligations"@en,
         "Ethical frameworks"@en ;
     le:reviewId "R23" ;
+    le:roleComparison """O*NET 16396 · adapted · Human Factors Engineers and Ergonomists
+LE-Info-0797 · Learning Engineering Toolkit · p. 217"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:statement "Justify decisions by weighing benefits, harms, and obligations to affected learners and users."@en ;
@@ -3714,6 +3818,8 @@ https://doi.org/10.4324/9781003276579-7"""@en ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/accessibility>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/production> ;
+    le:engineerCriterion "Coordinates developers and content specialists around the agreed design."@en,
+        "Resolves conflicts among design, technical and delivery needs while protecting the intended learning experience and the means to evaluate it."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-076-stage-2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-076-stage-4> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-076-onet-p1> ;
@@ -3730,6 +3836,8 @@ https://the-learning-agency.com/case-study/educating-medical-professionals-on-ve
         "Design-to-production specifications"@en,
         "Prototype fidelity and tryouts"@en ;
     le:reviewId "R04" ;
+    le:roleComparison """O*NET 22444 · close · Instructional Coordinators
+LE-Info-0797 · Learning Engineering Toolkit · p. 108"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:statement "Develop the learning solution and its content, applying design principles based on solution requirements."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-014> ;
@@ -3758,12 +3866,15 @@ https://www.structural-learning.com/post/education-theorists"""@en ;
     le:consultsReference <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/apa-top20>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/nas-hpl2> ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/learning-science> ;
+    le:engineerCriterion "Ensures the team can explain how that reasoning informs instruction and assessment."@en,
+        "Guides discussion between learning scientists and designers about how learners are expected to develop the intended capability."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-078-stage-0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-078-stage-2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-078-stage-4> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-078-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d005> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s11> ;
+    le:memberCriterion "Explains key ideas about how people learn and why different explanations of learning can lead to different design choices."@en ;
     le:ownership "The learning engineer can explain the concepts in use and consults a learning scientist for contested or unfamiliar theories."@en ;
     le:placementRationale "Comparing theories can explain a learning difficulty, a proposed activity, or an unexpected learner response."@en ;
     le:practiceExamples """How Dual Coding Helps Learning - The Learning Agency [LE-Info-0483]
@@ -3775,6 +3886,8 @@ https://the-learning-agency.com/insights/how-dual-coding-helps-learning/"""@en ;
         "Core learning-science concepts"@en,
         "Theories of cognition, learning through participation, and development"@en ;
     le:reviewId "R07" ;
+    le:roleComparison """O*NET 5451 · adapted · School Psychologists
+LE-Info-1297 · Education Theorists · Modelling and self-efficacy"""@en ;
     le:statement "Explain core concepts, theories and schools of thought about how people learn."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-038> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-014>,
@@ -3817,12 +3930,15 @@ https://doi.org/10.4324/9781003276579-6"""@en ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/delivery>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:engineerCriterion "Checks for misunderstandings and adapts explanations to resolve them."@en,
+        "Guides communication across disciplines so each audience understands the decisions that affect its work."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-030-responsibility-lead>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-030-stage-1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-030-stage-5> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-030-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d006> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s13> ;
+    le:memberCriterion "Explains what different audiences need to understand about their contribution and why the same explanation may not work for everyone."@en ;
     le:ownership "The learning engineer adapts the explanation to its intended audience and checks whether it can be used for the task."@en ;
     le:placementRationale "A usable explanation helps people across disciplines act on the shared work."@en ;
     le:practiceExamples """Powerful Teaching: Interview With Pooja Agarwal - The Learning Agency [LE-Info-0495]
@@ -3834,6 +3950,8 @@ https://the-learning-agency.com/insights/powerful-teaching-interview-with-book-c
         "Checking understanding and usability"@en,
         "Plain-language, accessible explanation"@en ;
     le:reviewId "R28" ;
+    le:roleComparison """O*NET 21829 · adapted · Data Scientists
+LE-Info-0797 · Learning Engineering Toolkit · p. 57"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:statement "Explain technical ideas, findings, and decisions using language and formats suited to the intended audience."@en ;
@@ -3866,6 +3984,8 @@ https://doi.org/10.1080/10888691.2017.1421437"""@en ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/nas-hpl2> ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/learning-science>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice> ;
+    le:engineerCriterion "Coordinates design and evaluation so both account for the conditions that influence learning."@en,
+        "Leads the team in judging what needs to change before using the solution in a new setting."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-079-stage-0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-079-stage-2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-079-stage-4>,
@@ -3873,6 +3993,7 @@ https://doi.org/10.1080/10888691.2017.1421437"""@en ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-079-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d005> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s11> ;
+    le:memberCriterion "Explains how social, cultural and environmental conditions shape learning and why a design that works in one setting may need to change in another."@en ;
     le:ownership "The learning engineer explains plausible interactions in context and draws on researchers and people familiar with the setting."@en ;
     le:placementRationale "Individual and contextual conditions shape the problem frame, design decisions, and interpretation of performance in a tryout or in operation."@en ;
     le:practiceExamples """Engaged learning during distraction: a case study of successful working moms in distance education [LE-Info-1282]
@@ -3884,6 +4005,8 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC10016174/"""@en ;
         "Interactions among individual and environmental conditions"@en,
         "Participation, culture, and setting"@en ;
     le:reviewId "R08" ;
+    le:roleComparison """O*NET 7567 · adapted · Industrial-Organizational Psychologists
+LE-Info-1387 · From the science of learning to learning engineering"""@en ;
     le:statement "Explain how learning processes interact with social, cultural, and environmental conditions to shape learning in a particular setting."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-078> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-014>,
@@ -3914,12 +4037,15 @@ https://doi.org/10.4324/9781003276579-8"""@en ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/human-factors>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/systems> ;
+    le:engineerCriterion "Brings the relevant specialists into decisions so the team considers effects on learners and other parts of the system before approving changes."@en,
+        "Maintains a shared view of how the system fits together."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-093-stage-0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-093-stage-1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-093-stage-2> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-093-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d009> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s33> ;
+    le:memberCriterion "Explains how people, processes and technology depend on one another and why a change in their own area can affect learning elsewhere in the system."@en ;
     le:ownership "The learning engineer frames the system with practitioners and operators and works with modeling or systems specialists when predictions require their expertise."@en ;
     le:placementRationale "The system map explains how a proposed change could affect people, processes, and components."@en ;
     le:practiceExamples """Case Study: Learning Economy Foundation Competency Graph [LE-Info-0242]
@@ -3931,6 +4057,8 @@ https://doi.org/10.59668/2551.25396"""@en ;
         "Feedback and unintended consequences"@en,
         "System boundaries, actors, and interactions"@en ;
     le:reviewId "R52" ;
+    le:roleComparison """O*NET 7385 · adapted · Operations Research Analysts
+LE-Info-0797 · Learning Engineering Toolkit · p. 133"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2> ;
     le:statement "Explain how the people, processes, and components of a learning system interact and how a change could affect them."@en ;
@@ -3973,6 +4101,8 @@ https://www.teachai.org/toolkit-guidance"""@en ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/privacy>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:engineerCriterion "Agrees with policy owners on permitted forms of human and machine assistance and what information may be shared."@en,
+        "Keeps the team’s practices consistent with those agreements as tools and policies change."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-006-responsibility-responsible>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-006-stage-1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-006-stage-2>,
@@ -3991,6 +4121,8 @@ https://services.udel.edu/TDClient/32/Portal/KB/Article/1148/Directive-for-Appro
         "Permitted AI uses"@en,
         "Policy ownership and review"@en ;
     le:reviewId "R25" ;
+    le:roleComparison """O*NET 21461 · adapted · Compliance Officers
+LE-Info-1438 · TeachAI · Sample Guidance"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
@@ -4023,12 +4155,15 @@ https://doi.org/10.4324/9781003276579-21"""@en ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/operations>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/sponsor> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:engineerCriterion "Adapts support with delivery leaders based on evidence of what helps or prevents people from sustaining the new practice."@en,
+        "Leads the change with the people affected."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-034-responsibility-lead>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-034-stage-2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-034-stage-5> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-034-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d006> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s32> ;
+    le:memberCriterion "Explains what a proposed change means for their work and why people may need support to adopt and sustain it."@en ;
     le:ownership "The learning engineer organizes adoption support with people who own delivery and the change in practice."@en ;
     le:placementRationale "The support plan identifies who needs help to adopt and sustain a change in practice."@en ;
     le:practiceExamples """Launching the ASSISTments Teacher Ambassador Program - The Learning Agency [LE-Info-0455]
@@ -4040,6 +4175,8 @@ https://the-learning-agency.com/case-study/launching-assistments-teacher-ambassa
         "Ownership and continued use"@en,
         "Support and follow-up"@en ;
     le:reviewId "R32" ;
+    le:roleComparison """O*NET 7278 · adapted · Management Analysts
+LE-Info-0797 · Learning Engineering Toolkit · p. 359"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:statement "Lead change as a deliberate practice and develop the capability of people to adopt and sustain a change in practice."@en ;
@@ -4070,11 +4207,14 @@ https://edtecharchives.org/conference_proceeding/2109/21725"""@en ;
     le:consultsReference <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/ibstpi-id> ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/delivery>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice> ;
+    le:engineerCriterion "Confirms that evidence from that review guides the target capability and requirements."@en,
+        "Coordinates a review of learner needs and barriers with designers, subject experts and stakeholders."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-051-stage-0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-051-stage-1> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-051-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d003> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s21> ;
+    le:memberCriterion "Explains why the team studies learners, their work and their setting before design, and how those findings shape what learners need to be able to do."@en ;
     le:ownership "The learning engineer interprets the gap with the people who know the work and its setting."@en ;
     le:placementRationale "The needs assessment establishes whose performance is at issue and which barriers learning can address."@en ;
     le:practiceExamples """Co-Designing a Study Platform for ASU Graduate Students to Enhance Learning Productivity and Performance Through Connection [LE-Info-0258]
@@ -4086,6 +4226,8 @@ https://edtecharchives.org/conference_proceeding/2551/25420"""@en ;
         "Performance-gap analysis"@en,
         "Task and context evidence"@en ;
     le:reviewId "R01" ;
+    le:roleComparison """O*NET 22440 · close · Instructional Coordinators
+LE-Info-0223 · Pratt Adventure & Beyond · needs analysis"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1> ;
     le:statement "Conduct a needs analysis to understand the learning opportunity and challenges that need to be addressed."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-079> ;
@@ -4116,6 +4258,8 @@ https://www.gov.uk/guidance/ofqual-handbook/section-i-appeals-and-certificates""
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/policy>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:engineerCriterion "Ensures reviewers have the authority and resources to resolve challenges and that recurring concerns inform improvement."@en,
+        "Works with affected people and decision makers to establish an accessible way to challenge decisions."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-084-responsibility-responsible>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-084-stage-2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-084-stage-5> ;
@@ -4133,6 +4277,8 @@ https://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-C#p-99.21(a)"""
         "Decision review and correction"@en,
         "Notice, access, and recourse"@en ;
     le:reviewId "R26" ;
+    le:roleComparison """O*NET 10869 · adapted · Equal Opportunity Representatives and Officers
+LE-Info-1429 · Ofqual Handbook · Condition I1"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:statement "Work with stakeholders to establish how affected people can challenge consequential decisions."@en ;
@@ -4187,6 +4333,8 @@ https://the-learning-agency.com/insights/education-equity-requires-hard-truths-a
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/measurement>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:engineerCriterion "Brings designers and analysts together to assess barriers, missing perspectives and unequal effects across groups."@en,
+        "Recommends changes and ensures the next evaluation can show whether they helped."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-022-responsibility-responsible>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-022-stage-0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-022-stage-4>,
@@ -4205,6 +4353,8 @@ https://the-learning-agency.com/insights/education-equity-requires-hard-truths-a
         "Exclusion and representation"@en,
         "Proxy measures and differential effects"@en ;
     le:reviewId "R22" ;
+    le:roleComparison """O*NET 10870 · adapted · Equal Opportunity Representatives and Officers
+LE-Info-0480 · The Learning Agency · Equity and assessments"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
@@ -4237,6 +4387,8 @@ https://doi.org/10.4324/9781003276579-21"""@en ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/delivery>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:engineerCriterion "Coordinates support for learners and delivery teams as they begin using the solution."@en,
+        "Ensures that the people responsible for delivery or design respond to barriers revealed by early use."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-077-responsibility-lead>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-077-stage-4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-077-stage-5> ;
@@ -4254,6 +4406,8 @@ https://the-learning-agency.com/case-study/educating-medical-professionals-on-ve
         "Facilitation and handover guidance"@en,
         "Implementation context"@en ;
     le:reviewId "R05" ;
+    le:roleComparison """O*NET 6865 · adapted · Instructional Coordinators
+LE-Info-0797 · Learning Engineering Toolkit · p. 359"""@en ;
     le:secondaryResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:statement "Support learners and delivery teams as they put the learning solution into use."@en ;
@@ -4286,12 +4440,15 @@ https://ntrs.nasa.gov/citations/20210010952"""@en ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/human-factors>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:engineerCriterion "Brings specialists and decision makers to agreement on what the system may do independently."@en,
+        "Confirms that the design reflects those limits and that people can review automated decisions."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-002-responsibility-responsible>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-002-stage-1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-002-stage-2> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-002-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d001> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s23> ;
+    le:memberCriterion "Explains which decisions people keep, which the system can make and why the consequences for learners matter in drawing that line."@en ;
     le:ownership "The learning engineer specifies the proposed division of work with people accountable for consequential decisions."@en ;
     le:placementRationale "The allocation identifies independent machine work and decisions retained by people."@en ;
     le:practiceExamples """Human-AI Delegation Simulator [LE-Info-1427]
@@ -4303,6 +4460,8 @@ https://capabilitymatters.org/guides/human-ai-delegation-simulator/"""@en ;
         "Retained decision rights and consequences"@en,
         "Task decomposition"@en ;
     le:reviewId "R12" ;
+    le:roleComparison """O*NET 16167 · adapted · Information Technology Project Managers
+LE-Info-1436 · NASA Human Systems Integration Handbook · pp. 45–46"""@en ;
     le:secondaryResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1> ;
     le:statement "Specify what work a system may do independently and which decisions people must retain, taking account of what each can reliably do and the consequences for learners."@en ;
@@ -4337,6 +4496,8 @@ https://doi.org/10.4324/9781003276579-9"""@en ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/analytics>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/measurement>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice> ;
+    le:engineerCriterion "Confirms that collection stays within agreed limits on learner data."@en,
+        "Coordinates designers and data specialists so the solution captures the evidence needed to judge success across settings."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-007-stage-1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-007-stage-3> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-007-onet-p1> ;
@@ -4353,6 +4514,8 @@ https://doi.org/10.59668/2109.21773"""@en ;
         "Operational definitions of measures"@en,
         "Validity and collection burden"@en ;
     le:reviewId "R17" ;
+    le:roleComparison """O*NET 21830 · adapted · Data Scientists
+LE-Info-0797 · Learning Engineering Toolkit · p. 155"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3> ;
     le:statement "Specify the available data sources and instrumentation needed to measure learning solution performance."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-085> ;
@@ -4386,6 +4549,8 @@ https://the-learning-agency.com/insights/five-things-to-know-about-working-with-
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/privacy>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/security> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:engineerCriterion "Confirms that the team understands its responsibilities and that someone is accountable for responding to breaches."@en,
+        "Coordinates privacy and security specialists so protections cover every setting where information may be exposed."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-019-responsibility-responsible>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-019-stage-3>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-019-stage-4>,
@@ -4393,6 +4558,7 @@ https://the-learning-agency.com/insights/five-things-to-know-about-working-with-
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-019-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d004> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s30> ;
+    le:memberCriterion "Explains what counts as confidential information and why sharing it with the wrong person or tool can put learners at risk."@en ;
     le:ownership "The learning engineer identifies uses and exposures. Privacy and security specialists select, implement, and authorize specialist controls with the responsible owners."@en ;
     le:placementRationale "Safeguards protect personal or confidential information at points of exposure."@en ;
     le:practiceExamples """Five Things to Know About Working with IES Data - The Learning Agency [LE-Info-0481]
@@ -4404,6 +4570,8 @@ https://the-learning-agency.com/insights/five-things-to-know-about-working-with-
         "Confidentiality and disclosure"@en,
         "Exposure and misuse scenarios"@en ;
     le:reviewId "R24" ;
+    le:roleComparison """O*NET 5314 · adapted · Information Security Analysts
+LE-Info-0481 · The Learning Agency · Working with IES data"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
@@ -4438,6 +4606,8 @@ https://digitalpromise.org/programs/learner-variability-project/"""@en ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#reference/vitae-rdf> ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/learning-science>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/research> ;
+    le:engineerCriterion "Brings learning scientists and designers together to judge which findings apply to the intended learners and under what conditions."@en,
+        "Ensures the team can explain how the evidence shaped the design and where adaptation is needed."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-038-stage-0>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-038-stage-2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-038-stage-4>,
@@ -4456,6 +4626,8 @@ https://digitalpromise.org/programs/learner-variability-project/"""@en ;
         "Study design, bias, and limitations"@en,
         "Synthesis of converging and conflicting findings"@en ;
     le:reviewId "R10" ;
+    le:roleComparison """O*NET 20224 · adapted · Industrial-Organizational Psychologists
+LE-Info-1132 · Digital Promise · Learner Variability Project"""@en ;
     le:statement "Use appraised learning theory and research to choose or adapt a design for the intended learners and setting."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-025> ;
     le:supports <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-014>,
@@ -4496,11 +4668,14 @@ https://doi.org/10.4324/9781003276579-17"""@en ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/measurement>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/systems> ;
+    le:engineerCriterion "Coordinates agreement on testable requirements with stakeholders and systems engineers."@en,
+        "Ensures that each requirement can be traced to a need, a design decision and an acceptance criterion as the work evolves."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-043-stage-1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-043-stage-4> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-043-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d009> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s33> ;
+    le:memberCriterion "Explains how learner and stakeholder needs become requirements and why each needs a clear way to tell whether it has been met."@en ;
     le:ownership "The learning engineer translates learning and stakeholder needs into traceable requirements with the affected disciplines."@en ;
     le:placementRationale "Requirements link learner capabilities and stakeholder needs to acceptance conditions."@en ;
     le:practiceExamples """Coaching, Not Autocomplete: Early Evidence from ConnectInk’s AI‑Supported Personal Narrative Pilot [LE-Info-0257]
@@ -4512,6 +4687,8 @@ https://edtecharchives.org/conference_proceeding/2551/25414"""@en ;
         "Requirements elicitation"@en,
         "Traceability, acceptance criteria, and test coverage"@en ;
     le:reviewId "R37" ;
+    le:roleComparison """O*NET 21463 · adapted · Project Management Specialists
+LE-Info-0797 · Learning Engineering Toolkit · p. 290"""@en ;
     le:scopedPrerequisiteFor <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-047> ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:statement "Translate learner and stakeholder needs into testable requirements linked to design decisions and acceptance criteria."@en ;
@@ -4546,11 +4723,14 @@ https://doi.org/10.4324/9781003276579-10"""@en ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/analytics>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/measurement>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice> ;
+    le:engineerCriterion "Agrees with stakeholders on what the findings warrant changing and what the team still needs to learn."@en,
+        "Leads designers and analysts in interpreting findings in context."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-069-stage-4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-069-stage-5> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-069-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d002> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s04> ;
+    le:memberCriterion "Explains what a finding can tell the team, why the learning context matters and how the finding can guide the next change."@en ;
     le:ownership "The learning engineer explains the decision implications with analysts who can account for analytic assumptions and uncertainty."@en ;
     le:placementRationale "The interpretation explains what an analysis supports for a decision about ongoing work."@en ;
     le:practiceExamples """How Students Really Use Courseware: Visualizing Student Pathways in Integrated Chemistry Courseware [LE-Info-0273]
@@ -4562,6 +4742,8 @@ https://edtecharchives.org/conference_proceeding/2551/25373"""@en ;
         "Interpretation in context"@en,
         "Sources of uncertainty and bias"@en ;
     le:reviewId "R20" ;
+    le:roleComparison """O*NET 21832 · adapted · Data Scientists
+LE-Info-0797 · Learning Engineering Toolkit · p. 186"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:statement "Interpret data findings in context to guide the next iteration."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-007>,
@@ -4605,11 +4787,14 @@ https://doi.org/10.1007/s11423-023-10315-z"""@en ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/analytics>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/delivery>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/measurement> ;
+    le:engineerCriterion "Leads the evaluation team in judging who benefited, under what conditions and against which criteria."@en,
+        "Recommends keeping, revising or retiring the design and agrees on what to check again after rollout."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-017-stage-4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-017-stage-5> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-017-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d003> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s22> ;
+    le:memberCriterion "Explains how the team judges whether a design worked and why it needs evidence about both delivery and learner performance to decide what to keep or change."@en ;
     le:ownership "The learning engineer owns the design recommendation and follow-up, with appropriate analytic or evaluation expertise."@en ;
     le:placementRationale "Delivery and performance evidence guide a decision to retain, revise, or discontinue a design."@en ;
     le:practiceExamples """MATHstream and UpGrade: Using Rapid, Large-Scale Experimentation for Data-Driven Improvements in a Digital Learning Tool [LE-Info-0227]
@@ -4621,6 +4806,8 @@ https://doi.org/10.59668/2109.21773"""@en ;
         "Iterative design and follow-up checks"@en,
         "Outcome evidence and implementation conditions"@en ;
     le:reviewId "R06" ;
+    le:roleComparison """O*NET 22439 · close · Instructional Coordinators
+LE-Info-0152 · LXD professional competencies · Table 8, factor 3"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:statement "Recommend whether to retain, revise or discontinue the design based on delivery and learner performance against agreed criteria."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-007>,
@@ -4658,12 +4845,15 @@ https://doi.org/10.4324/9781003276579-7"""@en ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/operations>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead> ;
+    le:engineerCriterion "Builds agreement across disciplines about how contributions fit together and who relies on them."@en,
+        "Helps colleagues resolve disagreements that could undermine their shared work."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-031-responsibility-lead>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-031-stage-3>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-031-stage-5> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-031-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d006> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s13> ;
+    le:memberCriterion "Describes how their contribution depends on others and why timing, shared expectations and early notice of problems matter."@en ;
     le:ownership "The learning engineer coordinates contributions. Each specialist owns the technical or professional judgment assigned to them."@en ;
     le:placementRationale "The shared goal and documented dependencies let specialists coordinate their contributions."@en ;
     le:practiceExamples """A Learning Engineering Approach to Transforming Teacher Practice Through Co-Designing Science Curricular for Multilingual Learners [LE-Info-0254]
@@ -4675,6 +4865,8 @@ https://edtecharchives.org/conference_proceeding/2551/25415"""@en ;
         "Interdisciplinary roles"@en,
         "Shared goals and specialist boundaries"@en ;
     le:reviewId "R29" ;
+    le:roleComparison """O*NET 21473 · adapted · Project Management Specialists
+LE-Info-0797 · Learning Engineering Toolkit · p. 112"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/3>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:statement "Build and sustain the working relationships needed to coordinate contributions across disciplines."@en ;
@@ -4707,12 +4899,15 @@ https://doi.org/10.4324/9781003276579-13"""@en ;
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/delivery>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/measurement>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice> ;
+    le:engineerCriterion "Keeps requirements, design and assessment aligned when that agreement changes."@en,
+        "Leads stakeholders and subject experts to agreement on the intended performance, conditions and standard."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-085-stage-1>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-085-stage-2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-085-stage-4> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-085-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d009> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s33> ;
+    le:memberCriterion "Describes what learners must be able to do, under what conditions and to what standard, and why this guides both design and assessment."@en ;
     le:ownership "The learning engineer makes the target observable with people who understand the work and can judge acceptable performance."@en ;
     le:placementRationale "The capability specification states the learner performance, conditions, and standard."@en ;
     le:practiceExamples """New way of organizing F16 maintenance training: blended learning solution [LE-Info-0339]
@@ -4724,6 +4919,8 @@ https://iitsec.xcdacademy.com/index.cfm/item/35199"""@en ;
         "Observable performance"@en,
         "Standards for success and evidence of transfer"@en ;
     le:reviewId "R44" ;
+    le:roleComparison """O*NET 22441 · close · Instructional Coordinators
+LE-Info-0797 · Learning Engineering Toolkit · p. 233"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:statement "Specify what learners must be able to do, under what conditions, and to what standard."@en ;
@@ -4758,6 +4955,8 @@ https://www.incose.org/resources-publications/publish-with-incose/competency-fra
     le:consultsSpecialist <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/delivery>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/systems>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
+    le:engineerCriterion "Confirms that the intended information reaches those who need it in usable form across the whole system."@en,
+        "Coordinates technical teams and owners of connected systems around the exchanges the solution depends on."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-086-stage-3>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-086-stage-4> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-086-onet-p1> ;
@@ -4774,6 +4973,8 @@ https://capabilitymatters.org/case-studies/i-pass-handoff-bundle/"""@en ;
         "Integration sequencing"@en,
         "Interface contracts and data meaning"@en ;
     le:reviewId "R45" ;
+    le:roleComparison """O*NET 3468 · close · Computer Systems Analysts
+LE-Info-0177 · INCOSE · Integration, TINA01"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:statement "Coordinate integration of the learning solution with the wider system so the intended exchanges work end to end."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-031>,
@@ -4810,6 +5011,8 @@ https://doi.org/10.4324/9781003276579-21"""@en ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
     le:contributesToResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
+    le:engineerCriterion "Coordinates delivery, support and monitoring from first use."@en,
+        "Guides the team in deciding which early problems need immediate attention and which should inform the next improvement cycle."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-087-responsibility-lead>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-087-responsibility-responsible>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-087-stage-1>,
@@ -4836,6 +5039,8 @@ https://youtu.be/i6Op4EmApFc"""@en ;
         "Transition and operational handoff"@en,
         "Transition ownership and handover"@en ;
     le:reviewId "R46" ;
+    le:roleComparison """O*NET 5318 · adapted · Information Security Analysts
+LE-Info-0797 · Learning Engineering Toolkit · p. 359"""@en ;
     le:secondaryResponsibility <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/lead>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#responsibility/responsible> ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/1>,
@@ -4979,11 +5184,15 @@ https://doi.org/10.1007/s11423-023-10315-z"""@en ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/measurement>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/practice> ;
     le:discussedCriterion "Compare a feasible alternative against the learner capability, requirements and delivery constraints, and explain the choice of design."@en ;
+    le:engineerCriterion "Before sign-off, confirms that design choices reflect requirements and learning research and that the team can measure learning."@en,
+        "Coordinates the design team so learners can develop and demonstrate the intended capability within agreed constraints."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-014-stage-2>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-014-stage-4> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-014-onet-p1> ;
     le:inDomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d003> ;
     le:inSubdomain <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#subdomain/s21> ;
+    le:memberCriterion "Describes what design, development and evaluation each contribute and where their work fits."@en,
+        "Explains why learners need to practice and be assessed on the capability named in the objectives."@en ;
     le:ownership "The learning engineer owns the design and consults learning-science, assessment, or subject specialists when the rationale or assessment requires their depth."@en ;
     le:placementRationale "The design specification aligns activities, feedback, and assessment with the target capability."@en ;
     le:practiceExamples """Operationalizing the Learning Engineering Process for Online Training [LE-Info-1078]
@@ -4995,6 +5204,8 @@ https://openlearning.mit.edu/mit-faculty/residential-digital-innovations/operati
         "Inclusive and accessible design principles"@en,
         "Learning principles and transfer"@en ;
     le:reviewId "R03" ;
+    le:roleComparison """O*NET 20474 · adapted · Training and Development Specialists
+LE-Info-0152 · LXD professional competencies · Table 8, factor 1"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/4> ;
     le:statement "Design a learning experience that develops and assesses the intended learner capability within the requirements and constraints."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-017>,
@@ -5035,6 +5246,8 @@ https://iitsec.xcdacademy.com/index.cfm/item/36049"""@en ;
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/operations>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/systems>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#specialist/technology> ;
+    le:engineerCriterion "Agrees with decision makers on readiness for use and how to handle remaining risks."@en,
+        "Leads separate reviews of whether the system meets its requirements and whether learners can perform as intended after the intervention."@en ;
     le:hasCycleMapping <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-047-stage-4>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#cycle-mapping/le-047-stage-5> ;
     le:hasPerformanceStatement <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#performance/le-047-onet-p1> ;
@@ -5055,6 +5268,8 @@ https://iitsec.xcdacademy.com/index.cfm/item/36049"""@en ;
         "Residual limitations and rival explanations"@en,
         "Validation criteria"@en ;
     le:reviewId "R40" ;
+    le:roleComparison """O*NET 14660 · adapted · Software Quality Assurance Analysts and Testers
+LE-Info-0401 · Cue Fidelity Evaluation · Abstract"""@en ;
     le:secondaryStep <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#stage/5> ;
     le:statement "Judge readiness for use from verification of the integrated system against its requirements and validation of the learning intervention against the target learner capability."@en ;
     le:supportedBy <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#competency/le-019>,
@@ -5153,7 +5368,8 @@ le:scheme a skos:ConceptScheme ;
         <https://standards.ieee.org/ieee/1484.20.3/10749/>,
         <https://www.onetcenter.org/dl_files/database/db_30_1_text.zip>,
         <https://www.onetcenter.org/license_db.html>,
-        le:cycleSource ;
+        le:cycleSource,
+        <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#source/Performance%20criteria%20by%20role%20%C2%B7%20December%2016%20review> ;
     dct:title "Learning Engineering Atlas"@en ;
     skos:hasTopConcept <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d001>,
         <urn:uuid:e138f6cf-2e9e-4e0c-b760-58a0d75f4be6#domain/d002>,

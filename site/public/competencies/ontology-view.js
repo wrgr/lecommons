@@ -1,7 +1,7 @@
-import data from './data.js?v=92ec40bb59d7';
-import {byId, relatedTo, relationLabel, placementLabel, escape} from './model.js?v=92ec40bb59d7';
-import {linkToRow, option} from './matrix.js?v=92ec40bb59d7';
-import {renderPerformanceStatements} from './performance-view.js?v=92ec40bb59d7';
+import data from './data.js?v=b959d65b8f32';
+import {byId, relatedTo, relationLabel, placementLabel, escape} from './model.js?v=b959d65b8f32';
+import {linkToRow, option} from './matrix.js?v=b959d65b8f32';
+import {renderPerformanceStatements} from './performance-view.js?v=b959d65b8f32';
 
 const performances = data.competencies.flatMap(c => c.performanceStatements);
 const classes = [
@@ -29,11 +29,11 @@ export function renderOntology(id, type='Competency') {
   const examplePath = [
     ['Domain',row.domainLabel,'Domain'],['Subdomain',row.subdomain,'Subdomain'],
     ['Competency',row.label,'Competency'],
-    row.draftCriterion ? ['Evidence','Draft performance criterion','WorkbookNotes'] : ['Evidence','Performance statement','PerformanceStatement']
+    ['Performance','Role criteria','WorkbookNotes']
   ];
   const connection = items.find(e=>e.relation==='support') ?? items[0];
   const peer = connection && byId.get(connection.a===row.id ? connection.b : connection.a);
-  const mapping = row.performanceStatements[0];
+  const mapping = row.roleCriteria.onet;
   return `<main class="ontology-page"><section class="ontology-view"><div class="section-intro"><h1>Learning Engineering Ontology</h1>
     <p>The ontology names the parts of the framework and records how they relate. Use it to ask where a competency belongs, what evidence demonstrates it, and when another capability supports it.</p></div>
     <label class="ontology-example-control">Follow a competency<select id="ontology-example">${data.domains.map(d=>`<optgroup label="${escape(d.label)}">${data.competencies.filter(c=>c.domain===d.id).map(c=>option(c.id,c.label,row.id)).join('')}</optgroup>`).join('')}</select></label>
@@ -41,10 +41,10 @@ export function renderOntology(id, type='Competency') {
     <div class="ontology-example-story"><p><b>${escape(row.id.toUpperCase())}</b> · ${escape(row.statement)}</p>
       ${peer?`<p><strong>Scoped connection</strong> · ${escape(relationLabel(connection,row.id))} <a href="#ontology/${peer.id}/Competency">${escape(peer.label)}</a>. ${escape(connection.scopeNote)}</p>`:'<p>No scoped competency relationship is recorded for this entry.</p>'}
       <p><strong>Primary placement</strong> · ${escape(placementLabel(row.primary))}</p>
-      <p>${mapping?`<a href="#onet/${mapping.taskId}">Inspect the O*NET source task</a> · `:''}<a href="${target('WorkbookNotes')}">Review F against the Atlas criterion</a> · <a href="system-flow.html#${row.id}">Trace incoming and outgoing work</a></p></div>
-    <label class="ontology-example-control">Inspect a field or relationship<select id="ontology-field">${classes.map(([key,label])=>option(key,label,isReview?'WorkbookNotes':active[0])).join('')}${option('WorkbookNotes','Workbook criteria and role notes',isReview?'WorkbookNotes':active[0])}</select></label>
-    <article class="ontology-definition" aria-live="polite"><h2>${isReview?'Workbook criteria and role notes':escape(active[1])}</h2><h3>${linkToRow(row)}</h3>
-    ${isReview?`<p>F records the team’s review target. H gives the Atlas criterion and any draft role note. I identifies the source. G preserves the earlier suggestions.</p>${renderPerformanceStatements(row,escape)}`: `<p>${escape(active[3])}</p>${example.length?`<ul>${example.map(s=>`<li>${escape(s)}</li>`).join('')}</ul>`:'<p>No record of this type is attached to the selected competency.</p>'}`}</article>
+      <p>${mapping?`<a href="#onet/${mapping.id}">Inspect the ${escape(mapping.fit.toLowerCase())} O*NET comparison</a> · `:''}<a href="${target('WorkbookNotes')}">Compare role criteria</a> · <a href="system-flow.html#${row.id}">Trace incoming and outgoing work</a></p></div>
+    <label class="ontology-example-control">Inspect a field or relationship<select id="ontology-field">${classes.map(([key,label])=>option(key,label,isReview?'WorkbookNotes':active[0])).join('')}${option('WorkbookNotes','Role criteria and sources',isReview?'WorkbookNotes':active[0])}</select></label>
+    <article class="ontology-definition" aria-live="polite"><h2>${isReview?'Role criteria and sources':escape(active[1])}</h2><h3>${linkToRow(row)}</h3>
+    ${isReview?`<p>The review workbook pairs the statement in E with new team member criteria in F, learning engineer criteria in G and sources in H.</p>${renderPerformanceStatements(row,escape)}`: `<p>${escape(active[3])}</p>${example.length?`<ul>${example.map(s=>`<li>${escape(s)}</li>`).join('')}</ul>`:'<p>No record of this type is attached to the selected competency.</p>'}`}</article>
     <details><summary>Framework vocabulary and counts</summary><div class="ontology-class-grid">${classes.map(([id,label,count])=>`<a href="${target(id)}" class="ontology-class"><small>${count} ${count===1?'instance':'instances'}</small><strong>${escape(label)}</strong></a>`).join('')}</div></details>
     <details><summary>How to read the links</summary><p><strong>Belongs to</strong> places a competency in its subdomain. <strong>Supports</strong> describes how one capability helps with another under the stated conditions. <strong>Prerequisite</strong> identifies something needed first for a specific task. <strong>Overlap</strong> describes shared work in either direction.</p>
     <p>In <a href="system-flow.html">System flow</a>, an arrow follows an input or output between activities. For example, readiness testing can supply verification and validation results to evaluation. <a href="#graph/${row.id}">Open the knowledge graph</a> to explore the scoped capability relationships.</p></details>

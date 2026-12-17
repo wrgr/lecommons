@@ -1,4 +1,4 @@
-import data from './data.js?v=92ec40bb59d7';
+import data from './data.js?v=b959d65b8f32';
 
 export const inventory = data.competencies;
 export const domainLabels = Object.fromEntries(data.domains.map(d => [d.id, d.label]));
@@ -27,7 +27,10 @@ export function filterInventory({domain = '', stage = '', term = ''} = {}) {
   return inventory.filter(row => {
     if (domain && row.domain !== domain) return false;
     if (stage && !row.stages.includes(Number(stage)) && !row.responsibilities.includes(stage)) return false;
-    const text = [row.id, row.reviewId, row.label, row.statement, row.subdomain, row.domainLabel].join(' ').toLocaleLowerCase();
+    const text = [row.id, row.reviewId, row.label, row.statement, row.subdomain, row.domainLabel, ...row.roleCriteria.member, ...row.roleCriteria.engineer, row.roleCriteria.sources].join(' ').toLocaleLowerCase();
     return words.every(word => text.includes(word));
   });
 }
+
+export const domainColors=['#517fa4','#438b94','#59936b','#9a719d','#bc8647','#5377ac','#a97666','#538d83'];
+export const domainColor = Object.fromEntries(['d001','d002','d003','d004','d005','d006','d009'].map((id, i) => [id, domainColors[i]]));

@@ -319,6 +319,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/responsible"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Brings specialists and decision makers to agreement on what the system may do independently."
+        },
+        {
+          "@language": "en",
+          "@value": "Confirms that the design reflects those limits and that people can review automated decisions."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-002-responsibility-responsible"
@@ -338,6 +348,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s23"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains which decisions people keep, which the system can make and why the consequences for learners matter in drawing that line."
       },
       "le:ownership": {
         "@language": "en",
@@ -369,6 +383,10 @@
         }
       ],
       "le:reviewId": "R12",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 16167 · adapted · Information Technology Project Managers\nLE-Info-1436 · NASA Human Systems Integration Handbook · pp. 45–46"
+      },
       "le:secondaryResponsibility": {
         "@id": "le:responsibility/responsible"
       },
@@ -464,6 +482,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/responsible"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Agrees with specialists on signs that people and the system are working as intended."
+        },
+        {
+          "@language": "en",
+          "@value": "Leads the review of departures from expectations and determines which need a response."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-005-responsibility-responsible"
@@ -511,6 +539,10 @@
         }
       ],
       "le:reviewId": "R16",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 14675 · adapted · Computer Systems Engineers/Architects\nLE-Info-0797 · Learning Engineering Toolkit · p. 355"
+      },
       "le:secondaryResponsibility": {
         "@id": "le:responsibility/responsible"
       },
@@ -601,6 +633,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/responsible"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Agrees with policy owners on permitted forms of human and machine assistance and what information may be shared."
+        },
+        {
+          "@language": "en",
+          "@value": "Keeps the team’s practices consistent with those agreements as tools and policies change."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-006-responsibility-responsible"
@@ -654,6 +696,10 @@
         }
       ],
       "le:reviewId": "R25",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 21461 · adapted · Compliance Officers\nLE-Info-1438 · TeachAI · Sample Guidance"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/1"
@@ -753,6 +799,16 @@
           "@id": "le:specialist/practice"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Confirms that collection stays within agreed limits on learner data."
+        },
+        {
+          "@language": "en",
+          "@value": "Coordinates designers and data specialists so the solution captures the evidence needed to judge success across settings."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-007-stage-1"
@@ -800,6 +856,10 @@
         }
       ],
       "le:reviewId": "R17",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 21830 · adapted · Data Scientists\nLE-Info-0797 · Learning Engineering Toolkit · p. 155"
+      },
       "le:secondaryStep": {
         "@id": "le:stage/3"
       },
@@ -898,6 +958,16 @@
         "@language": "en",
         "@value": "Compare a feasible alternative against the learner capability, requirements and delivery constraints, and explain the choice of design."
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Before sign-off, confirms that design choices reflect requirements and learning research and that the team can measure learning."
+        },
+        {
+          "@language": "en",
+          "@value": "Coordinates the design team so learners can develop and demonstrate the intended capability within agreed constraints."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-014-stage-2"
@@ -915,6 +985,16 @@
       "le:inSubdomain": {
         "@id": "le:subdomain/s21"
       },
+      "le:memberCriterion": [
+        {
+          "@language": "en",
+          "@value": "Describes what design, development and evaluation each contribute and where their work fits."
+        },
+        {
+          "@language": "en",
+          "@value": "Explains why learners need to practice and be assessed on the capability named in the objectives."
+        }
+      ],
       "le:ownership": {
         "@language": "en",
         "@value": "The learning engineer owns the design and consults learning-science, assessment, or subject specialists when the rationale or assessment requires their depth."
@@ -945,6 +1025,10 @@
         }
       ],
       "le:reviewId": "R03",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 20474 · adapted · Training and Development Specialists\nLE-Info-0152 · LXD professional competencies · Table 8, factor 1"
+      },
       "le:secondaryStep": {
         "@id": "le:stage/4"
       },
@@ -1053,6 +1137,16 @@
           "@id": "le:specialist/measurement"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Leads the evaluation team in judging who benefited, under what conditions and against which criteria."
+        },
+        {
+          "@language": "en",
+          "@value": "Recommends keeping, revising or retiring the design and agrees on what to check again after rollout."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-017-stage-4"
@@ -1069,6 +1163,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s22"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains how the team judges whether a design worked and why it needs evidence about both delivery and learner performance to decide what to keep or change."
       },
       "le:ownership": {
         "@language": "en",
@@ -1100,6 +1198,10 @@
         }
       ],
       "le:reviewId": "R06",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 22439 · close · Instructional Coordinators\nLE-Info-0152 · LXD professional competencies · Table 8, factor 3"
+      },
       "le:secondaryStep": {
         "@id": "le:stage/4"
       },
@@ -1198,6 +1300,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/responsible"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Agrees with learners’ representatives and policy owners on the purposes and limits of data use."
+        },
+        {
+          "@language": "en",
+          "@value": "Confirms that the design respects those limits, learners understand them and proposed new uses receive review."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-018-responsibility-responsible"
@@ -1217,6 +1329,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s28"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains what learner data the team may collect, how it may be used and why these limits protect learners’ rights."
       },
       "le:ownership": {
         "@language": "en",
@@ -1248,6 +1364,10 @@
         }
       ],
       "le:reviewId": "R21",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 12954 · adapted · Social Science Research Assistants\nLE-Info-0172 · Ethical issues in learning analytics · §5.2"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/1"
@@ -1355,6 +1475,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/responsible"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Confirms that the team understands its responsibilities and that someone is accountable for responding to breaches."
+        },
+        {
+          "@language": "en",
+          "@value": "Coordinates privacy and security specialists so protections cover every setting where information may be exposed."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-019-responsibility-responsible"
@@ -1377,6 +1507,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s30"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains what counts as confidential information and why sharing it with the wrong person or tool can put learners at risk."
       },
       "le:ownership": {
         "@language": "en",
@@ -1408,6 +1542,10 @@
         }
       ],
       "le:reviewId": "R24",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 5314 · adapted · Information Security Analysts\nLE-Info-0481 · The Learning Agency · Working with IES data"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/3"
@@ -1514,6 +1652,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/responsible"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Brings designers and analysts together to assess barriers, missing perspectives and unequal effects across groups."
+        },
+        {
+          "@language": "en",
+          "@value": "Recommends changes and ensures the next evaluation can show whether they helped."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-022-responsibility-responsible"
@@ -1567,6 +1715,10 @@
         }
       ],
       "le:reviewId": "R22",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 10870 · adapted · Equal Opportunity Representatives and Officers\nLE-Info-0480 · The Learning Agency · Equity and assessments"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/0"
@@ -1667,6 +1819,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/responsible"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Reviews consequential claims, including their own, so others can check the evidence and recognize its limits."
+        },
+        {
+          "@language": "en",
+          "@value": "Sets expectations for how the team credits sources and explains uncertainty."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-025-responsibility-responsible"
@@ -1686,6 +1848,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s31"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains why others need to know where a claim comes from and what the evidence can support, including for claims they contribute."
       },
       "le:ownership": {
         "@language": "en",
@@ -1717,6 +1883,10 @@
         }
       ],
       "le:reviewId": "R27",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 1780 · adapted · Editors\nLE-Info-0797 · Learning Engineering Toolkit · p. 179"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/4"
@@ -1812,6 +1982,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/lead"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Checks for misunderstandings and adapts explanations to resolve them."
+        },
+        {
+          "@language": "en",
+          "@value": "Guides communication across disciplines so each audience understands the decisions that affect its work."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-030-responsibility-lead"
@@ -1831,6 +2011,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s13"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains what different audiences need to understand about their contribution and why the same explanation may not work for everyone."
       },
       "le:ownership": {
         "@language": "en",
@@ -1862,6 +2046,10 @@
         }
       ],
       "le:reviewId": "R28",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 21829 · adapted · Data Scientists\nLE-Info-0797 · Learning Engineering Toolkit · p. 57"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/1"
@@ -1971,6 +2159,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/lead"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Builds agreement across disciplines about how contributions fit together and who relies on them."
+        },
+        {
+          "@language": "en",
+          "@value": "Helps colleagues resolve disagreements that could undermine their shared work."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-031-responsibility-lead"
@@ -1990,6 +2188,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s13"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Describes how their contribution depends on others and why timing, shared expectations and early notice of problems matter."
       },
       "le:ownership": {
         "@language": "en",
@@ -2021,6 +2223,10 @@
         }
       ],
       "le:reviewId": "R29",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 21473 · adapted · Project Management Specialists\nLE-Info-0797 · Learning Engineering Toolkit · p. 112"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/3"
@@ -2118,6 +2324,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/lead"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Adapts support with delivery leaders based on evidence of what helps or prevents people from sustaining the new practice."
+        },
+        {
+          "@language": "en",
+          "@value": "Leads the change with the people affected."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-034-responsibility-lead"
@@ -2137,6 +2353,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s32"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains what a proposed change means for their work and why people may need support to adopt and sustain it."
       },
       "le:ownership": {
         "@language": "en",
@@ -2168,6 +2388,10 @@
         }
       ],
       "le:reviewId": "R32",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 7278 · adapted · Management Analysts\nLE-Info-0797 · Learning Engineering Toolkit · p. 359"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/2"
@@ -2266,6 +2490,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/lead"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Ensures the agreed goals shape the scope and measures of success as needs or evidence change."
+        },
+        {
+          "@language": "en",
+          "@value": "Guides stakeholders in reconciling learner needs with organizational priorities."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-035-responsibility-lead"
@@ -2285,6 +2519,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s32"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains how their work supports both learner outcomes and organizational goals, and why those priorities can sometimes conflict."
       },
       "le:ownership": {
         "@language": "en",
@@ -2316,6 +2554,10 @@
         }
       ],
       "le:reviewId": "R31",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 20476 · adapted · Training and Development Specialists\nLE-Info-0145 · NZATD Competency Framework"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/0"
@@ -2399,6 +2641,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/lead"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Guides the team in reviewing how new evidence and developments affect practice."
+        },
+        {
+          "@language": "en",
+          "@value": "Keeps their own practice current, supports colleagues’ growth and shares lessons with the profession."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-037-responsibility-lead"
@@ -2415,6 +2667,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s15"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains how participation in the learning engineering community helps them keep their practice current and why sharing experience benefits others."
       },
       "le:ownership": {
         "@language": "en",
@@ -2446,6 +2702,10 @@
         }
       ],
       "le:reviewId": "R33",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 93 · adapted · Training and Development Specialists\nLE-Info-0240 · Learning Engineering Body of Knowledge"
+      },
       "le:secondaryStep": {
         "@id": "le:stage/5"
       },
@@ -2529,6 +2789,16 @@
           "@id": "le:specialist/research"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Brings learning scientists and designers together to judge which findings apply to the intended learners and under what conditions."
+        },
+        {
+          "@language": "en",
+          "@value": "Ensures the team can explain how the evidence shaped the design and where adaptation is needed."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-038-stage-0"
@@ -2582,6 +2852,10 @@
         }
       ],
       "le:reviewId": "R10",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 20224 · adapted · Industrial-Organizational Psychologists\nLE-Info-1132 · Digital Promise · Learner Variability Project"
+      },
       "le:statement": {
         "@language": "en",
         "@value": "Use appraised learning theory and research to choose or adapt a design for the intended learners and setting."
@@ -2670,6 +2944,16 @@
           "@id": "le:specialist/systems"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Coordinates agreement on testable requirements with stakeholders and systems engineers."
+        },
+        {
+          "@language": "en",
+          "@value": "Ensures that each requirement can be traced to a need, a design decision and an acceptance criterion as the work evolves."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-043-stage-1"
@@ -2686,6 +2970,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s33"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains how learner and stakeholder needs become requirements and why each needs a clear way to tell whether it has been met."
       },
       "le:ownership": {
         "@language": "en",
@@ -2717,6 +3005,10 @@
         }
       ],
       "le:reviewId": "R37",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 21463 · adapted · Project Management Specialists\nLE-Info-0797 · Learning Engineering Toolkit · p. 290"
+      },
       "le:scopedPrerequisiteFor": {
         "@id": "le:competency/le-047"
       },
@@ -2828,6 +3120,16 @@
           "@id": "le:specialist/technology"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Agrees with decision makers on readiness for use and how to handle remaining risks."
+        },
+        {
+          "@language": "en",
+          "@value": "Leads separate reviews of whether the system meets its requirements and whether learners can perform as intended after the intervention."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-047-stage-4"
@@ -2890,6 +3192,10 @@
         }
       ],
       "le:reviewId": "R40",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 14660 · adapted · Software Quality Assurance Analysts and Testers\nLE-Info-0401 · Cue Fidelity Evaluation · Abstract"
+      },
       "le:secondaryStep": {
         "@id": "le:stage/5"
       },
@@ -2999,6 +3305,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/responsible"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Agrees with accountable owners on how to respond and when remaining risk warrants a change of course."
+        },
+        {
+          "@language": "en",
+          "@value": "Maintains a shared view of risks across disciplines throughout development and use."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-049-responsibility-responsible"
@@ -3052,6 +3368,10 @@
         }
       ],
       "le:reviewId": "R42",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 16151 · adapted · Information Technology Project Managers\nLE-Info-1436 · NASA Human Systems Integration Handbook · pp. A-23–24"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/1"
@@ -3136,6 +3456,16 @@
           "@id": "le:specialist/practice"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Confirms that evidence from that review guides the target capability and requirements."
+        },
+        {
+          "@language": "en",
+          "@value": "Coordinates a review of learner needs and barriers with designers, subject experts and stakeholders."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-051-stage-0"
@@ -3152,6 +3482,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s21"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains why the team studies learners, their work and their setting before design, and how those findings shape what learners need to be able to do."
       },
       "le:ownership": {
         "@language": "en",
@@ -3183,6 +3517,10 @@
         }
       ],
       "le:reviewId": "R01",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 22440 · close · Instructional Coordinators\nLE-Info-0223 · Pratt Adventure & Beyond · needs analysis"
+      },
       "le:secondaryStep": {
         "@id": "le:stage/1"
       },
@@ -3275,6 +3613,16 @@
           "@id": "le:specialist/data-engineering"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Decides with data specialists which quality issues must be resolved before analysis."
+        },
+        {
+          "@language": "en",
+          "@value": "Oversees how the team collects, stores and prepares data under agreed standards."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-068-stage-3"
@@ -3291,6 +3639,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s03"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Describes how the team prepares and checks learning data, why those checks matter and how their own contribution affects data quality."
       },
       "le:ownership": {
         "@language": "en",
@@ -3322,6 +3674,10 @@
         }
       ],
       "le:reviewId": "R19",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 21826 · adapted · Data Scientists\nLE-Info-0797 · Learning Engineering Toolkit · p. 161"
+      },
       "le:secondaryStep": {
         "@id": "le:stage/4"
       },
@@ -3411,6 +3767,16 @@
           "@id": "le:specialist/practice"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Agrees with stakeholders on what the findings warrant changing and what the team still needs to learn."
+        },
+        {
+          "@language": "en",
+          "@value": "Leads designers and analysts in interpreting findings in context."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-069-stage-4"
@@ -3427,6 +3793,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s04"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains what a finding can tell the team, why the learning context matters and how the finding can guide the next change."
       },
       "le:ownership": {
         "@language": "en",
@@ -3458,6 +3828,10 @@
         }
       ],
       "le:reviewId": "R20",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 21832 · adapted · Data Scientists\nLE-Info-0797 · Learning Engineering Toolkit · p. 186"
+      },
       "le:secondaryStep": {
         "@id": "le:stage/4"
       },
@@ -3551,6 +3925,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/responsible"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Ensures that the reasons for the decision are recorded and can be explained to learners and users."
+        },
+        {
+          "@language": "en",
+          "@value": "Leads decision makers in weighing benefits, harms and duties to those affected."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-071-responsibility-responsible"
@@ -3604,6 +3988,10 @@
         }
       ],
       "le:reviewId": "R23",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 16396 · adapted · Human Factors Engineers and Ergonomists\nLE-Info-0797 · Learning Engineering Toolkit · p. 217"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/2"
@@ -3693,6 +4081,20 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/lead"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Guides the team in weighing options, evidence and uncertainty."
+        },
+        {
+          "@language": "en",
+          "@value": "Helps the team use the results to improve how it makes similar decisions."
+        },
+        {
+          "@language": "en",
+          "@value": "Records the reasons for the decision and what would prompt reconsideration."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-072-responsibility-lead"
@@ -3715,6 +4117,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s13"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains why the team compares options and how an assumption or a gap in the evidence could change a decision."
       },
       "le:overlapsWith": {
         "@id": "le:competency/le-071"
@@ -3749,6 +4155,10 @@
         }
       ],
       "le:reviewId": "R30",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 7277 · adapted · Management Analysts\nLE-Info-0797 · Learning Engineering Toolkit · p. 181"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/0"
@@ -3835,6 +4245,16 @@
           "@id": "le:specialist/production"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Coordinates developers and content specialists around the agreed design."
+        },
+        {
+          "@language": "en",
+          "@value": "Resolves conflicts among design, technical and delivery needs while protecting the intended learning experience and the means to evaluate it."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-076-stage-2"
@@ -3882,6 +4302,10 @@
         }
       ],
       "le:reviewId": "R04",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 22444 · close · Instructional Coordinators\nLE-Info-0797 · Learning Engineering Toolkit · p. 108"
+      },
       "le:secondaryStep": {
         "@id": "le:stage/4"
       },
@@ -3966,6 +4390,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/lead"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Coordinates support for learners and delivery teams as they begin using the solution."
+        },
+        {
+          "@language": "en",
+          "@value": "Ensures that the people responsible for delivery or design respond to barriers revealed by early use."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-077-responsibility-lead"
@@ -4016,6 +4450,10 @@
         }
       ],
       "le:reviewId": "R05",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 6865 · adapted · Instructional Coordinators\nLE-Info-0797 · Learning Engineering Toolkit · p. 359"
+      },
       "le:secondaryResponsibility": {
         "@id": "le:responsibility/lead"
       },
@@ -4104,6 +4542,16 @@
       "le:consultsSpecialist": {
         "@id": "le:specialist/learning-science"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Ensures the team can explain how that reasoning informs instruction and assessment."
+        },
+        {
+          "@language": "en",
+          "@value": "Guides discussion between learning scientists and designers about how learners are expected to develop the intended capability."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-078-stage-0"
@@ -4123,6 +4571,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s11"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains key ideas about how people learn and why different explanations of learning can lead to different design choices."
       },
       "le:ownership": {
         "@language": "en",
@@ -4154,6 +4606,10 @@
         }
       ],
       "le:reviewId": "R07",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 5451 · adapted · School Psychologists\nLE-Info-1297 · Education Theorists · Modelling and self-efficacy"
+      },
       "le:statement": {
         "@language": "en",
         "@value": "Explain core concepts, theories and schools of thought about how people learn."
@@ -4239,6 +4695,16 @@
           "@id": "le:specialist/practice"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Coordinates design and evaluation so both account for the conditions that influence learning."
+        },
+        {
+          "@language": "en",
+          "@value": "Leads the team in judging what needs to change before using the solution in a new setting."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-079-stage-0"
@@ -4261,6 +4727,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s11"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains how social, cultural and environmental conditions shape learning and why a design that works in one setting may need to change in another."
       },
       "le:ownership": {
         "@language": "en",
@@ -4292,6 +4762,10 @@
         }
       ],
       "le:reviewId": "R08",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 7567 · adapted · Industrial-Organizational Psychologists\nLE-Info-1387 · From the science of learning to learning engineering"
+      },
       "le:statement": {
         "@language": "en",
         "@value": "Explain how learning processes interact with social, cultural, and environmental conditions to shape learning in a particular setting."
@@ -4377,6 +4851,16 @@
           "@id": "le:specialist/technology"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Agrees with decision makers on limits for its use in light of the evidence."
+        },
+        {
+          "@language": "en",
+          "@value": "Guides specialists in evaluating the system under the conditions learners will face."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-081-stage-2"
@@ -4393,6 +4877,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s23"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains what the system is meant to do and why its reliability depends on the setting, the learners and the consequences of an error."
       },
       "le:ownership": {
         "@language": "en",
@@ -4424,6 +4912,10 @@
         }
       ],
       "le:reviewId": "R11",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 3475 · adapted · Computer Systems Analysts\nLE-Info-0134 · AI competency framework for teachers · §1.1"
+      },
       "le:secondaryStep": {
         "@id": "le:stage/4"
       },
@@ -4503,6 +4995,16 @@
           "@id": "le:specialist/technology"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Confirms with users that they have the information, time and authority to intervene when needed."
+        },
+        {
+          "@language": "en",
+          "@value": "Coordinates how people and systems share control."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-082-stage-2"
@@ -4522,6 +5024,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s24"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains where people can review, correct or take over the system’s work and why those opportunities matter to learners."
       },
       "le:ownership": {
         "@language": "en",
@@ -4553,6 +5059,10 @@
         }
       ],
       "le:reviewId": "R13",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 16386 · adapted · Human Factors Engineers and Ergonomists\nLE-Info-1433 · Teacher–AI complementarity · p. 34"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/3"
@@ -4637,6 +5147,16 @@
       "le:contributesToResponsibility": {
         "@id": "le:responsibility/responsible"
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Ensures reviewers have the authority and resources to resolve challenges and that recurring concerns inform improvement."
+        },
+        {
+          "@language": "en",
+          "@value": "Works with affected people and decision makers to establish an accessible way to challenge decisions."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-084-responsibility-responsible"
@@ -4687,6 +5207,10 @@
         }
       ],
       "le:reviewId": "R26",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 10869 · adapted · Equal Opportunity Representatives and Officers\nLE-Info-1429 · Ofqual Handbook · Condition I1"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/2"
@@ -4783,6 +5307,16 @@
           "@id": "le:specialist/practice"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Keeps requirements, design and assessment aligned when that agreement changes."
+        },
+        {
+          "@language": "en",
+          "@value": "Leads stakeholders and subject experts to agreement on the intended performance, conditions and standard."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-085-stage-1"
@@ -4802,6 +5336,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s33"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Describes what learners must be able to do, under what conditions and to what standard, and why this guides both design and assessment."
       },
       "le:ownership": {
         "@language": "en",
@@ -4833,6 +5371,10 @@
         }
       ],
       "le:reviewId": "R44",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 22441 · close · Instructional Coordinators\nLE-Info-0797 · Learning Engineering Toolkit · p. 233"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/2"
@@ -4935,6 +5477,16 @@
           "@id": "le:specialist/technology"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Confirms that the intended information reaches those who need it in usable form across the whole system."
+        },
+        {
+          "@language": "en",
+          "@value": "Coordinates technical teams and owners of connected systems around the exchanges the solution depends on."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-086-stage-3"
@@ -4982,6 +5534,10 @@
         }
       ],
       "le:reviewId": "R45",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 3468 · close · Computer Systems Analysts\nLE-Info-0177 · INCOSE · Integration, TINA01"
+      },
       "le:secondaryStep": {
         "@id": "le:stage/4"
       },
@@ -5093,6 +5649,16 @@
           "@id": "le:responsibility/responsible"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Coordinates delivery, support and monitoring from first use."
+        },
+        {
+          "@language": "en",
+          "@value": "Guides the team in deciding which early problems need immediate attention and which should inform the next improvement cycle."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-087-responsibility-lead"
@@ -5176,6 +5742,10 @@
         }
       ],
       "le:reviewId": "R46",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 5318 · adapted · Information Security Analysts\nLE-Info-0797 · Learning Engineering Toolkit · p. 359"
+      },
       "le:secondaryResponsibility": [
         {
           "@id": "le:responsibility/lead"
@@ -5275,6 +5845,16 @@
         "@language": "en",
         "@value": "The learning engineer investigates teaming risks and unexpected effects with operators. The named risk owner accepts residual risk and acts on escalations."
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Agrees with those responsible on how the findings should change the design or its use."
+        },
+        {
+          "@language": "en",
+          "@value": "Leads specialists and affected groups in reviewing known risks and unexpected benefits or harms to learners."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-088-responsibility-responsible"
@@ -5311,6 +5891,10 @@
         "@id": "le:stage/5"
       },
       "le:reviewId": "R47",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 21142 · adapted · Occupational Health and Safety Specialists\nLE-Info-0797 · Learning Engineering Toolkit · p. 241"
+      },
       "le:secondaryResponsibility": {
         "@id": "le:responsibility/responsible"
       },
@@ -5372,6 +5956,16 @@
         "@language": "en",
         "@value": "The learning engineer tests changes within delegated authority. The designated decision owner authorizes material changes to who may act or decide."
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Confirms that the people affected understand the change and that the team can judge its effect."
+        },
+        {
+          "@language": "en",
+          "@value": "Guides decisions about changing roles or authority when evidence from use warrants it."
+        }
+      ],
       "le:hasCycleMapping": {
         "@id": "le:cycle-mapping/le-089-stage-5"
       },
@@ -5400,6 +5994,10 @@
         "@id": "le:stage/5"
       },
       "le:reviewId": "R48",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 16391 · adapted · Human Factors Engineers and Ergonomists\nLE-Info-1437 · Towards hybrid human–AI learning technologies"
+      },
       "le:statement": {
         "@language": "en",
         "@value": "Adjust human and machine roles, decision authority and coordination in response to evidence from use."
@@ -5456,6 +6054,16 @@
         "@language": "en",
         "@value": "The learning engineer judges the fit and limits of an analysis with the analyst. The designated analyst carries out and checks the technical analysis."
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Makes clear to decision makers which conclusions the evidence and methods can support."
+        },
+        {
+          "@language": "en",
+          "@value": "Reviews with analysts whether the proposed approach can answer the evaluation question."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-090-stage-4"
@@ -5489,6 +6097,10 @@
         "@id": "le:stage/4"
       },
       "le:reviewId": "R49",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 21827 · adapted · Data Scientists\nLE-Info-0797 · Learning Engineering Toolkit · p. 179"
+      },
       "le:secondaryStep": {
         "@id": "le:stage/5"
       },
@@ -5543,6 +6155,16 @@
         "@language": "en",
         "@value": "The learning engineer coordinates the design revision and comparison with the prior version. Operating and release owners authorize deployment changes."
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Confirms that revisions meet current requirements and that the team can compare results with the previous design."
+        },
+        {
+          "@language": "en",
+          "@value": "Guides the design team in prioritizing changes based on evaluation findings and the original problem."
+        }
+      ],
       "le:hasCycleMapping": {
         "@id": "le:cycle-mapping/le-092-stage-5"
       },
@@ -5571,6 +6193,10 @@
         "@id": "le:stage/5"
       },
       "le:reviewId": "R51",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 102 · close · Training and Development Specialists\nLE-Info-0100 · Learn2Analyze · Data Application"
+      },
       "le:statement": {
         "@language": "en",
         "@value": "Revise the design in response to evaluation findings and the problem context."
@@ -5652,6 +6278,16 @@
           "@id": "le:specialist/systems"
         }
       ],
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Brings the relevant specialists into decisions so the team considers effects on learners and other parts of the system before approving changes."
+        },
+        {
+          "@language": "en",
+          "@value": "Maintains a shared view of how the system fits together."
+        }
+      ],
       "le:hasCycleMapping": [
         {
           "@id": "le:cycle-mapping/le-093-stage-0"
@@ -5671,6 +6307,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s33"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains how people, processes and technology depend on one another and why a change in their own area can affect learning elsewhere in the system."
       },
       "le:ownership": {
         "@language": "en",
@@ -5702,6 +6342,10 @@
         }
       ],
       "le:reviewId": "R52",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 7385 · adapted · Operations Research Analysts\nLE-Info-0797 · Learning Engineering Toolkit · p. 133"
+      },
       "le:secondaryStep": [
         {
           "@id": "le:stage/1"
@@ -5785,6 +6429,16 @@
         "@language": "en",
         "@value": "Link a representative learner task and a system requirement to a measure and a collection method. Explain why each measure can support the intended judgment."
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Brings stakeholders, designers and data specialists to agreement on what counts as success."
+        },
+        {
+          "@language": "en",
+          "@value": "Confirms that the assessments can show whether learners meet the target and the system meets its requirements."
+        }
+      ],
       "le:hasCycleMapping": {
         "@id": "le:cycle-mapping/le-097-stage-1"
       },
@@ -5793,6 +6447,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s03"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains what success means for learners and for the system, and why each needs its own evidence."
       },
       "le:ownership": {
         "@language": "en",
@@ -5820,6 +6478,10 @@
         }
       ],
       "le:reviewId": "R56",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 22446 · proposed · Instructional Coordinators\nLE-Info-0177 · INCOSE · TRDA06\nLE-Info-0797 · Learning Engineering Toolkit · p. 233"
+      },
       "le:statement": {
         "@language": "en",
         "@value": "Define measurable success criteria and an assessment approach for learner and system performance."
@@ -5882,6 +6544,16 @@
         "@language": "en",
         "@value": "State the learning challenge, intended learners, scope boundary and constraint. Identify a barrier that requires another response or explain why the proposed scope is warranted."
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Guides stakeholders in deciding whether a learning intervention is warranted."
+        },
+        {
+          "@language": "en",
+          "@value": "Secures agreement on which parts of the problem it can address and which need another response."
+        }
+      ],
       "le:hasCycleMapping": {
         "@id": "le:cycle-mapping/le-098-stage-0"
       },
@@ -5917,6 +6589,10 @@
         }
       ],
       "le:reviewId": "R57",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 7379 · proposed · Operations Research Analysts\nLE-Info-0177 · INCOSE · TRDA02 and TRDA04\nLE-Info-0223 · Pratt Adventure & Beyond · needs analysis"
+      },
       "le:statement": {
         "@language": "en",
         "@value": "Define the problem and the scope of any warranted intervention with stakeholders using evidence about learners and their context."
@@ -5987,6 +6663,16 @@
         "@language": "en",
         "@value": "Trace an interface to a requirement, identify the responsible component owners and show how the integration team can test the exchange."
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Coordinates architecture decisions with systems engineers and developers."
+        },
+        {
+          "@language": "en",
+          "@value": "Resolves competing requirements so components can work together and support the intended learning, human oversight and data collection."
+        }
+      ],
       "le:hasCycleMapping": {
         "@id": "le:cycle-mapping/le-099-stage-2"
       },
@@ -6026,6 +6712,10 @@
         }
       ],
       "le:reviewId": "R58",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 14682 · proposed · Computer Systems Engineers/Architects\nLE-Info-0177 · INCOSE · System architecting and interfaces"
+      },
       "le:statement": {
         "@language": "en",
         "@value": "Coordinate with development teams to define the learning solution’s architecture and interfaces."
@@ -6085,6 +6775,16 @@
         "@language": "en",
         "@value": "Show the agreed deliverables, owners, milestones and available capacity. Use actual progress to identify a threatened commitment. Explain the trade-off, make or escalate the decision within delegated authority, and update the plan with those affected."
       },
+      "le:engineerCriterion": [
+        {
+          "@language": "en",
+          "@value": "Manages scope, schedules and resources across disciplines."
+        },
+        {
+          "@language": "en",
+          "@value": "Resolves competing demands with stakeholders and ensures that those responsible for follow-up have the time and authority to act."
+        }
+      ],
       "le:hasCycleMapping": {
         "@id": "le:cycle-mapping/le-100-responsibility-lead"
       },
@@ -6093,6 +6793,10 @@
       },
       "le:inSubdomain": {
         "@id": "le:subdomain/s32"
+      },
+      "le:memberCriterion": {
+        "@language": "en",
+        "@value": "Explains how their commitments fit the agreed scope and schedule and why delays or competing demands can affect the whole team."
       },
       "le:ownership": {
         "@language": "en",
@@ -6110,6 +6814,10 @@
         "@id": "le:responsibility/lead"
       },
       "le:reviewId": "R59",
+      "le:roleComparison": {
+        "@language": "en",
+        "@value": "O*NET 21470 · proposed · Project Management Specialists\nLE-Info-0164 · APM Competence Framework · pp. 49–52"
+      },
       "le:statement": {
         "@language": "en",
         "@value": "Manage the learning engineering work to deliver the agreed scope."
@@ -9534,6 +10242,17 @@
       }
     },
     {
+      "@id": "le:engineerCriterion",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "draft performance criterion for a learning engineer"
+      },
+      "rdfs:range": {
+        "@id": "rdf:langString"
+      }
+    },
+    {
       "@id": "le:exampleEvidence",
       "@type": "owl:DatatypeProperty",
       "rdfs:label": {
@@ -9693,6 +10412,17 @@
       },
       "rdfs:range": {
         "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "le:memberCriterion",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "draft shared onboarding criterion for a new team member"
+      },
+      "rdfs:range": {
+        "@id": "rdf:langString"
       }
     },
     {
@@ -10628,7 +11358,7 @@
     {
       "@id": "le:ontology",
       "@type": "owl:Ontology",
-      "owl:versionInfo": "2026-12-11.matrix43.2",
+      "owl:versionInfo": "2026-12-16.matrix43.roles.1",
       "rdfs:label": {
         "@language": "en",
         "@value": "Learning Engineering Atlas"
@@ -13391,6 +14121,17 @@
       }
     },
     {
+      "@id": "le:roleComparison",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "occupational and catalog comparisons for the role review"
+      },
+      "rdfs:range": {
+        "@id": "rdf:langString"
+      }
+    },
+    {
       "@id": "le:scheme",
       "@type": "skos:ConceptScheme",
       "dct:isPartOf": {
@@ -13414,6 +14155,9 @@
         },
         {
           "@id": "le:cycleSource"
+        },
+        {
+          "@id": "le:source/Performance%20criteria%20by%20role%20%C2%B7%20December%2016%20review"
         }
       ],
       "dct:title": {
@@ -13502,6 +14246,17 @@
       },
       "rdfs:range": {
         "@id": "le:CycleStep"
+      }
+    },
+    {
+      "@id": "le:source/Performance%20criteria%20by%20role%20%C2%B7%20December%2016%20review",
+      "dct:description": {
+        "@language": "en",
+        "@value": "The working group’s December 15 draft informs these role criteria. The statement comes first, followed by shared expectations for new team members, learning engineer responsibilities and linked comparisons. Four O*NET comparisons are proposed for review."
+      },
+      "dct:title": {
+        "@language": "en",
+        "@value": "Performance criteria by role · December 16 review"
       }
     },
     {

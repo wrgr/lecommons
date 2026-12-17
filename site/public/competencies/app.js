@@ -1,18 +1,18 @@
-import data from './data.js?v=92ec40bb59d7';
-import bookmarkTargets from './bookmarks.js?v=92ec40bb59d7';
-import {inventory, byId, byReviewId, domainLabels, filterInventory, escape} from './model.js?v=92ec40bb59d7';
-import {renderHome} from './home-view.js?v=92ec40bb59d7';
-import {renderMatrix,renderInventory,renderInspector,linkToRow,coreCSV,coreTSV,option} from './matrix.js?v=92ec40bb59d7';
-import {renderPerformanceReview} from './performance-view.js?v=92ec40bb59d7';
-import {renderOntology} from './ontology-view.js?v=92ec40bb59d7';
-import {renderOnetView,mountOnetView} from './onet-view.js?v=92ec40bb59d7';
-import {renderTools,renderSources,renderNotes,renderCoverage} from './current-tools.js?v=92ec40bb59d7';
-import {renderFlower,flowerExportSVG,flowerExtent} from './flower.js?v=92ec40bb59d7';
-import {createFlowerCamera,mountFlowerCamera} from './flower-camera.js?v=92ec40bb59d7';
-import {cycleContext,cycleSVG,renderCycleWork} from './cycle-view.js?v=92ec40bb59d7';
-import {updatePublicCycleSelectors} from './cycle-explorer.js?v=92ec40bb59d7';
-import {renderCompetencyGraph} from './competency-graph.js?v=92ec40bb59d7';
-import {renderScenarios,renderPriorities,renderReferences,handlePracticeEvent,exportPracticeState} from './practice.js?v=92ec40bb59d7';
+import data from './data.js?v=b959d65b8f32';
+import bookmarkTargets from './bookmarks.js?v=b959d65b8f32';
+import {inventory, byId, byReviewId, domainLabels, filterInventory, escape} from './model.js?v=b959d65b8f32';
+import {renderHome} from './home-view.js?v=b959d65b8f32';
+import {renderMatrix,renderInventory,renderInspector,linkToRow,coreCSV,coreTSV,option} from './matrix.js?v=b959d65b8f32';
+import {renderPerformanceReview} from './performance-view.js?v=b959d65b8f32';
+import {renderOntology} from './ontology-view.js?v=b959d65b8f32';
+import {renderOnetView,mountOnetView} from './onet-view.js?v=b959d65b8f32';
+import {renderTools,renderSources,renderNotes,renderCoverage} from './current-tools.js?v=b959d65b8f32';
+import {renderFlower,flowerExportSVG,flowerExtent} from './flower.js?v=b959d65b8f32';
+import {createFlowerCamera,mountFlowerCamera} from './flower-camera.js?v=b959d65b8f32';
+import {cycleContext,cycleSVG,renderCycleWork} from './cycle-view.js?v=b959d65b8f32';
+import {updatePublicCycleSelectors} from './cycle-explorer.js?v=b959d65b8f32';
+import {renderCompetencyGraph} from './competency-graph.js?v=b959d65b8f32';
+import {renderScenarios,renderPriorities,renderReferences,handlePracticeEvent,exportPracticeState} from './practice.js?v=b959d65b8f32';
 
 const app=document.querySelector('#app');
 const noteKey='le-atlas-matrix45-notes-v1';
@@ -257,10 +257,16 @@ function applyFilters(){
 function resetFilters(){Object.assign(state,{domain:'',stage:'',term:''});applyFilters();}
 document.addEventListener('click', async event=>{
   if(handlePracticeEvent(event,render))return;
-  const node=event.target.closest('[data-flower-domain], [data-flower-subdomain], [data-flower-competency], [data-cycle-responsibility], [data-flower-stage], [data-inventory-node-type], button');
+  const node=event.target.closest('[data-flower-domain], [data-flower-subdomain], [data-flower-competency], [data-cycle-responsibility], [data-flower-stage], [data-inventory-node-type], [data-review-jump], button');
   if(!node)return;
   const d=node.dataset;
   if(d.cycleDomain!==undefined){chooseCycleDomain(d.cycleDomain);return;}
+  if(d.reviewJump){
+    const target=document.getElementById(d.reviewJump);
+    target?.focus({preventScroll:true});
+    target?.scrollIntoView({block:'start'});
+    return;
+  }
   if(d.flowerDomain||d.wedgeToggle){toggleWedge(d.flowerDomain||d.wedgeToggle);return;}
   if(d.flowerCompetency||d.flowerFollow){pickRing(d.flowerCompetency||d.flowerFollow,Boolean(d.flowerFollow),node.tagName?.toLowerCase()!=='g');return;}
   if(d.flowerSubdomain){
@@ -283,8 +289,8 @@ document.addEventListener('click', async event=>{
   switch(node.id){
     case 'reset':case 'empty-reset':resetFilters();break;
     case 'grouped-open':state.groupedOpen=!state.groupedOpen;render();break;
-    case 'csv-matrix':file('competency-matrix.csv',coreCSV(filteredRows()),'text/csv;charset=utf-8');break;
-    case 'copy-matrix':{const tsv=coreTSV(filteredRows());try{await navigator.clipboard.writeText(tsv);node.textContent='Copied visible rows';status('Visible matrix rows copied.');}catch{file('competency-matrix.tsv',tsv,'text/tab-separated-values;charset=utf-8');status('Saved the visible rows as tab-separated text.');}break;}
+    case 'csv-matrix':file('competency-matrix.csv',coreCSV(filteredRows(),state.matrixDetail),'text/csv;charset=utf-8');break;
+    case 'copy-matrix':{const tsv=coreTSV(filteredRows(),state.matrixDetail);try{await navigator.clipboard.writeText(tsv);node.textContent='Copied visible rows';status('Visible matrix rows copied.');}catch{file('competency-matrix.tsv',tsv,'text/tab-separated-values;charset=utf-8');status('Saved the visible rows as tab-separated text.');}break;}
     case 'export-notes':exportNotes();break;
     case 'export-previous':file('previous-learning-engineering-browser-notes.json',JSON.stringify(getOldNotes(),null,2),'application/json');break;
     case 'flower-select-all':if(Object.keys(ring.wedges).length===data.domains.length)Object.assign(ring,{wedges:{},domain:'',subdomain:'',competency:'',trail:[]});else for(const domain of data.domains)ring.wedges[domain.id]=ring.level;if(!Object.keys(ring.wedges).length)ring.cycleScope=false;ringChange();break;

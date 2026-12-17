@@ -1,5 +1,6 @@
-import data from './data.js?v=92ec40bb59d7';
-export {relationLabel as relationshipLabel} from './model.js';
+import {domainColor} from './model.js?v=b959d65b8f32';
+import data from './data.js?v=b959d65b8f32';
+export {relationLabel as relationshipLabel} from './model.js?v=b959d65b8f32';
 
 const byCompetency = new Map(data.competencies.map(row => [row.id, row]));
 const byTask = new Map(data.onetTasks.map(task => [String(task.id), task]));
@@ -25,10 +26,10 @@ function atlasSource(row, escape) {
 }
 
 export function renderCatalogReferences(row, escape) {
-  const fields=[['J','Competency provenance',row.catalogProvenance],['K','Applications and papers',row.practiceExamples]];
-  return fields.filter(([, ,text])=>text).map(([column,label,text])=>{
+  const fields=[['Competency provenance',row.catalogProvenance],['Applications and papers',row.practiceExamples]];
+  return fields.filter(([,text])=>text).map(([label,text])=>{
     const lines=text.split('\n').map(line=>/^https?:\/\/[^\s]+$/.test(line)?`<a href="${escape(line)}">Open cited source</a>`:escape(line));
-    return `<details><summary>${label} · ${column}${row.sourceRow}</summary><p class="source-lines">${lines.join('<br>')}</p></details>`;
+    return `<details><summary>${label}</summary><p class="source-lines">${lines.join('<br>')}</p></details>`;
   }).join('');
 }
 
@@ -43,50 +44,66 @@ function historical(row, escape) {
 }
 
 function renderReviewTarget(row, escape) {
-  return `<section><h4>Team review target · F${row.sourceRow}</h4><p>${targetText(row, escape)}</p></section>`;
+  return `<section><h4>Earlier team target · F${row.sourceRow}</h4><p>${targetText(row, escape)}</p></section>`;
 }
 
 export function renderWorkbookNotes(row, escape, includeTarget = true) {
   const draft = row.draftCriterion ? `<section><h4>Draft performance criterion</h4><p>${escape(row.draftCriterion)}</p><small>Atlas criterion · H${row.sourceRow}</small></section>` : '';
   const role = row.draftRoleNote ? `<section><h4>Draft role note</h4><p>${escape(row.draftRoleNote)}</p></section>` : '';
-  return (includeTarget ? renderReviewTarget(row, escape) : '') + draft + role + atlasSource(row, escape) + renderCatalogReferences(row, escape) + historical(row, escape);
+  return (includeTarget ? renderReviewTarget(row, escape) : '') + draft + role + atlasSource(row, escape) + historical(row, escape);
+}
+
+export function roleBlocks(row, escape) {
+  const {member,engineer} = row.roleCriteria;
+  const block = (title, lines, part) => lines.length ?
+    `<div class="role-block ${part}"><strong>${title}</strong><ul>${lines.map(t=>`<li>${escape(t)}</li>`).join('')}</ul></div>` : '';
+  return `<div class="role-pair">${block('New team member',member,'member')}${block('Learning engineer',engineer,'engineer')}</div>`;
+}
+
+export function roleSources(row, escape) {
+  const {onet, catalog} = row.roleCriteria;
+  return `<details class="role-source"><summary>O*NET and sources · ${escape(onet.fit)} comparison</summary>
+    <p><a href="#onet/${onet.id}">O*NET task ${onet.id} · ${escape(onet.occupation)}</a></p>
+    <p>${escape(onet.basis)}</p>
+    <ul>${catalog.map(c=>`<li><a href="${escape(c.url)}">${escape(c.label)}</a></li>`).join('')}</ul>
+    ${renderCatalogReferences(row,escape)}</details>`;
 }
 
 export function renderPerformanceStatements(row, escape) {
-  const published = row.performanceStatements.map(item =>
+  const reference = row.performanceStatements.map(item =>
     `<section data-performance-id="${escape(item.id)}" class="performance-group"><h4>Performance statement</h4>${renderPerformanceContent(item, escape)}</section>`
   ).join('');
-  return `<div class="performance-statements">${renderReviewTarget(row, escape)}${published}${renderWorkbookNotes(row, escape, false)}</div>`;
+  return `<div class="performance-statements">${roleBlocks(row,escape)}${roleSources(row,escape)}
+    <details class="role-history"><summary>December 11 evidence and review history</summary>
+    ${reference}${renderWorkbookNotes(row,escape)}</details></div>`;
 }
 
 const reviewGroups = [
-  {id:'target', label:'Team targets · F', matches:()=>true},
-  {id:'discussed', label:'Recorded targets · F', matches:r=>Boolean(r.discussedCriterion)},
-  {id:'draft', label:'Draft Atlas criteria · H', matches:r=>Boolean(r.draftCriterion)},
-  {id:'mapped', label:'O*NET-mapped · H', matches:r=>r.performanceStatements.length>0},
-  {id:'roles', label:'Draft role notes · H', matches:r=>Boolean(r.draftRoleNote)},
-  {id:'suggestions', label:'Historical · G', matches:r=>r.workbookSuggestions?.length>0}
+  {id:'all', label:'All competencies', matches:()=>true},
+  {id:'member', label:'Shared onboarding', matches:r=>r.roleCriteria.member.length},
+  {id:'assigned',label:'Role-specific', matches:r=>!r.roleCriteria.member.length},
+  {id:'draft',label:'Proposed O*NET comparisons', matches:r=>r.roleCriteria.onet.fit==='Proposed'}
 ];
 
 export function renderPerformanceReview(filter, escape) {
   const active = reviewGroups.find(g=>g.id===filter) ?? reviewGroups[0];
   const rows = data.competencies.filter(active.matches);
-  const recorded = data.competencies.filter(r=>r.discussedCriterion).length;
   const nav = reviewGroups.map(g=>`<a href="#performance/${g.id}" ${active===g?'aria-current="page"':''}>${g.label} <b>${data.competencies.filter(g.matches).length}</b></a>`).join('');
-  return `<main class="review-criteria"><header class="section-intro"><h1>Performance criteria</h1>
-    <p>Record the team’s target in <strong>F</strong>. Compare the Atlas criterion in <strong>H</strong> with its source in <strong>I</strong>. Column G preserves historical suggestions.</p>
-    <p><b>${recorded} of ${data.competencies.length} targets recorded</b> · ${data.competencies.length-recorded} open for review. <a href="${escape(data.competencySource.download)}" download>Download the review workbook</a></p></header>
-    <nav class="review-filters" aria-label="Criterion status">${nav}</nav>
-    <h2>${escape(active.label)}</h2>
-    ${active.id==='suggestions'?'<p>These AI-generated suggestions are historical. Open a row to read the earlier wording.</p>':''}
-    <div class="review-records">${rows.map(r=>{
-      const criterion = r.draftCriterion ?? r.performanceStatements[0]?.criteria.join(' ') ?? '';
-      return `<article><header><small>${escape(r.id.toUpperCase())} · ${escape(r.domainLabel)} · Row ${r.sourceRow}</small><h3><a href="#explore/${r.id}">${escape(r.label)}</a></h3></header>
-        ${active.id==='suggestions'?historical(r,escape):`<section><strong>F${r.sourceRow} · Team review target</strong><p>${targetText(r,escape)}</p></section>
-        <section><strong>H${r.sourceRow} · ${r.draftCriterion?'Draft Atlas criterion':'Atlas criterion'}</strong><p>${escape(criterion)}</p>
-        ${r.draftRoleNote?`<p><b>Draft role note</b> · ${escape(r.draftRoleNote)}</p>`:''}${atlasSource(r,escape)}${renderCatalogReferences(r,escape)}</section>`}</article>`;
-    }).join('')}</div>
-    <p><a href="downloads/performance-review.csv" download>Download the column-by-column review (CSV)</a></p></main>`;
+  return `<main class="review-criteria"><header class="section-intro"><p class="eyebrow">Draft for review</p><h1>Performance criteria by role</h1>
+    <p>Start with the competency statement. What should a new team member understand and why? What does the learning engineer manage?</p>
+    <p>Every competency has learning engineer criteria. A new team member section appears only for shared onboarding expectations. Other responsibilities depend on the assignment.</p>
+    <div class="atlas-view-actions"><a href="${escape(data.roleReview.download)}" download>Review workbook · Excel</a><a href="downloads/performance-review.csv" download>Criteria and sources · CSV</a><a href="#onet">O*NET crosswalk</a></div></header>
+    <nav class="review-filters" aria-label="Filter performance criteria">${nav}</nav>
+    <nav class="review-domains" aria-label="Jump to domain">${data.domains.filter(d=>rows.some(r=>r.domain===d.id)).map(d=>`<button type="button" class="text-button" data-review-jump="role-${d.id}">${escape(d.label)}</button>`).join('')}</nav>
+    ${data.domains.map(d=>{
+      const group=rows.filter(r=>r.domain===d.id);
+      return group.length ? `<section class="role-domain" style="--accent:${domainColor[d.id]}"><h2 tabindex="-1" id="role-${d.id}">${escape(d.label)}</h2>
+        <div class="review-records">${group.map(r=>`<article>
+          <header><small>${r.id.toUpperCase()} · ${escape(r.subdomain)}</small><h3><a href="#explore/${r.id}">${escape(r.label)}</a></h3></header>
+          <p class="role-statement">${escape(r.statement)}</p>
+          ${roleBlocks(r,escape)}${roleSources(r,escape)}
+        </article>`).join('')}</div></section>` : '';
+    }).join('')}</main>`;
 }
 
 function prerequisitesFor(row) {
@@ -98,12 +115,10 @@ export const prerequisitesText = row => prerequisitesFor(row).map(edge =>
   `${edge.a.toUpperCase()} · ${byCompetency.get(edge.a).label}\n${edge.note}\n${edge.scopeNote}`
 ).join('\n\n');
 export const performanceText = row => [
-  `Team review target · ${row.discussedCriterion || 'Open for team review'}`,
-  ...row.performanceStatements.map(item => [item.statement, ...item.criteria, item.evidence].join('\n')),
-  row.draftCriterion && `Draft Atlas criterion · ${row.draftCriterion}`,
-  row.atlasSource, row.draftRoleNote && `Draft role note · ${row.draftRoleNote}`,
-  ...(row.workbookSuggestions ?? []).map(text=>`Historical suggestion · ${text}`)
-].filter(Boolean).join('\n\n');
+  ...row.roleCriteria.member.map(t=>'New team member · '+t),
+  ...row.roleCriteria.engineer.map(t=>'Learning engineer · '+t),
+  row.roleCriteria.sources
+].join('\n');
 
 export function renderKnowledge(row, escape) {
   return `<ul>${row.requiredKnowledge.map(item => `<li>${escape(item)}</li>`).join('')}</ul>`;

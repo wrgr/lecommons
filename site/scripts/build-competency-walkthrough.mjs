@@ -24,13 +24,14 @@ function writeSourceIndex() {
   const index = ['## Statement-by-statement sources', ''];
   for (const domain of domains) {
     index.push(`### ${domain.label}`, '',
-      '| Competency | Matrix wording | Original comparison references | O*NET task for the criterion |',
+      '| Competency | Matrix wording | Original comparison references | O*NET comparison and catalog sources |',
       '| --- | --- | --- | --- |');
     for (const row of prepared.competencies.filter(row => row.domain === domain.id)) {
-      const {matrix, comparisons, task, workbookRow} = row.sources;
+      const {matrix, comparisons} = row.sources;
+      const {onet: task, catalog, row: workbookRow} = row.roleCriteria;
       const links = comparisons.map(r => `[${r.title}](${r.url})${r.accessNote ? ' †' : ''}`);
-      const taskLink = task ? `[${task.id} · ${task.occupation}](${task.url})` : 'Draft Atlas criterion · no mapped task';
-      index.push(`| ${row.label} | [${row.id}](${matrix})${workbookRow ? `<br>${workbookRow}` : ''} | ${links.join(' · ') || 'None recorded'} | ${taskLink} |`);
+      const taskLink = [`[${task.id} · ${task.fit} · ${task.occupation}](${task.url})`, ...catalog.map(c => `[${c.label}](${c.url})`)].join('<br>');
+      index.push(`| ${row.label} | [${row.id}](${matrix})${workbookRow ? `<br>Criteria · row ${workbookRow}` : ''} | ${links.join(' · ') || 'None recorded'} | ${taskLink} |`);
     }
     index.push('');
   }

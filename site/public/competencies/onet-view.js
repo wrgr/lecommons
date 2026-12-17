@@ -1,16 +1,21 @@
-import data from './data.js?v=92ec40bb59d7';
-import {escape} from './model.js?v=92ec40bb59d7';
-import {option,linkToRow} from './matrix.js?v=92ec40bb59d7';
+import data from './data.js?v=b959d65b8f32';
+import {roleBlocks} from './performance-view.js?v=b959d65b8f32';
+import {escape} from './model.js?v=b959d65b8f32';
+import {option,linkToRow} from './matrix.js?v=b959d65b8f32';
 
 const tasks = new Map(data.onetTasks.map(task => [task.id,{...task,mappings:[]}]));
 for (const row of data.competencies) {
+  const proposal = row.roleCriteria.onet;
+  if (proposal.fit === 'Proposed') {
+    tasks.set(proposal.id, {...proposal, mappings:[{row,performance:null}]});
+  }
   for (const performance of row.performanceStatements) {
     tasks.get(String(performance.taskId))?.mappings.push({row,performance});
   }
 }
-const occupations = [...new Map(data.onetTasks.map(task => [task.code,task.occupation]))]
+const occupations = [...new Map([...tasks.values()].map(task => [task.code,task.occupation]))]
   .sort((a,b) => a[1].localeCompare(b[1]));
-const fits = ['Close','Adapted'];
+const fits = ['Close','Adapted','Proposed'];
 const filters = {query:'',occupation:'',domain:'',fit:''};
 
 export function onetMatches({query = '', occupation = '', domain = '', fit = ''} = {}) {
@@ -23,9 +28,9 @@ export function onetMatches({query = '', occupation = '', domain = '', fit = ''}
     if (occupation && task.code !== occupation) continue;
     const mappings = task.mappings.filter(({row,performance}) => {
       if (domain && row.domain !== domain) return false;
-      if (fit && performance.fit !== fit) return false;
+      if (fit && row.roleCriteria.onet.fit !== fit) return false;
       const searchable = [task.id,task.code,task.occupation,task.statement,row.id,row.reviewId,row.label,row.domainLabel,
-        performance.statement,performance.mappingBasis,performance.evidence,...performance.criteria].join(' ').toLowerCase();
+        row.roleCriteria.onet.basis,...row.roleCriteria.member,...row.roleCriteria.engineer,performance?.statement,performance?.mappingBasis,performance?.evidence,...(performance?.criteria||[])].join(' ').toLowerCase();
       return terms.every(term => searchable.includes(term));
     });
     if (mappings.length) results.push({...task,mappings});
@@ -39,14 +44,18 @@ function renderTask(task,expanded = false) {
       <p class="onet-occupation">${escape(task.occupation)} <span>${escape(task.code)}</span></p>
       <blockquote>${escape(task.statement)}</blockquote>
       <a class="onet-source" href="${escape(task.url)}">Occupation on O*NET OnLine</a></div>
-    <div class="onet-atlas">${task.mappings.map(({row,performance}) => `<section aria-labelledby="onet-map-${performance.id}">
-      <p class="onet-domain">${escape(row.domainLabel)} <span class="onet-fit">${escape(performance.fit)} mapping</span></p>
-      <h3 id="onet-map-${performance.id}">${linkToRow(row)}</h3>
-      <p>${escape(performance.mappingBasis)}</p>
-      <details${expanded ? ' open' : ''}><summary>Performance statement and evidence</summary>
+    <div class="onet-atlas">${task.mappings.map(({row,performance}) => `<section aria-labelledby="onet-map-${row.id}">
+      <p class="onet-domain">${escape(row.domainLabel)} <span class="onet-fit">${escape(row.roleCriteria.onet.fit)} comparison</span></p>
+      <h3 id="onet-map-${row.id}">${linkToRow(row)}</h3>
+      <p>${escape(row.roleCriteria.onet.basis)}</p>
+      <details${expanded ? ' open' : ''}><summary>Review role criteria</summary>
+        <p>${escape(row.statement)}</p>${roleBlocks(row,escape)}</details>
+      ${performance ? `<details><summary>December 11 performance statement and evidence</summary>
+        <p>${escape(performance.mappingBasis)}</p>
+
         <p>${escape(performance.statement)}</p>
         <dl><dt>Performance criterion</dt><dd>${performance.criteria.map(escape).join(' ')}</dd>
-          <dt>Example evidence</dt><dd>${escape(performance.evidence)}</dd></dl></details></section>`).join('')}</div>
+          <dt>Example evidence</dt><dd>${escape(performance.evidence)}</dd></dl></details>` : ''}</section>`).join('')}</div>
     </article>`;
 }
 function resultSummary(results) {
@@ -62,8 +71,8 @@ export function renderOnetView(taskId = '') {
   const task = tasks.get(taskId);
   const results = taskId ? [] : onetMatches(filters);
   return `<main class="onet-page">
-    <header class="section-intro"><h1>O*NET task crosswalk</h1><p>See how tasks from O*NET Database 30.1 informed the Atlas’s performance statements and criteria. The Atlas defines the competencies and explains how each task was applied.</p></header>
-    <div class="atlas-view-actions">${taskId ? '<a href="#onet">Browse all O*NET tasks</a>' : ''}<a href="downloads/onet-tasks.csv" download>Download O*NET tasks (CSV)</a><a href="downloads/performance-statements.csv" download>Download performance statements (CSV)</a></div>
+    <header class="section-intro"><h1>O*NET task crosswalk</h1><p>Compare work described in O*NET 30.1 with the roles defined by the working group. The 39 existing mappings and four proposed comparisons illustrate related work.</p></header>
+    <div class="atlas-view-actions">${taskId ? '<a href="#onet">Browse all O*NET tasks</a>' : ''}<a href="downloads/onet-comparisons.csv" download>Download all comparisons (CSV)</a><a href="downloads/performance-statements.csv" download>December 11 performance statements (CSV)</a></div>
     ${!taskId ? `<div id="onet-browser">
       <form id="onet-filters" aria-label="Filter O*NET tasks">
         <label>Search tasks and mappings<input type="search" name="query" value="${escape(filters.query)}" placeholder="Task ID, competency, or keyword"></label>
@@ -73,7 +82,8 @@ export function renderOnetView(taskId = '') {
         <button type="reset" class="text-button">Reset filters</button>
       </form>
       <p id="onet-count" role="status">${resultSummary(results)}</p>
-      <details class="onet-method"><summary>What do Close and Adapted mean?</summary><p>The Atlas assigns these labels to explain how closely each O*NET task matches the performance expected of a learning engineer.</p><dl>
+      <details class="onet-method"><summary>How to read the comparisons</summary><p>The Atlas assigns these labels to explain how closely each O*NET task matches the performance expected of a learning engineer.</p><dl>
+        <dt>Proposed</dt><dd>A candidate comparison for review, separate from the 39 mapped performance statements.</dd>
         <dt>Close</dt><dd>The O*NET task describes similar work. The Atlas specifies how to demonstrate it for a learning decision or outcome.</dd>
         <dt>Adapted</dt><dd>The O*NET task provides a related example. The mapping explains the learning engineering judgment or responsibility added by the Atlas.</dd>
       </dl></details>

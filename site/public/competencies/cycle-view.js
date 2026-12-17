@@ -1,5 +1,5 @@
-import data from './data.js?v=92ec40bb59d7';
-import {renderPerformanceContent, renderWorkbookNotes} from './performance-view.js?v=92ec40bb59d7';
+import data from './data.js?v=b959d65b8f32';
+import {roleBlocks, roleSources} from './performance-view.js?v=b959d65b8f32';
 
 const point = (radius, angle) => [radius * Math.cos(angle * Math.PI / 180), radius * Math.sin(angle * Math.PI / 180)];
 function sector(inner, outer, start, end) {
@@ -70,11 +70,10 @@ function renderApplication(row, step, responsibility, escape) {
   const kind = responsibility ? 'responsibility' : 'step';
   const id = responsibility?.id ?? step.id;
   const placement = cyclePlacement(row, kind, id);
-  const performance = row.performanceStatements.filter(item => responsibility ? item.responsibilities.includes(id) : item.cycleSteps.includes(id));
+
   return `<details class="cycle-work-item" data-preserve-open="cycle-${id}-${row.id}"><summary><span>${escape(row.label)}</span><small>${escape(placement.label)}</small></summary>
     <p>${escape(row.statement)}</p>${placement.note ? `<p><strong>Why it applies here</strong> · ${escape(placement.note)}</p>` : ''}
-    ${performance.map(item => `<section><h4>Performance statement</h4>${renderPerformanceContent(item, escape)}</section>`).join('')}
-    <details><summary>Workbook criteria and review notes for this competency</summary>${renderWorkbookNotes(row, escape) || '<p>No additional workbook notes.</p>'}</details>
+    ${roleBlocks(row,escape)}${roleSources(row,escape)}
     <button class="text-button" id="cycle-detail-${row.id}" data-select="${row.id}">Open competency details</button></details>`;
 }
 

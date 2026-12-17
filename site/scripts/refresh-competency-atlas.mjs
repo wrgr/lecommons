@@ -38,11 +38,18 @@ const browserModel = git('show', `${revision}:dist/data.js`).toString().match(/^
 assert.equal(framework.title, 'Learning Engineering Atlas');
 assert.ok(browserModel, 'Atlas browser model is missing.');
 assert.deepEqual(JSON.parse(browserModel[1]), framework, 'Rebuild the Atlas exports and browser model before publication.');
+const roleFile = framework.roleReview.download;
+const originalWorkbook = git('show', `${revision}:dist/${roleFile}`);
+const digest = contents => createHash('sha256').update(contents).digest('hex');
+assert.equal(digest(originalWorkbook), framework.roleReview.sha256);
+const workbook = execFileSync('python3', [fileURLToPath(new URL('./public-role-workbook.py', import.meta.url))],
+  {input: originalWorkbook});
+framework.roleReview.sha256 = digest(workbook);
 const [home, homeStyles, cycleExplorer, cycleStyles] = await Promise.all(
   ['home-view.js', 'home.css', 'cycle-explorer.js', 'cycle.css'].map(file => readFile(new URL(file, overlay), 'utf8')),
 );
 const assetVersion = createHash('sha256').update([revision, home, homeStyles, cycleExplorer, cycleStyles].join('\n')).digest('hex').slice(0, 12);
-const versionModules = content => content.replace(/(^import\s.+?\sfrom\s['"]\.\/[^'"]+\.js)(['"])/gm, `$1?v=${assetVersion}$2`);
+const versionModules = content => content.replace(/(^(?:import|export)\s.+?\sfrom\s['"]\.\/[^'"]+\.js)(['"])/gm, `$1?v=${assetVersion}$2`);
 
 function replaceRequired(content, original, replacement) {
   assert.ok(content.includes(original), `The Atlas public view could not find ${original}.`);
@@ -57,6 +64,9 @@ const walkthroughUrl = origin + walkthroughPath;
 const assets = new Map(files.map(file => {
   const name = file.slice('dist/'.length);
   let content = git('show', `${revision}:${file}`);
+  if (name === roleFile) content = workbook;
+  if (name === 'downloads/framework.json') content = JSON.stringify(framework, null, 2) + '\n';
+  if (name === 'data.js') content = content.toString().replace(/^(export default ).+;$/m, (_, prefix) => prefix + JSON.stringify(framework) + ';');
   if (name === 'index.html') {
     content = content.toString().replace(/(style\.css|app\.js)\?v=[^\"]+/g, `$1?v=${assetVersion}`)
       .replace('</head>', `<link rel="canonical" href="${atlasUrl}">\n<meta name="atlas-source-commit" content="${revision}">\n</head>`)
@@ -79,8 +89,8 @@ const assets = new Map(files.map(file => {
     node.setAttribute('aria-pressed',String((node.dataset.cycleResponsibility??node.dataset.flowerStage)===selection));
   }`,
       "  updatePublicCycleSelectors(app, selection, ring.cycleScope ? 'wedges' : ring.cycleDomain);");
-    content = replaceRequired(content, '  const d=node.dataset;\n  if(d.flowerDomain',
-      "  const d=node.dataset;\n  if(d.cycleDomain!==undefined){chooseCycleDomain(d.cycleDomain);return;}\n  if(d.flowerDomain");
+    content = replaceRequired(content, '  const d=node.dataset;',
+      "  const d=node.dataset;\n  if(d.cycleDomain!==undefined){chooseCycleDomain(d.cycleDomain);return;}");
   }
   if (name === 'ccc.html') {
     content = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Competency walkthrough</title><link rel="canonical" href="${walkthroughUrl}"><script>location.replace("${walkthroughPath}" + location.search + location.hash);</script><noscript><meta http-equiv="refresh" content="0;url=${walkthroughPath}"></noscript></head><body><a href="${walkthroughPath}">Open the guided competency walkthrough</a></body></html>\n`;

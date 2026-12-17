@@ -92,12 +92,13 @@ export function bootWalkthrough(doc, win, data) {
   }
   function statementSources(row) {
     if (!row.sources) return '';
-    const {comparisons, task, workbookRow} = row.sources;
+    const {comparisons, workbookRow} = row.sources;
+    const task = row.roleCriteria.onet;
     const comparisonLinks = comparisons.map(reference => `<li><a href="${escape(reference.url)}">${escape(reference.title)}</a>${reference.accessNote ? ` <small>${escape(reference.accessNote)}</small>` : ''}</li>`).join('');
     return `<details class="statement-sources"><summary aria-label="Sources for ${escape(row.label)}">Sources</summary>
       <dl><div><dt>Exact wording</dt><dd>${atlasLink('#explore/' + row.id, 'Reference matrix · ' + row.id.toUpperCase())}${workbookRow ? `<br>${escape(workbookRow)}` : ''}</dd></div>
       <div><dt>Comparison sources</dt><dd>${comparisonLinks ? `<ul>${comparisonLinks}</ul>` : 'None recorded for this competency.'}</dd></div>
-      <div><dt>Occupational source task</dt><dd>${task ? `<a href="${escape(task.url)}">O*NET task ${escape(task.id)} · ${escape(task.occupation)}</a>` : 'No O*NET task is mapped to this draft criterion.'}</dd></div></dl></details>`;
+      <div><dt>O*NET comparison · ${escape(task.fit)}</dt><dd>${task ? `<a href="${escape(task.url)}">O*NET task ${escape(task.id)} · ${escape(task.occupation)}</a>` : 'No O*NET task is mapped to this draft criterion.'}</dd></div></dl></details>`;
   }
   function supportingText(label, text) {
     if (!text) return '';
@@ -110,21 +111,17 @@ export function bootWalkthrough(doc, win, data) {
   }
   function performance(row) {
     if (!row.sources) return '';
-    const items = row.performance.map(item => `<h3>Atlas performance criterion · H</h3>
-      <ul>${item.criteria.map(text => `<li>${escape(text)}</li>`).join('')}</ul>`).join('');
-    const ai = row.workbookSuggestions;
-    const source = row.atlasSource || row.criterionSource;
-    return `<section class="review-evidence" aria-label="Evidence for ${escape(row.label)}">
-      <h3>Team target criterion · F${escape(row.sourceRow)}</h3>
-      <p>${row.discussedCriterion ? escape(row.discussedCriterion) : 'Open for team review.'}</p>
-      ${items}${row.draftCriterion ? `<h3>Draft Atlas criterion · H</h3><p>${escape(row.draftCriterion)}</p>` : ''}
-      ${row.draftRoleNote ? `<h3>Draft role note · H</h3><p>${escape(row.draftRoleNote)}</p>` : ''}
-      ${source ? `<details><summary>Criterion source · I${escape(row.sourceRow)}</summary><p class="source-provenance">${escape(source)}</p>
-      ${row.performance.map(item => `<a href="${escape(item.task.url)}">O*NET task ${escape(item.task.id)}</a>`).join(' · ')}</details>` : ''}
-      ${supportingText('Competency source · J' + row.sourceRow, row.catalogProvenance)}
-      ${supportingText('Example cases and papers · K' + row.sourceRow, row.practiceExamples)}
-      ${ai.length ? `<details><summary>Historical AI suggestions · G (${ai.length})</summary><ol>${ai.map(text => `<li>${escape(text)}</li>`).join('')}</ol></details>` : ''}
-      </section>`;
+    const {member, engineer, catalog, onet} = row.roleCriteria;
+    const block = (label, lines) => lines.length ? `<h3>${label}</h3><ul>${lines.map(t => `<li>${escape(t)}</li>`).join('')}</ul>` : '';
+    return `<section class="review-evidence" aria-label="Role criteria for ${escape(row.label)}">
+      ${block('New team member', member)}
+      ${block('Learning engineer', engineer)}
+      <details><summary>O*NET and sources · H${row.roleCriteria.row}</summary>
+        <p>${atlasLink('#onet/' + onet.id, 'O*NET ' + onet.id + ' · ' + onet.fit + ' · ' + onet.occupation)}</p>
+        <ul>${catalog.map(c => `<li><a href="${escape(c.url)}">${escape(c.label)}</a></li>`).join('')}</ul>
+        ${supportingText('Competency provenance', row.catalogProvenance)}
+        ${supportingText('Example cases and papers', row.practiceExamples)}
+      </details></section>`;
   }
   function linkedCompetency(id, label) {
     const row = data.competencies.find(item => item.id === id);
@@ -163,9 +160,8 @@ export function bootWalkthrough(doc, win, data) {
   function reviewIndex() {
     const r = data.review;
     return `<details class="review-index"><summary>Review the workbook columns</summary>
-      <p><strong>F · Team target.</strong> ${atlasLink('#performance/target', 'Review all ' + data.competencies.length + ' targets')}. ${data.competencies.length - r.discussed} remain open. ${atlasLink('#performance/discussed', 'See recorded targets (' + r.discussed + ')')}.</p>
-      <p><strong>H · Atlas reference.</strong> Consult ${atlasLink('#performance/mapped', r.mapped + ' criteria with O*NET mappings')}, ${atlasLink('#performance/draft', r.drafts + ' draft criteria')} and ${atlasLink('#performance/roles', r.roles + ' draft role notes')}. Column I identifies the source for each criterion. Open J for source provenance and K for example cases or papers.</p>
-      <p><strong>G · History.</strong> ${atlasLink('#performance/suggestions', r.suggestions + ' historical AI suggestions')} remain available for reference.</p>
+      <p>Start with the competency statement in E. Column F covers ${atlasLink('#performance/member', r.shared + ' shared expectations for new team members')}. A blank means the work depends on the assignment.</p>
+      <p>Column G describes what the learning engineer manages. Column H links to occupational examples and catalog sources. ${atlasLink('#performance', 'Compare both roles')}.</p>
       <p>${atlasLink(data.review.workbook, 'Download the source workbook (.xlsx)')}</p></details>`;
   }
   function scanRows(domain, rows) {
@@ -187,7 +183,7 @@ export function bootWalkthrough(doc, win, data) {
       const label = c.id ? c.id.toUpperCase() + ' · ' + c.label : c.label;
       return option(i, repeated ? `${label} · row ${c.sourceRow ?? i + 1}` : label, state.competency);
     }).join('');
-    return `${intro('The competencies', 'For each competency, compare the team’s target (column F) with the Atlas criterion (H) and its source (I). Record decisions in the workbook.')}
+    return `${intro('The competencies', 'Read the statement first. What should a new team member understand, and what does the learning engineer coordinate?')}
       <div class="table-status"><p class="source-line">${state.rows.length} ${state.rows.length === 1 ? 'competency' : 'competencies'} · ${state.pasted ? 'Pasted meeting table' : 'Reference matrix'}</p>
         <div class="view-options" aria-label="Competency view"><button id="show-statement" type="button" data-matrix-view="statement" aria-pressed="${!state.scan}">One statement</button><button id="show-domain" type="button" data-matrix-view="domain" aria-pressed="${state.scan}">Whole domain</button></div></div>
       <div class="matrix-controls">
