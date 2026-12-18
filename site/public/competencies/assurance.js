@@ -67,7 +67,7 @@ function show(){
  }).join('');
  const rows=[...new Set(ids)].map(id=>{
   const x=atlas.competencies.find(x=>x.id===id);
-  return '<li><a href="./#explore/'+id+'">'+id.toUpperCase()+' · '+x.label+'</a> · <a href="./#ontology/'+id+'/Competency">Ontology</a><br>'+x.performanceStatements.flatMap(p=>p.criteria).join(' ')+'</li>';
+  return '<li><a href="./#explore/'+id+'">'+id.toUpperCase()+' · '+x.label+'</a> · <a href="./#ontology/'+id+'/Competency">Ontology</a><br>'+(x.performanceStatements.flatMap(p=>p.criteria).join(' ') || 'Proposed learning engineer criteria · '+x.roleCriteria.engineer.join(' '))+'</li>';
  }).join('');
  el('case').innerHTML='<small>ILLUSTRATIVE CASE · '+(choice.selectedIndex+1)+' / '+claims.length+'</small><h2>'+headline+'</h2><p>'+observation+'</p><dl><dt>What the evidence supports</dt><dd class="note">'+limit+'</dd><dt>Who acts next?</dt><dd>'+next+'</dd></dl><h3>Follow the work</h3><p class="path">'+path+'</p><p>Open a number to inspect its handoffs. This is one possible route. The arrows describe proposed exchanges, not causal effects.</p><details><summary>What moves between these competencies?</summary><ul>'+links+'</ul></details><details><summary>Inspect performance criteria and ontology</summary><ul>'+rows+'</ul></details><div class="bar"><a href="./#cycle/0">Cycle wheel</a><a href="./#performance/all">Role criteria</a><a href="system-flow.html#graph">Full graph</a></div>';
 }
