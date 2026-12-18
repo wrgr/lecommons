@@ -1,7 +1,7 @@
 import data from './data.js?v=25072f208051';
 import bookmarkTargets from './bookmarks.js?v=25072f208051';
 import {inventory, byId, byReviewId, domainLabels, filterInventory, escape} from './model.js?v=25072f208051';
-import {renderHome} from './home-view.js?v=25072f208051';
+import {renderHome} from './home-view.js?v=assurance1';
 import {renderMatrix,renderInventory,renderInspector,linkToRow,coreCSV,coreTSV,option} from './matrix.js?v=25072f208051';
 import {renderPerformanceReview} from './performance-view.js?v=25072f208051';
 import {renderOntology} from './ontology-view.js?v=25072f208051';

@@ -4,6 +4,7 @@ export function renderHome(data, escape) {
     <section aria-labelledby="atlas-title" class="atlas-entry-intro">
       <h1 id="atlas-title">Learning Engineering Atlas</h1>
       <p>Explore what learning engineers do and how their work fits together.</p>
+      <a href="assurance.html" style="display:inline-block;margin-top:18px;color:#aeefdf;font-weight:650">What can we conclude? Explore claims and evidence →</a>
     </section>
     <nav class="atlas-entry-paths" aria-label="Start exploring the Atlas">
       <a href="#explore"><strong>Competency matrix</strong><span>Browse the competency statements by domain.</span></a>
