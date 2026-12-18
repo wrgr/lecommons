@@ -1,0 +1,3227 @@
+{
+  "statements": [
+    {
+      "Competency ID": "le-081",
+      "Matrix row": "R11",
+      "Competency title": "Judge what a system can do in context",
+      "Performance ID": "le-081-onet-p1",
+      "Performance statement": "Assess system capabilities in the intended learning setting.",
+      "Evidence criterion": "Use representative tasks or test evidence to identify what the system reliably does, which failures matter to learners, and where specialist judgment is needed.",
+      "Example evidence": "Capability assessment with representative evidence",
+      "O*NET Task ID": "3475",
+      "O*NET-SOC code": "15-1211.00",
+      "Occupation": "Computer Systems Analysts",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Application assessment in a user environment informs the review. Learning consequences and reliability limits come from the Atlas."
+    },
+    {
+      "Competency ID": "le-002",
+      "Matrix row": "R12",
+      "Competency title": "Allocate work and decision authority",
+      "Performance ID": "le-002-onet-p1",
+      "Performance statement": "Specify how people and machines share work and decision authority.",
+      "Evidence criterion": "Record who does each task, who can authorize a consequential action, and who takes responsibility when the system reaches its limits.",
+      "Example evidence": "Responsibility and decision-authority table",
+      "O*NET Task ID": "16167",
+      "O*NET-SOC code": "15-1299.09",
+      "Occupation": "Information Technology Project Managers",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task assigns authority to project personnel. The Atlas extends the allocation to machine agency and human accountability."
+    },
+    {
+      "Competency ID": "le-082",
+      "Matrix row": "R13",
+      "Competency title": "Design coordination",
+      "Performance ID": "le-082-onet-p1",
+      "Performance statement": "Demonstrate a handoff between a person and a machine.",
+      "Evidence criterion": "Walk through a normal handoff and an exception, showing that the recipient can act and that a person can review, correct, or take over.",
+      "Example evidence": "Handoff walkthrough and exception record",
+      "O*NET Task ID": "16386",
+      "O*NET-SOC code": "17-2112.01",
+      "Occupation": "Human Factors Engineers and Ergonomists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Human-machine operating requirements inform the design. Transfer of control, takeover, and review are Atlas-specific checks."
+    },
+    {
+      "Competency ID": "le-005",
+      "Matrix row": "R16",
+      "Competency title": "Monitor human–machine performance",
+      "Performance ID": "le-005-onet-p1",
+      "Performance statement": "Monitor how people and machines perform while the system is in use.",
+      "Evidence criterion": "Use an observation record or log to connect human actions, machine outputs, and conditions to what happened in the overall workflow.",
+      "Example evidence": "Annotated workflow observation or event log",
+      "O*NET Task ID": "14675",
+      "O*NET-SOC code": "15-1299.08",
+      "Occupation": "Computer Systems Engineers/Architects",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Operational monitoring transfers to a learning setting with the added requirement to observe human actions alongside machine outputs."
+    },
+    {
+      "Competency ID": "le-088",
+      "Matrix row": "R47",
+      "Competency title": "Assess risks and unexpected effects in human–machine teaming",
+      "Performance ID": "le-088-onet-p1",
+      "Performance statement": "Identify known and emerging risks from evidence of system performance.",
+      "Evidence criterion": "Compare observed outcomes with the risks already identified and flag an unexpected pattern or possible consequence for investigation.",
+      "Example evidence": "Risk review with linked observations",
+      "O*NET Task ID": "21142",
+      "O*NET-SOC code": "19-5011.00",
+      "Occupation": "Occupational Health and Safety Specialists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task identifies hazard trends from incidents. The Atlas applies the reasoning to known and emerging consequences of human-machine work."
+    },
+    {
+      "Competency ID": "le-089",
+      "Matrix row": "R48",
+      "Competency title": "Adapt human–machine roles and coordination",
+      "Performance ID": "le-089-onet-p1",
+      "Performance statement": "Recalibrate human-machine roles based on evidence from use.",
+      "Evidence criterion": "Explain a change to roles, authority, or handoffs and show how the team will check its effect in a representative workflow.",
+      "Example evidence": "Revised assignment and handoff with follow-up check",
+      "O*NET Task ID": "16391",
+      "O*NET-SOC code": "17-2112.01",
+      "Occupation": "Human Factors Engineers and Ergonomists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task evaluates changes to equipment, staffing, and procedures. The Atlas adds machine agency and responsibility for the revised workflow."
+    },
+    {
+      "Competency ID": "le-007",
+      "Matrix row": "R17",
+      "Competency title": "Identify data sources and plan instrumentation",
+      "Performance ID": "le-007-onet-p1",
+      "Performance statement": "Specify what data the team needs and where to collect it.",
+      "Evidence criterion": "Link the question and metric to required data elements, inventory existing sources, and specify what new events or records need to be captured.",
+      "Example evidence": "Measurement plan and instrumentation inventory",
+      "O*NET Task ID": "21830",
+      "O*NET-SOC code": "15-2051.00",
+      "Occupation": "Data Scientists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Survey and instrument design informs data capture. The Atlas also covers traces across learning environments and reuse of existing sources."
+    },
+    {
+      "Competency ID": "le-068",
+      "Matrix row": "R19",
+      "Competency title": "Explain data collection and preparation",
+      "Performance ID": "le-068-onet-p1",
+      "Performance statement": "Explain how learning data become a consistent dataset.",
+      "Evidence criterion": "Trace a sample record through collection, validation, cleaning, and integration, explaining how standards and decisions about identifiers affect the result.",
+      "Example evidence": "Annotated data lineage or sample-record walkthrough",
+      "O*NET Task ID": "21826",
+      "O*NET-SOC code": "15-2051.00",
+      "Occupation": "Data Scientists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task covers cleaning and manipulating raw records. The Atlas emphasizes explaining the pipeline and checking how standards support integration with specialists."
+    },
+    {
+      "Competency ID": "le-090",
+      "Matrix row": "R49",
+      "Competency title": "Explain the choice of analysis methods",
+      "Performance ID": "le-090-onet-p1",
+      "Performance statement": "Explain what different analysis approaches can support.",
+      "Evidence criterion": "For a learning question, explain in plain language what two suitable approaches can show, what they might miss, and how the results could inform action.",
+      "Example evidence": "Plain-language analysis comparison",
+      "O*NET Task ID": "21827",
+      "O*NET-SOC code": "15-2051.00",
+      "Occupation": "Data Scientists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Comparing models on appropriate measures illustrates methodological judgment. The Atlas requires a broader explanation for decision-makers, with technical analysis owned by specialists as needed."
+    },
+    {
+      "Competency ID": "le-069",
+      "Matrix row": "R20",
+      "Competency title": "Interpret data findings",
+      "Performance ID": "le-069-onet-p1",
+      "Performance statement": "Interpret learning-data findings for the next iteration.",
+      "Evidence criterion": "Use a visualization or other result to explain a pattern in context, identify a plausible alternative explanation, and specify a useful next test or refinement.",
+      "Example evidence": "Annotated visualization and interpretation note",
+      "O*NET Task ID": "21832",
+      "O*NET-SOC code": "15-2051.00",
+      "Occupation": "Data Scientists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task covers patterns and factors affecting results. The Atlas connects them to the learning context and the next design decision."
+    },
+    {
+      "Competency ID": "le-051",
+      "Matrix row": "R01",
+      "Competency title": "Analyze learner and context",
+      "Performance ID": "le-051-onet-p1",
+      "Performance statement": "Determine the learner and performance needs the design should address.",
+      "Evidence criterion": "Use evidence from learners, tasks, and delivery conditions to distinguish a learning need from barriers requiring another response.",
+      "Example evidence": "Needs, cause, and task analysis",
+      "O*NET Task ID": "22440",
+      "O*NET-SOC code": "25-9031.00",
+      "Occupation": "Instructional Coordinators",
+      "Mapping fit": "Close",
+      "Mapping basis": "The task directly covers needs assessment for instructional design. The Atlas calls out cause, learner, and performance-context analysis."
+    },
+    {
+      "Competency ID": "le-014",
+      "Matrix row": "R03",
+      "Competency title": "Design learning solution",
+      "Performance ID": "le-014-onet-p1",
+      "Performance statement": "Design a learning experience that develops and assesses the intended capability.",
+      "Evidence criterion": "Show how objectives, activities, tools, feedback, and assessment fit together, and justify the design using learning evidence, inclusive design, and human factors.",
+      "Example evidence": "Design specification with alignment and rationale",
+      "O*NET Task ID": "20474",
+      "O*NET-SOC code": "13-1151.00",
+      "Occupation": "Training and Development Specialists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task covers planning and designing instruction. The Atlas specifies alignment and evidence-based, inclusive, human-centered design."
+    },
+    {
+      "Competency ID": "le-076",
+      "Matrix row": "R04",
+      "Competency title": "Develop learning solution",
+      "Performance ID": "le-076-onet-p1",
+      "Performance statement": "Develop learning materials and content to the design specifications.",
+      "Evidence criterion": "Produce or direct a build and check the resulting materials against the design's multimedia, accessibility, and quality criteria.",
+      "Example evidence": "Developed materials and a quality review",
+      "O*NET Task ID": "22444",
+      "O*NET-SOC code": "25-9031.00",
+      "Occupation": "Instructional Coordinators",
+      "Mapping fit": "Close",
+      "Mapping basis": "Developing instructional materials is a direct task match. The Atlas adds checks for the specified quality, media, and accessibility principles."
+    },
+    {
+      "Competency ID": "le-077",
+      "Matrix row": "R05",
+      "Competency title": "Support learners during adoption",
+      "Performance ID": "le-077-onet-p1",
+      "Performance statement": "Support the delivery owners in putting the design into use.",
+      "Evidence criterion": "Confirm that delivery owners can use the materials and guidance, and record local changes that could affect learning.",
+      "Example evidence": "Facilitator briefing and delivery-support log",
+      "O*NET Task ID": "6865",
+      "O*NET-SOC code": "25-9031.00",
+      "Occupation": "Instructional Coordinators",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The advisory task parallels supporting implementation. The Atlas focuses on the approved design and the handoff to people who deliver it."
+    },
+    {
+      "Competency ID": "le-017",
+      "Matrix row": "R06",
+      "Competency title": "Evaluate and translate findings",
+      "Performance ID": "le-017-onet-p1",
+      "Performance statement": "Evaluate the design and recommend what to do with it.",
+      "Evidence criterion": "Use defined metrics and delivery and learner-performance evidence to justify retaining, revising, or discontinuing the design.",
+      "Example evidence": "Evaluation summary with a decision and rationale",
+      "O*NET Task ID": "22439",
+      "O*NET-SOC code": "25-9031.00",
+      "Occupation": "Instructional Coordinators",
+      "Mapping fit": "Close",
+      "Mapping basis": "The task directly assesses instructional effectiveness. The Atlas connects evaluation to a decision about the design's future."
+    },
+    {
+      "Competency ID": "le-092",
+      "Matrix row": "R51",
+      "Competency title": "Iterate & revise",
+      "Performance ID": "le-092-onet-p1",
+      "Performance statement": "Revise the design in response to evaluation findings.",
+      "Evidence criterion": "Tie each material revision to a finding, then compare the revised version with the prior version using an agreed measure.",
+      "Example evidence": "Revision record and follow-up results",
+      "O*NET Task ID": "102",
+      "O*NET-SOC code": "13-1151.00",
+      "Occupation": "Training and Development Specialists",
+      "Mapping fit": "Close",
+      "Mapping basis": "Developing an alternative when expected improvement is absent closely matches evidence-driven revision. The Atlas makes the follow-up check explicit."
+    },
+    {
+      "Competency ID": "le-018",
+      "Matrix row": "R21",
+      "Competency title": "Protect learner rights in data use",
+      "Performance ID": "le-018-onet-p1",
+      "Performance statement": "Document how learner data may be collected and reused.",
+      "Evidence criterion": "Confirm purposes, access, consent, and reuse limits with the people responsible for privacy and stewardship.",
+      "Example evidence": "Data-use and consent decision record",
+      "O*NET Task ID": "12954",
+      "O*NET-SOC code": "19-4061.00",
+      "Occupation": "Social Science Research Assistants",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Obtaining informed consent is an example of protecting participation. The Atlas covers additional decisions about learner data collection and reuse."
+    },
+    {
+      "Competency ID": "le-022",
+      "Matrix row": "R22",
+      "Competency title": "Address equity and representation in the learning solution",
+      "Performance ID": "le-022-onet-p1",
+      "Performance statement": "Use evidence of exclusion or disadvantage to recommend a change.",
+      "Evidence criterion": "Compare access or outcomes across relevant groups, identify limitations in the evidence, and justify a corrective change or further investigation.",
+      "Example evidence": "Group-impact review and recommendation",
+      "O*NET Task ID": "10870",
+      "O*NET-SOC code": "13-1041.03",
+      "Occupation": "Equal Opportunity Representatives and Officers",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task connects group statistics to corrective recommendations in employment. The Atlas applies that reasoning to learning and decision processes."
+    },
+    {
+      "Competency ID": "le-071",
+      "Matrix row": "R23",
+      "Competency title": "Justify consequential decisions on ethical grounds",
+      "Performance ID": "le-071-onet-p1",
+      "Performance statement": "Justify a consequential choice with evidence and affected people's perspectives.",
+      "Evidence criterion": "Record whose perspectives were considered, compare benefits, harms, and obligations, and explain the decision to the people it affects.",
+      "Example evidence": "Ethical decision record",
+      "O*NET Task ID": "16396",
+      "O*NET-SOC code": "17-2112.01",
+      "Occupation": "Human Factors Engineers and Ergonomists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Advocating for end users with other professionals supports the perspective-taking component. Weighing competing obligations is an Atlas judgment beyond the occupational task."
+    },
+    {
+      "Competency ID": "le-019",
+      "Matrix row": "R24",
+      "Competency title": "Safeguard confidential information",
+      "Performance ID": "le-019-onet-p1",
+      "Performance statement": "Confirm that safeguards address likely exposure or misuse of confidential information.",
+      "Evidence criterion": "Identify a plausible exposure pathway and confirm with the responsible specialist that the proposed safeguard addresses it.",
+      "Example evidence": "Safeguard review with responsible owner",
+      "O*NET Task ID": "5314",
+      "O*NET-SOC code": "15-1212.00",
+      "Occupation": "Information Security Analysts",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Safeguarding computer files supplies an example. The Atlas includes confidential information across media and emphasizes coordination with specialists."
+    },
+    {
+      "Competency ID": "le-006",
+      "Matrix row": "R25",
+      "Competency title": "Define conditions for responsible AI and other assistant use",
+      "Performance ID": "le-006-onet-p1",
+      "Performance statement": "Agree on conditions for responsible AI use with policy owners.",
+      "Evidence criterion": "Document permitted uses, restrictions, and what information may be shared, then check that practitioners can apply the policy to a representative case.",
+      "Example evidence": "AI-use guidance and policy walkthrough",
+      "O*NET Task ID": "21461",
+      "O*NET-SOC code": "13-1041.00",
+      "Occupation": "Compliance Officers",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task checks that policies are documented and implemented. The AI-use and information-sharing conditions are supplied by the Atlas."
+    },
+    {
+      "Competency ID": "le-084",
+      "Matrix row": "R26",
+      "Competency title": "Provide a method to challenge decisions",
+      "Performance ID": "le-084-onet-p1",
+      "Performance statement": "Establish a route for affected people to challenge consequential decisions.",
+      "Evidence criterion": "Walk through a case to check that an affected person can find the appeal channel, identify the reviewer, and receive a response or correction.",
+      "Example evidence": "Appeal procedure and walkthrough",
+      "O*NET Task ID": "10869",
+      "O*NET-SOC code": "13-1041.03",
+      "Occupation": "Equal Opportunity Representatives and Officers",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Complaint procedures provide an analogue for review. The Atlas addresses learning decisions and a route to correction with the responsible owner."
+    },
+    {
+      "Competency ID": "le-025",
+      "Matrix row": "R27",
+      "Competency title": "Communicate sources and evidence honestly",
+      "Performance ID": "le-025-onet-p1",
+      "Performance statement": "Make evidence behind consequential claims traceable and checkable.",
+      "Evidence criterion": "Trace claims to the original sources, state material limits and applicable attribution, and correct or escalate unsupported claims.",
+      "Example evidence": "Claim-to-source record with limitations",
+      "O*NET Task ID": "1780",
+      "O*NET-SOC code": "27-3041.00",
+      "Occupation": "Editors",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Checking facts against reference sources transfers to learning work. The Atlas also asks for transparent limitations and attribution."
+    },
+    {
+      "Competency ID": "le-078",
+      "Matrix row": "R07",
+      "Competency title": "Explain core concepts and theories of learning",
+      "Performance ID": "le-078-onet-p1",
+      "Performance statement": "Explain and compare theories of learning in accessible terms.",
+      "Evidence criterion": "Use two theories to explain the same learning observation, identifying their core concepts and where their accounts differ.",
+      "Example evidence": "Comparison of explanations for one learning case",
+      "O*NET Task ID": "5451",
+      "O*NET-SOC code": "19-3034.00",
+      "Occupation": "School Psychologists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Promoting understanding of development and learning supports explanation. The Atlas adds explicit comparison across theories and schools of thought."
+    },
+    {
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Competency title": "Explain learning processes in context",
+      "Performance ID": "le-079-onet-p1",
+      "Performance statement": "Explain how learning processes interact with conditions in a particular setting.",
+      "Evidence criterion": "Use an example to explain how learner processes and social, cultural, or environmental conditions could lead to different outcomes.",
+      "Example evidence": "Contextual explanation grounded in learning science",
+      "O*NET Task ID": "7567",
+      "O*NET-SOC code": "19-3032.00",
+      "Occupation": "Industrial-Organizational Psychologists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task applies learning principles and individual differences to training. The Atlas emphasizes explanation and the wider settings in which learning occurs."
+    },
+    {
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Competency title": "Adapt research to practice",
+      "Performance ID": "le-038-onet-p1",
+      "Performance statement": "Appraise and synthesize research for a design decision.",
+      "Evidence criterion": "Compare relevant sources, explain how quality, conflicting findings, and limits on transfer affect the conclusion, and identify an implication for design.",
+      "Example evidence": "Evidence synthesis with applicability judgment",
+      "O*NET Task ID": "20224",
+      "O*NET-SOC code": "19-3032.00",
+      "Occupation": "Industrial-Organizational Psychologists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Reviewing the literature supplies the research activity. Appraisal, synthesis, and translation to design are wider Atlas expectations."
+    },
+    {
+      "Competency ID": "le-030",
+      "Matrix row": "R28",
+      "Competency title": "Communicate across disciplines and audiences",
+      "Performance ID": "le-030-onet-p1",
+      "Performance statement": "Communicate technical ideas, findings, or decisions in a form the audience can use.",
+      "Evidence criterion": "Adapt language and format to a named audience and task, and check that recipients understand the decision or action the information supports.",
+      "Example evidence": "Audience-tailored briefing or written explanation",
+      "O*NET Task ID": "21829",
+      "O*NET-SOC code": "15-2051.00",
+      "Occupation": "Data Scientists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The task presents analytic results to end users. The Atlas includes ideas, findings, and decisions from across disciplines."
+    },
+    {
+      "Competency ID": "le-031",
+      "Matrix row": "R29",
+      "Competency title": "Coordinate and collaborate across disciplines",
+      "Performance ID": "le-031-onet-p1",
+      "Performance statement": "Coordinate collaborative work across specialist roles.",
+      "Evidence criterion": "Agree on contributions, handoffs, and a shared decision, then show how the team will revisit it if conditions change.",
+      "Example evidence": "Collaboration log and handoff agreement",
+      "O*NET Task ID": "21473",
+      "O*NET-SOC code": "13-1082.00",
+      "Occupation": "Project Management Specialists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Coordinating project activities maps to shared delivery. The Atlas also requires respect for specialist judgment and revisiting decisions together."
+    },
+    {
+      "Competency ID": "le-072",
+      "Matrix row": "R30",
+      "Competency title": "Apply critical thinking",
+      "Performance ID": "le-072-onet-p1",
+      "Performance statement": "Use evidence and shared judgment to solve the underlying problem.",
+      "Evidence criterion": "Describe the problem with colleagues, compare feasible responses and their evidence, and document what would prompt reconsideration.",
+      "Example evidence": "Problem statement and decision record",
+      "O*NET Task ID": "7277",
+      "O*NET-SOC code": "13-1111.00",
+      "Occupation": "Management Analysts",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Developing alternatives from evidence matches the reasoning. The Atlas adds collaborative problem definition and adaptive review."
+    },
+    {
+      "Competency ID": "le-034",
+      "Matrix row": "R32",
+      "Competency title": "Lead adoption of changes",
+      "Performance ID": "le-034-onet-p1",
+      "Performance statement": "Organize support for people adopting a change in practice.",
+      "Evidence criterion": "Identify adoption barriers with delivery owners, assign support responsibilities, and check whether the support helps people use the change.",
+      "Example evidence": "Adoption plan and follow-up check",
+      "O*NET Task ID": "7278",
+      "O*NET-SOC code": "13-1111.00",
+      "Occupation": "Management Analysts",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Consulting staff about whether a new procedure works is a useful comparison. The Atlas also calls for planning and sustaining adoption."
+    },
+    {
+      "Competency ID": "le-035",
+      "Matrix row": "R31",
+      "Competency title": "Align learning priorities with stakeholder goals",
+      "Performance ID": "le-035-onet-p1",
+      "Performance statement": "Explain how a proposed learning investment supports organizational priorities.",
+      "Evidence criterion": "Show stakeholders the connection between the learner outcome, organizational goal, and proposed investment, with relevant benefits and costs.",
+      "Example evidence": "Stakeholder briefing or business-case rationale",
+      "O*NET Task ID": "20476",
+      "O*NET-SOC code": "13-1151.00",
+      "Occupation": "Training and Development Specialists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Justifying training expenditure covers one element of the case. The Atlas adds learner outcomes and alignment with organizational priorities."
+    },
+    {
+      "Competency ID": "le-037",
+      "Matrix row": "R33",
+      "Competency title": "Keep professional practice current",
+      "Performance ID": "le-037-onet-p1",
+      "Performance statement": "Use changes in evidence or practice to improve the work and share lessons.",
+      "Evidence criterion": "Document an update prompted by evidence, tools, risk, or obligations and show how a lesson or resource was shared with peers.",
+      "Example evidence": "Practice-change note and shared resource",
+      "O*NET Task ID": "93",
+      "O*NET-SOC code": "13-1151.00",
+      "Occupation": "Training and Development Specialists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Reading current sources supports staying current. The Atlas also calls for changing practice and contributing knowledge or standards to the profession."
+    },
+    {
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
+      "Competency title": "Apply systems thinking",
+      "Performance ID": "le-093-onet-p1",
+      "Performance statement": "Use a systems representation to explain the likely effects of a proposed change.",
+      "Evidence criterion": "Show the system boundary, interactions, and likely effects of a change. When a model informs the decision, compare its predictions with new observations and document its assumptions, uncertainty, and limits.",
+      "Example evidence": "System map and evidence for a predicted effect",
+      "O*NET Task ID": "7385",
+      "O*NET-SOC code": "15-2031.00",
+      "Occupation": "Operations Research Analysts",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "The occupational task examines relationships among system components. The Atlas adds qualitative boundaries, people, and checks of modeled predictions when modeling adds value."
+    },
+    {
+      "Competency ID": "le-085",
+      "Matrix row": "R44",
+      "Competency title": "Define the target learner capability",
+      "Performance ID": "le-085-onet-p1",
+      "Performance statement": "Define a target learner capability as observable performance.",
+      "Evidence criterion": "Use a representative task to specify what learners must do, the conditions, and the standard for acceptable performance.",
+      "Example evidence": "Performance objective with conditions and standard",
+      "O*NET Task ID": "22441",
+      "O*NET-SOC code": "25-9031.00",
+      "Occupation": "Instructional Coordinators",
+      "Mapping fit": "Close",
+      "Mapping basis": "Defining instructional or performance objectives directly matches the capability. The Atlas specifies conditions and a performance standard."
+    },
+    {
+      "Competency ID": "le-043",
+      "Matrix row": "R37",
+      "Competency title": "Define and trace system requirements",
+      "Performance ID": "le-043-onet-p1",
+      "Performance statement": "Trace a system requirement from stakeholder need to acceptance evidence.",
+      "Evidence criterion": "Link a stakeholder need and learner capability to a testable requirement, a design decision, a verification method, and acceptance criteria.",
+      "Example evidence": "Requirements trace with acceptance criteria",
+      "O*NET Task ID": "21463",
+      "O*NET-SOC code": "13-1082.00",
+      "Occupation": "Project Management Specialists",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Determining stakeholder requirements supplies the starting point. Traceability through design and test is an additional Atlas requirement."
+    },
+    {
+      "Competency ID": "le-086",
+      "Matrix row": "R45",
+      "Competency title": "Coordinate system integration",
+      "Performance ID": "le-086-onet-p1",
+      "Performance statement": "Coordinate and test an information exchange across system components.",
+      "Evidence criterion": "Trace what crosses an interface, resolve a mismatch in timing, meaning, or ownership with component owners, and confirm the exchange works.",
+      "Example evidence": "Integration trace and retest evidence",
+      "O*NET Task ID": "3468",
+      "O*NET-SOC code": "15-1211.00",
+      "Occupation": "Computer Systems Analysts",
+      "Mapping fit": "Close",
+      "Mapping basis": "Linking systems to share information closely matches the integration task. The Atlas includes delivery and technical ownership and checks usability of the exchange."
+    },
+    {
+      "Competency ID": "le-047",
+      "Matrix row": "R40",
+      "Competency title": "Judge readiness for use",
+      "Performance ID": "le-047-onet-p1",
+      "Performance statement": "Make a readiness judgment from verification and validation evidence.",
+      "Evidence criterion": "Record two judgments. For verification, trace system and interface tests to acceptance criteria and document discrepancies or retests. For validation, show what learners and operators achieved in representative settings and what uncertainty remains.",
+      "Example evidence": "Verification trace and representative-use validation report",
+      "O*NET Task ID": "14660",
+      "O*NET-SOC code": "15-1253.00",
+      "Occupation": "Software Quality Assurance Analysts and Testers",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "User testing is an occupational analogue for gathering validation evidence. Requirement-linked verification and the combined readiness judgment are Atlas criteria."
+    },
+    {
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
+      "Performance ID": "le-087-onet-p1",
+      "Performance statement": "Coordinate implementation and later changes with delivery, technical, and operational owners.",
+      "Evidence criterion": "Record release and rollback authority, readiness and handover evidence, and who will operate and support the system. Document material changes to the configuration and their effects, with continuity and retirement arrangements agreed with operational owners. When evidence from use exposes a problem, record which requirement, design choice, or readiness check to revisit and why.",
+      "Example evidence": "Rollout and lifecycle transition record",
+      "O*NET Task ID": "5318",
+      "O*NET-SOC code": "15-1212.00",
+      "Occupation": "Information Security Analysts",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Coordinating implementation with staff and vendors informs rollout and handover. The Atlas adds release governance, configuration records, continuity, and retirement for learning systems. Tracing operational evidence back to an earlier decision is part of the Atlas lifecycle."
+    },
+    {
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Manage learning-system risks",
+      "Performance ID": "le-049-onet-p1",
+      "Performance statement": "Assign and track responses to material learning-system risks.",
+      "Evidence criterion": "Maintain a record of the risk, response, owner, acceptance authority, escalation trigger, and current status.",
+      "Example evidence": "Owned risk register with tracked responses",
+      "O*NET Task ID": "16151",
+      "O*NET-SOC code": "15-1299.09",
+      "Occupation": "Information Technology Project Managers",
+      "Mapping fit": "Adapted",
+      "Mapping basis": "Risk assessments and response strategies match part of the task. The Atlas adds explicit ownership and learner, accessibility, privacy, and integration risks."
+    }
+  ],
+  "workbookReviewNotes": [
+    {
+      "Competency ID": "le-088",
+      "Title": "Assess risks and unexpected effects in human–machine teaming",
+      "Status": "Draft role note",
+      "Text": "The learning engineer investigates teaming risks and unexpected effects with operators. The named risk owner accepts residual risk and acts on escalations.",
+      "Source": "December 11 workbook"
+    },
+    {
+      "Competency ID": "le-089",
+      "Title": "Adapt human–machine roles and coordination",
+      "Status": "Draft role note",
+      "Text": "The learning engineer tests changes within delegated authority. The designated decision owner authorizes material changes to who may act or decide.",
+      "Source": "December 11 workbook"
+    },
+    {
+      "Competency ID": "le-097",
+      "Title": "Define success criteria and an assessment approach",
+      "Status": "Draft performance criterion",
+      "Text": "Link a representative learner task and a system requirement to a measure and a collection method. Explain why each measure can support the intended judgment.",
+      "Source": "11:30 team review, Performance evidence and roles."
+    },
+    {
+      "Competency ID": "le-090",
+      "Title": "Explain the choice of analysis methods",
+      "Status": "Draft role note",
+      "Text": "The learning engineer judges the fit and limits of an analysis with the analyst. The designated analyst carries out and checks the technical analysis.",
+      "Source": "December 11 workbook"
+    },
+    {
+      "Competency ID": "le-098",
+      "Title": "Scope the problem",
+      "Status": "Draft performance criterion",
+      "Text": "State the learning challenge, intended learners, scope boundary and constraint. Identify a barrier that requires another response or explain why the proposed scope is warranted.",
+      "Source": "11:30 team review, Performance evidence and roles."
+    },
+    {
+      "Competency ID": "le-014",
+      "Title": "Design learning solution",
+      "Status": "Team-discussed criterion",
+      "Text": "Compare a feasible alternative against the learner capability, requirements and delivery constraints, and explain the choice of design.",
+      "Source": "December 11 workbook"
+    },
+    {
+      "Competency ID": "le-092",
+      "Title": "Iterate & revise",
+      "Status": "Draft role note",
+      "Text": "The learning engineer coordinates the design revision and comparison with the prior version. Operating and release owners authorize deployment changes.",
+      "Source": "December 11 workbook"
+    },
+    {
+      "Competency ID": "le-100",
+      "Title": "Manage delivery of learning engineering work",
+      "Status": "Draft performance criterion",
+      "Text": "Show the agreed deliverables, owners, milestones and available capacity. Use actual progress to identify a threatened commitment. Explain the trade-off, make or escalate the decision within delegated authority, and update the plan with those affected.",
+      "Source": "11:30 team review, Management in Professional Skills."
+    },
+    {
+      "Competency ID": "le-099",
+      "Title": "Coordinate system development",
+      "Status": "Draft performance criterion",
+      "Text": "Trace an interface to a requirement, identify the responsible component owners and show how the integration team can test the exchange.",
+      "Source": "11:30 team review, Performance evidence and roles."
+    },
+    {
+      "Competency ID": "le-081",
+      "Title": "Judge what a system can do in context",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Test the system on representative tasks and learners, documenting where it fails",
+      "Source": "December 11 workbook · G5"
+    },
+    {
+      "Competency ID": "le-081",
+      "Title": "Judge what a system can do in context",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Explain in plain language how the system produces outputs and how far they can be trusted",
+      "Source": "December 11 workbook · G5"
+    },
+    {
+      "Competency ID": "le-081",
+      "Title": "Judge what a system can do in context",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Recommend whether and how much to use the system, based on purpose, stakes, context and likely impact on learners",
+      "Source": "December 11 workbook · G5"
+    },
+    {
+      "Competency ID": "le-002",
+      "Title": "Allocate work and decision authority",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Identify the human capabilities the work depends on, keeping those tasks with people",
+      "Source": "December 11 workbook · G6"
+    },
+    {
+      "Competency ID": "le-002",
+      "Title": "Allocate work and decision authority",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Specify which tasks and decisions the system handles and where a person is in the loop",
+      "Source": "December 11 workbook · G6"
+    },
+    {
+      "Competency ID": "le-002",
+      "Title": "Allocate work and decision authority",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Name who is accountable for each hand-off and decision, including how errors are caught and corrected",
+      "Source": "December 11 workbook · G6"
+    },
+    {
+      "Competency ID": "le-082",
+      "Title": "Design coordination",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Specify the shared information: purpose, context, constraints, success criteria and current conditions",
+      "Source": "December 11 workbook · G7"
+    },
+    {
+      "Competency ID": "le-082",
+      "Title": "Design coordination",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Design how system confidence, reasoning and sources are presented so users can check them",
+      "Source": "December 11 workbook · G7"
+    },
+    {
+      "Competency ID": "le-082",
+      "Title": "Design coordination",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Build override and escalation routes, rehearsing them with the team",
+      "Source": "December 11 workbook · G7"
+    },
+    {
+      "Competency ID": "le-005",
+      "Title": "Monitor human–machine performance",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Set monitoring measures that show whether trust in the system is still warranted",
+      "Source": "December 11 workbook · G8"
+    },
+    {
+      "Competency ID": "le-005",
+      "Title": "Monitor human–machine performance",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Check machine outputs for accuracy and quality against trusted references before they are used",
+      "Source": "December 11 workbook · G8"
+    },
+    {
+      "Competency ID": "le-005",
+      "Title": "Monitor human–machine performance",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Record errors, overrides and mismatches between expected and actual performance",
+      "Source": "December 11 workbook · G8"
+    },
+    {
+      "Competency ID": "le-088",
+      "Title": "Assess risks and unexpected effects in human–machine teaming",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Identify where risk enters across the system life cycle, including high-stakes and out-of-scope situations",
+      "Source": "December 11 workbook · G9"
+    },
+    {
+      "Competency ID": "le-088",
+      "Title": "Assess risks and unexpected effects in human–machine teaming",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Plan monitoring, drift checks, incident response and a fallback for failure or attack",
+      "Source": "December 11 workbook · G9"
+    },
+    {
+      "Competency ID": "le-088",
+      "Title": "Assess risks and unexpected effects in human–machine teaming",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Address generative AI risks such as inaccurate output, data leakage and academic integrity in design and guidance",
+      "Source": "December 11 workbook · G9"
+    },
+    {
+      "Competency ID": "le-089",
+      "Title": "Adapt human–machine roles and coordination",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Review the division of work as performance evidence accumulates",
+      "Source": "December 11 workbook · G10"
+    },
+    {
+      "Competency ID": "le-089",
+      "Title": "Adapt human–machine roles and coordination",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Revise roles, design decisions and guidance when a change alters what is safe or effective",
+      "Source": "December 11 workbook · G10"
+    },
+    {
+      "Competency ID": "le-097",
+      "Title": "Define success criteria and an assessment approach",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Define the problem, guiding questions and how success will be recognized, with stakeholders",
+      "Source": "December 11 workbook · G11"
+    },
+    {
+      "Competency ID": "le-097",
+      "Title": "Define success criteria and an assessment approach",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Determine what must be measured and which metrics fit, recording why each was chosen",
+      "Source": "December 11 workbook · G11"
+    },
+    {
+      "Competency ID": "le-097",
+      "Title": "Define success criteria and an assessment approach",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Confirm the documented success indicators with stakeholders and data scientists before data work begins",
+      "Source": "December 11 workbook · G11"
+    },
+    {
+      "Competency ID": "le-007",
+      "Title": "Identify data sources and plan instrumentation",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Identify available data sources across digital and non-digital learning environments",
+      "Source": "December 11 workbook · G12"
+    },
+    {
+      "Competency ID": "le-007",
+      "Title": "Identify data sources and plan instrumentation",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Specify new instrumentation, including level of detail, identifiers and timing",
+      "Source": "December 11 workbook · G12"
+    },
+    {
+      "Competency ID": "le-068",
+      "Title": "Explain data collection and preparation",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Specify the standards and how data from different platforms will be combined and stored",
+      "Source": "December 11 workbook · G13"
+    },
+    {
+      "Competency ID": "le-068",
+      "Title": "Explain data collection and preparation",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Monitor collection against the instrumentation plan, resolving quality problems with data scientists",
+      "Source": "December 11 workbook · G13"
+    },
+    {
+      "Competency ID": "le-068",
+      "Title": "Explain data collection and preparation",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Review validation findings and error sources, agreeing with data scientists how to handle them",
+      "Source": "December 11 workbook · G13"
+    },
+    {
+      "Competency ID": "le-090",
+      "Title": "Explain the choice of analysis methods",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Match each guiding question to an appropriate analysis approach with data scientists",
+      "Source": "December 11 workbook · G14"
+    },
+    {
+      "Competency ID": "le-090",
+      "Title": "Explain the choice of analysis methods",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Explain the data, assumptions and method behind each result",
+      "Source": "December 11 workbook · G14"
+    },
+    {
+      "Competency ID": "le-069",
+      "Title": "Interpret data findings",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Check the validity, representativeness and completeness of the data before using the findings",
+      "Source": "December 11 workbook · G15"
+    },
+    {
+      "Competency ID": "le-069",
+      "Title": "Interpret data findings",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Read visualizations accurately, identifying any that mislead",
+      "Source": "December 11 workbook · G15"
+    },
+    {
+      "Competency ID": "le-069",
+      "Title": "Interpret data findings",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Interpret findings against the questions and learning context, stating uncertainty",
+      "Source": "December 11 workbook · G15"
+    },
+    {
+      "Competency ID": "le-069",
+      "Title": "Interpret data findings",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Translate findings into actionable information for decision-makers",
+      "Source": "December 11 workbook · G15"
+    },
+    {
+      "Competency ID": "le-051",
+      "Title": "Analyze learner and context",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Define the performance or learning problem with stakeholders using needs, cause and task analysis",
+      "Source": "December 11 workbook · G16"
+    },
+    {
+      "Competency ID": "le-051",
+      "Title": "Analyze learner and context",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Analyze learners, context, constraints and barriers through observation, interviews or persona mapping",
+      "Source": "December 11 workbook · G16"
+    },
+    {
+      "Competency ID": "le-051",
+      "Title": "Analyze learner and context",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Document the findings and evidence, showing how they shape the design",
+      "Source": "December 11 workbook · G16"
+    },
+    {
+      "Competency ID": "le-098",
+      "Title": "Scope the problem",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Confirm the real problem and its framing with the people affected",
+      "Source": "December 11 workbook · G17"
+    },
+    {
+      "Competency ID": "le-098",
+      "Title": "Scope the problem",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Compare solution options on learning benefit, usability, cost, risk and life-cycle constraints",
+      "Source": "December 11 workbook · G17"
+    },
+    {
+      "Competency ID": "le-098",
+      "Title": "Scope the problem",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Recommend an intervention, explaining how it delivers the required capability",
+      "Source": "December 11 workbook · G17"
+    },
+    {
+      "Competency ID": "le-014",
+      "Title": "Design learning solution",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Select a design process grounded in how people learn, justifying the choice",
+      "Source": "December 11 workbook · G18"
+    },
+    {
+      "Competency ID": "le-014",
+      "Title": "Design learning solution",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Write measurable objectives with aligned assessments and activities",
+      "Source": "December 11 workbook · G18"
+    },
+    {
+      "Competency ID": "le-014",
+      "Title": "Design learning solution",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Prototype and test the design with learners, recording what changed",
+      "Source": "December 11 workbook · G18"
+    },
+    {
+      "Competency ID": "le-014",
+      "Title": "Design learning solution",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Balance usability, accessibility, scalability, sustainability and cost, recording the trade-offs",
+      "Source": "December 11 workbook · G18"
+    },
+    {
+      "Competency ID": "le-076",
+      "Title": "Develop learning solution",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Select the modality that fits the learning need, justifying the choice",
+      "Source": "December 11 workbook · G19"
+    },
+    {
+      "Competency ID": "le-076",
+      "Title": "Develop learning solution",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Develop, or direct development of, materials across media",
+      "Source": "December 11 workbook · G19"
+    },
+    {
+      "Competency ID": "le-076",
+      "Title": "Develop learning solution",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Check materials against quality and accessibility criteria before release",
+      "Source": "December 11 workbook · G19"
+    },
+    {
+      "Competency ID": "le-077",
+      "Title": "Support learners during adoption",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Plan the support learners and facilitators need, with the people who will deliver and adopt the solution",
+      "Source": "December 11 workbook · G20"
+    },
+    {
+      "Competency ID": "le-077",
+      "Title": "Support learners during adoption",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Provide feedback routes for learners and the community during deployment",
+      "Source": "December 11 workbook · G20"
+    },
+    {
+      "Competency ID": "le-017",
+      "Title": "Evaluate and translate findings",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Select measures of learning and of performance or business impact, linked to the original goals",
+      "Source": "December 11 workbook · G21"
+    },
+    {
+      "Competency ID": "le-017",
+      "Title": "Evaluate and translate findings",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Measure results over time, including performance on the job where possible",
+      "Source": "December 11 workbook · G21"
+    },
+    {
+      "Competency ID": "le-017",
+      "Title": "Evaluate and translate findings",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Present the impact and its limits to stakeholders in terms they care about",
+      "Source": "December 11 workbook · G21"
+    },
+    {
+      "Competency ID": "le-092",
+      "Title": "Iterate & revise",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Prioritize changes by expected effect on learning and feasibility, agreeing them with the team",
+      "Source": "December 11 workbook · G22"
+    },
+    {
+      "Competency ID": "le-092",
+      "Title": "Iterate & revise",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Revise the design, objectives and assessments, recording the evidence for each change",
+      "Source": "December 11 workbook · G22"
+    },
+    {
+      "Competency ID": "le-092",
+      "Title": "Iterate & revise",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Check that each revision produced the intended improvement",
+      "Source": "December 11 workbook · G22"
+    },
+    {
+      "Competency ID": "le-018",
+      "Title": "Protect learner rights in data use",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Tie each data collection to a stated educational purpose, collecting only what is necessary",
+      "Source": "December 11 workbook · G23"
+    },
+    {
+      "Competency ID": "le-018",
+      "Title": "Protect learner rights in data use",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Design notice and consent processes, including guardian consent and learner assent for minors",
+      "Source": "December 11 workbook · G23"
+    },
+    {
+      "Competency ID": "le-018",
+      "Title": "Protect learner rights in data use",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Apply the laws and policies governing access, sharing and re-use of learner data",
+      "Source": "December 11 workbook · G23"
+    },
+    {
+      "Competency ID": "le-018",
+      "Title": "Protect learner rights in data use",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Support learners' and families' rights to access, correct and add context to their data",
+      "Source": "December 11 workbook · G23"
+    },
+    {
+      "Competency ID": "le-022",
+      "Title": "Address equity and representation in the learning solution",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Apply Universal Design for Learning and accessibility standards from the start of design",
+      "Source": "December 11 workbook · G24"
+    },
+    {
+      "Competency ID": "le-022",
+      "Title": "Address equity and representation in the learning solution",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Examine data, measures, designs and AI outputs for bias and cultural validity across groups",
+      "Source": "December 11 workbook · G24"
+    },
+    {
+      "Competency ID": "le-022",
+      "Title": "Address equity and representation in the learning solution",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Recommend mitigations with affected groups, checking that they worked",
+      "Source": "December 11 workbook · G24"
+    },
+    {
+      "Competency ID": "le-071",
+      "Title": "Justify consequential decisions on ethical grounds",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Identify the ethics frameworks, codes and policies that apply",
+      "Source": "December 11 workbook · G25"
+    },
+    {
+      "Competency ID": "le-071",
+      "Title": "Justify consequential decisions on ethical grounds",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Weigh benefit against harm and competing values, including who bears the burden",
+      "Source": "December 11 workbook · G25"
+    },
+    {
+      "Competency ID": "le-071",
+      "Title": "Justify consequential decisions on ethical grounds",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Raise ethical concerns early through the proper channel",
+      "Source": "December 11 workbook · G25"
+    },
+    {
+      "Competency ID": "le-019",
+      "Title": "Safeguard confidential information",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Identify personal, learner, research and confidential information before it is used in any tool",
+      "Source": "December 11 workbook · G26"
+    },
+    {
+      "Competency ID": "le-019",
+      "Title": "Safeguard confidential information",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Apply approved tools, access controls and de-identification suited to the use",
+      "Source": "December 11 workbook · G26"
+    },
+    {
+      "Competency ID": "le-019",
+      "Title": "Safeguard confidential information",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Report suspected exposures promptly, helping correct the process that allowed them",
+      "Source": "December 11 workbook · G26"
+    },
+    {
+      "Competency ID": "le-006",
+      "Title": "Define conditions for responsible AI and other assistant use",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Check planned AI uses against policy and law, consulting legal, privacy or compliance specialists",
+      "Source": "December 11 workbook · G27"
+    },
+    {
+      "Competency ID": "le-006",
+      "Title": "Define conditions for responsible AI and other assistant use",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Set team conventions for when and how AI is used, including approved tools for sensitive data",
+      "Source": "December 11 workbook · G27"
+    },
+    {
+      "Competency ID": "le-084",
+      "Title": "Provide a method to challenge decisions",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Provide accessible routes for learners and educators to question a decision",
+      "Source": "December 11 workbook · G28"
+    },
+    {
+      "Competency ID": "le-084",
+      "Title": "Provide a method to challenge decisions",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Specify who is accountable and how decisions are audited, appealed and corrected",
+      "Source": "December 11 workbook · G28"
+    },
+    {
+      "Competency ID": "le-025",
+      "Title": "Communicate sources and evidence honestly",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Verify claims, citations and provenance before using them",
+      "Source": "December 11 workbook · G29"
+    },
+    {
+      "Competency ID": "le-025",
+      "Title": "Communicate sources and evidence honestly",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Attribute sources, data and authorship accurately",
+      "Source": "December 11 workbook · G29"
+    },
+    {
+      "Competency ID": "le-025",
+      "Title": "Communicate sources and evidence honestly",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Disclose AI contributions and conflicts of interest",
+      "Source": "December 11 workbook · G29"
+    },
+    {
+      "Competency ID": "le-025",
+      "Title": "Communicate sources and evidence honestly",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Report limitations and unfavorable results, correcting errors when found",
+      "Source": "December 11 workbook · G29"
+    },
+    {
+      "Competency ID": "le-078",
+      "Title": "Explain core concepts and theories of learning",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Explain core concepts and theories accurately in plain language",
+      "Source": "December 11 workbook · G30"
+    },
+    {
+      "Competency ID": "le-078",
+      "Title": "Explain core concepts and theories of learning",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Compare disciplinary perspectives, stating where theory is contested",
+      "Source": "December 11 workbook · G30"
+    },
+    {
+      "Competency ID": "le-079",
+      "Title": "Explain learning processes in context",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Explain how cognitive, motivational and developmental processes interact for the learners",
+      "Source": "December 11 workbook · G31"
+    },
+    {
+      "Competency ID": "le-079",
+      "Title": "Explain learning processes in context",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Explain how social interaction, culture and setting shape learning in the context",
+      "Source": "December 11 workbook · G31"
+    },
+    {
+      "Competency ID": "le-038",
+      "Title": "Adapt research to practice",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Judge the methodology, strength and relevance of studies",
+      "Source": "December 11 workbook · G32"
+    },
+    {
+      "Competency ID": "le-038",
+      "Title": "Adapt research to practice",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Synthesize findings across sources, stating the confidence they support",
+      "Source": "December 11 workbook · G32"
+    },
+    {
+      "Competency ID": "le-038",
+      "Title": "Adapt research to practice",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Recommend applications adapted to the learners and context",
+      "Source": "December 11 workbook · G32"
+    },
+    {
+      "Competency ID": "le-038",
+      "Title": "Adapt research to practice",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Check that the recommendation worked, updating it from results",
+      "Source": "December 11 workbook · G32"
+    },
+    {
+      "Competency ID": "le-030",
+      "Title": "Communicate across disciplines and audiences",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Tailor message, medium and tone to each audience's goals and needs",
+      "Source": "December 11 workbook · G33"
+    },
+    {
+      "Competency ID": "le-030",
+      "Title": "Communicate across disciplines and audiences",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Translate technical concepts and decision rationale across disciplines",
+      "Source": "December 11 workbook · G33"
+    },
+    {
+      "Competency ID": "le-030",
+      "Title": "Communicate across disciplines and audiences",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Confirm the message was understood, adjusting as needed",
+      "Source": "December 11 workbook · G33"
+    },
+    {
+      "Competency ID": "le-031",
+      "Title": "Coordinate and collaborate across disciplines",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Build trust across disciplines by respecting others' expertise",
+      "Source": "December 11 workbook · G34"
+    },
+    {
+      "Competency ID": "le-031",
+      "Title": "Coordinate and collaborate across disciplines",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Share information openly, coordinating hand-offs with the team",
+      "Source": "December 11 workbook · G34"
+    },
+    {
+      "Competency ID": "le-031",
+      "Title": "Coordinate and collaborate across disciplines",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Resolve tensions and competing priorities, focusing on the problem and evidence",
+      "Source": "December 11 workbook · G34"
+    },
+    {
+      "Competency ID": "le-072",
+      "Title": "Apply critical thinking",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Analyze the problem by breaking it into parts to find root causes",
+      "Source": "December 11 workbook · G35"
+    },
+    {
+      "Competency ID": "le-072",
+      "Title": "Apply critical thinking",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Decide using stated criteria, evidence and stakeholder views, stating what is assumed",
+      "Source": "December 11 workbook · G35"
+    },
+    {
+      "Competency ID": "le-072",
+      "Title": "Apply critical thinking",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Record the rationale, revisiting the decision when new evidence arrives",
+      "Source": "December 11 workbook · G35"
+    },
+    {
+      "Competency ID": "le-034",
+      "Title": "Lead adoption of changes",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Assess readiness, planning how the new practice will be introduced and sustained",
+      "Source": "December 11 workbook · G36"
+    },
+    {
+      "Competency ID": "le-034",
+      "Title": "Lead adoption of changes",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Build a coalition of sponsors, champions and affected groups",
+      "Source": "December 11 workbook · G36"
+    },
+    {
+      "Competency ID": "le-034",
+      "Title": "Lead adoption of changes",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Develop people's capability through coaching, training and examples",
+      "Source": "December 11 workbook · G36"
+    },
+    {
+      "Competency ID": "le-034",
+      "Title": "Lead adoption of changes",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Track adoption, adjusting support to address resistance",
+      "Source": "December 11 workbook · G36"
+    },
+    {
+      "Competency ID": "le-035",
+      "Title": "Align learning priorities with stakeholder goals",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Identify stakeholders, agreeing expectations and how they will be involved",
+      "Source": "December 11 workbook · G38"
+    },
+    {
+      "Competency ID": "le-035",
+      "Title": "Align learning priorities with stakeholder goals",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Present the case linking the solution to business or mission outcomes, cost, productivity and risk",
+      "Source": "December 11 workbook · G38"
+    },
+    {
+      "Competency ID": "le-037",
+      "Title": "Keep professional practice current",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Update knowledge and practice as tools, evidence and regulations change",
+      "Source": "December 11 workbook · G39"
+    },
+    {
+      "Competency ID": "le-037",
+      "Title": "Keep professional practice current",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Share lessons through teaching, writing, mentoring or communities of practice",
+      "Source": "December 11 workbook · G39"
+    },
+    {
+      "Competency ID": "le-093",
+      "Title": "Apply systems thinking",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Map the system boundary, stakeholders and component interactions",
+      "Source": "December 11 workbook · G40"
+    },
+    {
+      "Competency ID": "le-093",
+      "Title": "Apply systems thinking",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Analyze feedback loops, delays and assumptions that affect learning performance",
+      "Source": "December 11 workbook · G40"
+    },
+    {
+      "Competency ID": "le-093",
+      "Title": "Apply systems thinking",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Predict unintended effects on learners, teachers, data and technology before a change is made",
+      "Source": "December 11 workbook · G40"
+    },
+    {
+      "Competency ID": "le-085",
+      "Title": "Define the target learner capability",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Derive required capabilities from stakeholder outcomes, identifying the gaps",
+      "Source": "December 11 workbook · G41"
+    },
+    {
+      "Competency ID": "le-085",
+      "Title": "Define the target learner capability",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Write measurable capability statements with conditions and standards",
+      "Source": "December 11 workbook · G41"
+    },
+    {
+      "Competency ID": "le-043",
+      "Title": "Define and trace system requirements",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Elicit requirements with stakeholders, starting from the problem rather than a solution",
+      "Source": "December 11 workbook · G42"
+    },
+    {
+      "Competency ID": "le-043",
+      "Title": "Define and trace system requirements",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Write functional and nonfunctional requirements with measurable acceptance evidence",
+      "Source": "December 11 workbook · G42"
+    },
+    {
+      "Competency ID": "le-043",
+      "Title": "Define and trace system requirements",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Trace each requirement from need through design to test evidence",
+      "Source": "December 11 workbook · G42"
+    },
+    {
+      "Competency ID": "le-043",
+      "Title": "Define and trace system requirements",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Confirm validity with stakeholders, recording later changes",
+      "Source": "December 11 workbook · G42"
+    },
+    {
+      "Competency ID": "le-099",
+      "Title": "Coordinate system development",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Set clear direction and responsibilities for design and development work",
+      "Source": "December 11 workbook · G43"
+    },
+    {
+      "Competency ID": "le-099",
+      "Title": "Coordinate system development",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Tailor the engineering process to project scale, risk and complexity",
+      "Source": "December 11 workbook · G43"
+    },
+    {
+      "Competency ID": "le-099",
+      "Title": "Coordinate system development",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Track progress, removing barriers",
+      "Source": "December 11 workbook · G43"
+    },
+    {
+      "Competency ID": "le-086",
+      "Title": "Coordinate system integration",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Document the architecture, component responsibilities, dependencies and interface owners",
+      "Source": "December 11 workbook · G44"
+    },
+    {
+      "Competency ID": "le-086",
+      "Title": "Coordinate system integration",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Define interfaces and data exchanges with engineers using agreed standards",
+      "Source": "December 11 workbook · G44"
+    },
+    {
+      "Competency ID": "le-086",
+      "Title": "Coordinate system integration",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Verify that exchanges preserve identity, meaning and required information",
+      "Source": "December 11 workbook · G44"
+    },
+    {
+      "Competency ID": "le-047",
+      "Title": "Judge readiness for use",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Verify the solution against its requirements, recording discrepancies, corrections and retests",
+      "Source": "December 11 workbook · G45"
+    },
+    {
+      "Competency ID": "le-047",
+      "Title": "Judge readiness for use",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Validate the solution with representative users in realistic use",
+      "Source": "December 11 workbook · G45"
+    },
+    {
+      "Competency ID": "le-047",
+      "Title": "Judge readiness for use",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Report whether the right solution was built and what must change",
+      "Source": "December 11 workbook · G45"
+    },
+    {
+      "Competency ID": "le-087",
+      "Title": "Coordinate system implementation",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Plan rollout, operation and support responsibilities with those who deliver and adopt the system",
+      "Source": "December 11 workbook · G46"
+    },
+    {
+      "Competency ID": "le-087",
+      "Title": "Coordinate system implementation",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Coordinate initial use, adjusting the rollout from implementation evidence",
+      "Source": "December 11 workbook · G46"
+    },
+    {
+      "Competency ID": "le-087",
+      "Title": "Coordinate system implementation",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Plan sustainment, cost and retirement across the life cycle",
+      "Source": "December 11 workbook · G46"
+    },
+    {
+      "Competency ID": "le-049",
+      "Title": "Manage learning-system risks",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Identify risks to learner outcomes, delivery, privacy, accessibility and integration, assigning owners",
+      "Source": "December 11 workbook · G47"
+    },
+    {
+      "Competency ID": "le-049",
+      "Title": "Manage learning-system risks",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Track planned responses, updating the risk register as conditions change",
+      "Source": "December 11 workbook · G47"
+    },
+    {
+      "Competency ID": "le-049",
+      "Title": "Manage learning-system risks",
+      "Status": "Historical AI-generated suggestion",
+      "Text": "Escalate risks that exceed the team's authority",
+      "Source": "December 11 workbook · G47"
+    }
+  ],
+  "workbookPerformanceReview": [
+    {
+      "ID": "LE-081",
+      "Competency": "Judge what a system can do in context",
+      "Domain": "AI / Human Machine Teaming",
+      "Subdomain": "System Capabilities and Decision Authority",
+      "Competency statement": "Judge what a system can reliably do in its intended setting given the purpose, stakes, context and likely impact on learners.",
+      "New team member": "• Explains what the system is meant to do and why its reliability depends on the setting, the learners and the consequences of an error.",
+      "Learning engineer": "• Guides specialists in evaluating the system under the conditions learners will face.\n• Agrees with decision makers on limits for its use in light of the evidence.",
+      "O*NET & sources": "O*NET 3475 · adapted · Computer Systems Analysts\nLE-Info-0134 · AI competency framework for teachers · §1.1",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/15-1211.00\nhttps://doi.org/10.54675/ZJTE2084"
+    },
+    {
+      "ID": "LE-002",
+      "Competency": "Allocate work and decision authority",
+      "Domain": "AI / Human Machine Teaming",
+      "Subdomain": "System Capabilities and Decision Authority",
+      "Competency statement": "Specify what work a system may do independently and which decisions people must retain, taking account of what each can reliably do and the consequences for learners.",
+      "New team member": "• Explains which decisions people keep, which the system can make and why the consequences for learners matter in drawing that line.",
+      "Learning engineer": "• Brings specialists and decision makers to agreement on what the system may do independently.\n• Confirms that the design reflects those limits and that people can review automated decisions.",
+      "O*NET & sources": "O*NET 16167 · adapted · Information Technology Project Managers\nLE-Info-1436 · NASA Human Systems Integration Handbook · pp. 45–46",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/15-1299.09\nhttps://ntrs.nasa.gov/citations/20210010952"
+    },
+    {
+      "ID": "LE-082",
+      "Competency": "Design coordination",
+      "Domain": "AI / Human Machine Teaming",
+      "Subdomain": "Coordination and Work Direction",
+      "Competency statement": "Design how people and machines exchange information and transfer control so people can review, correct, or take over the work.",
+      "New team member": "• Explains where people can review, correct or take over the system’s work and why those opportunities matter to learners.",
+      "Learning engineer": "• Coordinates how people and systems share control.\n• Confirms with users that they have the information, time and authority to intervene when needed.",
+      "O*NET & sources": "O*NET 16386 · adapted · Human Factors Engineers and Ergonomists\nLE-Info-1433 · Teacher–AI complementarity · p. 34",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/17-2112.01\nhttps://doi.org/10.18608/jla.2019.62.3"
+    },
+    {
+      "ID": "LE-005",
+      "Competency": "Monitor human–machine performance",
+      "Domain": "AI / Human Machine Teaming",
+      "Subdomain": "Coordination and Work Direction",
+      "Competency statement": "Monitor human and machine actions and outputs against agreed indicators to identify deviations during use.",
+      "New team member": "",
+      "Learning engineer": "• Agrees with specialists on signs that people and the system are working as intended.\n• Leads the review of departures from expectations and determines which need a response.",
+      "O*NET & sources": "O*NET 14675 · adapted · Computer Systems Engineers/Architects\nLE-Info-0797 · Learning Engineering Toolkit · p. 355",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/15-1299.08\nhttps://doi.org/10.4324/9781003276579-21"
+    },
+    {
+      "ID": "LE-088",
+      "Competency": "Assess risks and unexpected effects in human–machine teaming",
+      "Domain": "AI / Human Machine Teaming",
+      "Subdomain": "Intervention",
+      "Competency statement": "Assess observed human–machine performance for known risks and emerging benefits or harms.",
+      "New team member": "",
+      "Learning engineer": "• Leads specialists and affected groups in reviewing known risks and unexpected benefits or harms to learners.\n• Agrees with those responsible on how the findings should change the design or its use.",
+      "O*NET & sources": "O*NET 21142 · adapted · Occupational Health and Safety Specialists\nLE-Info-0797 · Learning Engineering Toolkit · p. 241",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/19-5011.00\nhttps://doi.org/10.4324/9781003276579-13"
+    },
+    {
+      "ID": "LE-089",
+      "Competency": "Adapt human–machine roles and coordination",
+      "Domain": "AI / Human Machine Teaming",
+      "Subdomain": "Intervention",
+      "Competency statement": "Adjust human and machine roles, decision authority and coordination in response to evidence from use.",
+      "New team member": "",
+      "Learning engineer": "• Guides decisions about changing roles or authority when evidence from use warrants it.\n• Confirms that the people affected understand the change and that the team can judge its effect.",
+      "O*NET & sources": "O*NET 16391 · adapted · Human Factors Engineers and Ergonomists\nLE-Info-1437 · Towards hybrid human–AI learning technologies",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/17-2112.01\nhttps://doi.org/10.1111/ejed.12527"
+    },
+    {
+      "ID": "LE-097",
+      "Competency": "Define success criteria and an assessment approach",
+      "Domain": "Data and Analytics",
+      "Subdomain": "Data Measurement and Collection",
+      "Competency statement": "Define measurable success criteria and an assessment approach for learner and system performance.",
+      "New team member": "• Explains what success means for learners and for the system, and why each needs its own evidence.",
+      "Learning engineer": "• Brings stakeholders, designers and data specialists to agreement on what counts as success.\n• Confirms that the assessments can show whether learners meet the target and the system meets its requirements.",
+      "O*NET & sources": "O*NET 22446 · proposed · Instructional Coordinators\nLE-Info-0177 · INCOSE · TRDA06\nLE-Info-0797 · Learning Engineering Toolkit · p. 233",
+      "Proposed classification": "Definitional",
+      "Source links": "https://www.onetonline.org/link/summary/25-9031.00\nhttps://www.incose.org/resources-publications/publish-with-incose/competency-framework/\nhttps://doi.org/10.4324/9781003276579-13"
+    },
+    {
+      "ID": "LE-007",
+      "Competency": "Identify data sources and plan instrumentation",
+      "Domain": "Data and Analytics",
+      "Subdomain": "Data Measurement and Collection",
+      "Competency statement": "Specify the available data sources and instrumentation needed to measure learning solution performance.",
+      "New team member": "",
+      "Learning engineer": "• Coordinates designers and data specialists so the solution captures the evidence needed to judge success across settings.\n• Confirms that collection stays within agreed limits on learner data.",
+      "O*NET & sources": "O*NET 21830 · adapted · Data Scientists\nLE-Info-0797 · Learning Engineering Toolkit · p. 155",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/15-2051.00\nhttps://doi.org/10.4324/9781003276579-9"
+    },
+    {
+      "ID": "LE-068",
+      "Competency": "Explain data collection and preparation",
+      "Domain": "Data and Analytics",
+      "Subdomain": "Data Measurement and Collection",
+      "Competency statement": "Explain how the team collects, stores, prepares and validates learning data for analysis, using applicable standards.",
+      "New team member": "• Describes how the team prepares and checks learning data, why those checks matter and how their own contribution affects data quality.",
+      "Learning engineer": "• Oversees how the team collects, stores and prepares data under agreed standards.\n• Decides with data specialists which quality issues must be resolved before analysis.",
+      "O*NET & sources": "O*NET 21826 · adapted · Data Scientists\nLE-Info-0797 · Learning Engineering Toolkit · p. 161",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/15-2051.00\nhttps://doi.org/10.4324/9781003276579-9"
+    },
+    {
+      "ID": "LE-090",
+      "Competency": "Explain the choice of analysis methods",
+      "Domain": "Data and Analytics",
+      "Subdomain": "Data Interpretation",
+      "Competency statement": "Justify the analysis approach for the evaluation question in light of the requirements and the limits of the evidence.",
+      "New team member": "",
+      "Learning engineer": "• Reviews with analysts whether the proposed approach can answer the evaluation question.\n• Makes clear to decision makers which conclusions the evidence and methods can support.",
+      "O*NET & sources": "O*NET 21827 · adapted · Data Scientists\nLE-Info-0797 · Learning Engineering Toolkit · p. 179",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/15-2051.00\nhttps://doi.org/10.4324/9781003276579-10"
+    },
+    {
+      "ID": "LE-069",
+      "Competency": "Interpret data findings",
+      "Domain": "Data and Analytics",
+      "Subdomain": "Data Interpretation",
+      "Competency statement": "Interpret data findings in context to guide the next iteration.",
+      "New team member": "• Explains what a finding can tell the team, why the learning context matters and how the finding can guide the next change.",
+      "Learning engineer": "• Leads designers and analysts in interpreting findings in context.\n• Agrees with stakeholders on what the findings warrant changing and what the team still needs to learn.",
+      "O*NET & sources": "O*NET 21832 · adapted · Data Scientists\nLE-Info-0797 · Learning Engineering Toolkit · p. 186",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/15-2051.00\nhttps://doi.org/10.4324/9781003276579-10"
+    },
+    {
+      "ID": "LE-051",
+      "Competency": "Analyze learner and context",
+      "Domain": "Design",
+      "Subdomain": "Design & Development",
+      "Competency statement": "Conduct a needs analysis to understand the learning opportunity and challenges that need to be addressed.",
+      "New team member": "• Explains why the team studies learners, their work and their setting before design, and how those findings shape what learners need to be able to do.",
+      "Learning engineer": "• Coordinates a review of learner needs and barriers with designers, subject experts and stakeholders.\n• Confirms that evidence from that review guides the target capability and requirements.",
+      "O*NET & sources": "O*NET 22440 · close · Instructional Coordinators\nLE-Info-0223 · Pratt Adventure & Beyond · needs analysis",
+      "Proposed classification": "Definitional",
+      "Source links": "https://www.onetonline.org/link/summary/25-9031.00\nhttps://edtecharchives.org/conference_proceeding/2109/21725"
+    },
+    {
+      "ID": "LE-098",
+      "Competency": "Scope the problem",
+      "Domain": "Design",
+      "Subdomain": "Design & Development",
+      "Competency statement": "Define the problem and the scope of any warranted intervention with stakeholders using evidence about learners and their context.",
+      "New team member": "",
+      "Learning engineer": "• Guides stakeholders in deciding whether a learning intervention is warranted.\n• Secures agreement on which parts of the problem it can address and which need another response.",
+      "O*NET & sources": "O*NET 7379 · proposed · Operations Research Analysts\nLE-Info-0177 · INCOSE · TRDA02 and TRDA04\nLE-Info-0223 · Pratt Adventure & Beyond · needs analysis",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/15-2031.00\nhttps://www.incose.org/resources-publications/publish-with-incose/competency-framework/\nhttps://edtecharchives.org/conference_proceeding/2109/21725"
+    },
+    {
+      "ID": "LE-014",
+      "Competency": "Design learning solution",
+      "Domain": "Design",
+      "Subdomain": "Design & Development",
+      "Competency statement": "Design a learning experience that develops and assesses the intended learner capability within the requirements and constraints.",
+      "New team member": "• Describes what design, development and evaluation each contribute and where their work fits.\n• Explains why learners need to practice and be assessed on the capability named in the objectives.",
+      "Learning engineer": "• Coordinates the design team so learners can develop and demonstrate the intended capability within agreed constraints.\n• Before sign-off, confirms that design choices reflect requirements and learning research and that the team can measure learning.",
+      "O*NET & sources": "O*NET 20474 · adapted · Training and Development Specialists\nLE-Info-0152 · LXD professional competencies · Table 8, factor 1",
+      "Proposed classification": "Definitional",
+      "Source links": "https://www.onetonline.org/link/summary/13-1151.00\nhttps://doi.org/10.1007/s11423-023-10315-z"
+    },
+    {
+      "ID": "LE-076",
+      "Competency": "Develop learning solution",
+      "Domain": "Design",
+      "Subdomain": "Design & Development",
+      "Competency statement": "Develop the learning solution and its content, applying design principles based on solution requirements.",
+      "New team member": "",
+      "Learning engineer": "• Coordinates developers and content specialists around the agreed design.\n• Resolves conflicts among design, technical and delivery needs while protecting the intended learning experience and the means to evaluate it.",
+      "O*NET & sources": "O*NET 22444 · close · Instructional Coordinators\nLE-Info-0797 · Learning Engineering Toolkit · p. 108",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/25-9031.00\nhttps://doi.org/10.4324/9781003276579-7"
+    },
+    {
+      "ID": "LE-077",
+      "Competency": "Support learners during adoption",
+      "Domain": "Design",
+      "Subdomain": "Design & Development",
+      "Competency statement": "Support learners and delivery teams as they put the learning solution into use.",
+      "New team member": "",
+      "Learning engineer": "• Coordinates support for learners and delivery teams as they begin using the solution.\n• Ensures that the people responsible for delivery or design respond to barriers revealed by early use.",
+      "O*NET & sources": "O*NET 6865 · adapted · Instructional Coordinators\nLE-Info-0797 · Learning Engineering Toolkit · p. 359",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/25-9031.00\nhttps://doi.org/10.4324/9781003276579-21"
+    },
+    {
+      "ID": "LE-017",
+      "Competency": "Evaluate and translate findings",
+      "Domain": "Design",
+      "Subdomain": "Evaluate and revise",
+      "Competency statement": "Recommend whether to retain, revise or discontinue the design based on delivery and learner performance against agreed criteria.",
+      "New team member": "• Explains how the team judges whether a design worked and why it needs evidence about both delivery and learner performance to decide what to keep or change.",
+      "Learning engineer": "• Leads the evaluation team in judging who benefited, under what conditions and against which criteria.\n• Recommends keeping, revising or retiring the design and agrees on what to check again after rollout.",
+      "O*NET & sources": "O*NET 22439 · close · Instructional Coordinators\nLE-Info-0152 · LXD professional competencies · Table 8, factor 3",
+      "Proposed classification": "Definitional",
+      "Source links": "https://www.onetonline.org/link/summary/25-9031.00\nhttps://doi.org/10.1007/s11423-023-10315-z"
+    },
+    {
+      "ID": "LE-092",
+      "Competency": "Iterate & revise",
+      "Domain": "Design",
+      "Subdomain": "Evaluate and revise",
+      "Competency statement": "Revise the design in response to evaluation findings and the problem context.",
+      "New team member": "",
+      "Learning engineer": "• Guides the design team in prioritizing changes based on evaluation findings and the original problem.\n• Confirms that revisions meet current requirements and that the team can compare results with the previous design.",
+      "O*NET & sources": "O*NET 102 · close · Training and Development Specialists\nLE-Info-0100 · Learn2Analyze · Data Application",
+      "Proposed classification": "Definitional",
+      "Source links": "https://www.onetonline.org/link/summary/13-1151.00\nhttps://www.learn2analyse.eu/proj/l2a-edl-cp/"
+    },
+    {
+      "ID": "LE-018",
+      "Competency": "Protect learner rights in data use",
+      "Domain": "Ethics",
+      "Subdomain": "Learner Rights and Participation",
+      "Competency statement": "Define the purposes and limits of collecting and using learner data to protect learner rights.",
+      "New team member": "• Explains what learner data the team may collect, how it may be used and why these limits protect learners’ rights.",
+      "Learning engineer": "• Agrees with learners’ representatives and policy owners on the purposes and limits of data use.\n• Confirms that the design respects those limits, learners understand them and proposed new uses receive review.",
+      "O*NET & sources": "O*NET 12954 · adapted · Social Science Research Assistants\nLE-Info-0172 · Ethical issues in learning analytics · §5.2",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/19-4061.00\nhttps://doi.org/10.1007/s11423-021-09977-4"
+    },
+    {
+      "ID": "LE-022",
+      "Competency": "Address equity and representation in the learning solution",
+      "Domain": "Ethics",
+      "Subdomain": "Fairness and Ethical Judgment",
+      "Competency statement": "Recommend changes to a design, measure or decision process when evidence shows barriers, underrepresentation or unequal effects across learner groups.",
+      "New team member": "",
+      "Learning engineer": "• Brings designers and analysts together to assess barriers, missing perspectives and unequal effects across groups.\n• Recommends changes and ensures the next evaluation can show whether they helped.",
+      "O*NET & sources": "O*NET 10870 · adapted · Equal Opportunity Representatives and Officers\nLE-Info-0480 · The Learning Agency · Equity and assessments",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/13-1041.03\nhttps://the-learning-agency.com/insights/education-equity-requires-hard-truths-about-race-and-assessments/"
+    },
+    {
+      "ID": "LE-071",
+      "Competency": "Justify consequential decisions on ethical grounds",
+      "Domain": "Ethics",
+      "Subdomain": "Fairness and Ethical Judgment",
+      "Competency statement": "Justify decisions by weighing benefits, harms, and obligations to affected learners and users.",
+      "New team member": "",
+      "Learning engineer": "• Leads decision makers in weighing benefits, harms and duties to those affected.\n• Ensures that the reasons for the decision are recorded and can be explained to learners and users.",
+      "O*NET & sources": "O*NET 16396 · adapted · Human Factors Engineers and Ergonomists\nLE-Info-0797 · Learning Engineering Toolkit · p. 217",
+      "Proposed classification": "Professional essential",
+      "Source links": "https://www.onetonline.org/link/summary/17-2112.01\nhttps://doi.org/10.4324/9781003276579-11"
+    },
+    {
+      "ID": "LE-019",
+      "Competency": "Safeguard confidential information",
+      "Domain": "Ethics",
+      "Subdomain": "Data Protection and Accountability",
+      "Competency statement": "Protect personal and confidential information wherever it could be exposed or misused.",
+      "New team member": "• Explains what counts as confidential information and why sharing it with the wrong person or tool can put learners at risk.",
+      "Learning engineer": "• Coordinates privacy and security specialists so protections cover every setting where information may be exposed.\n• Confirms that the team understands its responsibilities and that someone is accountable for responding to breaches.",
+      "O*NET & sources": "O*NET 5314 · adapted · Information Security Analysts\nLE-Info-0481 · The Learning Agency · Working with IES data",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/15-1212.00\nhttps://the-learning-agency.com/insights/five-things-to-know-about-working-with-ies-data/"
+    },
+    {
+      "ID": "LE-006",
+      "Competency": "Define conditions for responsible AI and other assistant use",
+      "Domain": "Ethics",
+      "Subdomain": "Data Protection and Accountability",
+      "Competency statement": "Agree with policy owners on permitted machine or human assistance and on what information may be shared when developing a learning solution.",
+      "New team member": "",
+      "Learning engineer": "• Agrees with policy owners on permitted forms of human and machine assistance and what information may be shared.\n• Keeps the team’s practices consistent with those agreements as tools and policies change.",
+      "O*NET & sources": "O*NET 21461 · adapted · Compliance Officers\nLE-Info-1438 · TeachAI · Sample Guidance",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/13-1041.00\nhttps://www.teachai.org/toolkit-guidance"
+    },
+    {
+      "ID": "LE-084",
+      "Competency": "Provide a method to challenge decisions",
+      "Domain": "Ethics",
+      "Subdomain": "Data Protection and Accountability",
+      "Competency statement": "Work with stakeholders to establish how affected people can challenge consequential decisions.",
+      "New team member": "",
+      "Learning engineer": "• Works with affected people and decision makers to establish an accessible way to challenge decisions.\n• Ensures reviewers have the authority and resources to resolve challenges and that recurring concerns inform improvement.",
+      "O*NET & sources": "O*NET 10869 · adapted · Equal Opportunity Representatives and Officers\nLE-Info-1429 · Ofqual Handbook · Condition I1",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/13-1041.03\nhttps://www.gov.uk/guidance/ofqual-handbook/section-i-appeals-and-certificates"
+    },
+    {
+      "ID": "LE-025",
+      "Competency": "Communicate sources and evidence honestly",
+      "Domain": "Ethics",
+      "Subdomain": "Professional Integrity",
+      "Competency statement": "Document the sources and limits of the evidence behind a claim so others can check it.",
+      "New team member": "• Explains why others need to know where a claim comes from and what the evidence can support, including for claims they contribute.",
+      "Learning engineer": "• Sets expectations for how the team credits sources and explains uncertainty.\n• Reviews consequential claims, including their own, so others can check the evidence and recognize its limits.",
+      "O*NET & sources": "O*NET 1780 · adapted · Editors\nLE-Info-0797 · Learning Engineering Toolkit · p. 179",
+      "Proposed classification": "Professional essential",
+      "Source links": "https://www.onetonline.org/link/summary/27-3041.00\nhttps://doi.org/10.4324/9781003276579-10"
+    },
+    {
+      "ID": "LE-078",
+      "Competency": "Explain core concepts and theories of learning",
+      "Domain": "Learning Sciences",
+      "Subdomain": "Foundations of learning",
+      "Competency statement": "Explain core concepts, theories and schools of thought about how people learn.",
+      "New team member": "• Explains key ideas about how people learn and why different explanations of learning can lead to different design choices.",
+      "Learning engineer": "• Guides discussion between learning scientists and designers about how learners are expected to develop the intended capability.\n• Ensures the team can explain how that reasoning informs instruction and assessment.",
+      "O*NET & sources": "O*NET 5451 · adapted · School Psychologists\nLE-Info-1297 · Education Theorists · Modelling and self-efficacy",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/19-3034.00\nhttps://www.structural-learning.com/post/education-theorists"
+    },
+    {
+      "ID": "LE-079",
+      "Competency": "Explain learning processes in context",
+      "Domain": "Learning Sciences",
+      "Subdomain": "Foundations of learning",
+      "Competency statement": "Explain how learning processes interact with social, cultural, and environmental conditions to shape learning in a particular setting.",
+      "New team member": "• Explains how social, cultural and environmental conditions shape learning and why a design that works in one setting may need to change in another.",
+      "Learning engineer": "• Coordinates design and evaluation so both account for the conditions that influence learning.\n• Leads the team in judging what needs to change before using the solution in a new setting.",
+      "O*NET & sources": "O*NET 7567 · adapted · Industrial-Organizational Psychologists\nLE-Info-1387 · From the science of learning to learning engineering",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/19-3032.00\nhttps://doi.org/10.1080/10888691.2017.1421437"
+    },
+    {
+      "ID": "LE-038",
+      "Competency": "Adapt research to practice",
+      "Domain": "Learning Sciences",
+      "Subdomain": "Evidence to Practice",
+      "Competency statement": "Use appraised learning theory and research to choose or adapt a design for the intended learners and setting.",
+      "New team member": "",
+      "Learning engineer": "• Brings learning scientists and designers together to judge which findings apply to the intended learners and under what conditions.\n• Ensures the team can explain how the evidence shaped the design and where adaptation is needed.",
+      "O*NET & sources": "O*NET 20224 · adapted · Industrial-Organizational Psychologists\nLE-Info-1132 · Digital Promise · Learner Variability Project",
+      "Proposed classification": "Definitional",
+      "Source links": "https://www.onetonline.org/link/summary/19-3032.00\nhttps://digitalpromise.org/programs/learner-variability-project/"
+    },
+    {
+      "ID": "LE-030",
+      "Competency": "Communicate across disciplines and audiences",
+      "Domain": "Professional Skills",
+      "Subdomain": "Interdisciplinary Work",
+      "Competency statement": "Explain technical ideas, findings, and decisions using language and formats suited to the intended audience.",
+      "New team member": "• Explains what different audiences need to understand about their contribution and why the same explanation may not work for everyone.",
+      "Learning engineer": "• Guides communication across disciplines so each audience understands the decisions that affect its work.\n• Checks for misunderstandings and adapts explanations to resolve them.",
+      "O*NET & sources": "O*NET 21829 · adapted · Data Scientists\nLE-Info-0797 · Learning Engineering Toolkit · p. 57",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/15-2051.00\nhttps://doi.org/10.4324/9781003276579-6"
+    },
+    {
+      "ID": "LE-031",
+      "Competency": "Coordinate and collaborate across disciplines",
+      "Domain": "Professional Skills",
+      "Subdomain": "Interdisciplinary Work",
+      "Competency statement": "Build and sustain the working relationships needed to coordinate contributions across disciplines.",
+      "New team member": "• Describes how their contribution depends on others and why timing, shared expectations and early notice of problems matter.",
+      "Learning engineer": "• Builds agreement across disciplines about how contributions fit together and who relies on them.\n• Helps colleagues resolve disagreements that could undermine their shared work.",
+      "O*NET & sources": "O*NET 21473 · adapted · Project Management Specialists\nLE-Info-0797 · Learning Engineering Toolkit · p. 112",
+      "Proposed classification": "Professional essential",
+      "Source links": "https://www.onetonline.org/link/summary/13-1082.00\nhttps://doi.org/10.4324/9781003276579-7"
+    },
+    {
+      "ID": "LE-072",
+      "Competency": "Apply critical thinking",
+      "Domain": "Professional Skills",
+      "Subdomain": "Interdisciplinary Work",
+      "Competency statement": "Justify a shared response to a problem by comparing feasible alternatives and their supporting evidence.",
+      "New team member": "• Explains why the team compares options and how an assumption or a gap in the evidence could change a decision.",
+      "Learning engineer": "• Guides the team in weighing options, evidence and uncertainty.\n• Records the reasons for the decision and what would prompt reconsideration.\n• Helps the team use the results to improve how it makes similar decisions.",
+      "O*NET & sources": "O*NET 7277 · adapted · Management Analysts\nLE-Info-0797 · Learning Engineering Toolkit · p. 181",
+      "Proposed classification": "Professional essential",
+      "Source links": "https://www.onetonline.org/link/summary/13-1111.00\nhttps://doi.org/10.4324/9781003276579-10"
+    },
+    {
+      "ID": "LE-034",
+      "Competency": "Lead adoption of changes",
+      "Domain": "Professional Skills",
+      "Subdomain": "Strategy and Change",
+      "Competency statement": "Lead change as a deliberate practice and develop the capability of people to adopt and sustain a change in practice.",
+      "New team member": "• Explains what a proposed change means for their work and why people may need support to adopt and sustain it.",
+      "Learning engineer": "• Leads the change with the people affected.\n• Adapts support with delivery leaders based on evidence of what helps or prevents people from sustaining the new practice.",
+      "O*NET & sources": "O*NET 7278 · adapted · Management Analysts\nLE-Info-0797 · Learning Engineering Toolkit · p. 359",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/13-1111.00\nhttps://doi.org/10.4324/9781003276579-21"
+    },
+    {
+      "ID": "LE-100",
+      "Competency": "Manage delivery of learning engineering work",
+      "Domain": "Professional Skills",
+      "Subdomain": "Strategy and Change",
+      "Competency statement": "Manage the learning engineering work to deliver the agreed scope.",
+      "New team member": "• Explains how their commitments fit the agreed scope and schedule and why delays or competing demands can affect the whole team.",
+      "Learning engineer": "• Manages scope, schedules and resources across disciplines.\n• Resolves competing demands with stakeholders and ensures that those responsible for follow-up have the time and authority to act.",
+      "O*NET & sources": "O*NET 21470 · proposed · Project Management Specialists\nLE-Info-0164 · APM Competence Framework · pp. 49–52",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/13-1082.00\nhttps://www.apm.org.uk/resources/find-a-resource/competence-framework/"
+    },
+    {
+      "ID": "LE-035",
+      "Competency": "Align learning priorities with stakeholder goals",
+      "Domain": "Professional Skills",
+      "Subdomain": "Strategy and Change",
+      "Competency statement": "Work with stakeholders to explain how a proposed learning solution supports learner outcomes and organizational priorities.",
+      "New team member": "• Explains how their work supports both learner outcomes and organizational goals, and why those priorities can sometimes conflict.",
+      "Learning engineer": "• Guides stakeholders in reconciling learner needs with organizational priorities.\n• Ensures the agreed goals shape the scope and measures of success as needs or evidence change.",
+      "O*NET & sources": "O*NET 20476 · adapted · Training and Development Specialists\nLE-Info-0145 · NZATD Competency Framework",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/13-1151.00\nhttps://nzatd.org.nz/competency-framework/"
+    },
+    {
+      "ID": "LE-037",
+      "Competency": "Keep professional practice current",
+      "Domain": "Professional Skills",
+      "Subdomain": "Professional Practice and Contribution",
+      "Competency statement": "Participate in the professional learning engineering community to remain current and to share best practices and to give back.",
+      "New team member": "• Explains how participation in the learning engineering community helps them keep their practice current and why sharing experience benefits others.",
+      "Learning engineer": "• Guides the team in reviewing how new evidence and developments affect practice.\n• Keeps their own practice current, supports colleagues’ growth and shares lessons with the profession.",
+      "O*NET & sources": "O*NET 93 · adapted · Training and Development Specialists\nLE-Info-0240 · Learning Engineering Body of Knowledge",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/13-1151.00\nhttps://doi.org/10.59668/2551.25392"
+    },
+    {
+      "ID": "LE-093",
+      "Competency": "Apply systems thinking",
+      "Domain": "Systems Engineering",
+      "Subdomain": "System Framing and Requirements",
+      "Competency statement": "Explain how the people, processes, and components of a learning system interact and how a change could affect them.",
+      "New team member": "• Explains how people, processes and technology depend on one another and why a change in their own area can affect learning elsewhere in the system.",
+      "Learning engineer": "• Maintains a shared view of how the system fits together.\n• Brings the relevant specialists into decisions so the team considers effects on learners and other parts of the system before approving changes.",
+      "O*NET & sources": "O*NET 7385 · adapted · Operations Research Analysts\nLE-Info-0797 · Learning Engineering Toolkit · p. 133",
+      "Proposed classification": "Definitional",
+      "Source links": "https://www.onetonline.org/link/summary/15-2031.00\nhttps://doi.org/10.4324/9781003276579-8"
+    },
+    {
+      "ID": "LE-085",
+      "Competency": "Define the target learner capability",
+      "Domain": "Systems Engineering",
+      "Subdomain": "System Framing and Requirements",
+      "Competency statement": "Specify what learners must be able to do, under what conditions, and to what standard.",
+      "New team member": "• Describes what learners must be able to do, under what conditions and to what standard, and why this guides both design and assessment.",
+      "Learning engineer": "• Leads stakeholders and subject experts to agreement on the intended performance, conditions and standard.\n• Keeps requirements, design and assessment aligned when that agreement changes.",
+      "O*NET & sources": "O*NET 22441 · close · Instructional Coordinators\nLE-Info-0797 · Learning Engineering Toolkit · p. 233",
+      "Proposed classification": "Definitional",
+      "Source links": "https://www.onetonline.org/link/summary/25-9031.00\nhttps://doi.org/10.4324/9781003276579-13"
+    },
+    {
+      "ID": "LE-043",
+      "Competency": "Define and trace system requirements",
+      "Domain": "Systems Engineering",
+      "Subdomain": "System Framing and Requirements",
+      "Competency statement": "Translate learner and stakeholder needs into testable requirements linked to design decisions and acceptance criteria.",
+      "New team member": "• Explains how learner and stakeholder needs become requirements and why each needs a clear way to tell whether it has been met.",
+      "Learning engineer": "• Coordinates agreement on testable requirements with stakeholders and systems engineers.\n• Ensures that each requirement can be traced to a need, a design decision and an acceptance criterion as the work evolves.",
+      "O*NET & sources": "O*NET 21463 · adapted · Project Management Specialists\nLE-Info-0797 · Learning Engineering Toolkit · p. 290",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/13-1082.00\nhttps://doi.org/10.4324/9781003276579-17"
+    },
+    {
+      "ID": "LE-099",
+      "Competency": "Coordinate system development",
+      "Domain": "Systems Engineering",
+      "Subdomain": "System Implementation",
+      "Competency statement": "Coordinate with development teams to define the learning solution’s architecture and interfaces.",
+      "New team member": "",
+      "Learning engineer": "• Coordinates architecture decisions with systems engineers and developers.\n• Resolves competing requirements so components can work together and support the intended learning, human oversight and data collection.",
+      "O*NET & sources": "O*NET 14682 · proposed · Computer Systems Engineers/Architects\nLE-Info-0177 · INCOSE · System architecting and interfaces",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/15-1299.08\nhttps://www.incose.org/resources-publications/publish-with-incose/competency-framework/"
+    },
+    {
+      "ID": "LE-086",
+      "Competency": "Coordinate system integration",
+      "Domain": "Systems Engineering",
+      "Subdomain": "System Implementation",
+      "Competency statement": "Coordinate integration of the learning solution with the wider system so the intended exchanges work end to end.",
+      "New team member": "",
+      "Learning engineer": "• Coordinates technical teams and owners of connected systems around the exchanges the solution depends on.\n• Confirms that the intended information reaches those who need it in usable form across the whole system.",
+      "O*NET & sources": "O*NET 3468 · close · Computer Systems Analysts\nLE-Info-0177 · INCOSE · Integration, TINA01",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/15-1211.00\nhttps://www.incose.org/resources-publications/publish-with-incose/competency-framework/"
+    },
+    {
+      "ID": "LE-047",
+      "Competency": "Judge readiness for use",
+      "Domain": "Systems Engineering",
+      "Subdomain": "Readiness and Operation",
+      "Competency statement": "Judge readiness for use from verification of the integrated system against its requirements and validation of the learning intervention against the target learner capability.",
+      "New team member": "",
+      "Learning engineer": "• Leads separate reviews of whether the system meets its requirements and whether learners can perform as intended after the intervention.\n• Agrees with decision makers on readiness for use and how to handle remaining risks.",
+      "O*NET & sources": "O*NET 14660 · adapted · Software Quality Assurance Analysts and Testers\nLE-Info-0401 · Cue Fidelity Evaluation · Abstract",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/15-1253.00\nhttps://iitsec.xcdacademy.com/index.cfm/item/36049"
+    },
+    {
+      "ID": "LE-087",
+      "Competency": "Coordinate system implementation",
+      "Domain": "Systems Engineering",
+      "Subdomain": "Readiness and Operation",
+      "Competency statement": "Coordinate the initial use of the learning system and manage iterative improvement.",
+      "New team member": "",
+      "Learning engineer": "• Coordinates delivery, support and monitoring from first use.\n• Guides the team in deciding which early problems need immediate attention and which should inform the next improvement cycle.",
+      "O*NET & sources": "O*NET 5318 · adapted · Information Security Analysts\nLE-Info-0797 · Learning Engineering Toolkit · p. 359",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/15-1212.00\nhttps://doi.org/10.4324/9781003276579-21"
+    },
+    {
+      "ID": "LE-049",
+      "Competency": "Manage learning-system risks",
+      "Domain": "Systems Engineering",
+      "Subdomain": "Readiness and Operation",
+      "Competency statement": "Assess and track learning-system risks and their responses with the accountable owners throughout development and implementation.",
+      "New team member": "",
+      "Learning engineer": "• Maintains a shared view of risks across disciplines throughout development and use.\n• Agrees with accountable owners on how to respond and when remaining risk warrants a change of course.",
+      "O*NET & sources": "O*NET 16151 · adapted · Information Technology Project Managers\nLE-Info-1436 · NASA Human Systems Integration Handbook · pp. A-23–24",
+      "Proposed classification": "Role-dependent",
+      "Source links": "https://www.onetonline.org/link/summary/15-1299.09\nhttps://ntrs.nasa.gov/citations/20210010952"
+    }
+  ],
+  "performanceCycleLinks": [
+    {
+      "Performance ID": "le-081-onet-p1",
+      "Competency ID": "le-081",
+      "Matrix row": "R11",
+      "Competency title": "Judge what a system can do in context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "The capability assessment establishes where a system can reliably contribute to the proposed work."
+    },
+    {
+      "Performance ID": "le-081-onet-p1",
+      "Competency ID": "le-081",
+      "Matrix row": "R11",
+      "Competency title": "Judge what a system can do in context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "A representative demonstration checks a capability claim against observed behavior."
+    },
+    {
+      "Performance ID": "le-002-onet-p1",
+      "Competency ID": "le-002",
+      "Matrix row": "R12",
+      "Competency title": "Allocate work and decision authority",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Context for the competency placement": "Limits on machine authority can become explicit operating requirements."
+    },
+    {
+      "Performance ID": "le-002-onet-p1",
+      "Competency ID": "le-002",
+      "Matrix row": "R12",
+      "Competency title": "Allocate work and decision authority",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "The allocation identifies independent machine work and decisions retained by people."
+    },
+    {
+      "Performance ID": "le-002-onet-p1",
+      "Competency ID": "le-002",
+      "Matrix row": "R12",
+      "Competency title": "Allocate work and decision authority",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "Consequences for learners shape which decisions a person must retain."
+    },
+    {
+      "Performance ID": "le-082-onet-p1",
+      "Competency ID": "le-082",
+      "Matrix row": "R13",
+      "Competency title": "Design coordination",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "A scenario describes how information and control move between a person and a machine."
+    },
+    {
+      "Performance ID": "le-082-onet-p1",
+      "Competency ID": "le-082",
+      "Matrix row": "R13",
+      "Competency title": "Design coordination",
+      "Type": "Technical step",
+      "Step number or responsibility key": "4",
+      "Cycle placement": "Connect and Instrument",
+      "Context for the competency placement": "The handoff specifies what information must reach the receiving person or component."
+    },
+    {
+      "Performance ID": "le-082-onet-p1",
+      "Competency ID": "le-082",
+      "Matrix row": "R13",
+      "Competency title": "Design coordination",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "The handoff scenario can be exercised to see if people can correct or take over."
+    },
+    {
+      "Performance ID": "le-005-onet-p1",
+      "Competency ID": "le-005",
+      "Matrix row": "R16",
+      "Competency title": "Monitor human–machine performance",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Monitoring actual use triggers a human response to an error or misplaced reliance."
+    },
+    {
+      "Performance ID": "le-005-onet-p1",
+      "Competency ID": "le-005",
+      "Matrix row": "R16",
+      "Competency title": "Monitor human–machine performance",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "Intervention protects learners when observed reliance exceeds demonstrated capability."
+    },
+    {
+      "Performance ID": "le-088-onet-p1",
+      "Competency ID": "le-088",
+      "Matrix row": "R47",
+      "Competency title": "Assess risks and unexpected effects in human–machine teaming",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Review observed performance against known risks and emerging consequences."
+    },
+    {
+      "Performance ID": "le-088-onet-p1",
+      "Competency ID": "le-088",
+      "Matrix row": "R47",
+      "Competency title": "Assess risks and unexpected effects in human–machine teaming",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "Review observed performance against known risks and emerging consequences."
+    },
+    {
+      "Performance ID": "le-089-onet-p1",
+      "Competency ID": "le-089",
+      "Matrix row": "R48",
+      "Competency title": "Adapt human–machine roles and coordination",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Adjust system agency and coordination when evidence from use warrants a change."
+    },
+    {
+      "Performance ID": "le-007-onet-p1",
+      "Competency ID": "le-007",
+      "Matrix row": "R17",
+      "Competency title": "Identify data sources and plan instrumentation",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Context for the competency placement": "The measure specification defines what evidence a named decision requires."
+    },
+    {
+      "Performance ID": "le-007-onet-p1",
+      "Competency ID": "le-007",
+      "Matrix row": "R17",
+      "Competency title": "Identify data sources and plan instrumentation",
+      "Type": "Technical step",
+      "Step number or responsibility key": "4",
+      "Cycle placement": "Connect and Instrument",
+      "Context for the competency placement": "Data collection plans use the measure definition to identify the records needed."
+    },
+    {
+      "Performance ID": "le-068-onet-p1",
+      "Competency ID": "le-068",
+      "Matrix row": "R19",
+      "Competency title": "Explain data collection and preparation",
+      "Type": "Technical step",
+      "Step number or responsibility key": "4",
+      "Cycle placement": "Connect and Instrument",
+      "Context for the competency placement": "Comparing records from different sources shows whether the combined values retain their meaning."
+    },
+    {
+      "Performance ID": "le-090-onet-p1",
+      "Competency ID": "le-090",
+      "Matrix row": "R49",
+      "Competency title": "Explain the choice of analysis methods",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Understand what an analysis supports before acting on its findings."
+    },
+    {
+      "Performance ID": "le-069-onet-p1",
+      "Competency ID": "le-069",
+      "Matrix row": "R20",
+      "Competency title": "Interpret data findings",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "An analysis can supply bounded evidence for a validation judgment about learning."
+    },
+    {
+      "Performance ID": "le-069-onet-p1",
+      "Competency ID": "le-069",
+      "Matrix row": "R20",
+      "Competency title": "Interpret data findings",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "The interpretation explains what an analysis supports for a decision about ongoing work."
+    },
+    {
+      "Performance ID": "le-051-onet-p1",
+      "Competency ID": "le-051",
+      "Matrix row": "R01",
+      "Competency title": "Analyze learner and context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Context for the competency placement": "The needs assessment establishes whose performance is at issue and which barriers learning can address."
+    },
+    {
+      "Performance ID": "le-014-onet-p1",
+      "Competency ID": "le-014",
+      "Matrix row": "R03",
+      "Competency title": "Design learning solution",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "The design specification aligns activities, feedback, and assessment with the target capability."
+    },
+    {
+      "Performance ID": "le-076-onet-p1",
+      "Competency ID": "le-076",
+      "Matrix row": "R04",
+      "Competency title": "Develop learning solution",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "Developing the solution gives the team a usable realization of the selected design."
+    },
+    {
+      "Performance ID": "le-076-onet-p1",
+      "Competency ID": "le-076",
+      "Matrix row": "R04",
+      "Competency title": "Develop learning solution",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "A learner or facilitator can try the working solution and expose discrepancies from the design."
+    },
+    {
+      "Performance ID": "le-077-onet-p1",
+      "Competency ID": "le-077",
+      "Matrix row": "R05",
+      "Competency title": "Support learners during adoption",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Delivery owners use the guidance and adaptations in their setting."
+    },
+    {
+      "Performance ID": "le-077-onet-p1",
+      "Competency ID": "le-077",
+      "Matrix row": "R05",
+      "Competency title": "Support learners during adoption",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Context for the competency placement": "Explicit handoffs and support make it possible for delivery owners to act."
+    },
+    {
+      "Performance ID": "le-017-onet-p1",
+      "Competency ID": "le-017",
+      "Matrix row": "R06",
+      "Competency title": "Evaluate and translate findings",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Representative tryouts can supply evidence for a proposed revision."
+    },
+    {
+      "Performance ID": "le-017-onet-p1",
+      "Competency ID": "le-017",
+      "Matrix row": "R06",
+      "Competency title": "Evaluate and translate findings",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Delivery and performance evidence guide a decision to retain, revise, or discontinue a design."
+    },
+    {
+      "Performance ID": "le-092-onet-p1",
+      "Competency ID": "le-092",
+      "Matrix row": "R51",
+      "Competency title": "Iterate & revise",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Use evaluation findings to revise the design and check the effect of the revision."
+    },
+    {
+      "Performance ID": "le-018-onet-p1",
+      "Competency ID": "le-018",
+      "Matrix row": "R21",
+      "Competency title": "Protect learner rights in data use",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Context for the competency placement": "Permitted purposes and limits can become requirements for data collection."
+    },
+    {
+      "Performance ID": "le-018-onet-p1",
+      "Competency ID": "le-018",
+      "Matrix row": "R21",
+      "Competency title": "Protect learner rights in data use",
+      "Type": "Technical step",
+      "Step number or responsibility key": "4",
+      "Cycle placement": "Connect and Instrument",
+      "Context for the competency placement": "Collection and access plans must reflect the agreed data uses."
+    },
+    {
+      "Performance ID": "le-018-onet-p1",
+      "Competency ID": "le-018",
+      "Matrix row": "R21",
+      "Competency title": "Protect learner rights in data use",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "A data-use record identifies permitted purposes, limits, and who is accountable."
+    },
+    {
+      "Performance ID": "le-022-onet-p1",
+      "Competency ID": "le-022",
+      "Matrix row": "R22",
+      "Competency title": "Address equity and representation in the learning solution",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Examining outcomes or barriers by group can expose inequitable effects."
+    },
+    {
+      "Performance ID": "le-022-onet-p1",
+      "Competency ID": "le-022",
+      "Matrix row": "R22",
+      "Competency title": "Address equity and representation in the learning solution",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "New evidence of disadvantage warrants changes to an operating design, measure, or decision."
+    },
+    {
+      "Performance ID": "le-022-onet-p1",
+      "Competency ID": "le-022",
+      "Matrix row": "R22",
+      "Competency title": "Address equity and representation in the learning solution",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "The review identifies who is disadvantaged and what should change."
+    },
+    {
+      "Performance ID": "le-071-onet-p1",
+      "Competency ID": "le-071",
+      "Matrix row": "R23",
+      "Competency title": "Justify consequential decisions on ethical grounds",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "Ethical reasoning informs a choice among designs with different consequences."
+    },
+    {
+      "Performance ID": "le-071-onet-p1",
+      "Competency ID": "le-071",
+      "Matrix row": "R23",
+      "Competency title": "Justify consequential decisions on ethical grounds",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "A consequential operational decision may need a fresh rationale when harms change."
+    },
+    {
+      "Performance ID": "le-071-onet-p1",
+      "Competency ID": "le-071",
+      "Matrix row": "R23",
+      "Competency title": "Justify consequential decisions on ethical grounds",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "The decision rationale weighs benefits, harms, and obligations in light of affected people's perspectives."
+    },
+    {
+      "Performance ID": "le-019-onet-p1",
+      "Competency ID": "le-019",
+      "Matrix row": "R24",
+      "Competency title": "Safeguard confidential information",
+      "Type": "Technical step",
+      "Step number or responsibility key": "4",
+      "Cycle placement": "Connect and Instrument",
+      "Context for the competency placement": "Exposure can arise as information moves through interfaces and records."
+    },
+    {
+      "Performance ID": "le-019-onet-p1",
+      "Competency ID": "le-019",
+      "Matrix row": "R24",
+      "Competency title": "Safeguard confidential information",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "A safeguard can be checked against a credible exposure scenario."
+    },
+    {
+      "Performance ID": "le-019-onet-p1",
+      "Competency ID": "le-019",
+      "Matrix row": "R24",
+      "Competency title": "Safeguard confidential information",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "Safeguards protect personal or confidential information at points of exposure."
+    },
+    {
+      "Performance ID": "le-006-onet-p1",
+      "Competency ID": "le-006",
+      "Matrix row": "R25",
+      "Competency title": "Define conditions for responsible AI and other assistant use",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Context for the competency placement": "Policy owners establish limits that can constrain proposed uses of AI."
+    },
+    {
+      "Performance ID": "le-006-onet-p1",
+      "Competency ID": "le-006",
+      "Matrix row": "R25",
+      "Competency title": "Define conditions for responsible AI and other assistant use",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "Permitted tasks and information bound how AI can be included in a design."
+    },
+    {
+      "Performance ID": "le-006-onet-p1",
+      "Competency ID": "le-006",
+      "Matrix row": "R25",
+      "Competency title": "Define conditions for responsible AI and other assistant use",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "The named policy owner and permitted uses establish accountability for AI use."
+    },
+    {
+      "Performance ID": "le-084-onet-p1",
+      "Competency ID": "le-084",
+      "Matrix row": "R26",
+      "Competency title": "Provide a method to challenge decisions",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "The design of a consequential workflow can specify how people learn about review and correction."
+    },
+    {
+      "Performance ID": "le-084-onet-p1",
+      "Competency ID": "le-084",
+      "Matrix row": "R26",
+      "Competency title": "Provide a method to challenge decisions",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "The review route must work for someone challenging an actual decision."
+    },
+    {
+      "Performance ID": "le-084-onet-p1",
+      "Competency ID": "le-084",
+      "Matrix row": "R26",
+      "Competency title": "Provide a method to challenge decisions",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "The affected person can find and use the route to reconsideration or correction."
+    },
+    {
+      "Performance ID": "le-025-onet-p1",
+      "Competency ID": "le-025",
+      "Matrix row": "R27",
+      "Competency title": "Communicate sources and evidence honestly",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Others can audit the source of evidence used to support a verification or validation claim."
+    },
+    {
+      "Performance ID": "le-025-onet-p1",
+      "Competency ID": "le-025",
+      "Matrix row": "R27",
+      "Competency title": "Communicate sources and evidence honestly",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "A claim about performance in use must remain traceable to the evidence supporting it."
+    },
+    {
+      "Performance ID": "le-025-onet-p1",
+      "Competency ID": "le-025",
+      "Matrix row": "R27",
+      "Competency title": "Communicate sources and evidence honestly",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "Documenting evidence and its limits lets others check a professional claim."
+    },
+    {
+      "Performance ID": "le-078-onet-p1",
+      "Competency ID": "le-078",
+      "Matrix row": "R07",
+      "Competency title": "Explain core concepts and theories of learning",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Context for the competency placement": "Contrasting theories can clarify competing explanations of an observed learning difficulty."
+    },
+    {
+      "Performance ID": "le-078-onet-p1",
+      "Competency ID": "le-078",
+      "Matrix row": "R07",
+      "Competency title": "Explain core concepts and theories of learning",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "Comparing theories helps explain how a proposed activity could support learning."
+    },
+    {
+      "Performance ID": "le-078-onet-p1",
+      "Competency ID": "le-078",
+      "Matrix row": "R07",
+      "Competency title": "Explain core concepts and theories of learning",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Two theoretical accounts may predict different interpretations of the same learner response."
+    },
+    {
+      "Performance ID": "le-079-onet-p1",
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Competency title": "Explain learning processes in context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Context for the competency placement": "An account of learners and context helps distinguish a learning difficulty from a situational barrier."
+    },
+    {
+      "Performance ID": "le-079-onet-p1",
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Competency title": "Explain learning processes in context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "Interactions among learners, tasks, and settings inform choices about practice and support."
+    },
+    {
+      "Performance ID": "le-079-onet-p1",
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Competency title": "Explain learning processes in context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Conditions that shaped a learner's response affect what can be concluded from representative use."
+    },
+    {
+      "Performance ID": "le-079-onet-p1",
+      "Competency ID": "le-079",
+      "Matrix row": "R08",
+      "Competency title": "Explain learning processes in context",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Contextual differences can help explain why a design performs differently after rollout."
+    },
+    {
+      "Performance ID": "le-038-onet-p1",
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Competency title": "Adapt research to practice",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Context for the competency placement": "Existing findings help size up competing explanations of a learning problem."
+    },
+    {
+      "Performance ID": "le-038-onet-p1",
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Competency title": "Adapt research to practice",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "A synthesis identifies claims that can inform an approach and the contexts in which they hold."
+    },
+    {
+      "Performance ID": "le-038-onet-p1",
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Competency title": "Adapt research to practice",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Published findings can help interpret or challenge claims made from local evidence."
+    },
+    {
+      "Performance ID": "le-038-onet-p1",
+      "Competency ID": "le-038",
+      "Matrix row": "R10",
+      "Competency title": "Adapt research to practice",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "New or conflicting research can warrant revisiting a design decision."
+    },
+    {
+      "Performance ID": "le-030-onet-p1",
+      "Competency ID": "le-030",
+      "Matrix row": "R28",
+      "Competency title": "Communicate across disciplines and audiences",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Context for the competency placement": "Stakeholders must be able to understand requirements and acceptance decisions."
+    },
+    {
+      "Performance ID": "le-030-onet-p1",
+      "Competency ID": "le-030",
+      "Matrix row": "R28",
+      "Competency title": "Communicate across disciplines and audiences",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Decision makers need findings and uncertainty expressed in a usable form."
+    },
+    {
+      "Performance ID": "le-030-onet-p1",
+      "Competency ID": "le-030",
+      "Matrix row": "R28",
+      "Competency title": "Communicate across disciplines and audiences",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Context for the competency placement": "A usable explanation helps people across disciplines act on the shared work."
+    },
+    {
+      "Performance ID": "le-031-onet-p1",
+      "Competency ID": "le-031",
+      "Matrix row": "R29",
+      "Competency title": "Coordinate and collaborate across disciplines",
+      "Type": "Technical step",
+      "Step number or responsibility key": "4",
+      "Cycle placement": "Connect and Instrument",
+      "Context for the competency placement": "Joining components and collecting evidence require coordinated contributions and handoffs."
+    },
+    {
+      "Performance ID": "le-031-onet-p1",
+      "Competency ID": "le-031",
+      "Matrix row": "R29",
+      "Competency title": "Coordinate and collaborate across disciplines",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Operational transitions require people to understand their responsibilities and dependencies."
+    },
+    {
+      "Performance ID": "le-031-onet-p1",
+      "Competency ID": "le-031",
+      "Matrix row": "R29",
+      "Competency title": "Coordinate and collaborate across disciplines",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Context for the competency placement": "The shared goal and documented dependencies let specialists coordinate their contributions."
+    },
+    {
+      "Performance ID": "le-072-onet-p1",
+      "Competency ID": "le-072",
+      "Matrix row": "R30",
+      "Competency title": "Apply critical thinking",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Context for the competency placement": "Teams can agree on the problem frame and record what would trigger reconsideration."
+    },
+    {
+      "Performance ID": "le-072-onet-p1",
+      "Competency ID": "le-072",
+      "Matrix row": "R30",
+      "Competency title": "Apply critical thinking",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "A shared decision records a choice among competing approaches."
+    },
+    {
+      "Performance ID": "le-072-onet-p1",
+      "Competency ID": "le-072",
+      "Matrix row": "R30",
+      "Competency title": "Apply critical thinking",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "The team revisits a decision when evidence or circumstances change."
+    },
+    {
+      "Performance ID": "le-072-onet-p1",
+      "Competency ID": "le-072",
+      "Matrix row": "R30",
+      "Competency title": "Apply critical thinking",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Context for the competency placement": "Shared decisions and review conditions help disciplines act together."
+    },
+    {
+      "Performance ID": "le-034-onet-p1",
+      "Competency ID": "le-034",
+      "Matrix row": "R32",
+      "Competency title": "Lead adoption of changes",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Operational follow-up shows whether people adopt and sustain the change."
+    },
+    {
+      "Performance ID": "le-034-onet-p1",
+      "Competency ID": "le-034",
+      "Matrix row": "R32",
+      "Competency title": "Lead adoption of changes",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Context for the competency placement": "The support plan identifies who needs help to adopt and sustain a change in practice."
+    },
+    {
+      "Performance ID": "le-035-onet-p1",
+      "Competency ID": "le-035",
+      "Matrix row": "R31",
+      "Competency title": "Align learning priorities with stakeholder goals",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Context for the competency placement": "An investment rationale establishes why the learning problem warrants organizational attention."
+    },
+    {
+      "Performance ID": "le-035-onet-p1",
+      "Competency ID": "le-035",
+      "Matrix row": "R31",
+      "Competency title": "Align learning priorities with stakeholder goals",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Context for the competency placement": "The desired learner and organizational outcomes help define the success conditions."
+    },
+    {
+      "Performance ID": "le-035-onet-p1",
+      "Competency ID": "le-035",
+      "Matrix row": "R31",
+      "Competency title": "Align learning priorities with stakeholder goals",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Context for the competency placement": "Stakeholder agreement on value enables a defensible investment decision."
+    },
+    {
+      "Performance ID": "le-037-onet-p1",
+      "Competency ID": "le-037",
+      "Matrix row": "R33",
+      "Competency title": "Keep professional practice current",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Evidence or changes in operating conditions can trigger and justify a change in professional practice."
+    },
+    {
+      "Performance ID": "le-037-onet-p1",
+      "Competency ID": "le-037",
+      "Matrix row": "R33",
+      "Competency title": "Keep professional practice current",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Context for the competency placement": "Maintaining current professional practice supports credible leadership through a change."
+    },
+    {
+      "Performance ID": "le-093-onet-p1",
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
+      "Competency title": "Apply systems thinking",
+      "Type": "Technical step",
+      "Step number or responsibility key": "1",
+      "Cycle placement": "Frame the Problem and System",
+      "Context for the competency placement": "Map the system boundary, relevant people, and dependencies before choosing where to intervene."
+    },
+    {
+      "Performance ID": "le-093-onet-p1",
+      "Competency ID": "le-093",
+      "Matrix row": "R52",
+      "Competency title": "Apply systems thinking",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "Compare how candidate changes could affect other parts of the system."
+    },
+    {
+      "Performance ID": "le-085-onet-p1",
+      "Competency ID": "le-085",
+      "Matrix row": "R44",
+      "Competency title": "Define the target learner capability",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Context for the competency placement": "The capability specification states the learner performance, conditions, and standard."
+    },
+    {
+      "Performance ID": "le-043-onet-p1",
+      "Competency ID": "le-043",
+      "Matrix row": "R37",
+      "Competency title": "Define and trace system requirements",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Context for the competency placement": "Requirements link learner capabilities and stakeholder needs to acceptance conditions."
+    },
+    {
+      "Performance ID": "le-043-onet-p1",
+      "Competency ID": "le-043",
+      "Matrix row": "R37",
+      "Competency title": "Define and trace system requirements",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Traces identify which tests support acceptance of a specified requirement."
+    },
+    {
+      "Performance ID": "le-086-onet-p1",
+      "Competency ID": "le-086",
+      "Matrix row": "R45",
+      "Competency title": "Coordinate system integration",
+      "Type": "Technical step",
+      "Step number or responsibility key": "4",
+      "Cycle placement": "Connect and Instrument",
+      "Context for the competency placement": "Integration evidence shows that meaningful information reaches the person or system responsible for the next action."
+    },
+    {
+      "Performance ID": "le-086-onet-p1",
+      "Competency ID": "le-086",
+      "Matrix row": "R45",
+      "Competency title": "Coordinate system integration",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Resolved integration issues identify which exchanges are ready for verification."
+    },
+    {
+      "Performance ID": "le-047-onet-p1",
+      "Competency ID": "le-047",
+      "Matrix row": "R40",
+      "Competency title": "Judge readiness for use",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Judge requirements compliance and fitness for use from two distinct evidence sources."
+    },
+    {
+      "Performance ID": "le-047-onet-p1",
+      "Competency ID": "le-047",
+      "Matrix row": "R40",
+      "Competency title": "Judge readiness for use",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Recheck affected requirements and conditions of use when evidence from operation warrants a system change."
+    },
+    {
+      "Performance ID": "le-087-onet-p1",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Context for the competency placement": "Revisit a requirement or acceptance criterion when evidence from use shows that it misses a material need or operating condition."
+    },
+    {
+      "Performance ID": "le-087-onet-p1",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
+      "Type": "Technical step",
+      "Step number or responsibility key": "3",
+      "Cycle placement": "Architect and Choose the Solution",
+      "Context for the competency placement": "Identify support, handover, lifecycle costs, and retirement needs early. Revisit the design choice when evidence from use challenges it."
+    },
+    {
+      "Performance ID": "le-087-onet-p1",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Agree on release conditions, decision rights, and rollback triggers before deployment. Repeat affected readiness checks before releasing a material change."
+    },
+    {
+      "Performance ID": "le-087-onet-p1",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Coordinate rollout and later changes with operational owners, using evidence from operation to identify which earlier decision or check to revisit."
+    },
+    {
+      "Performance ID": "le-087-onet-p1",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "lead",
+      "Cycle placement": "Lead the Team and the Change",
+      "Context for the competency placement": "Coordinate the transition with people responsible for deployment, handover, and ongoing support."
+    },
+    {
+      "Performance ID": "le-087-onet-p1",
+      "Competency ID": "le-087",
+      "Matrix row": "R46",
+      "Competency title": "Coordinate system implementation",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "Agree on authorization, escalation, and rollback arrangements with the people accountable for the system."
+    },
+    {
+      "Performance ID": "le-049-onet-p1",
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Manage learning-system risks",
+      "Type": "Technical step",
+      "Step number or responsibility key": "2",
+      "Cycle placement": "Define Capability and Requirements",
+      "Context for the competency placement": "Identify learner-outcome, delivery, privacy, accessibility, and integration risks with an accountable owner."
+    },
+    {
+      "Performance ID": "le-049-onet-p1",
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Manage learning-system risks",
+      "Type": "Technical step",
+      "Step number or responsibility key": "5",
+      "Cycle placement": "Verify and Validate",
+      "Context for the competency placement": "Check who may accept unresolved risk or escalate it before release."
+    },
+    {
+      "Performance ID": "le-049-onet-p1",
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Manage learning-system risks",
+      "Type": "Technical step",
+      "Step number or responsibility key": "6",
+      "Cycle placement": "Operate, Measure, and Iterate",
+      "Context for the competency placement": "Review tracked responses and assign a response when a change or new evidence exposes a system risk."
+    },
+    {
+      "Performance ID": "le-049-onet-p1",
+      "Competency ID": "le-049",
+      "Matrix row": "R42",
+      "Competency title": "Manage learning-system risks",
+      "Type": "Continuing responsibility",
+      "Step number or responsibility key": "responsible",
+      "Cycle placement": "Be Responsible by Design",
+      "Context for the competency placement": "Assign and review responsibility for material risks throughout the lifecycle."
+    }
+  ],
+  "sourceTasks": [
+    {
+      "O*NET Task ID": "93",
+      "O*NET-SOC code": "13-1151.00",
+      "Occupation": "Training and Development Specialists",
+      "Source task wording": "Keep up with developments in area of expertise by reading current journals, books, or magazine articles.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1151.00"
+    },
+    {
+      "O*NET Task ID": "102",
+      "O*NET-SOC code": "13-1151.00",
+      "Occupation": "Training and Development Specialists",
+      "Source task wording": "Develop alternative training methods if expected improvements are not seen.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1151.00"
+    },
+    {
+      "O*NET Task ID": "1780",
+      "O*NET-SOC code": "27-3041.00",
+      "Occupation": "Editors",
+      "Source task wording": "Verify facts, dates, and statistics, using standard reference sources.",
+      "Occupation link": "https://www.onetonline.org/link/summary/27-3041.00"
+    },
+    {
+      "O*NET Task ID": "3468",
+      "O*NET-SOC code": "15-1211.00",
+      "Occupation": "Computer Systems Analysts",
+      "Source task wording": "Coordinate and link the computer systems within an organization to increase compatibility so that information can be shared.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-1211.00"
+    },
+    {
+      "O*NET Task ID": "3475",
+      "O*NET-SOC code": "15-1211.00",
+      "Occupation": "Computer Systems Analysts",
+      "Source task wording": "Assess the usefulness of pre-developed application packages and adapt them to a user environment.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-1211.00"
+    },
+    {
+      "O*NET Task ID": "5314",
+      "O*NET-SOC code": "15-1212.00",
+      "Occupation": "Information Security Analysts",
+      "Source task wording": "Develop plans to safeguard computer files against accidental or unauthorized modification, destruction, or disclosure and to meet emergency data processing needs.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-1212.00"
+    },
+    {
+      "O*NET Task ID": "5318",
+      "O*NET-SOC code": "15-1212.00",
+      "Occupation": "Information Security Analysts",
+      "Source task wording": "Coordinate implementation of computer system plan with establishment personnel and outside vendors.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-1212.00"
+    },
+    {
+      "O*NET Task ID": "5451",
+      "O*NET-SOC code": "19-3034.00",
+      "Occupation": "School Psychologists",
+      "Source task wording": "Promote an understanding of child development and its relationship to learning and behavior.",
+      "Occupation link": "https://www.onetonline.org/link/summary/19-3034.00"
+    },
+    {
+      "O*NET Task ID": "6865",
+      "O*NET-SOC code": "25-9031.00",
+      "Occupation": "Instructional Coordinators",
+      "Source task wording": "Advise teaching and administrative staff in curriculum development, use of materials and equipment, and implementation of state and federal programs and procedures.",
+      "Occupation link": "https://www.onetonline.org/link/summary/25-9031.00"
+    },
+    {
+      "O*NET Task ID": "7277",
+      "O*NET-SOC code": "13-1111.00",
+      "Occupation": "Management Analysts",
+      "Source task wording": "Analyze data gathered and develop solutions or alternative methods of proceeding.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1111.00"
+    },
+    {
+      "O*NET Task ID": "7278",
+      "O*NET-SOC code": "13-1111.00",
+      "Occupation": "Management Analysts",
+      "Source task wording": "Confer with personnel concerned to ensure successful functioning of newly implemented systems or procedures.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1111.00"
+    },
+    {
+      "O*NET Task ID": "7385",
+      "O*NET-SOC code": "15-2031.00",
+      "Occupation": "Operations Research Analysts",
+      "Source task wording": "Break systems into their components, assign numerical values to each component, and examine the mathematical relationships between them.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-2031.00"
+    },
+    {
+      "O*NET Task ID": "7567",
+      "O*NET-SOC code": "19-3032.00",
+      "Occupation": "Industrial-Organizational Psychologists",
+      "Source task wording": "Formulate and implement training programs, applying principles of learning and individual differences.",
+      "Occupation link": "https://www.onetonline.org/link/summary/19-3032.00"
+    },
+    {
+      "O*NET Task ID": "10869",
+      "O*NET-SOC code": "13-1041.03",
+      "Occupation": "Equal Opportunity Representatives and Officers",
+      "Source task wording": "Coordinate, monitor, or revise complaint procedures to ensure timely processing and review of complaints.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1041.03"
+    },
+    {
+      "O*NET Task ID": "10870",
+      "O*NET-SOC code": "13-1041.03",
+      "Occupation": "Equal Opportunity Representatives and Officers",
+      "Source task wording": "Prepare reports of selection, survey, or other statistics and recommendations for corrective action.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1041.03"
+    },
+    {
+      "O*NET Task ID": "12954",
+      "O*NET-SOC code": "19-4061.00",
+      "Occupation": "Social Science Research Assistants",
+      "Source task wording": "Obtain informed consent of research subjects or their guardians.",
+      "Occupation link": "https://www.onetonline.org/link/summary/19-4061.00"
+    },
+    {
+      "O*NET Task ID": "14660",
+      "O*NET-SOC code": "15-1253.00",
+      "Occupation": "Software Quality Assurance Analysts and Testers",
+      "Source task wording": "Coordinate user or third-party testing.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-1253.00"
+    },
+    {
+      "O*NET Task ID": "14675",
+      "O*NET-SOC code": "15-1299.08",
+      "Occupation": "Computer Systems Engineers/Architects",
+      "Source task wording": "Monitor system operation to detect potential problems.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-1299.08"
+    },
+    {
+      "O*NET Task ID": "16151",
+      "O*NET-SOC code": "15-1299.09",
+      "Occupation": "Information Technology Project Managers",
+      "Source task wording": "Perform risk assessments to develop response strategies.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-1299.09"
+    },
+    {
+      "O*NET Task ID": "16167",
+      "O*NET-SOC code": "15-1299.09",
+      "Occupation": "Information Technology Project Managers",
+      "Source task wording": "Assign duties, responsibilities, and spans of authority to project personnel.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-1299.09"
+    },
+    {
+      "O*NET Task ID": "16386",
+      "O*NET-SOC code": "17-2112.01",
+      "Occupation": "Human Factors Engineers and Ergonomists",
+      "Source task wording": "Establish system operating or training requirements to ensure optimized human-machine interfaces.",
+      "Occupation link": "https://www.onetonline.org/link/summary/17-2112.01"
+    },
+    {
+      "O*NET Task ID": "16391",
+      "O*NET-SOC code": "17-2112.01",
+      "Occupation": "Human Factors Engineers and Ergonomists",
+      "Source task wording": "Conduct research to evaluate potential solutions related to changes in equipment design, procedures, manpower, personnel, or training.",
+      "Occupation link": "https://www.onetonline.org/link/summary/17-2112.01"
+    },
+    {
+      "O*NET Task ID": "16396",
+      "O*NET-SOC code": "17-2112.01",
+      "Occupation": "Human Factors Engineers and Ergonomists",
+      "Source task wording": "Advocate for end users in collaboration with other professionals, including engineers, designers, managers, or customers.",
+      "Occupation link": "https://www.onetonline.org/link/summary/17-2112.01"
+    },
+    {
+      "O*NET Task ID": "20224",
+      "O*NET-SOC code": "19-3032.00",
+      "Occupation": "Industrial-Organizational Psychologists",
+      "Source task wording": "Review research literature to remain current on psychological science issues.",
+      "Occupation link": "https://www.onetonline.org/link/summary/19-3032.00"
+    },
+    {
+      "O*NET Task ID": "20474",
+      "O*NET-SOC code": "13-1151.00",
+      "Occupation": "Training and Development Specialists",
+      "Source task wording": "Design, plan, organize, or direct orientation and training programs for employees or customers.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1151.00"
+    },
+    {
+      "O*NET Task ID": "20476",
+      "O*NET-SOC code": "13-1151.00",
+      "Occupation": "Training and Development Specialists",
+      "Source task wording": "Monitor training costs and prepare budget reports to justify expenditures.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1151.00"
+    },
+    {
+      "O*NET Task ID": "21142",
+      "O*NET-SOC code": "19-5011.00",
+      "Occupation": "Occupational Health and Safety Specialists",
+      "Source task wording": "Analyze incident data to identify trends in injuries, illnesses, accidents, or other hazards.",
+      "Occupation link": "https://www.onetonline.org/link/summary/19-5011.00"
+    },
+    {
+      "O*NET Task ID": "21461",
+      "O*NET-SOC code": "13-1041.00",
+      "Occupation": "Compliance Officers",
+      "Source task wording": "Verify that all firm and regulatory policies and procedures have been documented, implemented, and communicated.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1041.00"
+    },
+    {
+      "O*NET Task ID": "21463",
+      "O*NET-SOC code": "13-1082.00",
+      "Occupation": "Project Management Specialists",
+      "Source task wording": "Communicate with key stakeholders to determine project requirements and objectives.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1082.00"
+    },
+    {
+      "O*NET Task ID": "21473",
+      "O*NET-SOC code": "13-1082.00",
+      "Occupation": "Project Management Specialists",
+      "Source task wording": "Plan, schedule, or coordinate project activities to meet deadlines.",
+      "Occupation link": "https://www.onetonline.org/link/summary/13-1082.00"
+    },
+    {
+      "O*NET Task ID": "21826",
+      "O*NET-SOC code": "15-2051.00",
+      "Occupation": "Data Scientists",
+      "Source task wording": "Clean and manipulate raw data using statistical software.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-2051.00"
+    },
+    {
+      "O*NET Task ID": "21827",
+      "O*NET-SOC code": "15-2051.00",
+      "Occupation": "Data Scientists",
+      "Source task wording": "Compare models using statistical performance metrics, such as loss functions or proportion of explained variance.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-2051.00"
+    },
+    {
+      "O*NET Task ID": "21829",
+      "O*NET-SOC code": "15-2051.00",
+      "Occupation": "Data Scientists",
+      "Source task wording": "Deliver oral or written presentations of the results of mathematical modeling and data analysis to management or other end users.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-2051.00"
+    },
+    {
+      "O*NET Task ID": "21830",
+      "O*NET-SOC code": "15-2051.00",
+      "Occupation": "Data Scientists",
+      "Source task wording": "Design surveys, opinion polls, or other instruments to collect data.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-2051.00"
+    },
+    {
+      "O*NET Task ID": "21832",
+      "O*NET-SOC code": "15-2051.00",
+      "Occupation": "Data Scientists",
+      "Source task wording": "Identify relationships and trends or any factors that could affect the results of research.",
+      "Occupation link": "https://www.onetonline.org/link/summary/15-2051.00"
+    },
+    {
+      "O*NET Task ID": "22439",
+      "O*NET-SOC code": "25-9031.00",
+      "Occupation": "Instructional Coordinators",
+      "Source task wording": "Assess effectiveness and efficiency of instruction according to ease of instructional technology use and student learning, knowledge transfer, and satisfaction.",
+      "Occupation link": "https://www.onetonline.org/link/summary/25-9031.00"
+    },
+    {
+      "O*NET Task ID": "22440",
+      "O*NET-SOC code": "25-9031.00",
+      "Occupation": "Instructional Coordinators",
+      "Source task wording": "Conduct needs assessments and strategic learning assessments to develop the basis for curriculum development or to update curricula.",
+      "Occupation link": "https://www.onetonline.org/link/summary/25-9031.00"
+    },
+    {
+      "O*NET Task ID": "22441",
+      "O*NET-SOC code": "25-9031.00",
+      "Occupation": "Instructional Coordinators",
+      "Source task wording": "Define instructional, learning, or performance objectives.",
+      "Occupation link": "https://www.onetonline.org/link/summary/25-9031.00"
+    },
+    {
+      "O*NET Task ID": "22444",
+      "O*NET-SOC code": "25-9031.00",
+      "Occupation": "Instructional Coordinators",
+      "Source task wording": "Develop instructional materials, such as lesson plans, handouts, or examinations.",
+      "Occupation link": "https://www.onetonline.org/link/summary/25-9031.00"
+    }
+  ],
+  "database": "https://www.onetcenter.org/dl_files/database/db_30_1_text.zip",
+  "attribution": "O*NET Database 30.1, U.S. Department of Labor, Employment and Training Administration, used under CC BY 4.0. Atlas performance statements and criteria adapt source tasks for learning engineering.",
+  "license": "https://www.onetcenter.org/license_db.html"
+}
